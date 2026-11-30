@@ -62,6 +62,9 @@ export function initEspelho({ roboCall }) {
   let sourceEvery = {}; // frequência de cada grupo de origem da regra em edição (0 = todas as ofertas)
   const FREQ_OPTIONS = [
     [0, 'Todas as ofertas'],
+    [1, '1 oferta a cada 1 min'],
+    [2, '1 oferta a cada 2 min'],
+    [3, '1 oferta a cada 3 min'],
     [5, '1 oferta a cada 5 min'],
     [10, '1 oferta a cada 10 min'],
     [15, '1 oferta a cada 15 min'],

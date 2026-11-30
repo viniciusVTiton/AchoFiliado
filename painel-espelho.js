@@ -440,6 +440,8 @@ export function initEspelho({ roboCall }) {
     $('r-filter').value = '';
     applyFilter();
     $('r-extras').open = false;
+    announceList = { id: '', name: '' };
+    syncAnnounce();
     $('rule-title').textContent = 'Nova regra de espelhamento';
     $('r-submit').textContent = 'Salvar regra';
     $('r-cancel').hidden = true;
@@ -447,6 +449,66 @@ export function initEspelho({ roboCall }) {
     syncVisibility();
     updateSummary();
   }
+
+  // Cupons novos: liga a opção e escolhe uma das suas listas do Mercado Livre.
+  let announceList = { id: '', name: '' };
+  let mlLists = null;
+  async function syncAnnounce() {
+    const on = $('r-announce').checked;
+    $('r-announce-box').hidden = !on;
+    if (!on) return;
+    const select = $('r-announce-list');
+    const render = () => {
+      const opts = (mlLists ?? []).filter((l) => l.total > 0);
+      if (announceList.id && !opts.some((l) => l.id === announceList.id)) opts.unshift({ id: announceList.id, name: announceList.name || 'Lista escolhida', total: 0, privacy: 'PUBLIC' });
+      select.replaceChildren(
+        el('option', { value: '', textContent: opts.length ? 'Escolha a lista' : 'Nenhuma lista com produtos' }),
+        ...opts.map((l) => {
+          const o = el('option', { value: l.id, textContent: `${l.name}${l.total ? ` (${l.total} produtos)` : ''}${l.privacy === 'PUBLIC' ? '' : ' · privada'}`, selected: l.id === announceList.id });
+          o.dataset.name = l.name;
+          return o;
+        }),
+      );
+    };
+    if (mlLists) return render();
+    select.replaceChildren(el('option', { value: announceList.id, textContent: announceList.name || 'Carregando as suas listas…' }));
+    try {
+      mlLists = (await roboCall('/api/ml-lists')).lists ?? [];
+      showMsg('r-announce-msg', '');
+    } catch (err) {
+      showMsg('r-announce-msg', `Não consegui ler as suas listas: ${err.message}`, true);
+      mlLists = null;
+      return;
+    }
+    render();
+  }
+  $('r-announce').addEventListener('change', syncAnnounce);
+  // Prévia: confirma o cupom no Mercado Livre e mostra a mensagem, sem enviar nada.
+  $('r-announce-preview').addEventListener('click', async () => {
+    const code = $('r-announce-code').value.trim();
+    const listId = $('r-announce-list').value;
+    $('r-announce-text').hidden = true;
+    if (!code) return showMsg('r-announce-msg', 'Escreva o código de um cupom para ver como fica.', true);
+    if (!listId) return showMsg('r-announce-msg', 'Escolha a lista.', true);
+    $('r-announce-preview').disabled = true;
+    showMsg('r-announce-msg', 'Conferindo o cupom no Mercado Livre…');
+    try {
+      const r = await roboCall('/api/coupons/announce-preview', { method: 'POST', body: { code, listId, listName: $('r-announce-list').selectedOptions[0]?.dataset.name ?? '' } });
+      showMsg('r-announce-msg', 'Assim sai nos seus grupos desta regra (nada foi enviado):');
+      $('r-announce-text').textContent = r.text;
+      $('r-announce-text').hidden = false;
+    } catch (err) {
+      showMsg('r-announce-msg', err.message, true);
+    } finally {
+      $('r-announce-preview').disabled = false;
+    }
+  });
+  $('r-announce-list').addEventListener('change', () => {
+    const l = (mlLists ?? []).find((x) => x.id === $('r-announce-list').value);
+    announceList = { id: l?.id ?? '', name: l?.name ?? '' };
+    if (l && l.privacy !== 'PUBLIC') showMsg('r-announce-msg', 'Esta lista é privada: ela será publicada no seu perfil de afiliado na primeira divulgação.');
+    else showMsg('r-announce-msg', '');
+  });
 
   function openNew() {
     resetForm();
@@ -500,6 +562,9 @@ export function initEspelho({ roboCall }) {
     $('r-random').checked = r.randomOpener !== false;
     $('r-repeat').value = String(r.repeatHours ?? 24);
     $('r-nicho').value = r.nicho ?? '';
+    $('r-announce').checked = r.announceCoupons === true;
+    announceList = { id: r.couponListId ?? '', name: r.couponListName ?? '' };
+    syncAnnounce();
     $('r-extras').open = Boolean(filterSummary(r));
     syncVisibility();
     updateSummary();
@@ -547,6 +612,9 @@ export function initEspelho({ roboCall }) {
       randomOpener: $('r-random').checked,
       repeatHours: Number($('r-repeat').value) || 24,
       nicho: $('r-nicho').value.trim(),
+      announceCoupons: $('r-announce').checked,
+      couponListId: $('r-announce').checked ? $('r-announce-list').value : '',
+      couponListName: $('r-announce').checked ? ($('r-announce-list').selectedOptions[0]?.dataset.name ?? '') : '',
     };
     // Só origens marcadas, com frequência diferente de "todas as ofertas".
     rule.sourceEvery = Object.fromEntries(rule.sources.filter((g) => sourceEvery[g] > 0).map((g) => [g, sourceEvery[g]]));

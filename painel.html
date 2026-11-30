@@ -449,6 +449,23 @@
             <textarea id="r-nicho" rows="8" maxlength="1000" style="min-height:160px" placeholder="Público: quem tem impressora 3D. Ofertas de proteção, manutenção e automação."></textarea>
           </div>
 
+          <div class="rf-sec">
+            <h4>Cupons novos</h4>
+            <label class="toggle"><input type="checkbox" id="r-announce"> Divulgar cupom novo do Mercado Livre que chegar nos grupos de origem</label>
+            <p class="muted">O robô confere o cupom na sua conta do Mercado Livre e manda nos seus grupos desta regra: "Novo cupom disponível", a condição e o link da lista escolhida. Cada cupom vai uma vez a cada 3 dias por grupo, dentro do horário da regra.</p>
+            <div id="r-announce-box" hidden>
+              <label class="field"><span>Lista que vai junto</span>
+                <select id="r-announce-list"><option value="">Carregando as suas listas…</option></select></label>
+              <div class="field-row">
+                <label class="field"><span>Ver como fica com o cupom</span>
+                  <input id="r-announce-code" type="text" autocomplete="off" placeholder="Ex.: TUDOPARAOBRA"></label>
+                <div class="btn-row" style="align-self:end"><button class="btn btn-sm btn-ghost" type="button" id="r-announce-preview">Ver como fica</button></div>
+              </div>
+              <p class="form-msg" id="r-announce-msg" hidden></p>
+              <pre class="muted" id="r-announce-text" hidden style="white-space:pre-wrap;font:inherit;margin:0"></pre>
+            </div>
+          </div>
+
           <details class="rf-sec" id="r-extras">
             <summary>Extras (opcional)</summary>
             <label class="field" style="margin-top:12px"><span>Não repetir o mesmo produto no mesmo grupo por</span>

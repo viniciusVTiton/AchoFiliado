@@ -282,24 +282,27 @@
       <section data-section="visao">
         <div class="topbar">
           <div><h1>Visão geral</h1><p>Resumo da sua operação.</p></div>
-          <span class="pill">Protótipo</span>
+          <span class="pill" id="vg-updated">—</span>
         </div>
+        <p class="form-msg" id="vg-msg" hidden></p>
         <div class="grid-4">
-          <div class="card stat"><span>Ofertas enviadas hoje</span><b>—</b><small>sem dados ainda</small></div>
-          <div class="card stat"><span>Ofertas puladas hoje</span><b>—</b><small>sem dados ainda</small></div>
-          <div class="card stat"><span>Grupos de origem</span><b>—</b><small>nenhum conectado</small></div>
-          <div class="card stat"><span>Grupos de destino</span><b>—</b><small>nenhum conectado</small></div>
+          <div class="card stat"><span>Ofertas enviadas hoje</span><b id="vg-sent">—</b><small id="vg-sent-sub">sem dados ainda</small></div>
+          <div class="card stat"><span>Ofertas puladas hoje</span><b id="vg-skipped">—</b><small id="vg-skipped-sub">sem dados ainda</small></div>
+          <div class="card stat"><span>Grupos de origem</span><b id="vg-sources">—</b><small id="vg-sources-sub">nenhum conectado</small></div>
+          <div class="card stat"><span>Grupos de destino</span><b id="vg-targets">—</b><small id="vg-targets-sub">nenhum conectado</small></div>
         </div>
         <div class="grid-2">
           <div class="card">
             <h3>Atividade recente</h3>
-            <div class="empty"><b>Nada por aqui ainda</b>Quando o robô começar a postar, as últimas ações aparecem aqui.</div>
+            <div id="vg-activity"><div class="empty"><b>Nada por aqui ainda</b>Quando o robô começar a postar, as últimas ações aparecem aqui.</div></div>
           </div>
           <div class="card">
-            <h3>Próximos passos</h3>
-            <div class="row"><div>Conectar o número do robô<small>Leia o QR code no celular do número extra.</small></div></div>
-            <div class="row"><div>Escolher origem e destino<small>Marque os grupos nas regras.</small></div></div>
-            <div class="row"><div>Criar um modelo de post<small>Use um dos modelos prontos como ponto de partida.</small></div></div>
+            <h3>Como está o robô</h3>
+            <div id="vg-status">
+              <div class="row"><div>Conecte o robô<small>Na página Conexões, cole o endereço e o token do robô.</small></div></div>
+            </div>
+            <h3 style="margin-top:18px">Enviadas hoje por grupo</h3>
+            <div id="vg-bygroup"><p class="muted">Nenhuma ainda.</p></div>
           </div>
         </div>
       </section>
@@ -995,6 +998,7 @@
     import { initVitrine } from './painel-vitrine.js';
     import { initConverter } from './painel-converter.js';
     import { initCupons } from './painel-cupons.js';
+    import { initVisao } from './painel-visao.js';
     import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
     import { getAuth, connectAuthEmulator, createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
     import { getFirestore, connectFirestoreEmulator, doc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
@@ -1097,6 +1101,7 @@
         vitrine.onView(view);
         converter.onView(view);
         cupons.onView(view);
+        visao.onView(view);
       });
     });
 
@@ -1185,12 +1190,14 @@
     const vitrine = initVitrine({ roboCall });
     const converter = initConverter({ roboCall });
     const cupons = initCupons({ roboCall });
+    const visao = initVisao({ roboCall });
 
     $('robo-conectar').addEventListener('click', async () => {
       saveRobo({ url: $('robo-url').value.trim(), token: $('robo-token').value.trim() });
       $('robo-msg').textContent = 'Conectando…';
       await loadConnections();
       espelho.refresh();
+      visao.refresh();
     });
 
     $('robo-esquecer').addEventListener('click', () => {
@@ -1235,7 +1242,7 @@
     (function restoreRobo() {
       const saved = readRobo();
       if (saved.url) $('robo-url').value = saved.url;
-      if (saved.token) { $('robo-token').value = saved.token; loadConnections({ quiet: true }); espelho.refresh(); }
+      if (saved.token) { $('robo-token').value = saved.token; loadConnections({ quiet: true }); espelho.refresh(); visao.refresh(); }
     })();
 
     onAuthStateChanged(auth, (user) => showSession(user));

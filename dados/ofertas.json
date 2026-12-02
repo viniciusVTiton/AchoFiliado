@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",
+      "store": "mercadolivre",
+      "title": "Tênis Flyer Runner Mesh Bdp Puma",
+      "price": "179,99",
+      "oldPrice": "349,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_952078-MLA106636612396_022026-O.webp",
+      "affiliateUrl": "https://meli.la/2j7zuXD",
+      "coupon": "MODODIVA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "addedAt": "2026-12-02T19:16:56.144Z"
+    },
+    {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",
       "store": "mercadolivre",
       "title": "Whey Protein Concentrado 1kg Morango Dark Lab",

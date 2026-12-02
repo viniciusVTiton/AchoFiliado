@@ -2,7 +2,7 @@
  * Fica ligado ao robô (http://localhost:3000) esperando pedidos de link do Mercado Livre.
  * Cada pedido é atendido dentro de uma aba do Mercado Livre (onde você está logado).
  */
-import { mlCreateLink, mlSyncCoupons, readMlListing, mlCreateAffiliateList, mlListOps } from './ml.js';
+import { mlCreateLink, mlSyncCoupons, readMlListing, mlCreateAffiliateList, mlListOps, mlPdpCoupons, mlReadMetrics } from './ml.js';
 
 export const SERVER = 'http://localhost:3000';
 const ML_HOME = 'https://www.mercadolivre.com.br/afiliados/linkbuilder';
@@ -317,6 +317,19 @@ async function loop() {
         await post('/api/ml/result', { id: job.id, data: result.error ? undefined : result, error: result.error ?? '' });
         continue;
       }
+      // Métricas do ML Afiliados (cliques, ganhos, vendas) do período pedido.
+      if (job.kind === 'mlMetrics') {
+        let result;
+        try {
+          const range = `${job.from}--${job.to}`;
+          const url = `https://www.mercadolivre.com.br/afiliados/dashboard?filter_time_range=${encodeURIComponent(range)}`;
+          result = (await inTab(url, mlReadMetrics, [job.maxPages ?? 10], 'MAIN')) ?? { error: 'A página de métricas não respondeu' };
+        } catch (e) {
+          result = { error: e.message };
+        }
+        await post('/api/ml/result', { id: job.id, data: result.error ? undefined : result, error: result.error ?? '' });
+        continue;
+      }
       // Tarefa de cupons: lê (e ativa) os seus cupons numa aba da página de cupons.
       if (job.kind === 'coupons') {
         let result;
@@ -351,3 +364,24 @@ chrome.alarms.onAlarm.addListener(() => loop());
 chrome.runtime.onStartup.addListener(() => loop());
 chrome.runtime.onInstalled.addListener(() => loop());
 loop();
+
+// Botão "Adicionar à Vitrine" do popup: o gerador de links só existe em www.mercadolivre.com.br,
+// então o link é gerado numa aba do www (anúncios em produto.mercadolivre.com.br davam erro).
+chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
+  if (msg?.type !== 'createLink') return false;
+  generateLink(msg.url, msg.tag)
+    .then(reply)
+    .catch((e) => reply({ error: e.message }));
+  return true;
+});
+
+// Verificador de cupom do popup: pergunta ao Mercado Livre quais cupons da sua conta valem
+// no anúncio (a mesma lista do "Ver cupons disponíveis"), numa aba do www.
+chrome.runtime.onMessage.addListener((msg, _sender, reply) => {
+  if (msg?.type !== 'checkCoupons') return false;
+  mlTab()
+    .then((tabId) => chrome.scripting.executeScript({ target: { tabId }, world: 'MAIN', func: mlPdpCoupons, args: [msg.itemId, msg.price] }))
+    .then(([r]) => reply(r?.result ?? { error: 'A aba do Mercado Livre não respondeu' }))
+    .catch((e) => reply({ error: e.message }));
+  return true;
+});

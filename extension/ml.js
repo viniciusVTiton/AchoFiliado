@@ -69,8 +69,21 @@ export function readMlProduct() {
     return f ? (c ? `${f},${c}` : f) : '';
   };
   const isProduct = /\/p\/MLB\d+|MLB-?\d{6,}/i.test(location.href);
+  // Anúncio vendido (em página de catálogo /p/MLB… é o da caixa de compra) e o preço antes de cupom:
+  // o link "Ver cupons disponíveis" já traz os dois.
+  const pdp = document.querySelector('a[href*="/cupons/pdp"]');
+  const pdpParams = pdp ? new URL(pdp.href).searchParams : new URLSearchParams();
+  const catalogId = location.pathname.match(/\/p\/(MLB\d+)/i)?.[1]?.toUpperCase() ?? '';
+  const itemId = (
+    pdpParams.get('item_id') ??
+    new URLSearchParams(location.search).get('wid') ??
+    (catalogId ? '' : location.pathname.match(/MLB-?\d{6,}/i)?.[0]) ??
+    ''
+  ) || (document.documentElement.innerHTML.match(/\\?"item_id\\?":\\?"(MLB\d+)/)?.[1] ?? '');
   return {
     isProduct,
+    itemId: itemId.replace('-', '').toUpperCase(),
+    basePrice: Number(pdpParams.get('unit_price')) || 0,
     title: txt('h1.ui-pdp-title') || og('title'),
     price: fraction('.ui-pdp-price__second-line') || fraction('.ui-pdp-price'),
     oldPrice: fraction('.ui-pdp-price__original-value'),
@@ -344,6 +357,172 @@ export async function mlListOps(op, a = {}) {
  * Lê os produtos de uma página de lista do Mercado Livre (ex.: produtos válidos de um cupom).
  * Ignora anúncios patrocinados (links de clique) e repetidos.
  */
+/**
+ * Verificador de cupom: lê a página "Ver cupons disponíveis" do anúncio (/cupons/pdp), que o
+ * Mercado Livre monta com os cupons da sua conta que valem nele. Roda numa aba do www (mundo MAIN).
+ * @returns {{ coupons: Array } | { error: string }}
+ */
+export async function mlPdpCoupons(itemId, price) {
+  const q = new URLSearchParams({ item_id: itemId, unit_price: String(price || 1), quantity: '1', loyalty: '1', new_version: 'true', title: 'Cupons', modal: 'false' });
+  let res;
+  try {
+    res = await fetch(`/cupons/pdp?${q}`, { credentials: 'include' });
+  } catch {
+    return { error: 'Sem conexão com o Mercado Livre' };
+  }
+  if (/account-verification|captcha|verification|login/i.test(res.url)) {
+    return { error: 'O Mercado Livre pediu login ou uma verificação de segurança. Abra o Mercado Livre no Chrome e confirme que é você.' };
+  }
+  const html = await res.text();
+  // Os dados vêm como JSON dentro do HTML ("_n.ctx.r={...}").
+  const at = html.indexOf('_n.ctx.r=');
+  if (at < 0) return { error: 'Não consegui ler os cupons do anúncio (a página mudou?)' };
+  const start = html.indexOf('{', at);
+  let depth = 0;
+  let end = -1;
+  for (let i = start; i < html.length; i++) {
+    const ch = html[i];
+    if (ch === '"') {
+      i++;
+      while (i < html.length && html[i] !== '"') {
+        if (html[i] === '\\') i++;
+        i++;
+      }
+      continue;
+    }
+    if (ch === '{') depth++;
+    else if (ch === '}' && --depth === 0) {
+      end = i;
+      break;
+    }
+  }
+  let state;
+  try {
+    state = JSON.parse(html.slice(start, end + 1));
+  } catch {
+    return { error: 'Não consegui ler os cupons do anúncio (a página mudou?)' };
+  }
+  const money = (s) => {
+    const m = String(s ?? '').match(/R\$\s*([\d.]+(?:,\d{1,2})?)/);
+    return m ? Number(m[1].replace(/\./g, '').replace(',', '.')) : 0;
+  };
+  const groupings = state?.appProps?.pageProps?.buyingFlowData?.groupings ?? [];
+  const coupons = [];
+  for (const g of groupings) {
+    const store = /loja/i.test(g.title ?? '') || g.key === 'seller';
+    for (const c of g.rawCoupons ?? g.coupons ?? []) {
+      const code = String(c.code ?? '');
+      coupons.push({
+        group: store || (c.plain_tags ?? []).includes('seller_coupon') ? 'store' : 'meli',
+        campaignId: String(c.campaign_id ?? ''),
+        code: /^[A-Z0-9_-]{3,30}$/.test(code) ? code : '', // cupom de loja vem com código cifrado
+        title: c.title?.text ?? '',
+        category: String(c.category ?? ''),
+        min: money(c.amount?.min_amount),
+        cap: money(c.amount?.cap_amount),
+        status: c.status?.id ?? '',
+      });
+    }
+  }
+  return { coupons };
+}
+
+/**
+ * Métricas do ML Afiliados: roda na página /afiliados/dashboard (mundo MAIN).
+ * Totais (cliques, pedidos, ganhos) vêm nos dados da página; a lista de vendas vem montada
+ * na tabela (10 por página): lê e passa as páginas até `maxPages`.
+ */
+export async function mlReadMetrics(maxPages = 10) {
+  const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+  if (/login|verification|captcha/i.test(location.pathname)) return { error: 'O Mercado Livre pediu login ou uma verificação de segurança.' };
+  // Totais: "_n.ctx.r" da página.
+  let pp = window._n?.ctx?.r?.appProps?.pageProps;
+  if (!pp?.generalKpis) {
+    const s = [...document.scripts].map((x) => x.textContent).find((t) => t.includes('_n.ctx.r=') && t.includes('generalKpis')) ?? '';
+    const start = s.indexOf('{', s.indexOf('_n.ctx.r='));
+    let depth = 0;
+    let end = -1;
+    for (let i = start; i >= 0 && i < s.length; i++) {
+      const ch = s[i];
+      if (ch === '"') {
+        i++;
+        while (i < s.length && s[i] !== '"') {
+          if (s[i] === '\\') i++;
+          i++;
+        }
+        continue;
+      }
+      if (ch === '{') depth++;
+      else if (ch === '}' && --depth === 0) {
+        end = i;
+        break;
+      }
+    }
+    try {
+      pp = JSON.parse(s.slice(start, end + 1))?.appProps?.pageProps;
+    } catch {
+      pp = null;
+    }
+  }
+  const kpis = pp?.generalKpis;
+  if (!kpis) return { error: 'Não consegui ler as métricas (a página mudou?)' };
+
+  // Vendas: os dados da tabela ficam nas propriedades do React ("salesData").
+  const salesData = () => {
+    const tr = document.querySelector('tr.sales-table-row');
+    if (!tr) return null;
+    const key = Object.keys(tr).find((k) => k.startsWith('__reactFiber'));
+    let f = tr[key];
+    while (f && !f.memoizedProps?.salesData) f = f.return;
+    return f?.memoizedProps?.salesData ?? null;
+  };
+  const noSales = () => /\b0 vendas\b|não há vendas|nenhuma venda|sem vendas/i.test(document.body?.innerText ?? '');
+  for (let i = 0; i < 40 && !salesData() && !noSales(); i++) await sleep(500);
+  const sales = [];
+  let data = salesData();
+  let total = data?.total_results ?? 0;
+  for (let page = 1; data && page <= maxPages; page++) {
+    sales.push(...(data.item_list ?? []));
+    if (sales.length >= total) break;
+    const next = document.querySelector('.andes-pagination__button--next:not(.andes-pagination__button--disabled) a, .andes-pagination__button--next:not(.andes-pagination__button--disabled) button');
+    if (!next) break;
+    const before = data.page;
+    next.click();
+    for (let i = 0; i < 30; i++) {
+      await sleep(400);
+      const d = salesData();
+      if (d && d.page !== before) {
+        data = d;
+        break;
+      }
+    }
+    if (data.page === before) break;
+  }
+  return {
+    kpis: kpis.data ?? [],
+    commissions: kpis.commissions ?? [],
+    sales: kpis.sales ?? [],
+    lastUpdate: kpis.last_update ?? pp.lastUpdate ?? '',
+    items: sales.map((s) => ({
+      id: String(s.id ?? ''),
+      purchaseId: String(s.purchaseId ?? ''),
+      date: s.date ?? '',
+      title: s.productName ?? '',
+      link: s.link ?? '',
+      image: s.productImage ?? '',
+      category: s.categoryName ?? '',
+      store: s.storeName ?? '',
+      value: Number(s.saleValue) || 0,
+      units: Number(s.saleUnits) || 0,
+      commission: Number(s.commissionValue) || 0,
+      percent: Number(s.commissionPercentage) || 0,
+      type: s.saleType ?? '',
+      status: s.status ?? '',
+    })),
+    totalSales: total,
+  };
+}
+
 export async function readMlListing(limit) {
   // Em aba de segundo plano a página pode ainda estar montando: espera os produtos aparecerem (até 12 s).
   for (let i = 0; i < 24; i++) {

@@ -76,6 +76,19 @@
 
     .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 18px; }
     .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .mt-tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+    .mt-tools select { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
+    .mt-wrap { overflow-x: auto; }
+    .mt-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    .mt-table th { text-align: left; color: var(--muted); font-weight: 600; font-size: 0.78rem; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    .mt-table td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: nowrap; }
+    .mt-table td small { display: block; color: var(--muted); font-size: 0.76rem; }
+    .mt-table td.mt-prod { white-space: normal; display: flex; gap: 10px; min-width: 260px; }
+    .mt-prod img { width: 44px; height: 44px; object-fit: contain; background: #fff; border-radius: 8px; flex: none; }
+    .mt-prod a { color: var(--text); text-decoration: none; }
+    .mt-prod a:hover { text-decoration: underline; }
+    .mt-st { font-size: 0.76rem; font-weight: 600; padding: 3px 8px; border-radius: 999px; background: var(--soft); }
+    .mt-st.ok { color: #22c55e; } .mt-st.warn { color: #fbbf24; } .mt-st.bad { color: #f87171; }
     .passos { margin: 10px 0 14px; padding-left: 20px; color: var(--muted); font-size: 13px; line-height: 1.7; }
     .passos li + li { margin-top: 2px; }
     .card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; }
@@ -259,6 +272,7 @@
       <div class="brand"><span class="mark">A</span>AchoFiliado</div>
       <div class="group-title">Automação</div>
       <button class="nav-item active" data-view="visao"><span class="ico">▦</span>Visão geral</button>
+      <button class="nav-item" data-view="metricas"><span class="ico">↗</span>Métricas</button>
       <button class="nav-item" data-view="espelhamento"><span class="ico">⇄</span>Espelhamento</button>
       <button class="nav-item" data-view="modelos"><span class="ico">✦</span>Modelos</button>
       <button class="nav-item" data-view="vitrine"><span class="ico">◈</span>Vitrine</button>
@@ -304,6 +318,37 @@
             <h3 style="margin-top:18px">Enviadas hoje por grupo</h3>
             <div id="vg-bygroup"><p class="muted">Nenhuma ainda.</p></div>
           </div>
+        </div>
+      </section>
+
+      <!-- Métricas -->
+      <section data-section="metricas" hidden>
+        <div class="topbar">
+          <div><h1>Métricas</h1><p>Seus ganhos e vendas no Mercado Livre Afiliados.</p></div>
+          <div class="mt-tools">
+            <select id="mt-period" aria-label="Período">
+              <option value="today">Hoje</option>
+              <option value="7d" selected>Últimos 7 dias</option>
+              <option value="30d">Últimos 30 dias</option>
+              <option value="month">Este mês</option>
+              <option value="lastMonth">Mês passado</option>
+            </select>
+            <button class="btn btn-ghost btn-sm" id="mt-refresh">Atualizar agora</button>
+          </div>
+        </div>
+        <p class="muted small"><span class="pill" id="mt-updated">—</span></p>
+        <p class="form-msg" id="mt-msg" hidden></p>
+        <div class="grid-4">
+          <div class="card stat"><span>Ganho estimado</span><b id="mt-earn">—</b><small id="mt-earn-sub">—</small></div>
+          <div class="card stat"><span>Vendas estimadas</span><b id="mt-sales">—</b><small id="mt-sales-sub">—</small></div>
+          <div class="card stat"><span>Pedidos</span><b id="mt-orders">—</b><small id="mt-orders-sub">—</small></div>
+          <div class="card stat"><span>Cliques nos seus links</span><b id="mt-clicks">—</b><small id="mt-clicks-sub">—</small></div>
+        </div>
+        <p class="muted small" id="mt-split"></p>
+        <div class="card" style="margin-top:14px">
+          <h3 id="mt-items-title">Produtos vendidos</h3>
+          <div class="mt-wrap" id="mt-items"><p class="muted">Escolha o período.</p></div>
+          <p class="muted small" style="margin-top:10px">Os valores são estimados pelo Mercado Livre e podem mudar depois da aprovação. O robô atualiza "hoje" e "este mês" sozinho a cada hora.</p>
         </div>
       </section>
 
@@ -999,6 +1044,7 @@
     import { initConverter } from './painel-converter.js';
     import { initCupons } from './painel-cupons.js';
     import { initVisao } from './painel-visao.js';
+    import { initMetricas } from './painel-metricas.js';
     import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
     import { getAuth, connectAuthEmulator, createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
     import { getFirestore, connectFirestoreEmulator, doc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
@@ -1102,6 +1148,7 @@
         converter.onView(view);
         cupons.onView(view);
         visao.onView(view);
+        metricas.onView(view);
       });
     });
 
@@ -1191,6 +1238,7 @@
     const converter = initConverter({ roboCall });
     const cupons = initCupons({ roboCall });
     const visao = initVisao({ roboCall });
+    const metricas = initMetricas({ roboCall });
 
     $('robo-conectar').addEventListener('click', async () => {
       saveRobo({ url: $('robo-url').value.trim(), token: $('robo-token').value.trim() });

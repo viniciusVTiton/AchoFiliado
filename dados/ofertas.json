@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",
+      "store": "mercadolivre",
+      "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
+      "price": "123,21",
+      "oldPrice": "349,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_927988-MLA99469885866_112025-O.webp",
+      "affiliateUrl": "https://meli.la/2ahZntU",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "addedAt": "2026-12-02T19:12:08.379Z"
+    },
+    {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
       "store": "mercadolivre",
       "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "84a847e8-da15-4566-bab9-a2865b02393b",
+      "store": "amazon",
+      "title": "Fone de Ouvido Bluetooth 5.4 Soundcore P30i com ANC",
+      "price": "151,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=viniachados0a-20",
+      "coupon": "15OFFELETRO",
+      "couponInfo": "15% OFF",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T21:17:10.254Z"
+    },
+    {
+      "id": "4a0a62c9-4549-4a69-b01e-fce0b76047d1",
+      "store": "mercadolivre",
+      "title": "Creatina Cápsula 120un",
+      "price": "32,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_781740-MLA100071017091_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ER8H7P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T21:12:41.709Z"
+    },
+    {
       "id": "aee19a4a-256d-417a-a444-ffded9a88859",
       "store": "amazon",
       "title": "Motorola Signature 5G 512GB 12GB RAM",

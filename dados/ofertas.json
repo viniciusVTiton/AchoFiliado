@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7a586cc7-5d14-4e92-b2f8-ebee4e0c8d14",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Superframe Vision 23.8\" FHD IPS 240Hz",
+      "price": "608,00",
+      "oldPrice": "950,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/26Nyt6U",
+      "coupon": "CONECTAMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T23:03:46.749Z"
+    },
+    {
+      "id": "bcdebedd-adb6-4977-8ddf-bc6cf2e54245",
+      "store": "mercadolivre",
+      "title": "Boné Corrida Aba Curta Ultra Leve",
+      "price": "58,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_839803-MLB115608588675_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Dw6DUK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T22:59:31.705Z"
+    },
+    {
       "id": "5e5d98a1-2ce0-493f-9b2d-38e766ff9b5c",
       "store": "amazon",
       "title": "Samsung Galaxy S26 5G 256GB 12GB RAM, Galaxy AI Câmera Tripla",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0be6d26b-eeaa-4cd8-a993-9626c3718f23",
+      "store": "amazon",
+      "title": "Smart TV TCL 55\" QLED 4K T6C Google TV HDR10+ 55T6C",
+      "price": "2.369",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81FHlyUWAtL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H3Q1R7P4?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T23:34:14.697Z"
+    },
+    {
+      "id": "f5197631-44b5-4e4d-b082-90891646f329",
+      "store": "mercadolivre",
+      "title": "Kit 2 Pochetes Esportivas Estocasa | PORTA CELULAR | corrida",
+      "price": "29,00",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826696-MLA118156849682_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qjwJT8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T23:30:02.878Z"
+    },
+    {
       "id": "299c2a14-2407-4f88-ac47-fd8faa7357b1",
       "store": "mercadolivre",
       "title": "Antena de Internet Via Satélite Starlink Mini",

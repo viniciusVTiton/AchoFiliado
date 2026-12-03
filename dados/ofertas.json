@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fde7fc51-c6b3-4254-8048-099e07110f4e",
+      "store": "mercadolivre",
+      "title": "Suporte Articulado ELG para Monitor 17 a 35\" Preto",
+      "price": "155,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828673-MLA109557320243_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1YaHeBv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T21:32:12.523Z"
+    },
+    {
+      "id": "49030f79-a121-4b86-9b1c-c89ccd2a1b82",
+      "store": "mercadolivre",
+      "title": "Jaqueta Corta Vento Unissex",
+      "price": "41,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729190-MLB83134641171_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/2vtCqNJ",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "jaqueta corta vento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T21:27:58.869Z"
+    },
+    {
       "id": "84a847e8-da15-4566-bab9-a2865b02393b",
       "store": "amazon",
       "title": "Fone de Ouvido Bluetooth 5.4 Soundcore P30i com ANC",

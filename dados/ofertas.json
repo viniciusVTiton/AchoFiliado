@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "299c2a14-2407-4f88-ac47-fd8faa7357b1",
+      "store": "mercadolivre",
+      "title": "Antena de Internet Via Satélite Starlink Mini",
+      "price": "367,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_960138-MLB122827578169_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/239V6ke",
+      "coupon": "CONECTAMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "antena de internet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T23:19:02.181Z"
+    },
+    {
+      "id": "b9d079e8-abd9-4f24-869d-c4e03fb6ce6d",
+      "store": "mercadolivre",
+      "title": "Meia Soquete Algodão 12 Pares",
+      "price": "22,00",
+      "oldPrice": "39,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_627422-MLB113777937812_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kcvJVe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T23:14:48.681Z"
+    },
+    {
       "id": "7a586cc7-5d14-4e92-b2f8-ebee4e0c8d14",
       "store": "mercadolivre",
       "title": "Monitor Gamer Superframe Vision 23.8\" FHD IPS 240Hz",

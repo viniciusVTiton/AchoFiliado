@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5e5d98a1-2ce0-493f-9b2d-38e766ff9b5c",
+      "store": "amazon",
+      "title": "Samsung Galaxy S26 5G 256GB 12GB RAM, Galaxy AI Câmera Tripla",
+      "price": "3.798,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61BaAGJAeYL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=viniachados0a-20",
+      "coupon": "SAMSUNG200",
+      "couponInfo": "R$200 OFF",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T22:48:29.722Z"
+    },
+    {
+      "id": "a53de090-d7f1-4bb2-bcdd-a780fe1d9c76",
+      "store": "mercadolivre",
+      "title": "Tênis Masculino Corrida Puma",
+      "price": "249,00",
+      "oldPrice": "549,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_992344-MLB110550660727_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/15PumXw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T22:44:17.584Z"
+    },
+    {
       "id": "f924b878-f807-4a64-a2b2-ff8be819be31",
       "store": "amazon",
       "title": "Fone De Ouvido TWS Go 2.0 i2GO PRO",

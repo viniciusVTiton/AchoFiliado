@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f924b878-f807-4a64-a2b2-ff8be819be31",
+      "store": "amazon",
+      "title": "Fone De Ouvido TWS Go 2.0 i2GO PRO",
+      "price": "87,00",
+      "oldPrice": "179,00",
+      "image": "https://m.media-amazon.com/images/I/41MLs8bCUFL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BBXPR65R?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T22:33:13.914Z"
+    },
+    {
+      "id": "20615d35-71d6-4ea3-9b6d-bbb41d690db9",
+      "store": "mercadolivre",
+      "title": "Pré Treino Adaptogen 300g",
+      "price": "61,00",
+      "oldPrice": "118,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690298-MLA99493017134_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/286PKzH",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T22:28:59.590Z"
+    },
+    {
       "id": "f671ed53-e279-4f82-aa02-f7c49182ccbc",
       "store": "mercadolivre",
       "title": "SSD NVMe M.2 2280 1TB PCIe Gen3 3000MB/s UP Gamer",

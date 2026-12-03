@@ -79,6 +79,21 @@
     .mt-tools { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
     .mt-tools select { padding: 8px 10px; border-radius: 10px; border: 1px solid var(--border); background: var(--surface); color: var(--text); font: inherit; }
     .mt-wrap { overflow-x: auto; }
+    .fila-card { margin-bottom: 14px; }
+    .fila-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; flex-wrap: wrap; }
+    .fila-head h3 { margin: 0 0 4px; }
+    .fila-list { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 10px; }
+    .fila-item { display: grid; grid-template-columns: 26px 56px 1fr auto; gap: 12px; align-items: center; padding: 10px; border: 1px solid var(--border); border-radius: 12px; }
+    .fila-item img, .fila-noimg { width: 56px; height: 56px; object-fit: contain; background: #fff; border-radius: 8px; }
+    .fila-pos { font-weight: 800; color: var(--muted); text-align: center; }
+    .fila-main { display: grid; gap: 3px; min-width: 0; }
+    .fila-main b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .fila-price { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; font-size: 0.9rem; }
+    .fila-off { color: #22c55e; font-weight: 700; font-size: 0.8rem; }
+    .fila-cupom { color: #fcd34d; font-size: 0.8rem; }
+    .fila-why { color: var(--accent); font-size: 0.76rem; }
+    .fila-item:first-child { border-color: var(--accent); }
+    @media (max-width: 640px) { .fila-item { grid-template-columns: 22px 48px 1fr; } .fila-btns { grid-column: 1 / -1; } .fila-item img, .fila-noimg { width: 48px; height: 48px; } }
     .mt-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
     .mt-table th { text-align: left; color: var(--muted); font-weight: 600; font-size: 0.78rem; padding: 8px 10px; border-bottom: 1px solid var(--border); }
     .mt-table td { padding: 10px; border-bottom: 1px solid var(--border); vertical-align: top; white-space: nowrap; }
@@ -361,6 +376,13 @@
         <p class="notice-box" id="esp-aviso" hidden></p>
         <p class="form-msg" id="esp-msg" hidden></p>
         <p class="form-msg" id="rules-msg" hidden></p>
+        <div id="fila-box" hidden>
+          <h2 style="margin:6px 0 4px">Fila de envio</h2>
+          <p class="muted small" style="margin:0 0 10px">Na ordem em que vão sair. A primeira é a de maior prioridade: tipo de produto que faz tempo que não aparece no grupo, maior desconto e cupom disponível.</p>
+          <p class="form-msg" id="fila-msg" hidden></p>
+          <div id="fila-list"></div>
+          <h2 style="margin:18px 0 8px">Regras</h2>
+        </div>
         <div id="rules-list"></div>
         <div class="empty" id="rules-empty"><b>Nenhuma regra criada</b>Crie a primeira regra escolhendo os grupos de origem e de destino.</div>
 
@@ -511,6 +533,24 @@
               </div>
               <p class="form-msg" id="r-announce-msg" hidden></p>
               <pre class="muted" id="r-announce-text" hidden style="white-space:pre-wrap;font:inherit;margin:0"></pre>
+            </div>
+          </div>
+
+          <div class="rf-sec">
+            <h4>Fila de envio</h4>
+            <label class="toggle"><input type="checkbox" id="r-queue"> Usar fila: as ofertas esperam numa fila e sai a de maior prioridade</label>
+            <div id="r-queue-box" hidden>
+              <div class="field-row">
+                <label class="field"><span>Enviar 1 oferta a cada</span>
+                  <select id="r-queue-every">
+                    <option value="5">5 min</option><option value="10">10 min</option><option value="15" selected>15 min</option>
+                    <option value="20">20 min</option><option value="30">30 min</option><option value="45">45 min</option>
+                    <option value="60">1 hora</option><option value="90">1 h 30</option><option value="120">2 horas</option>
+                  </select></label>
+                <label class="field"><span>Tirar da fila ofertas com mais de (horas)</span>
+                  <input id="r-queue-age" type="number" min="1" max="48" step="1" value="6"></label>
+              </div>
+              <p class="muted small">Com a fila ligada, a frequência por origem ("uma a cada N min") deixa de valer: todas as ofertas entram na fila. A fila aparece no topo desta página, com "Enviar agora".</p>
             </div>
           </div>
 
@@ -1067,6 +1107,7 @@
     import { initCupons } from './painel-cupons.js';
     import { initVisao } from './painel-visao.js';
     import { initMetricas } from './painel-metricas.js';
+    import { initFila } from './painel-fila.js';
     import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js';
     import { getAuth, connectAuthEmulator, createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile, onAuthStateChanged, signOut } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js';
     import { getFirestore, connectFirestoreEmulator, doc, setDoc } from 'https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js';
@@ -1171,6 +1212,7 @@
         cupons.onView(view);
         visao.onView(view);
         metricas.onView(view);
+        fila.onView(view);
       });
     });
 
@@ -1261,6 +1303,7 @@
     const cupons = initCupons({ roboCall });
     const visao = initVisao({ roboCall });
     const metricas = initMetricas({ roboCall });
+    const fila = initFila({ roboCall });
 
     $('robo-conectar').addEventListener('click', async () => {
       saveRobo({ url: $('robo-url').value.trim(), token: $('robo-token').value.trim() });

@@ -302,6 +302,7 @@ export function initEspelho({ roboCall }) {
     const imageLabels = { off: 'sem foto', always: 'sempre com foto', link: 'só link preview' };
     if (imageLabels[r.imageMode]) parts.push(imageLabels[r.imageMode]);
     if (r.noRepeatPhoto) parts.push('não repete a mesma foto');
+    if (r.queue?.enabled) parts.push(`fila: 1 a cada ${r.queue.everyMinutes} min`);
     if (r.smart?.enabled) {
       const sm = r.smart;
       const bits = [];
@@ -450,6 +451,7 @@ export function initEspelho({ roboCall }) {
     applyFilter();
     $('r-extras').open = false;
     $('r-smart-box').hidden = true;
+    $('r-queue-box').hidden = true;
     announceList = { id: '', name: '' };
     syncAnnounce();
     $('rule-title').textContent = 'Nova regra de espelhamento';
@@ -551,6 +553,10 @@ export function initEspelho({ roboCall }) {
     $('r-shopee-sub').value = r.shopeeSubId ?? '';
     setRadio('r-image', r.imageMode ?? 'original');
     $('r-nophoto').checked = r.noRepeatPhoto === true;
+    $('r-queue').checked = r.queue?.enabled === true;
+    $('r-queue-every').value = String(r.queue?.everyMinutes ?? 15);
+    $('r-queue-age').value = String(r.queue?.maxAgeHours ?? 6);
+    $('r-queue-box').hidden = !$('r-queue').checked;
     const sm = r.smart ?? {};
     $('r-smart').checked = sm.enabled === true;
     $('r-smart-cat').value = String(sm.perCategoryDay ?? 3);
@@ -594,6 +600,9 @@ export function initEspelho({ roboCall }) {
     if (connected) openNew();
   });
   $('r-cancel').addEventListener('click', closeForm);
+  $('r-queue').addEventListener('change', () => {
+    $('r-queue-box').hidden = !$('r-queue').checked;
+  });
   $('r-smart').addEventListener('change', () => {
     $('r-smart-box').hidden = !$('r-smart').checked;
   });
@@ -615,6 +624,11 @@ export function initEspelho({ roboCall }) {
       shopeeSubId: $('r-shopee-sub').value.trim(),
       imageMode: radio('r-image'),
       noRepeatPhoto: $('r-nophoto').checked,
+      queue: {
+        enabled: $('r-queue').checked,
+        everyMinutes: Number($('r-queue-every').value) || 15,
+        maxAgeHours: Number($('r-queue-age').value) || 6,
+      },
       smart: {
         enabled: $('r-smart').checked,
         perCategoryDay: Number($('r-smart-cat').value) || 0,

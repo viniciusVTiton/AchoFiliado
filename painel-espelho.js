@@ -302,6 +302,15 @@ export function initEspelho({ roboCall }) {
     const imageLabels = { off: 'sem foto', always: 'sempre com foto', link: 'só link preview' };
     if (imageLabels[r.imageMode]) parts.push(imageLabels[r.imageMode]);
     if (r.noRepeatPhoto) parts.push('não repete a mesma foto');
+    if (r.smart?.enabled) {
+      const sm = r.smart;
+      const bits = [];
+      if (sm.perCategoryDay > 0) bits.push(`até ${sm.perCategoryDay} do mesmo tipo por dia`);
+      if (sm.compareDays > 0) bits.push(`compara preço com ${sm.compareDays} dia(s)`);
+      if (sm.couponOrLowest) bits.push('sem cupom só no menor preço');
+      if (sm.showcase) bits.push(`Vitrine${sm.showcaseLabel ? ' (' + sm.showcaseLabel + ')' : ''}`);
+      parts.push(`inteligente: ${bits.join(', ') || 'ligado'}`);
+    }
     if (r.blockWords?.length) parts.push(`não envia se tiver: ${r.blockWords.join(', ')}`);
     if (r.requireWords?.length) parts.push(`só com: ${r.requireWords.join(', ')}`);
     if (r.minPrice != null || r.maxPrice != null) {
@@ -440,6 +449,7 @@ export function initEspelho({ roboCall }) {
     $('r-filter').value = '';
     applyFilter();
     $('r-extras').open = false;
+    $('r-smart-box').hidden = true;
     announceList = { id: '', name: '' };
     syncAnnounce();
     $('rule-title').textContent = 'Nova regra de espelhamento';
@@ -541,6 +551,14 @@ export function initEspelho({ roboCall }) {
     $('r-shopee-sub').value = r.shopeeSubId ?? '';
     setRadio('r-image', r.imageMode ?? 'original');
     $('r-nophoto').checked = r.noRepeatPhoto === true;
+    const sm = r.smart ?? {};
+    $('r-smart').checked = sm.enabled === true;
+    $('r-smart-cat').value = String(sm.perCategoryDay ?? 3);
+    $('r-smart-days').value = String(sm.compareDays ?? 3);
+    $('r-smart-coupon').checked = sm.couponOrLowest !== false;
+    $('r-smart-show').checked = sm.showcase === true;
+    $('r-smart-label').value = sm.showcaseLabel ?? '';
+    $('r-smart-box').hidden = !$('r-smart').checked;
     $('r-handle').value = r.handle ?? '';
     setSeg('r-handle-mode', r.handleMode ?? 'replace');
     $('r-site').value = r.site ?? '';
@@ -576,6 +594,9 @@ export function initEspelho({ roboCall }) {
     if (connected) openNew();
   });
   $('r-cancel').addEventListener('click', closeForm);
+  $('r-smart').addEventListener('change', () => {
+    $('r-smart-box').hidden = !$('r-smart').checked;
+  });
 
   $('rule-form').addEventListener('submit', async (event) => {
     event.preventDefault();
@@ -594,6 +615,14 @@ export function initEspelho({ roboCall }) {
       shopeeSubId: $('r-shopee-sub').value.trim(),
       imageMode: radio('r-image'),
       noRepeatPhoto: $('r-nophoto').checked,
+      smart: {
+        enabled: $('r-smart').checked,
+        perCategoryDay: Number($('r-smart-cat').value) || 0,
+        compareDays: Number($('r-smart-days').value) || 0,
+        couponOrLowest: $('r-smart-coupon').checked,
+        showcase: $('r-smart-show').checked,
+        showcaseLabel: $('r-smart-label').value.trim(),
+      },
       handle: $('r-handle').value.trim(),
       handleMode: $('r-handle-mode').value,
       site: $('r-site').value.trim(),

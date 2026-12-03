@@ -31,8 +31,23 @@ export function initVitrine({ roboCall }) {
     node.style.color = isError ? '#f87171' : '';
   };
 
+  let groupFilter = '';
+  let catFilter = '';
+
+  // Opções de grupo e categoria a partir dos produtos (mantém a escolha).
+  function fillFilter(id, values, allLabel, current) {
+    const select = $(id);
+    const signature = values.join('|');
+    if (select.dataset.signature === signature) return;
+    select.replaceChildren(el('option', { value: '', textContent: allLabel }), ...values.map((v) => el('option', { value: v, textContent: v })));
+    select.value = values.includes(current) ? current : '';
+    select.dataset.signature = signature;
+  }
+
   function matches(p) {
     if (storeFilter && p.store !== storeFilter) return false;
+    if (groupFilter && !(p.groups ?? []).includes(groupFilter)) return false;
+    if (catFilter && p.category !== catFilter) return false;
     if (!query) return true;
     const q = query.toLowerCase();
     return [p.title, p.store, p.coupon].some((v) => String(v ?? '').toLowerCase().includes(q));
@@ -88,7 +103,7 @@ export function initVitrine({ roboCall }) {
       p.image ? el('img', { src: p.image, alt: '', className: 'vt-img' }) : el('span', { className: 'vt-img vt-noimg' }),
       el('div', { className: 'vt-main' },
         el('div', { className: 'vt-title', textContent: p.title }),
-        el('small', { textContent: STORE_LABEL[p.store] ?? p.store ?? '' }),
+        el('small', { textContent: [STORE_LABEL[p.store] ?? p.store ?? '', p.category, (p.groups ?? []).join(', '), p.auto ? 'automática' : ''].filter(Boolean).join(' · ') }),
       ),
       el('div', { className: 'vt-cell-hide' },
         el('small', { textContent: 'Preço' }),
@@ -232,6 +247,11 @@ export function initVitrine({ roboCall }) {
 
   function render() {
     $('vt-empty').hidden = products.length > 0;
+    const sorted = (list) => [...new Set(list.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+    fillFilter('vt-group-filter', sorted(products.flatMap((p) => p.groups ?? [])), 'Todos os grupos', groupFilter);
+    fillFilter('vt-cat-filter', sorted(products.map((p) => p.category)), 'Todas as categorias', catFilter);
+    groupFilter = $('vt-group-filter').value;
+    catFilter = $('vt-cat-filter').value;
     renderSummary();
     const list = visibleProducts();
     const nodes = list.map(productRow);
@@ -303,6 +323,14 @@ export function initVitrine({ roboCall }) {
 
   $('vt-search').addEventListener('input', (event) => {
     query = event.target.value.trim();
+    render();
+  });
+  $('vt-group-filter').addEventListener('change', (event) => {
+    groupFilter = event.target.value;
+    render();
+  });
+  $('vt-cat-filter').addEventListener('change', (event) => {
+    catFilter = event.target.value;
     render();
   });
   $('vt-store-filter').addEventListener('change', (event) => {

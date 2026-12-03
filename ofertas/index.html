@@ -20,6 +20,8 @@
     .chips { display:flex; gap:8px; flex-wrap:wrap; margin-bottom:14px; }
     .chip { background:var(--card); border:1px solid var(--line); color:var(--muted); border-radius:999px; padding:6px 14px; cursor:pointer; font:inherit; font-size:.88rem; }
     .chip.on { color:#fff; border-color:var(--accent); background:rgba(242,101,34,.15); }
+    .chips.small .chip { padding:4px 11px; font-size:.82rem; }
+    .cat { font-size:.74rem; color:var(--muted); }
     .count { color:var(--muted); font-size:.88rem; margin:0 0 12px; }
     .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(220px,1fr)); gap:14px; }
     .card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; display:flex; flex-direction:column; }
@@ -57,7 +59,9 @@
         <option value="price-asc">Menor preço</option>
       </select>
     </div>
+    <div class="chips" id="groups"></div>
     <div class="chips" id="chips"></div>
+    <div class="chips small" id="cats"></div>
     <p class="count" id="count"></p>
     <div class="grid" id="grid"></div>
     <p class="empty" id="empty" hidden>Nenhuma oferta encontrada.</p>
@@ -68,7 +72,19 @@
   <script>
     const STORES = { amazon: 'Amazon', shopee: 'Shopee', mercadolivre: 'Mercado Livre' };
     const num = (s) => Number(String(s || '').replace(/\./g, '').replace(',', '.'));
-    const state = { store: 'todos', q: '', sort: 'recent', items: [] };
+    const state = { store: 'todos', group: '', cat: '', q: '', sort: 'recent', items: [] };
+    // Grupo vindo do endereço: /ofertas/?grupo=Tecnologia
+    state.group = new URLSearchParams(location.search).get('grupo') || '';
+    function chipRow(id, values, current, allLabel, pick) {
+      document.getElementById(id).replaceChildren(...(values.length ? ['', ...values] : []).map((v) => {
+        const b = document.createElement('button');
+        b.className = 'chip' + (current === v ? ' on' : '');
+        b.textContent = v ? v.charAt(0).toUpperCase() + v.slice(1) : allLabel;
+        b.onclick = () => { pick(v); draw(); };
+        return b;
+      }));
+    }
+    const uniq = (list) => [...new Set(list.filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 
     function discount(p) {
       const a = num(p.oldPrice), b = num(p.price);
@@ -76,6 +92,10 @@
     }
 
     function renderChips() {
+      chipRow('groups', uniq(state.items.flatMap((p) => p.groups || [])), state.group, 'Todos os grupos', (v) => { state.group = v; state.cat = ''; });
+      const inGroup = state.items.filter((p) => !state.group || (p.groups || []).includes(state.group));
+      const cats = uniq(inGroup.map((p) => p.category));
+      chipRow('cats', cats.length > 1 ? cats : [], state.cat, 'Todas as categorias', (v) => { state.cat = v; });
       const stores = ['todos', ...new Set(state.items.map((p) => p.store))];
       document.getElementById('chips').replaceChildren(...stores.map((s) => {
         const b = document.createElement('button');
@@ -94,6 +114,7 @@
         <div class="img">${p.image ? `<img src="${p.image}" alt="" loading="lazy">` : ''}</div>
         <div class="body">
           <span class="store"></span>
+          <span class="cat"></span>
           <div class="title"></div>
           <div class="prices">
             ${p.oldPrice ? `<span class="old">R$ ${p.oldPrice}</span>` : ''}
@@ -104,6 +125,7 @@
           <a class="go" href="${p.affiliateUrl}" target="_blank" rel="noopener sponsored">Ver oferta</a>
         </div>`;
       a.querySelector('.store').textContent = STORES[p.store] || p.store;
+      a.querySelector('.cat').textContent = p.category ? p.category.charAt(0).toUpperCase() + p.category.slice(1) : '';
       a.querySelector('.title').textContent = p.title;
       return a;
     }
@@ -112,6 +134,8 @@
       const q = state.q.trim().toLowerCase();
       let list = state.items.filter((p) =>
         (state.store === 'todos' || p.store === state.store) &&
+        (!state.group || (p.groups || []).includes(state.group)) &&
+        (!state.cat || p.category === state.cat) &&
         (!q || p.title.toLowerCase().includes(q)));
       if (state.sort === 'off') list = [...list].sort((x, y) => discount(y) - discount(x));
       if (state.sort === 'price-asc') list = [...list].sort((x, y) => num(x.price) - num(y.price));

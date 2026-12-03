@@ -514,6 +514,26 @@
             </div>
           </div>
 
+          <div class="rf-sec">
+            <h4>Envio inteligente</h4>
+            <label class="toggle"><input type="checkbox" id="r-smart"> Ligar: o robô escolhe só as ofertas que valem a pena</label>
+            <p class="muted">A IA identifica o tipo de cada produto (ex.: monitor, whey). O robô lembra o que já foi enviado e os preços que viu.</p>
+            <div id="r-smart-box" hidden>
+              <div class="field-row">
+                <label class="field"><span>Máximo do mesmo tipo de produto por dia (0 = sem limite)</span>
+                  <input id="r-smart-cat" type="number" min="0" max="50" step="1" value="3"></label>
+                <label class="field"><span>Comparar com envios dos últimos (dias, 0 = não comparar)</span>
+                  <input id="r-smart-days" type="number" min="0" max="30" step="1" value="3"></label>
+              </div>
+              <p class="muted small">O mesmo produto só volta ao grupo dentro desse prazo se estiver mais barato (preço menor ou cupom melhor). A regra de "Não repetir" dos Extras continua valendo.</p>
+              <label class="toggle"><input type="checkbox" id="r-smart-coupon" checked> Sem cupom, só envia na primeira vez que o produto aparece ou se for o menor preço já visto</label>
+              <label class="toggle"><input type="checkbox" id="r-smart-show"> Pôr cada oferta enviada na Vitrine e no site (achofiliado.com.br/ofertas), com a categoria</label>
+              <label class="field"><span>Nome do grupo na Vitrine e no site</span>
+                <input id="r-smart-label" type="text" maxlength="40" autocomplete="off" placeholder="Ex.: Tecnologia"></label>
+              <p class="muted small">As ofertas que entram sozinhas saem da Vitrine depois de 3 dias (o preço muda). As que você adiciona ficam.</p>
+            </div>
+          </div>
+
           <details class="rf-sec" id="r-extras">
             <summary>Extras (opcional)</summary>
             <label class="field" style="margin-top:12px"><span>Não repetir o mesmo produto no mesmo grupo por</span>
@@ -637,6 +657,8 @@
             <option value="shopee">Shopee</option>
             <option value="mercadolivre">Mercado Livre</option>
           </select>
+          <select id="vt-group-filter" aria-label="Filtrar por grupo"><option value="">Todos os grupos</option></select>
+          <select id="vt-cat-filter" aria-label="Filtrar por categoria"><option value="">Todas as categorias</option></select>
           <label class="vt-all"><input type="checkbox" id="vt-select-all"> Selecionar todos os visíveis</label>
         </div>
 

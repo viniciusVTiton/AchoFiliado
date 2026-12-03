@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f31f5f6a-e2b2-4919-9bfe-590c3632f5d3",
+      "store": "mercadolivre",
+      "title": "Teclado Magnético Attack Shark X68 8000Hz Rapid Trigger Preto",
+      "price": "267,00",
+      "oldPrice": "359,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_731525-MLA97737604249_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/11szXNX",
+      "coupon": "CONECTAMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "teclado magnético",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T21:47:30.593Z"
+    },
+    {
+      "id": "d933563f-0ee7-48e3-88bd-5f6e3e8283b8",
+      "store": "mercadolivre",
+      "title": "Whey Protein 900g",
+      "price": "134,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608147-MLA113733881270_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1gi8Gc5",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T21:43:14.404Z"
+    },
+    {
       "id": "fde7fc51-c6b3-4254-8048-099e07110f4e",
       "store": "mercadolivre",
       "title": "Suporte Articulado ELG para Monitor 17 a 35\" Preto",

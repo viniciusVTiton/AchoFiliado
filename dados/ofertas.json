@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "00bf9e67-5bfb-40d6-9df7-56b12bd06462",
+      "store": "mercadolivre",
+      "title": "Compressor Portátil Verunto Digital 150PSI USB Type-C",
+      "price": "69,00",
+      "oldPrice": "157,98",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742929-MLA112119901625_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2bMyaz8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "compressor portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T23:49:18.163Z"
+    },
+    {
+      "id": "324c82cf-73fb-450a-8a57-66aec31250a6",
+      "store": "mercadolivre",
+      "title": "Multivitamínico ZMA 60 cápsulas",
+      "price": "31,00",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_916354-MLA101180890616_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dEJYtE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T23:45:18.453Z"
+    },
+    {
       "id": "0be6d26b-eeaa-4cd8-a993-9626c3718f23",
       "store": "amazon",
       "title": "Smart TV TCL 55\" QLED 4K T6C Google TV HDR10+ 55T6C",

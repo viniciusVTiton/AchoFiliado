@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "id": "aee19a4a-256d-417a-a444-ffded9a88859",
+      "store": "amazon",
+      "title": "Motorola Signature 5G 512GB 12GB RAM",
+      "price": "4.427,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/6173I3t0SNL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GMKJDHT9?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T21:02:09.748Z"
+    },
+    {
+      "id": "ac9b70a5-df93-47a5-9187-bb2b34e2f625",
+      "store": "mercadolivre",
+      "title": "Top Feminino Alta Sustentação Puma",
+      "price": "41,00",
+      "oldPrice": "138,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1f1ZcxG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T20:57:27.601Z"
+    },
+    {
+      "id": "81b01ed1-dcb9-46c5-a0db-4de591b0cf1d",
+      "store": "mercadolivre",
+      "title": "Kit 2 Câmeras de Segurança Woosh A28B Full HD",
+      "price": "184,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_684399-MLA113374355923_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/33bVVre",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T20:55:11.417Z"
+    },
+    {
+      "id": "efa11287-9e2b-4b16-b201-9d20b224d1e7",
+      "store": "mercadolivre",
+      "title": "Meia 3/4 Compressão Puma",
+      "price": "28,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875009-MLB115436398592_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Mva1U7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T20:50:10.724Z"
+    },
+    {
       "id": "985f3ec9-6893-47f8-8478-b0dc787e3531",
       "store": "amazon",
       "title": "Headset Gamer Sem Fio Havit Gamenote Fuxi-H6",

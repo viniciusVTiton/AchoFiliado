@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2c3b4017-0a0d-41fb-8dff-ebbea4661014",
+      "store": "amazon",
+      "title": "Mouse Gamer Redragon K1ng 1K Preto PAW3327",
+      "price": "75,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51h06ltKy4L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0D41SDLTB?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-03T22:02:42.663Z"
+    },
+    {
+      "id": "4551c59a-8beb-478e-adac-21b43ea24091",
+      "store": "mercadolivre",
+      "title": "Coqueteleira Shaker 600ml BPA Free",
+      "price": "19,00",
+      "oldPrice": "39,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1KaUVhG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "coqueteleira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-03T21:58:28.198Z"
+    },
+    {
       "id": "f31f5f6a-e2b2-4919-9bfe-590c3632f5d3",
       "store": "mercadolivre",
       "title": "Teclado Magnético Attack Shark X68 8000Hz Rapid Trigger Preto",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3542ffc4-38e8-45f9-b537-c28689d1e9be",
+      "store": "mercadolivre",
+      "title": "Motorola Moto G47 5G 128GB 4GB RAM",
+      "price": "989,00",
+      "oldPrice": "2.133,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_723627-MLA110956892883_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1veHmMu",
+      "coupon": "PROMOTECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T14:47:58.525Z"
+    },
+    {
+      "id": "6beed2ea-b9d8-45da-a82c-eba418ff73bc",
+      "store": "mercadolivre",
+      "title": "TÊNIS ADIDAS DROPSET BASE TRAINER PRETO PRETO - 43 BR",
+      "price": "359,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_624505-MLB118443949613_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fbvVZX",
+      "coupon": "WJMELI",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T14:46:00.066Z"
+    },
+    {
       "id": "9b4f1e6e-c1b8-4c4b-8933-f9719c61e6e0",
       "store": "mercadolivre",
       "title": "Smart TV Hisense 40\" FHD com HDR10, DTS Virtual X",

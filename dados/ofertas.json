@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "84343d58-fc5c-4f0c-938f-8d0198204ab1",
+      "store": "mercadolivre",
+      "title": "CREATINE PROTEIN BAR 12 UN 45G DARK LAB SABOR TRUFA DE AVELÃ",
+      "price": "78,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_850703-MLU78044468704_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/2wEZBhc",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T19:20:38.927Z"
+    },
+    {
+      "id": "04261b3e-08fe-40d5-8a1f-eb5755146f5c",
+      "store": "mercadolivre",
+      "title": "Smartphone Motorola Moto G06 64GB",
+      "price": "599,00",
+      "oldPrice": "1.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_879828-MLA116321124714_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1noCAbR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T19:16:53.743Z"
+    },
+    {
       "id": "c1a673a4-661b-4b7e-adad-6a7234fd2c72",
       "store": "mercadolivre",
       "title": "EPS-6905 BALANCA INTELIGENTE BLUETOOTH COM APP TELA LCD VIDRO TEMPERADO 180KG EPS-6905 PRETO EPSILON",

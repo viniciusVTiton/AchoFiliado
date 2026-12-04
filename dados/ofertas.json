@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f4e844f0-f042-451b-b666-8d193596b7ea",
+      "store": "mercadolivre",
+      "title": "KIT 3 REGATA DRY-FIT LISA MASCULINA SANDRINI ACADEMIA CASUAL",
+      "price": "59,00",
+      "oldPrice": "128,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/17UYeba",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T17:49:07.080Z"
+    },
+    {
+      "id": "e0a48d2b-3542-4947-80c1-0d72c7801bb4",
+      "store": "mercadolivre",
+      "title": "Suporte Articulado para Monitor Zinnia Nimbo 110 Preto",
+      "price": "94,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2mhWNo3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T17:45:19.592Z"
+    },
+    {
       "id": "ec532abb-968f-4a57-9baf-040f35dd07ce",
       "store": "mercadolivre",
       "title": "TOP WHEY 3W SABOR BAUNILHA MAX TITANIUM 900G",

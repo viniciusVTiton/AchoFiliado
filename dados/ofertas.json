@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4cb5eeae-cbe0-4d42-b91b-a7e01fc41573",
+      "store": "mercadolivre",
+      "title": "ÔMEGA 3 EPA DHA 120 CAPS - DARK LAB",
+      "price": "64,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882777-MLA99444301404_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1pphwGh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ômega 3",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T18:50:07.508Z"
+    },
+    {
+      "id": "5591204f-6e59-4462-ac39-1299a150fce7",
+      "store": "mercadolivre",
+      "title": "Mesa Gamer Industrial 150cm Preto",
+      "price": "259,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/12oerBE",
+      "coupon": "MELIF6",
+      "couponInfo": "15% OFF · acima de R$149, limitado a R$40",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T18:46:22.463Z"
+    },
+    {
       "id": "0ef75616-cabc-4bc5-8cca-bcc49c0d13d3",
       "store": "mercadolivre",
       "title": "KIT 4 BERMUDA SHORTS TACTEL SANDRINI ELASTANO ACADEMIA PRAIA SORTIDOS LISO P",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ae771ab4-8ad8-43f3-86fe-8325a84ac4bb",
+      "store": "mercadolivre",
+      "title": "SUPERCOFFEE LÍNGUA DE GATO - ECONOMIC SIZE (380G) - CAFFEINE ARMY",
+      "price": "147,00",
+      "oldPrice": "226,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_748138-MLA121670658217_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/18BCmNU",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "café",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T18:04:21.174Z"
+    },
+    {
+      "id": "eb1d0fdb-998f-445f-80ba-61b70a29f576",
+      "store": "amazon",
+      "title": "Mochila Lenovo Casual B210 Preta para Notebook 15,6\" - GX40Q17225",
+      "price": "62,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/6157zAcYYVL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B075Y72PHZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila para notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T18:00:34.321Z"
+    },
+    {
       "id": "f4e844f0-f042-451b-b666-8d193596b7ea",
       "store": "mercadolivre",
       "title": "KIT 3 REGATA DRY-FIT LISA MASCULINA SANDRINI ACADEMIA CASUAL",

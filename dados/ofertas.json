@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ddd23a7a-af6d-46c7-b3d8-658ca86182cc",
+      "store": "mercadolivre",
+      "title": "TÊNIS KAPPA PARK 2.0 ORIGINAL UNISSEX CAMINHADA ACADEMIA",
+      "price": "69,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_977148-MLB118261469421_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ExZtAz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T18:19:38.478Z"
+    },
+    {
+      "id": "514786af-28f6-4715-bf51-9289b84449d4",
+      "store": "amazon",
+      "title": "TV 14 Portátil LED 12V USB",
+      "price": "279,00",
+      "oldPrice": "624,00",
+      "image": "https://m.media-amazon.com/images/I/618R+rqzGSL._AC_SL1201_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07X4VR59M?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T18:15:49.944Z"
+    },
+    {
       "id": "ae771ab4-8ad8-43f3-86fe-8325a84ac4bb",
       "store": "mercadolivre",
       "title": "SUPERCOFFEE LÍNGUA DE GATO - ECONOMIC SIZE (380G) - CAFFEINE ARMY",

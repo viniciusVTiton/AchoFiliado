@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "21db3184-61b8-4ea4-b201-9af06fe206e3",
+      "store": "mercadolivre",
+      "title": "Mouse Gamer Sem Fio Fire Phoenix Branco 18000 DPI",
+      "price": "93,00",
+      "oldPrice": "114,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_763084-MLA99964648733_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/32BtkiZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T00:50:18.597Z"
+    },
+    {
+      "id": "259f2594-d7c2-48e1-90b0-796fe501a47d",
+      "store": "mercadolivre",
+      "title": "Bermuda Térmica Feminina Sem Costura",
+      "price": "49,00",
+      "oldPrice": "67,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_647746-MLB101890525401_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1MpJPiT",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T00:46:21.412Z"
+    },
+    {
       "id": "add02149-987e-4a37-bf6d-24c452e7a950",
       "store": "amazon",
       "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",

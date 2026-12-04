@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "21d20502-0312-401a-8809-3562c7417bf6",
+      "store": "mercadolivre",
+      "title": "KIT 3 CAMISETAS TÉRMICAS MASCULINA SEGUNDA PELE CAMISA UV50",
+      "price": "74,00",
+      "oldPrice": "122,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_992466-MLB116831200087_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1bpTw5K",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T17:18:35.396Z"
+    },
+    {
+      "id": "cc40c17d-f74b-4d9f-ab5f-8154ef70b899",
+      "store": "amazon",
+      "title": "Headset Gamer sem fio Havit Fuxi H7SE",
+      "price": "217,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/718dwZdBSoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GD7PV6K2?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T17:15:01.488Z"
+    },
+    {
       "id": "fcff3028-52f8-4468-9f4e-d3a5b584296f",
       "store": "mercadolivre",
       "title": "KIT 10 PARES MEIA LUPO ORIGINAL MASCULINA CANO MÉDIO ALGODÃO",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "356a348e-3723-451c-9936-dbae99835ca4",
+      "store": "amazon",
+      "title": "Console PlayStation 5 Slim com Leitor + 2 Jogos",
+      "price": "4.742,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T16:19:30.759Z"
+    },
+    {
+      "id": "53e54780-0d6c-4414-96e2-1f2d7799e152",
+      "store": "mercadolivre",
+      "title": "KIT 2 SACO PARA LAVAR SAPATOS NA MÁQUINA DE LAVAR PRÁTICO KIT 2 ALEATORIA",
+      "price": "29,00",
+      "oldPrice": "47,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_650145-MLB109036495350_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/147C8XZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "saco para lavar sapatos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T16:17:32.880Z"
+    },
+    {
       "id": "8bba478c-ffe1-4257-9708-fbf081bd2234",
       "store": "mercadolivre",
       "title": "Teclado Redragon Mitra",

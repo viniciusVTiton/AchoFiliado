@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2afe6513-9222-43b9-968a-074fe390f234",
+      "store": "mercadolivre",
+      "title": "COMPLEXO B - FÓRMULA COM MÁXIMA CONCENTRAÇÃO E BIODISPONIBILIDADE - 60 CÁPSULAS SOFTGEL",
+      "price": "29,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_712426-MLA114761517915_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1nzd6Xs",
+      "coupon": "GARANTIDO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "complexo b",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T16:48:02.104Z"
+    },
+    {
+      "id": "565592ef-4c74-47f4-a0b3-b873da630c25",
+      "store": "mercadolivre",
+      "title": "Smartwatch S10 Inteligente Pro Série 10 Bluetooth",
+      "price": "68,00",
+      "oldPrice": "183,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2BLViCt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio esportivo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T16:44:32.019Z"
+    },
+    {
       "id": "8af92009-a6b5-4122-8e78-dfd7b6c8b5e2",
       "store": "mercadolivre",
       "title": "Relógio Garmin Forerunner 165 GPS | ⌚ GARMIN | tela AMOLED",

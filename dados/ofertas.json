@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3566eaa4-7140-4f89-b097-532184620d4c",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
+      "price": "556,00",
+      "oldPrice": "566,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ra1Cta",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T15:49:01.441Z"
+    },
+    {
+      "id": "85eba122-f2a0-4511-af8f-f95d0f3195b2",
+      "store": "mercadolivre",
+      "title": "TOP LUPO LOBA FITNESS CONFORTÁVEL ÓTIMA SUSTENTAÇÃO ACADEMIA",
+      "price": "39,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_810796-MLB120434171317_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1NMghog",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T15:47:03.569Z"
+    },
+    {
       "id": "61cbf6da-f640-40e3-84f6-1131a41162ef",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório HomeNow Columbus Presidente Preta",
@@ -945,20 +977,6 @@
       "category": "",
       "groups": [],
       "addedAt": "2026-11-20T12:50:22.561Z"
-    },
-    {
-      "id": "3566eaa4-7140-4f89-b097-532184620d4c",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
-      "price": "527,70",
-      "oldPrice": "1.399",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_821363-MLA118014839321_092026-O.webp",
-      "affiliateUrl": "https://meli.la/1Ra1Cta",
-      "coupon": "INOVATECHML",
-      "couponInfo": "10% até 200,00 de desconto",
-      "category": "",
-      "groups": [],
-      "addedAt": "2026-11-20T12:48:09.370Z"
     },
     {
       "id": "a63f98d0-90ba-445c-a2b0-75d1eaeca62b",

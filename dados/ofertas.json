@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fcff3028-52f8-4468-9f4e-d3a5b584296f",
+      "store": "mercadolivre",
+      "title": "KIT 10 PARES MEIA LUPO ORIGINAL MASCULINA CANO MÉDIO ALGODÃO",
+      "price": "77,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_852130-MLB72535399953_102023-P.jpg",
+      "affiliateUrl": "https://meli.la/2X3JXn7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T17:03:20.600Z"
+    },
+    {
+      "id": "d6a7efae-fd85-4199-b4e7-51c4c7ec373f",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Headphone Dapon H02D",
+      "price": "78,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gr13g1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T16:59:48.535Z"
+    },
+    {
       "id": "2afe6513-9222-43b9-968a-074fe390f234",
       "store": "mercadolivre",
       "title": "COMPLEXO B - FÓRMULA COM MÁXIMA CONCENTRAÇÃO E BIODISPONIBILIDADE - 60 CÁPSULAS SOFTGEL",

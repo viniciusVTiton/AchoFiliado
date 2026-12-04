@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ec532abb-968f-4a57-9baf-040f35dd07ce",
+      "store": "mercadolivre",
+      "title": "TOP WHEY 3W SABOR BAUNILHA MAX TITANIUM 900G",
+      "price": "188,00",
+      "oldPrice": "349,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896767-MLA114859222237_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FbzR8u",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T17:33:50.233Z"
+    },
+    {
+      "id": "05eaaddb-88ec-4ec2-b7e6-7ff9f39b1a39",
+      "store": "shopee",
+      "title": "Memória RAM HyperX Fury 8GB Preto",
+      "price": "351,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81zu3-ml51964t998me4",
+      "affiliateUrl": "https://s.shopee.com.br/2qWeUqKRwG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T17:30:03.630Z"
+    },
+    {
       "id": "21d20502-0312-401a-8809-3562c7417bf6",
       "store": "mercadolivre",
       "title": "KIT 3 CAMISETAS TÉRMICAS MASCULINA SEGUNDA PELE CAMISA UV50",

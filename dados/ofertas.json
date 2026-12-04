@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9b4f1e6e-c1b8-4c4b-8933-f9719c61e6e0",
+      "store": "mercadolivre",
+      "title": "Smart TV Hisense 40\" FHD com HDR10, DTS Virtual X",
+      "price": "1.235,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DoEQFC",
+      "coupon": "6OMELI",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T14:32:44.580Z"
+    },
+    {
+      "id": "716dbd10-62e8-4076-b004-bedf82909e4a",
+      "store": "mercadolivre",
+      "title": "CAMISA MANGA LONGA UV 50+ PROTEÇÃO UVA UVB SLIM SEGUNDA PELE",
+      "price": "20,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_905162-MLB98049716978_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2NKbQCA",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "camisa de proteção solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T14:30:44.760Z"
+    },
+    {
       "id": "287afbb9-a4b6-4802-af27-01bb82603d90",
       "store": "mercadolivre",
       "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",

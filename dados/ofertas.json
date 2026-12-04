@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "287afbb9-a4b6-4802-af27-01bb82603d90",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
+      "price": "694,00",
+      "oldPrice": "734,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/131sSCM",
+      "coupon": "6OMELI",
+      "couponInfo": "5,4% (economia de R$ 40,00) OFF",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T14:17:29.931Z"
+    },
+    {
+      "id": "d082acff-4c87-48d4-b9be-297e6abb3493",
+      "store": "mercadolivre",
+      "title": "Tênis adidas Adizero Drive RC Masculino",
+      "price": "623,00",
+      "oldPrice": "899,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_778103-MLB119773651919_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1NT5g1Y",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T14:15:29.935Z"
+    },
+    {
       "id": "99da18c6-7001-4212-87f6-f66800143ff0",
       "store": "amazon",
       "title": "Monitor Gamer Curvo Samsung Odyssey G5 QHD 165Hz 1ms HDR10 27\"",

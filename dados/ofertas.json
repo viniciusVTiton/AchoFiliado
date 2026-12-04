@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a67aa354-6845-4229-a212-57b95c58c511",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido para Capacete Intercomunicador",
+      "price": "38,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_622276-MLA121203733431_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2bBQWQv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T00:04:33.778Z"
+    },
+    {
+      "id": "05f694ac-a1ed-4ca2-b135-fe72447ace40",
+      "store": "mercadolivre",
+      "title": "Pasta de Amendoim Integral 1kg",
+      "price": "42,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_738150-MLA117461043569_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NwzVJQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T00:00:33.991Z"
+    },
+    {
       "id": "00bf9e67-5bfb-40d6-9df7-56b12bd06462",
       "store": "mercadolivre",
       "title": "Compressor Portátil Verunto Digital 150PSI USB Type-C",

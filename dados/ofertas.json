@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b900515c-e3aa-4ec1-8f66-8a492e4174e9",
+      "store": "amazon",
+      "title": "Smart TV TCL 85\" QLED 4K WiFi Bluetooth Google TV HDR10+",
+      "price": "6.209,00",
+      "oldPrice": "7.299,00",
+      "image": "https://m.media-amazon.com/images/I/91X-aKz1piL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H3QCCJ8M?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T00:19:47.401Z"
+    },
+    {
+      "id": "c1d7ee8b-1dfc-4a46-b6b4-c67a47f54206",
+      "store": "mercadolivre",
+      "title": "Meia Compressão Esportiva 3/4",
+      "price": "33,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_739664-MLB78705468283_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/2RX2hys",
+      "coupon": "SUPERDESCONTO",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "meia de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T00:15:50.484Z"
+    },
+    {
       "id": "a67aa354-6845-4229-a212-57b95c58c511",
       "store": "mercadolivre",
       "title": "Fone de Ouvido para Capacete Intercomunicador",

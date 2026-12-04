@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8af92009-a6b5-4122-8e78-dfd7b6c8b5e2",
+      "store": "mercadolivre",
+      "title": "Relógio Garmin Forerunner 165 GPS | ⌚ GARMIN | tela AMOLED",
+      "price": "1.699,99",
+      "oldPrice": "2.599,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_794702-MLA110084233307_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2HoyKe4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T16:32:48.263Z"
+    },
+    {
+      "id": "83bde8d7-8c30-48b4-98b9-bb4dbbb5c523",
+      "store": "shopee",
+      "title": "Console PlayStation 5 Slim com leitor",
+      "price": "3.955,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/4LLSDR4hbU?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T16:29:27.249Z"
+    },
+    {
       "id": "356a348e-3723-451c-9936-dbae99835ca4",
       "store": "amazon",
       "title": "Console PlayStation 5 Slim com Leitor + 2 Jogos",

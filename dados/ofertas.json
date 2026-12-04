@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ea394620-f5a3-4f64-b460-28776c613fe2",
+      "store": "mercadolivre",
+      "title": "LG UltraGear 27\" Monitor Gamer IPS Preto",
+      "price": "656,00",
+      "oldPrice": "728,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eQuYME",
+      "coupon": "PROMOTECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T15:03:15.161Z"
+    },
+    {
+      "id": "62668c4e-f493-44a6-94a7-2f30f8c0d251",
+      "store": "mercadolivre",
+      "title": "Bota de Compressão Pneumática F10 Thermo - Relaxmedic",
+      "price": "369,00",
+      "oldPrice": "1.500,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_650661-MLB109312917176_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Qo79pX",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "bota de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T15:01:16.089Z"
+    },
+    {
       "id": "3542ffc4-38e8-45f9-b537-c28689d1e9be",
       "store": "mercadolivre",
       "title": "Motorola Moto G47 5G 128GB 4GB RAM",

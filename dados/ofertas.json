@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "61cbf6da-f640-40e3-84f6-1131a41162ef",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório HomeNow Columbus Presidente Preta",
+      "price": "419,00",
+      "oldPrice": "659,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1C2JVWr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T15:33:46.508Z"
+    },
+    {
+      "id": "1a1bf018-9826-455f-85d4-87b6e9bc0fc8",
+      "store": "mercadolivre",
+      "title": "Pistola Massageadora Mini Deep Therapy - Relaxmedic",
+      "price": "275,00",
+      "oldPrice": "800,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733401-MLA91374179683_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1NgUiFs",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "pistola massageadora",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T15:31:46.322Z"
+    },
+    {
       "id": "86685b47-c4b6-43a4-b5fa-3b7963f4d183",
       "store": "mercadolivre",
       "title": "Carregador Power Bank Sem Fio Samsung 45W 20.000mAh",

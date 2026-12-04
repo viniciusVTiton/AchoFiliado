@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "86685b47-c4b6-43a4-b5fa-3b7963f4d183",
+      "store": "mercadolivre",
+      "title": "Carregador Power Bank Sem Fio Samsung 45W 20.000mAh",
+      "price": "183,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639640-MLU77918948681_072024-P.jpg",
+      "affiliateUrl": "https://meli.la/1t4RDCZ",
+      "coupon": "VFMELI",
+      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T15:18:31.064Z"
+    },
+    {
+      "id": "53faf136-c01b-4898-9b2e-d3148b2806ae",
+      "store": "mercadolivre",
+      "title": "ÓCULOS DE SOL REDONDO MASCULINO FEMININO FORTUNA OLD MONEY PRETO/AZUL",
+      "price": "67,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_642392-MLB117955124166_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ytoJYG",
+      "coupon": "FORTUNADEZEMBRO",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T15:16:31.189Z"
+    },
+    {
       "id": "ea394620-f5a3-4f64-b460-28776c613fe2",
       "store": "mercadolivre",
       "title": "LG UltraGear 27\" Monitor Gamer IPS Preto",

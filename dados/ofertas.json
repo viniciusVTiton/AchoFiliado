@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8bba478c-ffe1-4257-9708-fbf081bd2234",
+      "store": "mercadolivre",
+      "title": "Teclado Redragon Mitra",
+      "price": "179,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_832289-MLA99452036546_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2nB7XmA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T16:04:15.975Z"
+    },
+    {
+      "id": "bead552a-d63a-4333-a4b9-0e34fa7a6588",
+      "store": "mercadolivre",
+      "title": "BOLSA NIKE BRASILIA 40L UNISSEX AZUL",
+      "price": "143,00",
+      "oldPrice": "350,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_935588-MLB120552898733_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2RhGod3",
+      "coupon": "VFMELI",
+      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
+      "category": "bolsa mala",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T16:02:17.322Z"
+    },
+    {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",

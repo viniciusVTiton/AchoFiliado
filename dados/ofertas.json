@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0ef75616-cabc-4bc5-8cca-bcc49c0d13d3",
+      "store": "mercadolivre",
+      "title": "KIT 4 BERMUDA SHORTS TACTEL SANDRINI ELASTANO ACADEMIA PRAIA SORTIDOS LISO P",
+      "price": "59,00",
+      "oldPrice": "124,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_740026-MLB86614660221_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2b66beF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T18:34:53.982Z"
+    },
+    {
+      "id": "78a5807c-0e90-4c0c-b75c-63b90b1b1344",
+      "store": "mercadolivre",
+      "title": "Mousepad Dragão Chinês 80x30cm",
+      "price": "23,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_820496-MLB94542866797_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1F9ggU3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mousepad",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T18:31:07.170Z"
+    },
+    {
       "id": "ddd23a7a-af6d-46c7-b3d8-658ca86182cc",
       "store": "mercadolivre",
       "title": "TÊNIS KAPPA PARK 2.0 ORIGINAL UNISSEX CAMINHADA ACADEMIA",

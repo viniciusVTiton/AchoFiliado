@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "add02149-987e-4a37-bf6d-24c452e7a950",
+      "store": "amazon",
+      "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
+      "price": "146,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61dk8ozePdL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GP36NXCM?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-04T00:35:02.709Z"
+    },
+    {
+      "id": "54de2a43-2882-4250-adcd-19a7816c3e6b",
+      "store": "mercadolivre",
+      "title": "Vitamina B12 100g 120un",
+      "price": "29,00",
+      "oldPrice": "39,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_843068-MLA106388657212_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/23aKALH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "vitamina b12",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-04T00:31:04.576Z"
+    },
+    {
       "id": "b900515c-e3aa-4ec1-8f66-8a492e4174e9",
       "store": "amazon",
       "title": "Smart TV TCL 85\" QLED 4K WiFi Bluetooth Google TV HDR10+",

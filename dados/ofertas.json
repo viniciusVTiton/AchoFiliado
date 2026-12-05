@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5fedc7bf-6761-4fc4-bf39-12467aa54b4e",
+      "store": "mercadolivre",
+      "title": "Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear FlexiClip Titânio",
+      "price": "299,00",
+      "oldPrice": "949,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_865958-MLA100010552115_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1XaoRcS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T23:47:18.243Z"
+    },
+    {
+      "id": "9e29ed50-47f2-48b3-95c7-720a82d3029a",
+      "store": "shopee",
+      "title": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC",
+      "price": "1.379,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
+      "affiliateUrl": "https://s.shopee.com.br/1BOSW5syCE",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "volante",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T23:40:17.759Z"
+    },
+    {
       "id": "4ce91aa7-7ca9-4496-a0b9-82f7957a6ead",
       "store": "mercadolivre",
       "title": "Bretelle De Ciclismo Woom Supreme Feminino Edição Limitada",

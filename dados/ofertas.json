@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "23d326e0-b91f-44a5-a0fe-dde5da9151b4",
+      "store": "mercadolivre",
+      "title": "Kit 5 Regatas Dry Fit Masculinas | KIT 5 | treino no calor",
+      "price": "58,00",
+      "oldPrice": "129,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_711329-MLB115947646622_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/32cQaRq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T14:59:45.547Z"
+    },
+    {
+      "id": "e9eec919-e2af-4947-95bc-6e553fd15c33",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Dapon H02D Bluetooth Bege",
+      "price": "68,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_672724-MLA99248419824_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2PGbzng",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T14:59:29.198Z"
+    },
+    {
       "id": "018efc1a-8525-41eb-912a-1d3f37b3ee25",
       "store": "mercadolivre",
       "title": "Tênis New Balance 1080 v14 Feminino",

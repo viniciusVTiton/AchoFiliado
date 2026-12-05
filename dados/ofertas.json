@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5c06a91d-77ba-435d-a203-3d6096888b66",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonomica Arcanis Presidente Cinza",
+      "price": "415,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BMT9Ym",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T21:54:27.562Z"
+    },
+    {
       "id": "706ac938-a4ff-419b-8309-6515b5e17d76",
       "store": "mercadolivre",
       "title": "Controle Sony DualSense para PlayStation 5 Branco",

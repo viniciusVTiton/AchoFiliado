@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "31574168-6f81-46c2-80fd-2d0c418bba3d",
+      "store": "mercadolivre",
+      "title": "Repor Salt Atlhetica Kit 2 Potes",
+      "price": "49,90",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601117-MLB118700565185_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Shg4CK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T15:30:15.108Z"
+    },
+    {
+      "id": "fe0a5b0f-7ecf-45df-ac86-242095d90038",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer AOC Série B30 21.5'' Full HD 120Hz 1ms",
+      "price": "288,00",
+      "oldPrice": "449,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/26p2KAb",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T15:30:00.077Z"
+    },
+    {
       "id": "077e5141-d9a1-4800-bdaa-abf89ab7dba4",
       "store": "mercadolivre",
       "title": "Tênis Olympikus Veloz 3 Feminino",

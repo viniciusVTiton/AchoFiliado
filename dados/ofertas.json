@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3b61907a-cdd3-4e45-9ebd-530b97e92ff7",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",
+      "price": "910,00",
+      "oldPrice": "1.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.jpg",
+      "affiliateUrl": "https://meli.la/1nT8M65",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T19:18:22.621Z"
+    },
+    {
       "id": "6bb5d4e4-f97c-4357-b514-efaddf3e89a7",
       "store": "amazon",
       "title": "Notebook Gamer Lenovo LOQ IRX9 15.6\" 144Hz - Intel Core i5-13450HX, 8GB RAM, 512GB SSD, RTX 3050 6GB",

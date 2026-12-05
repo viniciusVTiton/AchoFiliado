@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d687f782-31f1-422e-ae00-214c7fae6769",
+      "store": "shopee",
+      "title": "Garrafa Flexível Dobrável de Corrida",
+      "price": "21,97",
+      "oldPrice": "50,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/4fyKJt1MON?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "garrafa dobrável",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T18:10:35.725Z"
+    },
+    {
+      "id": "45ac0c5c-3a0d-4386-8e42-6f15c8e1b109",
+      "store": "mercadolivre",
+      "title": "Extensão Coibeu Wkc-541 10 Tomadas 2m 4 USB Bivolt",
+      "price": "39,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_649347-MLB91577241345_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/13JMvf1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "extensão elétrica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T18:02:06.440Z"
+    },
+    {
       "id": "d21fe121-ef5e-4f8f-9e00-507fabfba3d9",
       "store": "mercadolivre",
       "title": "Smart TV AIWA 43\"",

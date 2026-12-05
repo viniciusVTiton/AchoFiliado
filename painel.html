@@ -1006,12 +1006,21 @@
             <h3>WhatsApp</h3>
             <p class="muted" id="wa-status">—</p>
             <div id="wa-qr" style="margin:12px 0"></div>
+            <div id="wa-code-box" hidden style="margin:0 0 12px">
+              <p class="muted small" style="margin:0 0 6px">O QR não funciona? Conecte por código:</p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+                <input type="tel" id="wa-phone" placeholder="5541999999999" autocomplete="off" style="max-width:180px">
+                <button class="btn btn-sm btn-primary" type="button" id="wa-code-btn">Gerar código</button>
+              </div>
+              <p id="wa-code" style="font:700 1.6rem/1.2 monospace;letter-spacing:.1em;margin:10px 0 4px" hidden></p>
+              <small class="muted" id="wa-code-msg"></small>
+            </div>
             <ol class="passos">
               <li>Deixe este computador ligado, com o AchoFiliado aberto. O WhatsApp roda aqui.</li>
               <li>Use um <strong>número extra</strong>, não o seu pessoal.</li>
               <li>No celular desse número, abra o WhatsApp e toque em <strong>Configurações</strong> (iPhone) ou nos <strong>três pontinhos</strong> (Android).</li>
               <li>Toque em <strong>Aparelhos conectados</strong> e depois em <strong>Conectar um aparelho</strong>.</li>
-              <li>Aponte a câmera do celular para o QR code que aparece nesta tela.</li>
+              <li>Aponte a câmera do celular para o QR code que aparece nesta tela. <em>Ou</em> toque em <strong>Conectar com número de telefone</strong> e digite o código gerado aqui.</li>
               <li>Espere aparecer <strong>Conectado</strong>. Leva até um minuto.</li>
             </ol>
             <button class="btn btn-ghost" type="button" id="wa-sair" hidden>Desconectar número</button>
@@ -1269,6 +1278,10 @@
         $('wa-qr').append(img);
       }
       $('wa-sair').hidden = wa.status !== 'connected';
+      $('wa-code-box').hidden = wa.status !== 'qr';
+      $('wa-code').hidden = !wa.pairCode;
+      $('wa-code').textContent = wa.pairCode || '';
+      if (wa.pairCode) $('wa-code-msg').textContent = 'No celular: Aparelhos conectados → Conectar um aparelho → Conectar com número de telefone. Digite este código. Se ele mudar, use o novo.';
 
       const ml = c.mercadolivre || {};
       $('ml-status').textContent = ml.online ? 'Extensão conectada' : 'Extensão não conectada';
@@ -1347,6 +1360,16 @@
     $('wa-sair').addEventListener('click', async () => {
       try { await roboCall('/api/whatsapp/logout', { method: 'POST', body: {} }); loadConnections(); }
       catch (err) { $('conx-erro').textContent = err.message; $('conx-erro').hidden = false; }
+    });
+
+    $('wa-code-btn').addEventListener('click', async () => {
+      $('wa-code-msg').textContent = 'Gerando…';
+      try {
+        const r = await roboCall('/api/whatsapp/pair-code', { method: 'POST', body: { phone: $('wa-phone').value } });
+        $('wa-code').textContent = r.code || '';
+        $('wa-code').hidden = !r.code;
+        loadConnections({ quiet: true });
+      } catch (err) { $('wa-code-msg').textContent = err.message; }
     });
 
     // Atualiza o status enquanto a página Conexões estiver aberta (QR e conexão mudam sozinhos).

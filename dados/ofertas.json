@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4866489f-2701-4b69-ba0c-b3dc257429f8",
+      "store": "mercadolivre",
+      "title": "Central Multimídia Universal MP5 2 Din 7\"",
+      "price": "179,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_979903-MLA113308551777_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/28x6KSt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "central multimídia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T17:16:33.535Z"
+    },
+    {
       "id": "17ce59bb-cff5-40ed-8616-78c626ab8d8a",
       "store": "mercadolivre",
       "title": "Carregador Portátil Power Bank 20.000mAh Turbo",

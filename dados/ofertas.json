@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "14f61951-1125-445a-94e8-c6d2a1f71719",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Dynablast 5 Feminino",
+      "price": "379,90",
+      "oldPrice": "799,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_600836-MLB114544816106_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/21EQS74",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T15:52:02.346Z"
+    },
+    {
+      "id": "e3ae0ea9-ac5b-4001-ba94-7955e40e1c15",
+      "store": "amazon",
+      "title": "Apple iPhone 16 (256 GB) – Preto",
+      "price": "4.671,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41uUYcqfLxL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFSKVZ5?tag=viniachados0a-20",
+      "coupon": "15IMPERDIVEL",
+      "couponInfo": "15% OFF",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T15:45:13.863Z"
+    },
+    {
       "id": "31574168-6f81-46c2-80fd-2d0c418bba3d",
       "store": "mercadolivre",
       "title": "Repor Salt Atlhetica Kit 2 Potes",

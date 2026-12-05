@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8ecb4e35-383f-4e01-8e68-6c262f755336",
+      "store": "mercadolivre",
+      "title": "Gel de Carboidrato Z2 Performance Caixa 10",
+      "price": "104,99",
+      "oldPrice": "139,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608510-MLA108911817776_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2tdVzM8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T20:10:54.716Z"
+    },
+    {
+      "id": "b03985df-27d3-4702-bcec-9ab7106701cd",
+      "store": "mercadolivre",
+      "title": "SSD M.2 1TB Sandisk Plus NVMe",
+      "price": "874,00",
+      "oldPrice": "999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dmyqqS",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T20:04:10.911Z"
+    },
+    {
       "id": "72719aac-94d9-4be8-98d4-1993d5b98127",
       "store": "amazon",
       "title": "Tablet Lenovo Idea Tab 11\" Octa-Core 128GB",

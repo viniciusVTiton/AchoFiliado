@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "706ac938-a4ff-419b-8309-6515b5e17d76",
+      "store": "mercadolivre",
+      "title": "Controle Sony DualSense para PlayStation 5 Branco",
+      "price": "368,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_995516-MLB120580947252_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1MMCtmT",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T21:35:26.891Z"
+    },
+    {
+      "id": "3061ff3a-df6f-4b9f-a565-e904666a503c",
+      "store": "mercadolivre",
+      "title": "Meia de Compressão Feminina 3/4 1871 | COMPRESSÃO | 15-20 mmHg",
+      "price": "64,99",
+      "oldPrice": "108,38",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_824087-MLB75887654141_042024-P.jpg",
+      "affiliateUrl": "https://meli.la/1S4gQZu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T21:30:13.569Z"
+    },
+    {
       "id": "287afbb9-a4b6-4802-af27-01bb82603d90",
       "store": "mercadolivre",
       "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",

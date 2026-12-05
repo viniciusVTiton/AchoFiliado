@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ead2a18d-e9c6-452c-8530-18b4bc183f2a",
+      "store": "mercadolivre",
+      "title": "Fonte MSI Mag 650W 80 Plus Bronze Preta",
+      "price": "312,00",
+      "oldPrice": "329,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_620355-MLA99033065284_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dxbau3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fonte de alimentação",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T22:54:29.385Z"
+    },
+    {
       "id": "8d61a3c8-ab1d-4b7c-9054-e164adc960a9",
       "store": "amazon",
       "title": "Base de Carregamento Dualsense PlayStation 5",

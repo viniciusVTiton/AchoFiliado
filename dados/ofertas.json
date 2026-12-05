@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "bd49be5b-f02f-4172-90f6-c7014029c751",
+      "store": "amazon",
+      "title": "Samsung Galaxy S25 FE 128GB Jetblack",
+      "price": "2.699,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51ydsfiGvOL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FTC96JJ5?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T21:04:55.831Z"
+    },
+    {
       "id": "e4358a1c-69ef-4728-97ae-127cc01fc731",
       "store": "mercadolivre",
       "title": "Memória RAM ADATA XPG Spectrix 16GB 3200MHz Branco",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "abe9393d-3859-4fed-8f7d-a61ced658b69",
+      "store": "amazon",
+      "title": "Teclado Mecânico Magnético Gamer Redragon K721RGB-M",
+      "price": "259,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71Wl2Jj2ySL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G4FDBPDG?tag=viniachados0a-20",
+      "coupon": "25IMPERDIVEL",
+      "couponInfo": "25% OFF",
+      "category": "teclado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T19:33:37.997Z"
+    },
+    {
+      "id": "472b336f-ac34-4960-9f12-097c85bb1dd9",
+      "store": "shopee",
+      "title": "Kit 3 Shorts Tactel Femininos",
+      "price": "38,92",
+      "oldPrice": "63,89",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/70MFBgmJoO?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T19:30:53.419Z"
+    },
+    {
       "id": "3b61907a-cdd3-4e45-9ebd-530b97e92ff7",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",

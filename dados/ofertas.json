@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "704fe633-e02e-42e0-a713-96eca41d6a22",
+      "store": "mercadolivre",
+      "title": "Bota Adventure Masculina Coturno Botina",
+      "price": "64,51",
+      "oldPrice": "119,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1XbbSpt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bota",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T22:12:44.702Z"
+    },
+    {
       "id": "5c06a91d-77ba-435d-a203-3d6096888b66",
       "store": "mercadolivre",
       "title": "Cadeira Ergonomica Arcanis Presidente Cinza",

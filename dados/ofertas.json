@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fe768eed-8149-4c73-bbfd-60c105b25f54",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Redragon Zeus Pro Preto Sem Fio 7.1 H510-PRO",
+      "price": "269,00",
+      "oldPrice": "489,66",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1w6bqSW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T23:09:44.913Z"
+    },
+    {
+      "id": "7c81aaa3-164d-443c-b835-f8eaf955433d",
+      "store": "mercadolivre",
+      "title": "Massageador Pistola Elétrica 6 Velocidades",
+      "price": "57,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901243-MLB91702246603_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2DUwm82",
+      "coupon": "DESCONTODOML25",
+      "couponInfo": "",
+      "category": "pistola massageadora",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T23:09:00.284Z"
+    },
+    {
       "id": "ead2a18d-e9c6-452c-8530-18b4bc183f2a",
       "store": "mercadolivre",
       "title": "Fonte MSI Mag 650W 80 Plus Bronze Preta",

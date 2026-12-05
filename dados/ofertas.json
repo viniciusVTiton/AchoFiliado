@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2804b8dd-e195-4272-b74a-e498fd6cfcfa",
+      "store": "amazon",
+      "title": "Monitor Gamer TCL 25\" QD-Mini LED",
+      "price": "854,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/91P194qjQmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPDW9PLB?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T17:31:47.220Z"
+    },
+    {
+      "id": "d08de4e5-2592-478b-ba3b-658d71a669b3",
+      "store": "mercadolivre",
+      "title": "Beta Alanina Soldiers Nutrition 500g",
+      "price": "55,99",
+      "oldPrice": "132,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_859756-MLA111955479677_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2bg6XZv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "beta alanina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T17:29:48.728Z"
+    },
+    {
       "id": "4866489f-2701-4b69-ba0c-b3dc257429f8",
       "store": "mercadolivre",
       "title": "Central Multimídia Universal MP5 2 Din 7\"",

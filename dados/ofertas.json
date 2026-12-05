@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e4358a1c-69ef-4728-97ae-127cc01fc731",
+      "store": "mercadolivre",
+      "title": "Memória RAM ADATA XPG Spectrix 16GB 3200MHz Branco",
+      "price": "1.383,00",
+      "oldPrice": "1.705,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_853389-MLA109742326149_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TJogtu",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "R$18 OFF",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T20:49:42.225Z"
+    },
+    {
+      "id": "5c0bb3ed-bdff-40cd-8113-5dbf7c134424",
+      "store": "mercadolivre",
+      "title": "Short Selene Feminino Sem Costura",
+      "price": "44,95",
+      "oldPrice": "109,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_993093-MLB100787717320_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/34myLEZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T20:47:42.163Z"
+    },
+    {
       "id": "d7a2fda3-1028-498c-80d4-625d047fe5be",
       "store": "mercadolivre",
       "title": "Caixa De Som Bluetooth 50w Rgb Tws",

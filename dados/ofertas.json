@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "17ce59bb-cff5-40ed-8616-78c626ab8d8a",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil Power Bank 20.000mAh Turbo",
+      "price": "86,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_918189-MLA113906382815_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1NGC6i4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T17:01:17.827Z"
+    },
+    {
       "id": "ee91ad88-4dc4-4eb0-9ee6-5115c07e3915",
       "store": "shopee",
       "title": "Pochete Esportiva Corrida Slim Impermeável | celular e chave",

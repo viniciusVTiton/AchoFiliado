@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d21fe121-ef5e-4f8f-9e00-507fabfba3d9",
+      "store": "mercadolivre",
+      "title": "Smart TV AIWA 43\"",
+      "price": "1.304,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_994322-MLA99533174096_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1C6ceDi",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T17:46:49.616Z"
+    },
+    {
       "id": "2804b8dd-e195-4272-b74a-e498fd6cfcfa",
       "store": "amazon",
       "title": "Monitor Gamer TCL 25\" QD-Mini LED",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8e379cfb-6afe-46d5-9932-f1e126e9f936",
+      "store": "mercadolivre",
+      "title": "Boné Esportivo Dry Fit Proteção UV",
+      "price": "39,90",
+      "oldPrice": "53,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_755305-MLB97102914141_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2BkYs5e",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T18:41:09.196Z"
+    },
+    {
+      "id": "4b0a3ecc-c014-4d64-bf6e-a46ed5c9fbd4",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Lancer Preta e Branca Healer",
+      "price": "394,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2M3BX5o",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T18:32:36.170Z"
+    },
+    {
       "id": "9e1b1c78-b83b-4543-beb4-7c3da88f1fc8",
       "store": "mercadolivre",
       "title": "Pré e Intra Treino Nitro 400 — Plant Power (Kit 2 un.)",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d7a2fda3-1028-498c-80d4-625d047fe5be",
+      "store": "mercadolivre",
+      "title": "Caixa De Som Bluetooth 50w Rgb Tws",
+      "price": "108,00",
+      "oldPrice": "204,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_756332-MLB119172473980_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ay7HsP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T20:34:25.491Z"
+    },
+    {
       "id": "36e59076-df03-4e43-b1da-1e3f43b2b0d0",
       "store": "amazon",
       "title": "Fone de Ouvido Bluetooth Xiaomi Redmi Buds 6 Play",

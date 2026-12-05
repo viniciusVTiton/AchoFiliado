@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "36e59076-df03-4e43-b1da-1e3f43b2b0d0",
+      "store": "amazon",
+      "title": "Fone de Ouvido Bluetooth Xiaomi Redmi Buds 6 Play",
+      "price": "88,00",
+      "oldPrice": "159,00",
+      "image": "https://m.media-amazon.com/images/I/41dLx3aOouL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXS78MFF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T20:19:23.163Z"
+    },
+    {
       "id": "8ecb4e35-383f-4e01-8e68-6c262f755336",
       "store": "mercadolivre",
       "title": "Gel de Carboidrato Z2 Performance Caixa 10",

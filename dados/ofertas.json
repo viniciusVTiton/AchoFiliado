@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6bb5d4e4-f97c-4357-b514-efaddf3e89a7",
+      "store": "amazon",
+      "title": "Notebook Gamer Lenovo LOQ IRX9 15.6\" 144Hz - Intel Core i5-13450HX, 8GB RAM, 512GB SSD, RTX 3050 6GB",
+      "price": "4.401,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81bU3fbzdzL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GQJM9NJK?tag=viniachados0a-20",
+      "coupon": "25IMPERDIVEL",
+      "couponInfo": "",
+      "category": "notebook gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T19:03:07.151Z"
+    },
+    {
       "id": "f9be373e-8431-496d-aa02-998434bb7426",
       "store": "mercadolivre",
       "title": "Relógio Amazfit Active 3 AMOLED GPS Integrado",

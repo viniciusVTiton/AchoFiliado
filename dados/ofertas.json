@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4ce91aa7-7ca9-4496-a0b9-82f7957a6ead",
+      "store": "mercadolivre",
+      "title": "Bretelle De Ciclismo Woom Supreme Feminino Edição Limitada",
+      "price": "179,93",
+      "oldPrice": "299,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_647847-MLB113394309966_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/11rFZpf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bretelle de ciclismo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T23:32:02.438Z"
+    },
+    {
+      "id": "b97a1b5e-29ae-4ba7-bd34-06f47e1658ab",
+      "store": "shopee",
+      "title": "Bundle Nintendo Switch 2 EA FC 27",
+      "price": "3.771",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82592-muv60175ljpg2e",
+      "affiliateUrl": "https://s.shopee.com.br/4B244YlsKy",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T23:25:00.522Z"
+    },
+    {
       "id": "fe768eed-8149-4c73-bbfd-60c105b25f54",
       "store": "mercadolivre",
       "title": "Headset Gamer Redragon Zeus Pro Preto Sem Fio 7.1 H510-PRO",

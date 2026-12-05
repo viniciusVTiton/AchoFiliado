@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9e1b1c78-b83b-4543-beb4-7c3da88f1fc8",
+      "store": "mercadolivre",
+      "title": "Pré e Intra Treino Nitro 400 — Plant Power (Kit 2 un.)",
+      "price": "221,00",
+      "oldPrice": "380,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_885226-MLA107005581071_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/1edpUCA",
+      "coupon": "CUIDADOESSENSIAL",
+      "couponInfo": "",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T18:25:51.028Z"
+    },
+    {
+      "id": "871fd6e6-48c8-4509-b71c-2b631aa6eb0b",
+      "store": "mercadolivre",
+      "title": "Memória RAM Notebook DDR4 8GB 3200MHz CL20 Kingston Fury Impact",
+      "price": "303,00",
+      "oldPrice": "347,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_693746-MLU70993657582_082023-P.jpg",
+      "affiliateUrl": "https://meli.la/22pu7uY",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T18:17:21.879Z"
+    },
+    {
       "id": "d687f782-31f1-422e-ae00-214c7fae6769",
       "store": "shopee",
       "title": "Garrafa Flexível Dobrável de Corrida",

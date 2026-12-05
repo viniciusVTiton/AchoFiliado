@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c7388eb4-757a-4d80-8ea8-61097b3f6788",
+      "store": "mercadolivre",
+      "title": "Shorts Mizuno Running 5 Masculino",
+      "price": "124,99",
+      "oldPrice": "179,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_719541-MLA101310333286_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2dgE2CP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T22:31:30.558Z"
+    },
+    {
+      "id": "55bf172f-9e73-44af-89a0-12cc20849f55",
+      "store": "amazon",
+      "title": "Games PlayStation Hits (Nioh, God of War, The Last of Us e outros)",
+      "price": "59,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81ojGWw4KvL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07T2PFFXJ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de playstation",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T22:24:11.963Z"
+    },
+    {
       "id": "704fe633-e02e-42e0-a713-96eca41d6a22",
       "store": "mercadolivre",
       "title": "Bota Adventure Masculina Coturno Botina",

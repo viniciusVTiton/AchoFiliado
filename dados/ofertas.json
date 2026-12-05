@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f9be373e-8431-496d-aa02-998434bb7426",
+      "store": "mercadolivre",
+      "title": "Relógio Amazfit Active 3 AMOLED GPS Integrado",
+      "price": "1.005,09",
+      "oldPrice": "1.899,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_813605-MLA109309782328_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TUbgrz",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T18:56:22.123Z"
+    },
+    {
+      "id": "b9709354-2cd5-4eec-bf62-84abe959a695",
+      "store": "mercadolivre",
+      "title": "Interruptor Inteligente Matter Ekaza",
+      "price": "45,00",
+      "oldPrice": "48,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_636598-MLA116823679927_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2i66Kyi",
+      "coupon": "GANHEDESCONTO",
+      "couponInfo": "",
+      "category": "interruptor inteligente",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T18:47:53.172Z"
+    },
+    {
       "id": "8e379cfb-6afe-46d5-9932-f1e126e9f936",
       "store": "mercadolivre",
       "title": "Boné Esportivo Dry Fit Proteção UV",

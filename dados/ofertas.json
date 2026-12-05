@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fd30c7cd-12ca-4dc4-ba58-a0ddec95119d",
+      "store": "amazon",
+      "title": "I2GO Headphone Bass 300 Bluetooth",
+      "price": "89,00",
+      "oldPrice": "149,00",
+      "image": "https://m.media-amazon.com/images/I/61lg3DwB7zL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T16:30:46.385Z"
+    },
+    {
       "id": "cf8c0aa4-5cce-4fb1-a942-494cb2d052f9",
       "store": "mercadolivre",
       "title": "Monitor Gamer LG UltraGear 24\" IPS 180Hz Preto",

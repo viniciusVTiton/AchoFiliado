@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "15aaf412-df21-48da-9a3c-bc6d92bad883",
+      "store": "mercadolivre",
+      "title": "Kit 2 Pares Palmilhas de Gel 4D | IMPACTO | conforto",
+      "price": "29,97",
+      "oldPrice": "59,94",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_792476-MLB113675330945_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1PH69XJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "palmilha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T16:07:47.164Z"
+    },
+    {
+      "id": "d15b944b-3bcb-422e-a403-5e068b4c9698",
+      "store": "mercadolivre",
+      "title": "SSD M.2 500GB WD Green SN3000 2280",
+      "price": "588,00",
+      "oldPrice": "678,60",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ovxcFg",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T16:00:15.937Z"
+    },
+    {
       "id": "14f61951-1125-445a-94e8-c6d2a1f71719",
       "store": "mercadolivre",
       "title": "Tênis Asics Dynablast 5 Feminino",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "36255df2-a12e-4ba7-b0bf-c5e5b5987b2c",
+      "store": "mercadolivre",
+      "title": "Water Cooler Gamdias Aura GL360 Lite Preto ARGB",
+      "price": "272,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_830234-MLA84301238818_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/311e2mY",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "water cooler",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T14:44:14.627Z"
+    },
+    {
       "id": "84343d58-fc5c-4f0c-938f-8d0198204ab1",
       "store": "mercadolivre",
       "title": "CREATINE PROTEIN BAR 12 UN 45G DARK LAB SABOR TRUFA DE AVELÃ",

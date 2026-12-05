@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "077e5141-d9a1-4800-bdaa-abf89ab7dba4",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Veloz 3 Feminino",
+      "price": "227,69",
+      "oldPrice": "349,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_818022-MLA98420225192_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1RjcRw4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T15:15:01.350Z"
+    },
+    {
+      "id": "d0089cd9-1334-4b9d-be6b-3630991ad96f",
+      "store": "mercadolivre",
+      "title": "SSD 1TB M.2 NVMe Western Digital SN3000",
+      "price": "952,00",
+      "oldPrice": "999,89",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1kLFE6V",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T15:14:44.707Z"
+    },
+    {
       "id": "23d326e0-b91f-44a5-a0fe-dde5da9151b4",
       "store": "mercadolivre",
       "title": "Kit 5 Regatas Dry Fit Masculinas | KIT 5 | treino no calor",

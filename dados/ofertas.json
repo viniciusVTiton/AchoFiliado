@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "018efc1a-8525-41eb-912a-1d3f37b3ee25",
+      "store": "mercadolivre",
+      "title": "Tênis New Balance 1080 v14 Feminino",
+      "price": "799,99",
+      "oldPrice": "1.299,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_744914-MLB118394281239_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1o2b2SK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T14:44:30.403Z"
+    },
+    {
       "id": "36255df2-a12e-4ba7-b0bf-c5e5b5987b2c",
       "store": "mercadolivre",
       "title": "Water Cooler Gamdias Aura GL360 Lite Preto ARGB",

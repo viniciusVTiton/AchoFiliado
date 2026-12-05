@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "287afbb9-a4b6-4802-af27-01bb82603d90",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
+      "price": "672,00",
+      "oldPrice": "999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/131sSCM",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T21:20:11.575Z"
+    },
+    {
       "id": "bd49be5b-f02f-4172-90f6-c7014029c751",
       "store": "amazon",
       "title": "Samsung Galaxy S25 FE 128GB Jetblack",
@@ -1295,22 +1311,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T14:30:44.760Z"
-    },
-    {
-      "id": "287afbb9-a4b6-4802-af27-01bb82603d90",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
-      "price": "694,00",
-      "oldPrice": "734,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/131sSCM",
-      "coupon": "6OMELI",
-      "couponInfo": "5,4% (economia de R$ 40,00) OFF",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T14:17:29.931Z"
     },
     {
       "id": "d082acff-4c87-48d4-b9be-297e6abb3493",

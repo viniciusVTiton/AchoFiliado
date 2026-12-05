@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8d61a3c8-ab1d-4b7c-9054-e164adc960a9",
+      "store": "amazon",
+      "title": "Base de Carregamento Dualsense PlayStation 5",
+      "price": "177,00",
+      "oldPrice": "249,00",
+      "image": "https://m.media-amazon.com/images/I/41y-G-g+dVL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09JH4PD8Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "base de carregamento",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T22:39:13.747Z"
+    },
+    {
       "id": "c7388eb4-757a-4d80-8ea8-61097b3f6788",
       "store": "mercadolivre",
       "title": "Shorts Mizuno Running 5 Masculino",

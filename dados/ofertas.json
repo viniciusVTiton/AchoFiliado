@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "cf8c0aa4-5cce-4fb1-a942-494cb2d052f9",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer LG UltraGear 24\" IPS 180Hz Preto",
+      "price": "660,00",
+      "oldPrice": "910,15",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_817281-MLA107167838581_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fZDR1Q",
+      "coupon": "LARCONECTADO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T16:15:32.711Z"
+    },
+    {
       "id": "15aaf412-df21-48da-9a3c-bc6d92bad883",
       "store": "mercadolivre",
       "title": "Kit 2 Pares Palmilhas de Gel 4D | IMPACTO | conforto",

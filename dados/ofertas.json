@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ee91ad88-4dc4-4eb0-9ee6-5115c07e3915",
+      "store": "shopee",
+      "title": "Pochete Esportiva Corrida Slim Impermeável | celular e chave",
+      "price": "14,99",
+      "oldPrice": "30,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/2VtpeUheyJ?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-05T16:51:48.075Z"
+    },
+    {
+      "id": "0152c4dc-1475-484c-a96e-c2bd8d76a592",
+      "store": "mercadolivre",
+      "title": "Kit 4x Mini Lanterna Refletor LED Potente 3 Modos de Luz Recarregável",
+      "price": "39,00",
+      "oldPrice": "42,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_736771-MLA95960492113_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1wxU4Wh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "lanterna",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T16:46:02.462Z"
+    },
+    {
       "id": "fd30c7cd-12ca-4dc4-ba58-a0ddec95119d",
       "store": "amazon",
       "title": "I2GO Headphone Bass 300 Bluetooth",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "677e9465-56dd-4e94-9b4d-89747647eb85",
+      "store": "mercadolivre",
+      "title": "Camiseta Feminino Esportiva Essentials Boxy adidas",
+      "price": "88,88",
+      "oldPrice": "149,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_903002-MLB81918217411_012025-P.jpg",
+      "affiliateUrl": "https://meli.la/1NKaKZ5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T20:13:55.691Z"
+    },
+    {
+      "id": "2ff2a440-8811-467a-af6f-c9b086ee97a6",
+      "store": "mercadolivre",
+      "title": "Kit Capa para Notebook + Mouse Sem Fio + Suporte",
+      "price": "63,00",
+      "oldPrice": "67,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_675587-MLB117110242076_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/32RSdcN",
+      "coupon": "PROMOTECH",
+      "couponInfo": "",
+      "category": "kit notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T20:11:10.376Z"
+    },
+    {
       "id": "63225f7c-667e-4a92-a71a-296043037ace",
       "store": "mercadolivre",
       "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",

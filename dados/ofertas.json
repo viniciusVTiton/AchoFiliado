@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3223aabe-e18a-4ca1-a191-5e73eb826553",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby Audio Wi-Fi HDR10",
+      "price": "2.843,00",
+      "oldPrice": "2.969,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1koH8W1",
+      "coupon": "MELIE9",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T22:21:27.983Z"
+    },
+    {
+      "id": "fd5602a1-717f-4bd7-a33b-61894987a9f5",
+      "store": "mercadolivre",
+      "title": "Proteína bovina isolada Shark Pro Whey Beef Zero Lac 900G sabor Frutas tropicais",
+      "price": "134,01",
+      "oldPrice": "148,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_950045-MLA109025535971_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BTfbW4",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T22:15:59.507Z"
+    },
+    {
       "id": "6de1e78d-6734-45ec-9bce-a4067f5ce17e",
       "store": "amazon",
       "title": "Apple iPhone 15 (128 GB)",
@@ -2495,38 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T22:28:59.590Z"
-    },
-    {
-      "id": "f671ed53-e279-4f82-aa02-f7c49182ccbc",
-      "store": "mercadolivre",
-      "title": "SSD NVMe M.2 2280 1TB PCIe Gen3 3000MB/s UP Gamer",
-      "price": "919,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_702404-MLA110131209039_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ES8xik",
-      "coupon": "CONECTAMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T22:17:59.021Z"
-    },
-    {
-      "id": "02747828-8d4a-46c0-9176-55c4ccbd6ef6",
-      "store": "mercadolivre",
-      "title": "Moletom Canguru Unissex",
-      "price": "40,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_999381-MLB105596472606_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2RqTYGY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "moletom",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T22:13:47.309Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b63043c7-1b2e-48d1-9364-b4972963e95e",
+      "store": "mercadolivre",
+      "title": "Colete Refletivo de Corrida",
+      "price": "48,75",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601429-MLB121661324453_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Me6heU",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colete refletivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T00:48:19.786Z"
+    },
+    {
       "id": "eed82b56-5804-4103-8adc-662d1d3667fd",
       "store": "mercadolivre",
       "title": "Tri Magnésio Dimalato e Bisglicinato",

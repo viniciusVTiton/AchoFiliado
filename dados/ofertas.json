@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f592cef8-5716-4993-8a22-8bb264c62cb1",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation DualSense – Gray Camouflage",
+      "price": "339,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61yU5LP9zXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FY6YRGRS?tag=viniachados0a-20",
+      "coupon": "GAMES15OFF",
+      "couponInfo": "15% OFF",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T20:48:53.407Z"
+    },
+    {
+      "id": "3c301b1b-b412-4ee8-bb32-3fb93e108be7",
+      "store": "mercadolivre",
+      "title": "Eletrólitos em Pó Ocean Drop 180g",
+      "price": "64,90",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673468-MLB111725539830_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JRUCrA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T20:44:26.691Z"
+    },
+    {
       "id": "293b92fb-2f49-4f37-b4b5-48bf7a2cc296",
       "store": "shopee",
       "title": "Faixa de Cabelo Esportiva Antiderrapante | suor longe do olho",
@@ -2559,54 +2591,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T20:50:10.724Z"
-    },
-    {
-      "id": "985f3ec9-6893-47f8-8478-b0dc787e3531",
-      "store": "amazon",
-      "title": "Headset Gamer Sem Fio Havit Gamenote Fuxi-H6",
-      "price": "170,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61Fs46kV2PL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FM4D1HQG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T20:45:09.342Z"
-    },
-    {
-      "id": "4639fdec-0317-44ae-ab13-47d2ff97bc36",
-      "store": "mercadolivre",
-      "title": "Gel Sabor Pitaya 40g",
-      "price": "99,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_746491-MLA108913416024_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qJUWQa",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel energético",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T20:40:10.483Z"
-    },
-    {
-      "id": "5db4519f-bcc3-4429-9ae8-ea0b503eee8f",
-      "store": "mercadolivre",
-      "title": "Carregador Super Rápido 25W Tipo C",
-      "price": "29,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_923598-MLA113044313715_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1CMmpJS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T20:35:10.847Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

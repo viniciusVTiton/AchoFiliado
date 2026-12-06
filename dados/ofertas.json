@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b5c4ae0e-0062-491e-bafc-1cd8295f0c56",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Boombox Philco Extreme Bluetooth V.5.4 300W PBX01",
+      "price": "755,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_628373-MLA99520261698_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1g8utdq",
+      "coupon": "PROMOTECH",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T22:36:44.310Z"
+    },
+    {
+      "id": "11fa9987-dd99-4430-8f0d-a31c02bc2579",
+      "store": "mercadolivre",
+      "title": "Monitor Cardíaco Garmin HRM (Tam. M)",
+      "price": "679",
+      "oldPrice": "1.200",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_775535-MLA95682124648_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2HR4JJb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor cardíaco",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T22:31:13.301Z"
+    },
+    {
       "id": "3223aabe-e18a-4ca1-a191-5e73eb826553",
       "store": "mercadolivre",
       "title": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby Audio Wi-Fi HDR10",
@@ -2495,38 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T22:44:17.584Z"
-    },
-    {
-      "id": "f924b878-f807-4a64-a2b2-ff8be819be31",
-      "store": "amazon",
-      "title": "Fone De Ouvido TWS Go 2.0 i2GO PRO",
-      "price": "87,00",
-      "oldPrice": "179,00",
-      "image": "https://m.media-amazon.com/images/I/41MLs8bCUFL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BBXPR65R?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T22:33:13.914Z"
-    },
-    {
-      "id": "20615d35-71d6-4ea3-9b6d-bbb41d690db9",
-      "store": "mercadolivre",
-      "title": "Pré Treino Adaptogen 300g",
-      "price": "61,00",
-      "oldPrice": "118,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690298-MLA99493017134_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/286PKzH",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T22:28:59.590Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

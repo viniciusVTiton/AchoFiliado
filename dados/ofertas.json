@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "251512b3-0920-463d-92ef-9e922bb75571",
+      "store": "mercadolivre",
+      "title": "Gel de Carboidrato Carb Up Black 10 Sachês | ⚡ ENERGIA | longão e prova",
+      "price": "40,00",
+      "oldPrice": "62,19",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_707050-MLA99928133115_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2CiPNAW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T18:27:05.092Z"
+    },
+    {
+      "id": "04e969de-36da-490e-8f47-b2b209356f7f",
+      "store": "mercadolivre",
+      "title": "SSD 1TB Western Digital Green SN350 NVMe M.2 2280",
+      "price": "1.064,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2S1SYCG",
+      "coupon": "PROMOTECH",
+      "couponInfo": "",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T18:22:57.389Z"
+    },
+    {
       "id": "582ba447-2771-4324-9422-e1e799eff1fc",
       "store": "mercadolivre",
       "title": "Kit 3 Calças Feminina Legging Grossa Para Academia Cós Alto",

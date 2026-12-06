@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "16bb6b97-11a3-4788-aff2-4693c2c043e9",
+      "store": "mercadolivre",
+      "title": "Hipercalórico Max Titanium Mass Leite Condensado 1.4kg",
+      "price": "57,90",
+      "oldPrice": "99,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_860521-MLA114219568213_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1obPQ9d",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "hipercalórico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T19:28:08.835Z"
+    },
+    {
       "id": "3aa2333f-d312-443a-946a-a8271f910182",
       "store": "mercadolivre",
       "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lithium",

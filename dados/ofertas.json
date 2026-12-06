@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "582ba447-2771-4324-9422-e1e799eff1fc",
+      "store": "mercadolivre",
+      "title": "Kit 3 Calças Feminina Legging Grossa Para Academia Cós Alto",
+      "price": "59,98",
+      "oldPrice": "69,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_883331-MLB83550069065_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/24xEfh6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T18:11:51.122Z"
+    },
+    {
       "id": "a3726a25-5a5b-4dcf-a237-c9e1ac7b84a6",
       "store": "shopee",
       "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",

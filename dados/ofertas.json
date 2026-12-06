@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "14589bdf-27c8-42d6-9ba0-7e4b64147f59",
+      "store": "mercadolivre",
+      "title": "Whey Blend Protein Concent / Isolado 900g Soldiers Nutrition Sabor Baunilha",
+      "price": "69,90",
+      "oldPrice": "153,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_987027-MLA99941648085_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/11EcC17",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T00:02:31.933Z"
+    },
+    {
+      "id": "7936571c-60e4-4d6d-a605-64941d4825f9",
+      "store": "shopee",
+      "title": "Smart TV QLED 4K Toshiba 50M450RS",
+      "price": "1.907,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82580-muumoytquvb6e3",
+      "affiliateUrl": "https://s.shopee.com.br/9fN0elMkip",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-05T23:55:33.392Z"
+    },
+    {
       "id": "5fedc7bf-6761-4fc4-bf39-12467aa54b4e",
       "store": "mercadolivre",
       "title": "Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear FlexiClip Titânio",

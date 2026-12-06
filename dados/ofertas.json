@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a3726a25-5a5b-4dcf-a237-c9e1ac7b84a6",
+      "store": "shopee",
+      "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",
+      "price": "24,00",
+      "oldPrice": "41,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
+      "affiliateUrl": "https://s.shopee.com.br/7AffnvrYaz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mousepad",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T01:48:34.031Z"
+    },
+    {
       "id": "c604578e-e8a5-4fa4-bcad-fe93ae2df00e",
       "store": "shopee",
       "title": "Memória RAM HyperX Fury 8GB Preto",

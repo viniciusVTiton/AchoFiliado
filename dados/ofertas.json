@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3aa2333f-d312-443a-946a-a8271f910182",
+      "store": "mercadolivre",
+      "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lithium",
+      "price": "99,00",
+      "oldPrice": "395,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2R9GXPD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "parafusadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T19:22:52.129Z"
+    },
+    {
+      "id": "290ca64a-0d07-4d76-b1b7-bb1523381c61",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Versablast 4 Feminino",
+      "price": "375,89",
+      "oldPrice": "529,98",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_921162-MLB113288633358_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ciHpAt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T19:12:53.921Z"
+    },
+    {
       "id": "401b90c9-8de7-4f48-9164-3dad92e19582",
       "store": "mercadolivre",
       "title": "Monitor Gamer Superframe Vision 23.8\" FHD IPS 240Hz",

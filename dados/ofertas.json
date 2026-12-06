@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "54d76e33-215d-4e9a-964b-29b565c50f97",
+      "store": "amazon",
+      "title": "Smartwatch Samsung Galaxy Watch8 40mm Bluetooth",
+      "price": "799,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61zc3QnQvcL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=viniachados0a-20",
+      "coupon": "WATCHES100",
+      "couponInfo": "R$100 OFF",
+      "category": "relógio esportivo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T22:51:57.167Z"
+    },
+    {
+      "id": "c51b0c5c-8bee-42c9-9017-9cefc05957fc",
+      "store": "mercadolivre",
+      "title": "JBL Endurance Peak 4 Fone Bluetooth Esportivo",
+      "price": "649,00",
+      "oldPrice": "1.100,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_972932-MLA108909544866_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1EfKw5o",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T22:46:30.512Z"
+    },
+    {
       "id": "b5c4ae0e-0062-491e-bafc-1cd8295f0c56",
       "store": "mercadolivre",
       "title": "Caixa de Som Boombox Philco Extreme Bluetooth V.5.4 300W PBX01",
@@ -2495,38 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T22:59:31.705Z"
-    },
-    {
-      "id": "5e5d98a1-2ce0-493f-9b2d-38e766ff9b5c",
-      "store": "amazon",
-      "title": "Samsung Galaxy S26 5G 256GB 12GB RAM, Galaxy AI Câmera Tripla",
-      "price": "3.798,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61BaAGJAeYL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GKQTCXL8?tag=viniachados0a-20",
-      "coupon": "SAMSUNG200",
-      "couponInfo": "R$200 OFF",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T22:48:29.722Z"
-    },
-    {
-      "id": "a53de090-d7f1-4bb2-bcdd-a780fe1d9c76",
-      "store": "mercadolivre",
-      "title": "Tênis Masculino Corrida Puma",
-      "price": "249,00",
-      "oldPrice": "549,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_992344-MLB110550660727_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/15PumXw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T22:44:17.584Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

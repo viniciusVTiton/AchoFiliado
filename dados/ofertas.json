@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6de1e78d-6734-45ec-9bce-a4067f5ce17e",
+      "store": "amazon",
+      "title": "Apple iPhone 15 (128 GB)",
+      "price": "3.499,00",
+      "oldPrice": "5.999,00",
+      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T22:06:25.835Z"
+    },
+    {
+      "id": "4a2577cb-5b2c-430c-8702-1275e47385f5",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Racer Skytrail Masculino",
+      "price": "429,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_620877-MLB121866795293_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sxK2Em",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T22:00:42.369Z"
+    },
+    {
       "id": "8ff0376c-de5f-4615-8621-b1655896bd5c",
       "store": "amazon",
       "title": "Controle sem fio PlayStation Dualshock 4",
@@ -2495,38 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T22:13:47.309Z"
-    },
-    {
-      "id": "2c3b4017-0a0d-41fb-8dff-ebbea4661014",
-      "store": "amazon",
-      "title": "Mouse Gamer Redragon K1ng 1K Preto PAW3327",
-      "price": "75,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51h06ltKy4L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0D41SDLTB?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T22:02:42.663Z"
-    },
-    {
-      "id": "4551c59a-8beb-478e-adac-21b43ea24091",
-      "store": "mercadolivre",
-      "title": "Coqueteleira Shaker 600ml BPA Free",
-      "price": "19,00",
-      "oldPrice": "39,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1KaUVhG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "coqueteleira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T21:58:28.198Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

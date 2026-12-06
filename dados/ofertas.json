@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e5fa8406-16ed-41b9-bcc0-762800ccf7d0",
+      "store": "mercadolivre",
+      "title": "Volante Gamer Logitech G920 para Xbox e PC",
+      "price": "1.499",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29RQyzK",
+      "coupon": "MELIB5",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "volante",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T23:52:47.324Z"
+    },
+    {
+      "id": "9c3f47fb-0dbc-457e-a96a-332f1273d06d",
+      "store": "mercadolivre",
+      "title": "Kit 3 Salt Reload Cápsulas de Sal",
+      "price": "74,90",
+      "oldPrice": "93,86",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981182-MLA111446499568_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/19uf9hz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T23:47:30.886Z"
+    },
+    {
       "id": "dc2ebf77-7c27-4419-b8c7-463e6be5d710",
       "store": "mercadolivre",
       "title": "Cadeira Escritório Gamer Nitro Ergonômica Reclinável Couro Sintético",
@@ -2495,38 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T00:00:33.991Z"
-    },
-    {
-      "id": "00bf9e67-5bfb-40d6-9df7-56b12bd06462",
-      "store": "mercadolivre",
-      "title": "Compressor Portátil Verunto Digital 150PSI USB Type-C",
-      "price": "69,00",
-      "oldPrice": "157,98",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742929-MLA112119901625_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bMyaz8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "compressor portátil",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T23:49:18.163Z"
-    },
-    {
-      "id": "324c82cf-73fb-450a-8a57-66aec31250a6",
-      "store": "mercadolivre",
-      "title": "Multivitamínico ZMA 60 cápsulas",
-      "price": "31,00",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_916354-MLA101180890616_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1dEJYtE",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "multivitamínico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T23:45:18.453Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8ff0376c-de5f-4615-8621-b1655896bd5c",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation Dualshock 4",
+      "price": "199,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61kwdPH8+xL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07FN1MZBH?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T21:51:25.351Z"
+    },
+    {
+      "id": "f5197631-44b5-4e4d-b082-90891646f329",
+      "store": "mercadolivre",
+      "title": "Kit 2 Pochetes Esportivas Estocasa | KIT COM 2 | celular e chave",
+      "price": "27,90",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826696-MLA118156849682_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qjwJT8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T21:45:27.047Z"
+    },
+    {
       "id": "0d2f7d8b-bf0d-4c62-b656-2a776d2eaecc",
       "store": "amazon",
       "title": "Controle DualSense Edição Limitada Lisa do BLACKPINK",
@@ -2305,22 +2337,6 @@
       "addedAt": "2026-12-03T23:34:14.697Z"
     },
     {
-      "id": "f5197631-44b5-4e4d-b082-90891646f329",
-      "store": "mercadolivre",
-      "title": "Kit 2 Pochetes Esportivas Estocasa | PORTA CELULAR | corrida",
-      "price": "29,00",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826696-MLA118156849682_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qjwJT8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pochete esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T23:30:02.878Z"
-    },
-    {
       "id": "299c2a14-2407-4f88-ac47-fd8faa7357b1",
       "store": "mercadolivre",
       "title": "Antena de Internet Via Satélite Starlink Mini",
@@ -2511,54 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T21:58:28.198Z"
-    },
-    {
-      "id": "f31f5f6a-e2b2-4919-9bfe-590c3632f5d3",
-      "store": "mercadolivre",
-      "title": "Teclado Magnético Attack Shark X68 8000Hz Rapid Trigger Preto",
-      "price": "267,00",
-      "oldPrice": "359,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_731525-MLA97737604249_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/11szXNX",
-      "coupon": "CONECTAMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "teclado magnético",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T21:47:30.593Z"
-    },
-    {
-      "id": "d933563f-0ee7-48e3-88bd-5f6e3e8283b8",
-      "store": "mercadolivre",
-      "title": "Whey Protein 900g",
-      "price": "134,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_608147-MLA113733881270_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1gi8Gc5",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T21:43:14.404Z"
-    },
-    {
-      "id": "fde7fc51-c6b3-4254-8048-099e07110f4e",
-      "store": "mercadolivre",
-      "title": "Suporte Articulado ELG para Monitor 17 a 35\" Preto",
-      "price": "155,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828673-MLA109557320243_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1YaHeBv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T21:32:12.523Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

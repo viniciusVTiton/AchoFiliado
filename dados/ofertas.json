@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c604578e-e8a5-4fa4-bcad-fe93ae2df00e",
+      "store": "shopee",
+      "title": "Memória RAM HyperX Fury 8GB Preto",
+      "price": "331,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/1qe9Qm6C96?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T01:28:49.959Z"
+    },
+    {
       "id": "b63043c7-1b2e-48d1-9364-b4972963e95e",
       "store": "mercadolivre",
       "title": "Colete Refletivo de Corrida",

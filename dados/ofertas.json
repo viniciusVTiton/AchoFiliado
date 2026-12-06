@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "293b92fb-2f49-4f37-b4b5-48bf7a2cc296",
+      "store": "shopee",
+      "title": "Faixa de Cabelo Esportiva Antiderrapante | suor longe do olho",
+      "price": "15,38",
+      "oldPrice": "21,96",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/AKciohsgKG?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "faixa de cabelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T20:29:11.661Z"
+    },
+    {
+      "id": "c914e375-02dd-44be-819b-01ab7c073045",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Samsung Essential S3 27\" FHD 120Hz 5ms VA",
+      "price": "662,00",
+      "oldPrice": "983,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733778-MLB117108480192_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1V4M5at",
+      "coupon": "PROMOTECH",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T20:26:24.455Z"
+    },
+    {
       "id": "677e9465-56dd-4e94-9b4d-89747647eb85",
       "store": "mercadolivre",
       "title": "Camiseta Feminino Esportiva Essentials Boxy adidas",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "714e00b0-58d0-400a-a2e8-1437ace6714a",
+      "store": "mercadolivre",
+      "title": "Kit 2 Camisas UV Feminina FPS50 Manga Longa",
+      "price": "50,00",
+      "oldPrice": "89,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_862868-MLB111955443059_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1M9AFcp",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta de proteção solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T21:14:58.523Z"
+    },
+    {
       "id": "2ba60289-e33f-40e3-b020-24bfe1bb15aa",
       "store": "amazon",
       "title": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
@@ -2543,22 +2559,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-03T21:17:10.254Z"
-    },
-    {
-      "id": "4a0a62c9-4549-4a69-b01e-fce0b76047d1",
-      "store": "mercadolivre",
-      "title": "Creatina Cápsula 120un",
-      "price": "32,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_781740-MLA100071017091_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ER8H7P",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T21:12:41.709Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

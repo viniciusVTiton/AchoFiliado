@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "eed82b56-5804-4103-8adc-662d1d3667fd",
+      "store": "mercadolivre",
+      "title": "Tri Magnésio Dimalato e Bisglicinato",
+      "price": "47,77",
+      "oldPrice": "84,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773177-MLA113496734576_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/17LHfbS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "magnésio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T00:33:03.021Z"
+    },
+    {
       "id": "451d464b-76ff-4bec-8bce-201306ebc687",
       "store": "mercadolivre",
       "title": "Creatina Monohidratada Hardcore Integralmédica 300g",

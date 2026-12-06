@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "401b90c9-8de7-4f48-9164-3dad92e19582",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Superframe Vision 23.8\" FHD IPS 240Hz",
+      "price": "608,00",
+      "oldPrice": "950,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2W4YbUR",
+      "coupon": "PROMOTECH",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T19:07:21.497Z"
+    },
+    {
+      "id": "447f3f67-99bf-4926-adb0-c6594b156c9f",
+      "store": "mercadolivre",
+      "title": "Suplemento em pasta Dr. Peanut Melhor Pasta de Amendoim cremosa sabor",
+      "price": "38,23",
+      "oldPrice": "62,50",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_887401-MLA112548915309_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2iWbTu4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T18:57:36.764Z"
+    },
+    {
       "id": "6a8d7308-1225-448f-954e-7adbb6e231ce",
       "store": "mercadolivre",
       "title": "Fone de Ouvido para Capacete Intercomunicador",

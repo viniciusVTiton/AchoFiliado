@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0d2f7d8b-bf0d-4c62-b656-2a776d2eaecc",
+      "store": "amazon",
+      "title": "Controle DualSense Edição Limitada Lisa do BLACKPINK",
+      "price": "492,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/610QC5o6zIL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HKMD27WX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T21:30:39.781Z"
+    },
+    {
+      "id": "0f7538c8-7bb2-45c0-b47f-5ab99fcd47c4",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Racer Speedzone Masculino",
+      "price": "280,65",
+      "oldPrice": "749,88",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_952136-MLB99678260678_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2rA5NX4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T21:30:14.927Z"
+    },
+    {
       "id": "714e00b0-58d0-400a-a2e8-1437ace6714a",
       "store": "mercadolivre",
       "title": "Kit 2 Camisas UV Feminina FPS50 Manga Longa",
@@ -2527,38 +2559,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-03T21:32:12.523Z"
-    },
-    {
-      "id": "49030f79-a121-4b86-9b1c-c89ccd2a1b82",
-      "store": "mercadolivre",
-      "title": "Jaqueta Corta Vento Unissex",
-      "price": "41,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729190-MLB83134641171_032025-P.jpg",
-      "affiliateUrl": "https://meli.la/2vtCqNJ",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "jaqueta corta vento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-03T21:27:58.869Z"
-    },
-    {
-      "id": "84a847e8-da15-4566-bab9-a2865b02393b",
-      "store": "amazon",
-      "title": "Fone de Ouvido Bluetooth 5.4 Soundcore P30i com ANC",
-      "price": "151,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=viniachados0a-20",
-      "coupon": "15OFFELETRO",
-      "couponInfo": "15% OFF",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T21:17:10.254Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

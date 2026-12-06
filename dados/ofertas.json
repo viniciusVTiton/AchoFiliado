@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e41f7a2d-aa76-406d-9e32-082f090c5d63",
+      "store": "mercadolivre",
+      "title": "Short Gkd Sem Costura Na Frente Zero Transparência Original",
+      "price": "28,21",
+      "oldPrice": "39,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Sm6Cn6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T19:43:25.399Z"
+    },
+    {
+      "id": "3859aebd-5b7f-4843-bfa9-31ce62069176",
+      "store": "mercadolivre",
+      "title": "Smartphone Samsung Galaxy A08 128GB, 4GB RAM, 6.000mAh, 6,7\" Verde",
+      "price": "744,00",
+      "oldPrice": "1.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_905283-MLA115961491438_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1zBvrEM",
+      "coupon": "PROMOTECH",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T19:38:07.512Z"
+    },
+    {
       "id": "16bb6b97-11a3-4788-aff2-4693c2c043e9",
       "store": "mercadolivre",
       "title": "Hipercalórico Max Titanium Mass Leite Condensado 1.4kg",

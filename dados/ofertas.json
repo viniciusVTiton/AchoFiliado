@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "63225f7c-667e-4a92-a71a-296043037ace",
+      "store": "mercadolivre",
+      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
+      "price": "38,67",
+      "oldPrice": "78,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690710-MLB118739205774_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1npYgVG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T19:58:39.803Z"
+    },
+    {
+      "id": "b6112248-6f64-42c6-bf92-0676df3cf229",
+      "store": "mercadolivre",
+      "title": "Parafusadeira Furadeira De Impacto A Bateria 21V The Black Tools",
+      "price": "89,00",
+      "oldPrice": "259,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_660718-MLA99503122958_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1DcAJep",
+      "coupon": "ZTMELI",
+      "couponInfo": "",
+      "category": "parafusadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T19:55:38.235Z"
+    },
+    {
       "id": "e41f7a2d-aa76-406d-9e32-082f090c5d63",
       "store": "mercadolivre",
       "title": "Short Gkd Sem Costura Na Frente Zero Transparência Original",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6a8d7308-1225-448f-954e-7adbb6e231ce",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido para Capacete Intercomunicador",
+      "price": "37,00",
+      "oldPrice": "155,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_705624-MLA120956340977_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2hQieHn",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T18:50:05.866Z"
+    },
+    {
+      "id": "3c627ac1-c483-4b2f-baec-b5bf18bc4ff4",
+      "store": "mercadolivre",
+      "title": "Proteína Soldiers Nutrition Suplementação Whey Protein em pó sabor Chocolate x 1kg",
+      "price": "125,91",
+      "oldPrice": "429,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_633870-MLA120087942107_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2iUHaek",
+      "coupon": "CUIDADOESSENCIAL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T18:42:20.695Z"
+    },
+    {
       "id": "251512b3-0920-463d-92ef-9e922bb75571",
       "store": "mercadolivre",
       "title": "Gel de Carboidrato Carb Up Black 10 Sachês | ⚡ ENERGIA | longão e prova",

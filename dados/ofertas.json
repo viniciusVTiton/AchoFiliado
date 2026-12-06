@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "dc2ebf77-7c27-4419-b8c7-463e6be5d710",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Gamer Nitro Ergonômica Reclinável Couro Sintético",
+      "price": "499,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_822029-MLA107772756180_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NbNoZ5",
+      "coupon": "4UMELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-06T23:37:31.925Z"
+    },
+    {
+      "id": "16b5ab67-0837-4d90-85ec-29efa91580b2",
+      "store": "mercadolivre",
+      "title": "Garmin Forerunner 255 (Preto)",
+      "price": "1.889,00",
+      "oldPrice": "2.500,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_808648-MLA99474135378_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2o4Yq45",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-06T23:32:16.750Z"
+    },
+    {
       "id": "ca09ef6c-9b19-4048-b93d-94b6a20eb059",
       "store": "mercadolivre",
       "title": "Projetor Portátil 4K HD",
@@ -2495,22 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-03T23:45:18.453Z"
-    },
-    {
-      "id": "0be6d26b-eeaa-4cd8-a993-9626c3718f23",
-      "store": "amazon",
-      "title": "Smart TV TCL 55\" QLED 4K T6C Google TV HDR10+ 55T6C",
-      "price": "2.369",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81FHlyUWAtL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0H3Q1R7P4?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-03T23:34:14.697Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

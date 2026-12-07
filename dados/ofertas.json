@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5bf9a75d-d0c0-41b2-98ef-47e848199e37",
+      "store": "mercadolivre",
+      "title": "Fone Soundcore AeroFit Open-Ear",
+      "price": "484,03",
+      "oldPrice": "999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_933033-MLA100899973668_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2W7VQNf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T20:19:08.481Z"
+    },
+    {
+      "id": "8365345f-9419-4c11-9eb0-99a77c7368fd",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 9600X",
+      "price": "1.395,00",
+      "oldPrice": "1.495,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_663745-MLA99988664359_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2hQxXuK",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T20:15:38.363Z"
+    },
+    {
       "id": "9d2e5790-fa83-4121-802e-92248a3fdd1f",
       "store": "mercadolivre",
       "title": "Kit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit Preto G2 50/52",

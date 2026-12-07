@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "660e8c72-4e36-408e-a888-076bbace3c1e",
+      "store": "mercadolivre",
+      "title": "TÊNIS CORRIDA AZUL-VERDE 41",
+      "price": "540,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_606390-MLB119773263645_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2toMxXt",
+      "coupon": "UDMELI",
+      "couponInfo": "5% OFF",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T12:23:37.266Z"
+    },
+    {
+      "id": "b03985df-27d3-4702-bcec-9ab7106701cd",
+      "store": "mercadolivre",
+      "title": "SSD M.2 1TB Sandisk Plus NVMe",
+      "price": "861",
+      "oldPrice": "1.039",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dmyqqS",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T12:23:33.582Z"
+    },
+    {
       "id": "49cb0c1e-84a5-4273-9c30-070cb05c356b",
       "store": "amazon",
       "title": "Headset Gamer Redragon Zeus Lite P3 - H510-LT - Preto",
@@ -1247,22 +1279,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T20:10:54.716Z"
-    },
-    {
-      "id": "b03985df-27d3-4702-bcec-9ab7106701cd",
-      "store": "mercadolivre",
-      "title": "SSD M.2 1TB Sandisk Plus NVMe",
-      "price": "874,00",
-      "oldPrice": "999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1dmyqqS",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T20:04:10.911Z"
     },
     {
       "id": "72719aac-94d9-4be8-98d4-1993d5b98127",

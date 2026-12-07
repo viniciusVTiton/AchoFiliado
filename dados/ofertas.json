@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "09e766b8-553d-4695-b57d-978e3f245ac5",
+      "store": "mercadolivre",
+      "title": "Tênis Impermeável Masculino De Caminhada Nh100 Quechua",
+      "price": "279,99",
+      "oldPrice": "379,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_988719-MLB91143599169_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/2De24Le",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "tênis de caminhada",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T18:47:37.867Z"
+    },
+    {
+      "id": "f72f83cf-f436-4534-ab05-32814795519a",
+      "store": "mercadolivre",
+      "title": "Tablet Lenovo Idea Tab 8GB RAM 128GB 11\" 2.5K 90Hz com Caneta e Capa",
+      "price": "1.468,00",
+      "oldPrice": "2.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_786165-MLA104009600019_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ShPiXq",
+      "coupon": "KFMELI",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T18:44:19.601Z"
+    },
+    {
       "id": "2883351c-41da-4af0-8501-70eb3ce098e9",
       "store": "mercadolivre",
       "title": "Kit 3 Gummy Original Night + Hair + Vitamina D",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T18:50:07.508Z"
-    },
-    {
-      "id": "5591204f-6e59-4462-ac39-1299a150fce7",
-      "store": "mercadolivre",
-      "title": "Mesa Gamer Industrial 150cm Preto",
-      "price": "259,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/12oerBE",
-      "coupon": "MELIF6",
-      "couponInfo": "15% OFF · acima de R$149, limitado a R$40",
-      "category": "mesa gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T18:46:22.463Z"
-    },
-    {
-      "id": "0ef75616-cabc-4bc5-8cca-bcc49c0d13d3",
-      "store": "mercadolivre",
-      "title": "KIT 4 BERMUDA SHORTS TACTEL SANDRINI ELASTANO ACADEMIA PRAIA SORTIDOS LISO P",
-      "price": "59,00",
-      "oldPrice": "124,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_740026-MLB86614660221_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/2b66beF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T18:34:53.982Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

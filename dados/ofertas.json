@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "75b5b836-0a1e-4957-9c3c-3a4a86b0bd00",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G CHOCOLATE AVELÃ",
+      "price": "197,00",
+      "oldPrice": "407,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_941081-MLA121669399091_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2L9d3NT",
+      "coupon": "02MELI",
+      "couponInfo": "15% OFF · acima de R$159, limitado a R$30",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T23:07:00.242Z"
+    },
+    {
+      "id": "a190b63c-8fab-49f3-9c8b-db4a75d2395d",
+      "store": "mercadolivre",
+      "title": "Kit 2 Câmeras Segurança IP Interna Externa WiFi iCSee",
+      "price": "137,00",
+      "oldPrice": "189,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_694546-MLA117038112537_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mYm2cr",
+      "coupon": "MELI4J",
+      "couponInfo": "15% OFF · acima de R$149, limitado a R$40",
+      "category": "babá eletrônica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T23:03:16.508Z"
+    },
+    {
       "id": "aed5fcf0-bd69-4e63-9b47-9db210de6dd8",
       "store": "mercadolivre",
       "title": "ROLO MASSAGEM MIOFASCIAL PRETO",

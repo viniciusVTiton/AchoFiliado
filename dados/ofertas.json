@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "09881f1f-a68a-488b-b9aa-e62876a5aa90",
+      "store": "mercadolivre",
+      "title": "Gel de Carboidrato 25 Pro Energy c/ 10 unidades - Probiótica",
+      "price": "39,00",
+      "oldPrice": "110,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_914185-MLB111913215190_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1UsdyUQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T19:48:41.991Z"
+    },
+    {
+      "id": "8d0a481c-2b6a-4f25-9f14-ad48c1a09bde",
+      "store": "mercadolivre",
+      "title": "Webcam 4K com Microfone Foco Automático 120°",
+      "price": "133,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_994544-MLB111312862178_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1N9FacH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "webcam",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T19:45:20.615Z"
+    },
+    {
       "id": "8008ade5-6b2a-4352-a019-4bdd57b44453",
       "store": "mercadolivre",
       "title": "MULTIVITAMÍNICO 60 CÁPS",

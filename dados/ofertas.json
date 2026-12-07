@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ff827f2a-4ddb-42a6-8185-5503483ecb11",
+      "store": "mercadolivre",
+      "title": "CAFÉ EM PÓ CREME DE AVELÃ 3.0",
+      "price": "150,00",
+      "oldPrice": "216,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789045-MLA118415503260_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RKfAbC",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "café",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T18:17:04.613Z"
+    },
+    {
+      "id": "4a3400f9-b264-4762-8267-806df22a6f33",
+      "store": "mercadolivre",
+      "title": "Smart TV 43\" Philips FHD LED Titan Preto Bivolt",
+      "price": "1.353,00",
+      "oldPrice": "1.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_642796-MLB115645907100_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Bq1Yg9",
+      "coupon": "0UMELI",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T18:13:56.021Z"
+    },
+    {
       "id": "f9df1546-7e97-4dcf-91ae-f7dd9992b152",
       "store": "mercadolivre",
       "title": "CAMISETAS MASCULINAS DRY 3UN",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T18:19:38.478Z"
-    },
-    {
-      "id": "514786af-28f6-4715-bf51-9289b84449d4",
-      "store": "amazon",
-      "title": "TV 14 Portátil LED 12V USB",
-      "price": "279,00",
-      "oldPrice": "624,00",
-      "image": "https://m.media-amazon.com/images/I/618R+rqzGSL._AC_SL1201_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07X4VR59M?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T18:15:49.944Z"
-    },
-    {
-      "id": "ae771ab4-8ad8-43f3-86fe-8325a84ac4bb",
-      "store": "mercadolivre",
-      "title": "SUPERCOFFEE LÍNGUA DE GATO - ECONOMIC SIZE (380G) - CAFFEINE ARMY",
-      "price": "147,00",
-      "oldPrice": "226,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_748138-MLA121670658217_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/18BCmNU",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "café",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T18:04:21.174Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

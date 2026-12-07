@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "07fc2e8d-68ee-4631-a231-afa6a00274e7",
+      "store": "mercadolivre",
+      "title": "TERMOGÊNICO CAFEÍNA 200MG",
+      "price": "29,00",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_904771-MLA99581041994_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gh7pkh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T23:37:29.729Z"
+    },
+    {
+      "id": "4a5554bc-f197-41d6-8788-56668f924c8b",
+      "store": "amazon",
+      "title": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
+      "price": "346,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81ksnT7oAFL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRHN3M8D?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gabinete gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T23:33:42.779Z"
+    },
+    {
       "id": "6777c94f-2879-4082-a4c9-89820f582422",
       "store": "mercadolivre",
       "title": "Lanterna de Cabeça Recarregável à Prova d'Água",

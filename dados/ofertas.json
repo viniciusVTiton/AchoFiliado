@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6994847f-47c7-4d32-a3e0-f775efb27043",
+      "store": "mercadolivre",
+      "title": "SHORT SAIA FEMININO CINTURA ALTA",
+      "price": "29,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1iji92u",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T23:52:46.749Z"
+    },
+    {
+      "id": "04e969de-36da-490e-8f47-b2b209356f7f",
+      "store": "mercadolivre",
+      "title": "SSD 1TB Western Digital Green SN350 NVMe M.2 2280",
+      "price": "977,00",
+      "oldPrice": "1.131,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2S1SYCG",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T23:49:01.473Z"
+    },
+    {
       "id": "07fc2e8d-68ee-4631-a231-afa6a00274e7",
       "store": "mercadolivre",
       "title": "TERMOGÊNICO CAFEÍNA 200MG",
@@ -2130,22 +2162,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T18:27:05.092Z"
-    },
-    {
-      "id": "04e969de-36da-490e-8f47-b2b209356f7f",
-      "store": "mercadolivre",
-      "title": "SSD 1TB Western Digital Green SN350 NVMe M.2 2280",
-      "price": "1.064,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2S1SYCG",
-      "coupon": "PROMOTECH",
-      "couponInfo": "",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T18:22:57.389Z"
     },
     {
       "id": "582ba447-2771-4324-9422-e1e799eff1fc",

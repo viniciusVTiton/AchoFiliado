@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1eedb7b4-222a-4d07-b8a3-cdebd698a2de",
+      "store": "mercadolivre",
+      "title": "CAMISETA TÉRMICA FEMININA MANGA LONGA PUMA",
+      "price": "89,00",
+      "oldPrice": "198,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608560-MLB111589142161_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1oLGiQF",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "camiseta térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T17:46:34.115Z"
+    },
+    {
+      "id": "6054d34b-1c13-4e85-a125-5d6c4e883219",
+      "store": "amazon",
+      "title": "Fone De Ouvido Havit TW982",
+      "price": "67,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/5162LXQXQrL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DGGT9PLB?tag=viniachados0a-20",
+      "coupon": "15OFFELETRO",
+      "couponInfo": "15% OFF",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T17:43:30.543Z"
+    },
+    {
       "id": "9cb5f5a0-7f1b-479f-9511-682143239239",
       "store": "mercadolivre",
       "title": "Conjunto Academia Feminino Short Top",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T17:49:07.080Z"
-    },
-    {
-      "id": "e0a48d2b-3542-4947-80c1-0d72c7801bb4",
-      "store": "mercadolivre",
-      "title": "Suporte Articulado para Monitor Zinnia Nimbo 110 Preto",
-      "price": "94,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2mhWNo3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T17:45:19.592Z"
-    },
-    {
-      "id": "ec532abb-968f-4a57-9baf-040f35dd07ce",
-      "store": "mercadolivre",
-      "title": "TOP WHEY 3W SABOR BAUNILHA MAX TITANIUM 900G",
-      "price": "188,00",
-      "oldPrice": "349,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_896767-MLA114859222237_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FbzR8u",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T17:33:50.233Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

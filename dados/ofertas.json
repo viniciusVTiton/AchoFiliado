@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9ff3652c-5241-4b3e-bb74-6bcdc158b9bb",
+      "store": "mercadolivre",
+      "title": "ÓCULOS ESPORTIVO CICLISMO UV400",
+      "price": "73,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_955280-MLB112441171815_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DfJdwN",
+      "coupon": "FORTUNADEZEMBRO",
+      "couponInfo": "15% OFF · acima de R$20, limitado a R$100",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T12:54:10.637Z"
+    },
+    {
+      "id": "7c8934a6-aa04-46ea-8433-2f9f34a10141",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Philips Evnia 24 IPS 144Hz 0.5ms Wide Full HD Preto",
+      "price": "447,00",
+      "oldPrice": "712,86",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774386-MLA109634002575_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DytVKM",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T12:53:38.336Z"
+    },
+    {
       "id": "e42f6ec5-9ab6-4d8c-90da-33ef1a3b8efd",
       "store": "mercadolivre",
       "title": "Kit 2 Short Duplo Compressão Fitness Bermuda Treino Feminino",

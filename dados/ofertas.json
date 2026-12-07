@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8008ade5-6b2a-4352-a019-4bdd57b44453",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO 60 CÁPS",
+      "price": "26,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_732271-MLB107471121156_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eUCSGS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T19:33:20.358Z"
+    },
+    {
+      "id": "337e54af-34e7-4241-8759-cc192c99045d",
+      "store": "mercadolivre",
+      "title": "Fonte Cooler Master MWE 750W ATX 3.1 Preto",
+      "price": "418,00",
+      "oldPrice": "454,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_663942-MLA116503586141_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2jx1LM4",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "fonte de alimentação",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T19:30:07.178Z"
+    },
+    {
       "id": "e74d1d45-00cb-48c1-8d4a-58b90d1b0745",
       "store": "mercadolivre",
       "title": "CREATINA MONOHIDRATADA 1KG PURA",
@@ -2577,22 +2609,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T14:44:14.627Z"
-    },
-    {
-      "id": "84343d58-fc5c-4f0c-938f-8d0198204ab1",
-      "store": "mercadolivre",
-      "title": "CREATINE PROTEIN BAR 12 UN 45G DARK LAB SABOR TRUFA DE AVELÃ",
-      "price": "78,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_850703-MLU78044468704_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2wEZBhc",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T19:20:38.927Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

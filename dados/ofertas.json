@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f9df1546-7e97-4dcf-91ae-f7dd9992b152",
+      "store": "mercadolivre",
+      "title": "CAMISETAS MASCULINAS DRY 3UN",
+      "price": "72,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_619645-MLB103998556775_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1oQzTHj",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "camiseta esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T18:01:49.616Z"
+    },
+    {
+      "id": "0c0a60f2-ec29-4c74-ad53-fd1a36e32555",
+      "store": "mercadolivre",
+      "title": "Console PlayStation 5",
+      "price": "186,00",
+      "oldPrice": "227,71",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_968322-MLB121665855197_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SdU2MX",
+      "coupon": "Y5MELI",
+      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
+      "category": "jogo de playstation",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T17:58:36.182Z"
+    },
+    {
       "id": "1eedb7b4-222a-4d07-b8a3-cdebd698a2de",
       "store": "mercadolivre",
       "title": "CAMISETA TÉRMICA FEMININA MANGA LONGA PUMA",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T18:04:21.174Z"
-    },
-    {
-      "id": "eb1d0fdb-998f-445f-80ba-61b70a29f576",
-      "store": "amazon",
-      "title": "Mochila Lenovo Casual B210 Preta para Notebook 15,6\" - GX40Q17225",
-      "price": "62,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/6157zAcYYVL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B075Y72PHZ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila para notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T18:00:34.321Z"
-    },
-    {
-      "id": "f4e844f0-f042-451b-b666-8d193596b7ea",
-      "store": "mercadolivre",
-      "title": "KIT 3 REGATA DRY-FIT LISA MASCULINA SANDRINI ACADEMIA CASUAL",
-      "price": "59,00",
-      "oldPrice": "128,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/17UYeba",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "regata",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T17:49:07.080Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

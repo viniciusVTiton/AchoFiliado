@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "fea06ea1-8e6b-4e02-8a81-5364a4c4d69a",
+      "store": "mercadolivre",
+      "title": "Tênis Kappa Pulse Rx Unissex",
+      "price": "95,99",
+      "oldPrice": "289,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_747746-MLB114087021168_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2n2ugUM",
+      "coupon": "MELI0R",
+      "couponInfo": "20% OFF · acima de R$99, limitado a R$40",
+      "category": "tênis casual",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T16:30:18.353Z"
+    },
+    {
+      "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
+      "store": "mercadolivre",
+      "title": "Combo Samsung Galaxy A57 5G (128GB) Cinza + Galaxy Watch9 BT 40mm Grafite",
+      "price": "2.213,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_630869-MLA121683110201_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/25uTGXp",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T16:27:16.943Z"
+    },
+    {
       "id": "3e766b03-2524-4524-bdea-e8173a4b3a56",
       "store": "mercadolivre",
       "title": "CALÇA LEGGING FLARE FEMININA",
@@ -384,23 +417,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T13:24:10.939Z"
-    },
-    {
-      "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
-      "store": "mercadolivre",
-      "title": "CELULAR 5G 128GB SAMSUNG",
-      "price": "2.213,00",
-      "oldPrice": "3.442,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_630869-MLA121683110201_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/25uTGXp",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T13:09:23.972Z"
     },
     {
       "id": "0b168950-3b2a-4f48-831b-5fa29d879bac",
@@ -2609,54 +2625,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T16:32:48.263Z"
-    },
-    {
-      "id": "83bde8d7-8c30-48b4-98b9-bb4dbbb5c523",
-      "store": "shopee",
-      "title": "Console PlayStation 5 Slim com leitor",
-      "price": "3.955,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/4LLSDR4hbU?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T16:29:27.249Z"
-    },
-    {
-      "id": "356a348e-3723-451c-9936-dbae99835ca4",
-      "store": "amazon",
-      "title": "Console PlayStation 5 Slim com Leitor + 2 Jogos",
-      "price": "4.742,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T16:19:30.759Z"
-    },
-    {
-      "id": "53e54780-0d6c-4414-96e2-1f2d7799e152",
-      "store": "mercadolivre",
-      "title": "KIT 2 SACO PARA LAVAR SAPATOS NA MÁQUINA DE LAVAR PRÁTICO KIT 2 ALEATORIA",
-      "price": "29,00",
-      "oldPrice": "47,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_650145-MLB109036495350_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/147C8XZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "saco para lavar sapatos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T16:17:32.880Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

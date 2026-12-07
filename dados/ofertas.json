@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e24303d9-6b8c-4090-8901-a5b4d04dcaba",
+      "store": "mercadolivre",
+      "title": "Eletrólitos em Pó 12 Sticks",
+      "price": "59,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_899959-MLB112993638198_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qJUWQa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólito em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T21:50:40.925Z"
+    },
+    {
+      "id": "c67ac9d3-0389-42da-9139-ee39b275ddb7",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Gamer Mesa Para Computador Com Suporte Para CPU Preto",
+      "price": "169,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_648590-MLA111957128605_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2nzV92C",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "escrivaninha gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T21:46:55.882Z"
+    },
+    {
       "id": "c04bd8ed-5278-4885-96e5-ce0f2a24b76f",
       "store": "mercadolivre",
       "title": "Tênis Masculino E Feminino Response Runner 2 adidas",

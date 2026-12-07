@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d00b2dd1-3cb3-4f9d-accb-026c0452da75",
+      "store": "mercadolivre",
+      "title": "Creatina Integralmédica Hardcore em cápsula Sem sabor x 105g de 120 un",
+      "price": "29,99",
+      "oldPrice": "78,89",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_833789-MLA100590939374_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1BcyF1N",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T13:57:42.678Z"
+    },
+    {
+      "id": "152eab6a-5582-4e23-91c6-c1f3f73a21ba",
+      "store": "mercadolivre",
+      "title": "Lista de Games PS5 em Oferta",
+      "price": "165,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_929013-MLB97209173646_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/27npbtq",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "jogo de playstation",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T13:54:52.141Z"
+    },
+    {
       "id": "be9b5940-b43f-4671-8716-c1c5b1f9ad91",
       "store": "mercadolivre",
       "title": "Whey Protein Adaptogen Science Tasty Gourmet 3w 900g",

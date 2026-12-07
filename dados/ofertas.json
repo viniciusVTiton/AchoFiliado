@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ce284952-d1e1-4e29-9a7e-560d07af7386",
+      "store": "amazon",
+      "title": "Mouse Gamer Sem Fio Logitech G703 LIGHTSPEED RGB LIGHTSYNC",
+      "price": "303,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51fgVUBaPRL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07W8X4F48?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T01:06:16.660Z"
+    },
+    {
       "id": "ff7de6cb-782b-44bd-8ed1-34d1d71225db",
       "store": "mercadolivre",
       "title": "Kit Growth: Daily Whey Protein Chocolate 800g + Creatina Monohidratada 250g",
@@ -2447,54 +2463,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T01:16:51.089Z"
-    },
-    {
-      "id": "b69954d2-782f-471f-abcb-0a60a83983ed",
-      "store": "amazon",
-      "title": "Cadeira de Escritório Ergonômica BlidShop Bari, Apoio de Cabeça 2D",
-      "price": "237,00",
-      "oldPrice": "314,00",
-      "image": "https://m.media-amazon.com/images/I/61HTWDT9SsL._AC_SL1024_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GKJ176M1?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T01:05:33.789Z"
-    },
-    {
-      "id": "dd256868-5474-4d04-8587-fd246b8cbbe1",
-      "store": "mercadolivre",
-      "title": "Liquidz Eletrólitos Zero Açúcar 28 Sachês",
-      "price": "199,90",
-      "oldPrice": "258,58",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_976034-MLA106136106040_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CbPMSR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T01:01:36.017Z"
-    },
-    {
-      "id": "21db3184-61b8-4ea4-b201-9af06fe206e3",
-      "store": "mercadolivre",
-      "title": "Mouse Gamer Sem Fio Fire Phoenix Branco 18000 DPI",
-      "price": "93,00",
-      "oldPrice": "114,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_763084-MLA99964648733_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/32BtkiZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T00:50:18.597Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

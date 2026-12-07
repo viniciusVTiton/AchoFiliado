@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c9f2334f-b007-433b-a9f9-82cbd9811f34",
+      "store": "mercadolivre",
+      "title": "SACO PARA LAVAR SAPATOS 2 UNIDADES",
+      "price": "29,00",
+      "oldPrice": "47,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_650145-MLB109036495350_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/147C8XZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "saco para lavar sapatos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T20:49:39.227Z"
+    },
+    {
+      "id": "dccd15d6-beee-4dca-a7ed-18f848fbf7e7",
+      "store": "mercadolivre",
+      "title": "Microfone Gamer Dinâmico Havit GK71 USB XLR RGB",
+      "price": "216,00",
+      "oldPrice": "239,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601892-MLA105890204504_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2VvRVN8",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "microfone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T20:46:08.960Z"
+    },
+    {
       "id": "8cde8595-7c14-4d00-a2be-d977dd574616",
       "store": "mercadolivre",
       "title": "PALMILHA GEL ANATÔMICA 3 UNIDADES",

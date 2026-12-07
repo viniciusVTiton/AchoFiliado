@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8f808b9e-cea2-4c29-b539-06844fd63c97",
+      "store": "mercadolivre",
+      "title": "Mala Duffel Adidas",
+      "price": "167,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_966270-MLB113145365997_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/141n8y4",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "mala de viagem",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T15:13:59.324Z"
+    },
+    {
+      "id": "232f47e2-11ce-456b-8bb2-3839070fa56b",
+      "store": "mercadolivre",
+      "title": "Controle Sony DualSense Adamantium Wolverine Edição Limitada",
+      "price": "449,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_794897-MLB120688788360_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ezv69V",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T15:10:59.257Z"
+    },
+    {
       "id": "3d3df0e5-1fe4-4d6e-b378-0523c4618a57",
       "store": "mercadolivre",
       "title": "Boné Masculino Vermelho",
@@ -2657,38 +2689,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T15:16:31.189Z"
-    },
-    {
-      "id": "ea394620-f5a3-4f64-b460-28776c613fe2",
-      "store": "mercadolivre",
-      "title": "LG UltraGear 27\" Monitor Gamer IPS Preto",
-      "price": "656,00",
-      "oldPrice": "728,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2eQuYME",
-      "coupon": "PROMOTECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T15:03:15.161Z"
-    },
-    {
-      "id": "62668c4e-f493-44a6-94a7-2f30f8c0d251",
-      "store": "mercadolivre",
-      "title": "Bota de Compressão Pneumática F10 Thermo - Relaxmedic",
-      "price": "369,00",
-      "oldPrice": "1.500,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_650661-MLB109312917176_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Qo79pX",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "bota de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T15:01:16.089Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

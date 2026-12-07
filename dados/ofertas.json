@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
+      "store": "mercadolivre",
+      "title": "Samsung A57 5G (128GB) - Cinza + Watch9 BT 40 mm - Grafite",
+      "price": "2.258,00",
+      "oldPrice": "4.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_630869-MLA121683110201_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/25uTGXp",
+      "coupon": "MELIE9",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T00:08:02.863Z"
+    },
+    {
+      "id": "d0914d97-62b3-472d-9696-543b0fe1955a",
+      "store": "mercadolivre",
+      "title": "Anabolic Mass 28500 3kg Suplemento Profit Labs Sabor Creme De Avelã",
+      "price": "78,28",
+      "oldPrice": "99,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980834-MLA85053820390_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/269FxYM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "hipercalórico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T00:02:48.303Z"
+    },
+    {
       "id": "e5fa8406-16ed-41b9-bcc0-762800ccf7d0",
       "store": "mercadolivre",
       "title": "Volante Gamer Logitech G920 para Xbox e PC",
@@ -2495,38 +2527,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T00:15:50.484Z"
-    },
-    {
-      "id": "a67aa354-6845-4229-a212-57b95c58c511",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido para Capacete Intercomunicador",
-      "price": "38,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_622276-MLA121203733431_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bBQWQv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T00:04:33.778Z"
-    },
-    {
-      "id": "05f694ac-a1ed-4ca2-b135-fe72447ace40",
-      "store": "mercadolivre",
-      "title": "Pasta de Amendoim Integral 1kg",
-      "price": "42,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_738150-MLA117461043569_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2NwzVJQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta de amendoim",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T00:00:33.991Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

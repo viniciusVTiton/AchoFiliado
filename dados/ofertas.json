@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8cde8595-7c14-4d00-a2be-d977dd574616",
+      "store": "mercadolivre",
+      "title": "PALMILHA GEL ANATÔMICA 3 UNIDADES",
+      "price": "27,00",
+      "oldPrice": "55,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_915415-MLB121863835337_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2yMBWfn",
+      "coupon": "ESPECIAL",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "palmilha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T20:34:23.918Z"
+    },
+    {
+      "id": "dc61c280-d262-43fc-a997-dc1d5fec320d",
+      "store": "mercadolivre",
+      "title": "Power Bank 20.000mAh 22.5W",
+      "price": "68,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_853504-MLA113906530845_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DExGvH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T20:30:52.360Z"
+    },
+    {
       "id": "5bf9a75d-d0c0-41b2-98ef-47e848199e37",
       "store": "mercadolivre",
       "title": "Fone Soundcore AeroFit Open-Ear",

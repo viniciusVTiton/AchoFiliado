@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b7378576-ea66-48c6-bb78-353bc2b87168",
+      "store": "mercadolivre",
+      "title": "Legging Feminina com Bolso para Corrida",
+      "price": "59,90",
+      "oldPrice": "79,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_678920-MLB111933593758_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/27Q1FF1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T00:18:05.928Z"
+    },
+    {
       "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
       "store": "mercadolivre",
       "title": "Samsung A57 5G (128GB) - Cinza + Watch9 BT 40 mm - Grafite",
@@ -2511,22 +2527,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-04T00:19:47.401Z"
-    },
-    {
-      "id": "c1d7ee8b-1dfc-4a46-b6b4-c67a47f54206",
-      "store": "mercadolivre",
-      "title": "Meia Compressão Esportiva 3/4",
-      "price": "33,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_739664-MLB78705468283_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2RX2hys",
-      "coupon": "SUPERDESCONTO",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "meia de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T00:15:50.484Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

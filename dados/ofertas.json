@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1b160ce0-6aac-4c1e-acda-5be3d4d65621",
+      "store": "mercadolivre",
+      "title": "TÊNIS CASUAL MASCULINO UNISSEX KAPPA",
+      "price": "80,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_692628-MLB119722648743_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SeDdKA",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "tênis casual",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T14:43:28.840Z"
+    },
+    {
+      "id": "26f57b83-2e55-4cb9-a0d9-1ba8ce637236",
+      "store": "mercadolivre",
+      "title": "Notebook Positivo Vision C14 Intel",
+      "price": "1.549,00",
+      "oldPrice": "2.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_930963-MLA99519718170_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1oYPs5i",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T14:40:29.065Z"
+    },
+    {
       "id": "a0f310e4-2a4d-4ddd-9bc2-38d104cf8923",
       "store": "mercadolivre",
       "title": "CAMISETA ESTAMPADA MASCULINA",
@@ -2657,38 +2689,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T14:46:00.066Z"
-    },
-    {
-      "id": "9b4f1e6e-c1b8-4c4b-8933-f9719c61e6e0",
-      "store": "mercadolivre",
-      "title": "Smart TV Hisense 40\" FHD com HDR10, DTS Virtual X",
-      "price": "1.235,00",
-      "oldPrice": "1.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DoEQFC",
-      "coupon": "6OMELI",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T14:32:44.580Z"
-    },
-    {
-      "id": "716dbd10-62e8-4076-b004-bedf82909e4a",
-      "store": "mercadolivre",
-      "title": "CAMISA MANGA LONGA UV 50+ PROTEÇÃO UVA UVB SLIM SEGUNDA PELE",
-      "price": "20,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_905162-MLB98049716978_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2NKbQCA",
-      "coupon": "TOPACHADO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "camisa de proteção solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T14:30:44.760Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

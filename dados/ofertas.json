@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6612a18c-fe80-4dbf-a252-24889745e01a",
+      "store": "mercadolivre",
+      "title": "SUPLEMENTO MASCULINO 60 CÁPS",
+      "price": "39,00",
+      "oldPrice": "91,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_949131-MLA114764498645_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wLc7du",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T17:16:01.782Z"
+    },
+    {
+      "id": "a14edb85-53f9-4a61-b2dc-7ee7ae57c5d4",
+      "store": "mercadolivre",
+      "title": "Placa Mãe ASRock B450M-HDV R4.0 AM4 mATX DDR4 Preto",
+      "price": "396,00",
+      "oldPrice": "430,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_807217-MLA99527550222_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29vzbxG",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T17:13:02.934Z"
+    },
+    {
       "id": "996de87f-0bd4-4049-8fdf-c4c135128ac8",
       "store": "mercadolivre",
       "title": "COPO TÉRMICO CERVEJA 354ML",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T17:18:35.396Z"
-    },
-    {
-      "id": "cc40c17d-f74b-4d9f-ab5f-8154ef70b899",
-      "store": "amazon",
-      "title": "Headset Gamer sem fio Havit Fuxi H7SE",
-      "price": "217,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/718dwZdBSoL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GD7PV6K2?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T17:15:01.488Z"
-    },
-    {
-      "id": "fcff3028-52f8-4468-9f4e-d3a5b584296f",
-      "store": "mercadolivre",
-      "title": "KIT 10 PARES MEIA LUPO ORIGINAL MASCULINA CANO MÉDIO ALGODÃO",
-      "price": "77,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_852130-MLB72535399953_102023-P.jpg",
-      "affiliateUrl": "https://meli.la/2X3JXn7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T17:03:20.600Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

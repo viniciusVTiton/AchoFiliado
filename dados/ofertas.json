@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9cb5f5a0-7f1b-479f-9511-682143239239",
+      "store": "mercadolivre",
+      "title": "Conjunto Academia Feminino Short Top",
+      "price": "74,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1cAj337",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T17:31:19.955Z"
+    },
+    {
+      "id": "630d8bb0-cb9b-48a4-ada8-cd62ebc2461f",
+      "store": "mercadolivre",
+      "title": "Headset Titorion Mintak Pro Tri-Mode",
+      "price": "202,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_958246-MLA105361306359_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1xUTQeR",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "headset",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T17:28:17.300Z"
+    },
+    {
       "id": "6612a18c-fe80-4dbf-a252-24889745e01a",
       "store": "mercadolivre",
       "title": "SUPLEMENTO MASCULINO 60 CÁPS",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T17:33:50.233Z"
-    },
-    {
-      "id": "05eaaddb-88ec-4ec2-b7e6-7ff9f39b1a39",
-      "store": "shopee",
-      "title": "Memória RAM HyperX Fury 8GB Preto",
-      "price": "351,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-81zu3-ml51964t998me4",
-      "affiliateUrl": "https://s.shopee.com.br/2qWeUqKRwG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T17:30:03.630Z"
-    },
-    {
-      "id": "21d20502-0312-401a-8809-3562c7417bf6",
-      "store": "mercadolivre",
-      "title": "KIT 3 CAMISETAS TÉRMICAS MASCULINA SEGUNDA PELE CAMISA UV50",
-      "price": "74,00",
-      "oldPrice": "122,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_992466-MLB116831200087_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1bpTw5K",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T17:18:35.396Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

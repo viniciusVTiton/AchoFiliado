@@ -1,9 +1,41 @@
 {
   "items": [
     {
+      "id": "be9b5940-b43f-4671-8716-c1c5b1f9ad91",
+      "store": "mercadolivre",
+      "title": "Whey Protein Adaptogen Science Tasty Gourmet 3w 900g",
+      "price": "188,13",
+      "oldPrice": "550,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_786360-MLA117211810828_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2bQ6xat",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T13:42:24.812Z"
+    },
+    {
+      "id": "247aaf86-8242-4745-9636-4a533f715478",
+      "store": "mercadolivre",
+      "title": "MOCHILA PUMA AZUL PUMA",
+      "price": "111,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_755128-MLB113686298624_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2uu23wS",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "mochila",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T13:39:56.104Z"
+    },
+    {
       "id": "8acbed21-6997-4aac-9bc7-8104423b8d06",
       "store": "mercadolivre",
-      "title": "ANTENA STARLINK MINI 5G WI-FI",
+      "title": "Starlink Mini Kit Antena Internet via Satélite",
       "price": "337,00",
       "oldPrice": "799,00",
       "image": "https://http2.mlstatic.com/D_NQ_NP_712931-MLA110534781194_052026-P.jpg",
@@ -12,9 +44,10 @@
       "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
       "category": "antena starlink",
       "groups": [
-        "Fitness"
+        "Fitness",
+        "Tecnologia"
       ],
-      "addedAt": "2026-12-07T13:24:39.558Z"
+      "addedAt": "2026-12-07T13:39:24.854Z"
     },
     {
       "id": "07cc34b5-1890-4cde-96c0-967b919b549c",

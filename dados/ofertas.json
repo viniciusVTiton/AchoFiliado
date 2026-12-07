@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3d3df0e5-1fe4-4d6e-b378-0523c4618a57",
+      "store": "mercadolivre",
+      "title": "Boné Masculino Vermelho",
+      "price": "118,00",
+      "oldPrice": "319,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_813115-MLB90929800475_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1qfNkcC",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "boné",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T14:58:43.823Z"
+    },
+    {
+      "id": "fd4f51eb-be44-42a8-af65-0003ba9ee503",
+      "store": "mercadolivre",
+      "title": "Memória RAM DDR4 8GB 3200MHz - UP Gamer",
+      "price": "450,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_791436-MLA111346192959_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JveW6b",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T14:55:43.707Z"
+    },
+    {
       "id": "1b160ce0-6aac-4c1e-acda-5be3d4d65621",
       "store": "mercadolivre",
       "title": "TÊNIS CASUAL MASCULINO UNISSEX KAPPA",
@@ -2657,38 +2689,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T15:01:16.089Z"
-    },
-    {
-      "id": "3542ffc4-38e8-45f9-b537-c28689d1e9be",
-      "store": "mercadolivre",
-      "title": "Motorola Moto G47 5G 128GB 4GB RAM",
-      "price": "989,00",
-      "oldPrice": "2.133,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_723627-MLA110956892883_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1veHmMu",
-      "coupon": "PROMOTECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T14:47:58.525Z"
-    },
-    {
-      "id": "6beed2ea-b9d8-45da-a82c-eba418ff73bc",
-      "store": "mercadolivre",
-      "title": "TÊNIS ADIDAS DROPSET BASE TRAINER PRETO PRETO - 43 BR",
-      "price": "359,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_624505-MLB118443949613_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1fbvVZX",
-      "coupon": "WJMELI",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T14:46:00.066Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

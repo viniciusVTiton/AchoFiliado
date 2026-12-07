@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "71f8a945-2409-4d4c-8266-d6f99d67cb81",
+      "store": "mercadolivre",
+      "title": "Relógio Smartwatch GPS IP68",
+      "price": "178,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_631327-MLA115895643410_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JBKb8j",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T19:02:50.720Z"
+    },
+    {
+      "id": "98979d4a-3b65-4b66-a53b-f901e7fc9007",
+      "store": "mercadolivre",
+      "title": "Suporte de Mesa para TV/Monitor de 17\" até 30\" Preto NB F80",
+      "price": "97,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2BU5ptM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T18:59:34.160Z"
+    },
+    {
       "id": "09e766b8-553d-4695-b57d-978e3f245ac5",
       "store": "mercadolivre",
       "title": "Tênis Impermeável Masculino De Caminhada Nh100 Quechua",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T19:05:23.150Z"
-    },
-    {
-      "id": "52f4c125-fb14-431b-9966-80abc8ed785e",
-      "store": "amazon",
-      "title": "Smartwatch Samsung Galaxy Fit3",
-      "price": "188,00",
-      "oldPrice": "499,00",
-      "image": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio esportivo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T19:01:36.160Z"
-    },
-    {
-      "id": "4cb5eeae-cbe0-4d42-b91b-a7e01fc41573",
-      "store": "mercadolivre",
-      "title": "ÔMEGA 3 EPA DHA 120 CAPS - DARK LAB",
-      "price": "64,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_882777-MLA99444301404_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1pphwGh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ômega 3",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T18:50:07.508Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

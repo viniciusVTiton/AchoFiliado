@@ -1,9 +1,25 @@
 {
   "items": [
     {
+      "id": "5309bf29-5caf-4f4e-a66f-ce4af0170688",
+      "store": "mercadolivre",
+      "title": "Coenzima Q10 200mg Pura Alta Concentração 60 Cápsulas - Forged Nutrition",
+      "price": "54,53",
+      "oldPrice": "139,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_855051-MLA121484298893_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qSUXk5",
+      "coupon": "FOIBARATO",
+      "couponInfo": "",
+      "category": "coenzima q10",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T21:20:08.886Z"
+    },
+    {
       "id": "c918e5ba-14c7-4a63-8109-b45e798973f5",
       "store": "mercadolivre",
-      "title": "BALANÇA BIOIMPEDÂNCIA DIGITAL BLUETOOTH",
+      "title": "Balança Digital Bioimpedância Bluetooth Corporal",
       "price": "22,00",
       "oldPrice": "42,00",
       "image": "https://http2.mlstatic.com/D_NQ_NP_826038-MLA101185730539_122025-P.jpg",
@@ -12,9 +28,10 @@
       "couponInfo": "",
       "category": "balança inteligente",
       "groups": [
-        "Fitness"
+        "Fitness",
+        "Tecnologia"
       ],
-      "addedAt": "2026-12-07T21:04:53.418Z"
+      "addedAt": "2026-12-07T21:16:24.117Z"
     },
     {
       "id": "50b6954c-c751-45e7-8147-d78b77f33f55",

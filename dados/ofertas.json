@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c04bd8ed-5278-4885-96e5-ce0f2a24b76f",
+      "store": "mercadolivre",
+      "title": "Tênis Masculino E Feminino Response Runner 2 adidas",
+      "price": "220,27",
+      "oldPrice": "399,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_829242-MLB114915988989_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/27PxHbN",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T21:35:25.943Z"
+    },
+    {
+      "id": "ad1cd63c-1587-47c0-85a7-2cf43ab1af53",
+      "store": "mercadolivre",
+      "title": "Kit Smartphone Motorola Moto G67 5G 128GB + Fone Moto Buds 2",
+      "price": "1.249,00",
+      "oldPrice": "2.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_766670-MLB119852505147_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/28VU7wm",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T21:31:41.294Z"
+    },
+    {
       "id": "5309bf29-5caf-4f4e-a66f-ce4af0170688",
       "store": "mercadolivre",
       "title": "Coenzima Q10 200mg Pura Alta Concentração 60 Cápsulas - Forged Nutrition",

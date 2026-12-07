@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ff7de6cb-782b-44bd-8ed1-34d1d71225db",
+      "store": "mercadolivre",
+      "title": "Kit Growth: Daily Whey Protein Chocolate 800g + Creatina Monohidratada 250g",
+      "price": "132,81",
+      "oldPrice": "139,80",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_902921-MLB111567599332_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/187Y1iZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T00:48:34.635Z"
+    },
+    {
       "id": "7900bf01-0fb2-4507-80a8-93f488fb650f",
       "store": "mercadolivre",
       "title": "Short 2 em 1 Duplo Masculino | 2 EM 1 | bolso interno",
@@ -2479,38 +2495,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-04T00:50:18.597Z"
-    },
-    {
-      "id": "259f2594-d7c2-48e1-90b0-796fe501a47d",
-      "store": "mercadolivre",
-      "title": "Bermuda Térmica Feminina Sem Costura",
-      "price": "49,00",
-      "oldPrice": "67,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647746-MLB101890525401_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1MpJPiT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T00:46:21.412Z"
-    },
-    {
-      "id": "add02149-987e-4a37-bf6d-24c452e7a950",
-      "store": "amazon",
-      "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
-      "price": "146,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61dk8ozePdL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GP36NXCM?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T00:35:02.709Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

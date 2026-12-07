@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2883351c-41da-4af0-8501-70eb3ce098e9",
+      "store": "mercadolivre",
+      "title": "Kit 3 Gummy Original Night + Hair + Vitamina D",
+      "price": "114,14",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_622129-MLA116367376085_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2AN8gN9",
+      "coupon": "MEUDESCONTO",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T18:32:18.512Z"
+    },
+    {
+      "id": "aaa73ac6-4955-439d-9855-b4afc7b7bcea",
+      "store": "mercadolivre",
+      "title": "Smart TV PRO LG 65\" 4K UHD AI",
+      "price": "3.459,00",
+      "oldPrice": "5.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_695281-MLA115403895560_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kxgRVY",
+      "coupon": "KFMELI",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T18:29:03.714Z"
+    },
+    {
       "id": "ff827f2a-4ddb-42a6-8185-5503483ecb11",
       "store": "mercadolivre",
       "title": "CAFÉ EM PÓ CREME DE AVELÃ 3.0",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T18:34:53.982Z"
-    },
-    {
-      "id": "78a5807c-0e90-4c0c-b75c-63b90b1b1344",
-      "store": "mercadolivre",
-      "title": "Mousepad Dragão Chinês 80x30cm",
-      "price": "23,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_820496-MLB94542866797_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1F9ggU3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mousepad",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T18:31:07.170Z"
-    },
-    {
-      "id": "ddd23a7a-af6d-46c7-b3d8-658ca86182cc",
-      "store": "mercadolivre",
-      "title": "TÊNIS KAPPA PARK 2.0 ORIGINAL UNISSEX CAMINHADA ACADEMIA",
-      "price": "69,00",
-      "oldPrice": "169,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_977148-MLB118261469421_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ExZtAz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T18:19:38.478Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

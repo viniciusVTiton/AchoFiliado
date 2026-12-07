@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c918e5ba-14c7-4a63-8109-b45e798973f5",
+      "store": "mercadolivre",
+      "title": "BALANÇA BIOIMPEDÂNCIA DIGITAL BLUETOOTH",
+      "price": "22,00",
+      "oldPrice": "42,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826038-MLA101185730539_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1jYuyV7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança inteligente",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T21:04:53.418Z"
+    },
+    {
+      "id": "50b6954c-c751-45e7-8147-d78b77f33f55",
+      "store": "amazon",
+      "title": "Roku Streaming Stick HD 2025",
+      "price": "189,00",
+      "oldPrice": "299,00",
+      "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "streaming stick",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T21:01:21.392Z"
+    },
+    {
       "id": "c9f2334f-b007-433b-a9f9-82cbd9811f34",
       "store": "mercadolivre",
       "title": "SACO PARA LAVAR SAPATOS 2 UNIDADES",

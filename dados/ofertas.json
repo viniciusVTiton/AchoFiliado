@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7900bf01-0fb2-4507-80a8-93f488fb650f",
+      "store": "mercadolivre",
+      "title": "Short 2 em 1 Duplo Masculino | 2 EM 1 | bolso interno",
+      "price": "34,90",
+      "oldPrice": "69,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_726274-MLB114903796882_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1QazXUM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T00:33:19.319Z"
+    },
+    {
       "id": "b7378576-ea66-48c6-bb78-353bc2b87168",
       "store": "mercadolivre",
       "title": "Legging Feminina com Bolso para Corrida",
@@ -2495,38 +2511,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-04T00:35:02.709Z"
-    },
-    {
-      "id": "54de2a43-2882-4250-adcd-19a7816c3e6b",
-      "store": "mercadolivre",
-      "title": "Vitamina B12 100g 120un",
-      "price": "29,00",
-      "oldPrice": "39,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_843068-MLA106388657212_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/23aKALH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "vitamina b12",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T00:31:04.576Z"
-    },
-    {
-      "id": "b900515c-e3aa-4ec1-8f66-8a492e4174e9",
-      "store": "amazon",
-      "title": "Smart TV TCL 85\" QLED 4K WiFi Bluetooth Google TV HDR10+",
-      "price": "6.209,00",
-      "oldPrice": "7.299,00",
-      "image": "https://m.media-amazon.com/images/I/91X-aKz1piL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0H3QCCJ8M?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T00:19:47.401Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

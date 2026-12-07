@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "aed5fcf0-bd69-4e63-9b47-9db210de6dd8",
+      "store": "mercadolivre",
+      "title": "ROLO MASSAGEM MIOFASCIAL PRETO",
+      "price": "39,00",
+      "oldPrice": "78,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_934884-MLB110944220038_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1UG2xQg",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "rolo massagem",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T22:51:43.141Z"
+    },
+    {
+      "id": "4325329d-b73d-4697-ac39-03d3edcd5a01",
+      "store": "mercadolivre",
+      "title": "Impressora 3D Bambu Lab A1 Combo com AMS Original",
+      "price": "3.979,00",
+      "oldPrice": "4.590,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_722348-MLB108103183441_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/28pa6Wk",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "impressora 3d",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T22:47:58.329Z"
+    },
+    {
       "id": "d23a4f11-aa73-4245-914e-3bc5b699d35e",
       "store": "mercadolivre",
       "title": "Canelito de Alta Compressão para Corrida",

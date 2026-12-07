@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d23a4f11-aa73-4245-914e-3bc5b699d35e",
+      "store": "mercadolivre",
+      "title": "Canelito de Alta Compressão para Corrida",
+      "price": "42,90",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_806449-MLB121909842523_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dVCeKs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "canelito",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T22:36:29.448Z"
+    },
+    {
+      "id": "df044fde-1bc0-4027-a8f1-705afb48bfab",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Ergonômica Mônaco WT07 Malha Respirável Suporte Lombar Ajustável 200kg",
+      "price": "950,00",
+      "oldPrice": "1.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1V11yPP",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T22:32:41.175Z"
+    },
+    {
       "id": "9f7fd953-744a-4e96-83e4-5d6119eb8c8e",
       "store": "mercadolivre",
       "title": "CASACO CORTA VENTO UNISSEX",

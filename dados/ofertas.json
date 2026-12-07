@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8acbed21-6997-4aac-9bc7-8104423b8d06",
+      "store": "mercadolivre",
+      "title": "ANTENA STARLINK MINI 5G WI-FI",
+      "price": "337,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_712931-MLA110534781194_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1pt9pVD",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "antena starlink",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T13:24:39.558Z"
+    },
+    {
+      "id": "07cc34b5-1890-4cde-96c0-967b919b549c",
+      "store": "mercadolivre",
+      "title": "Câmera Externa Tudo Forte FHD Proteção IP66",
+      "price": "69,00",
+      "oldPrice": "107,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_941751-MLB121088819698_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FKZvSC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T13:24:10.939Z"
+    },
+    {
       "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
       "store": "mercadolivre",
       "title": "CELULAR 5G 128GB SAMSUNG",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e39aa91e-b92b-477f-9604-ef1552cb8672",
+      "store": "mercadolivre",
+      "title": "HIPERCALÓRICO 3KG CHOCOLATE MORANGO",
+      "price": "75,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632621-MLA119426096672_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1sj6rk3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "hipercalórico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T16:45:31.124Z"
+    },
+    {
+      "id": "401b90c9-8de7-4f48-9164-3dad92e19582",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Portátil 15.6\" FHD IPS Preto",
+      "price": "342,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2W4YbUR",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T16:42:30.661Z"
+    },
+    {
       "id": "fea06ea1-8e6b-4e02-8a81-5364a4c4d69a",
       "store": "mercadolivre",
       "title": "Tênis Kappa Pulse Rx Unissex",
@@ -1185,22 +1217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T19:12:53.921Z"
-    },
-    {
-      "id": "401b90c9-8de7-4f48-9164-3dad92e19582",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Superframe Vision 23.8\" FHD IPS 240Hz",
-      "price": "608,00",
-      "oldPrice": "950,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2W4YbUR",
-      "coupon": "PROMOTECH",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T19:07:21.497Z"
     },
     {
       "id": "447f3f67-99bf-4926-adb0-c6594b156c9f",
@@ -2593,38 +2609,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T16:48:02.104Z"
-    },
-    {
-      "id": "565592ef-4c74-47f4-a0b3-b873da630c25",
-      "store": "mercadolivre",
-      "title": "Smartwatch S10 Inteligente Pro Série 10 Bluetooth",
-      "price": "68,00",
-      "oldPrice": "183,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_892588-MLA113463134832_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2BLViCt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio esportivo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T16:44:32.019Z"
-    },
-    {
-      "id": "8af92009-a6b5-4122-8e78-dfd7b6c8b5e2",
-      "store": "mercadolivre",
-      "title": "Relógio Garmin Forerunner 165 GPS | ⌚ GARMIN | tela AMOLED",
-      "price": "1.699,99",
-      "oldPrice": "2.599,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_794702-MLA110084233307_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2HoyKe4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T16:32:48.263Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ae8a4243-a9b6-42ee-9478-bce5b87129e2",
+      "store": "mercadolivre",
+      "title": "ARGININA PÓ 500G",
+      "price": "49,00",
+      "oldPrice": "90,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685100-MLA100117444091_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Z5AdfA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T22:05:56.524Z"
+    },
+    {
+      "id": "5d222f5e-a231-4f6c-9bd2-bbcc0934c128",
+      "store": "amazon",
+      "title": "I2GO Caixa de Som Bluetooth Resistente à Água",
+      "price": "79,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71OoV05kdyL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B085YDLGFR?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T22:02:09.678Z"
+    },
+    {
       "id": "e24303d9-6b8c-4090-8901-a5b4d04dcaba",
       "store": "mercadolivre",
       "title": "Eletrólitos em Pó 12 Sticks",

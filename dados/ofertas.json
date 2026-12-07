@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a0f310e4-2a4d-4ddd-9bc2-38d104cf8923",
+      "store": "mercadolivre",
+      "title": "CAMISETA ESTAMPADA MASCULINA",
+      "price": "84,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_880831-MLB111734025852_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ySvsod",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T14:28:15.092Z"
+    },
+    {
+      "id": "7e9f378f-b127-4e5b-be0d-4bf0d8ee218e",
+      "store": "mercadolivre",
+      "title": "Ar Condicionado Inverter Gree G-Classic 12000 BTU Frio 220V",
+      "price": "1.949,00",
+      "oldPrice": "3.753,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_863004-MLB120875231867_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FeUSWR",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "ar condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T14:25:12.259Z"
+    },
+    {
       "id": "a5113a83-9f79-492a-a7fe-4643abdef53b",
       "store": "mercadolivre",
       "title": "Sutiã Sem Costura Feminino",
@@ -2657,22 +2689,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T14:30:44.760Z"
-    },
-    {
-      "id": "d082acff-4c87-48d4-b9be-297e6abb3493",
-      "store": "mercadolivre",
-      "title": "Tênis adidas Adizero Drive RC Masculino",
-      "price": "623,00",
-      "oldPrice": "899,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_778103-MLB119773651919_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1NT5g1Y",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T14:15:29.935Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

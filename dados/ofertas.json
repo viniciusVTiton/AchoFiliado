@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e74d1d45-00cb-48c1-8d4a-58b90d1b0745",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 1KG PURA",
+      "price": "55,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Lut4Vq",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T19:18:06.399Z"
+    },
+    {
+      "id": "5667443d-d77e-4dcf-a416-33faaad34d30",
+      "store": "mercadolivre",
+      "title": "Babá Eletrônica Monitor 2.4 Sem Fio Zoom Baby On Maxi Baby",
+      "price": "178,00",
+      "oldPrice": "447,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_900181-MLA100655071871_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VpyFX6",
+      "coupon": "HORADABRINCADEIRA",
+      "couponInfo": "12% OFF · acima de R$129, limitado a R$50",
+      "category": "babá eletrônica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T19:14:49.701Z"
+    },
+    {
       "id": "71f8a945-2409-4d4c-8266-d6f99d67cb81",
       "store": "mercadolivre",
       "title": "Relógio Smartwatch GPS IP68",
@@ -2561,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T19:20:38.927Z"
-    },
-    {
-      "id": "04261b3e-08fe-40d5-8a1f-eb5755146f5c",
-      "store": "mercadolivre",
-      "title": "Smartphone Motorola Moto G06 64GB",
-      "price": "599,00",
-      "oldPrice": "1.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_879828-MLA116321124714_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1noCAbR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T19:16:53.743Z"
-    },
-    {
-      "id": "c1a673a4-661b-4b7e-adad-6a7234fd2c72",
-      "store": "mercadolivre",
-      "title": "EPS-6905 BALANCA INTELIGENTE BLUETOOTH COM APP TELA LCD VIDRO TEMPERADO 180KG EPS-6905 PRETO EPSILON",
-      "price": "25,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_941738-MLA106814881195_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KkhX27",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança inteligente",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T19:05:23.150Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

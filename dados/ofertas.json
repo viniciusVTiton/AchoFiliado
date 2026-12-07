@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e42f6ec5-9ab6-4d8c-90da-33ef1a3b8efd",
+      "store": "mercadolivre",
+      "title": "Kit 2 Short Duplo Compressão Fitness Bermuda Treino Feminino",
+      "price": "65,93",
+      "oldPrice": "99,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_803227-MLB119480259514_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/31kFW8x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T12:38:54.872Z"
+    },
+    {
+      "id": "b460d507-3613-479a-a068-7dfdd3c68558",
+      "store": "amazon",
+      "title": "PlayStation 5 Edição Digital - Edição Limitada Marvel's Wolverine",
+      "price": "4.949,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
+      "coupon": "15MARVEL",
+      "couponInfo": "15% OFF",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T12:38:36.417Z"
+    },
+    {
       "id": "660e8c72-4e36-408e-a888-076bbace3c1e",
       "store": "mercadolivre",
       "title": "TÊNIS CORRIDA AZUL-VERDE 41",

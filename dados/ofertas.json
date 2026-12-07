@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3e766b03-2524-4524-bdea-e8173a4b3a56",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING FLARE FEMININA",
+      "price": "25,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_931919-MLB90651292121_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VPBDQS",
+      "coupon": "LEVEAGORA25",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T16:15:03.281Z"
+    },
+    {
+      "id": "e5fa8406-16ed-41b9-bcc0-762800ccf7d0",
+      "store": "mercadolivre",
+      "title": "Volante Logitech G920 Driving Force Xbox Series | One, PC",
+      "price": "1.449,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29RQyzK",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "volante",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T16:12:01.187Z"
+    },
+    {
       "id": "c7388eb4-757a-4d80-8ea8-61097b3f6788",
       "store": "mercadolivre",
       "title": "SHORTS CORRIDA DRY 3 UNIDADES",
@@ -577,22 +609,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T00:02:48.303Z"
-    },
-    {
-      "id": "e5fa8406-16ed-41b9-bcc0-762800ccf7d0",
-      "store": "mercadolivre",
-      "title": "Volante Gamer Logitech G920 para Xbox e PC",
-      "price": "1.499",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/29RQyzK",
-      "coupon": "MELIB5",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T23:52:47.324Z"
     },
     {
       "id": "9c3f47fb-0dbc-457e-a96a-332f1273d06d",
@@ -2641,38 +2657,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T16:17:32.880Z"
-    },
-    {
-      "id": "8bba478c-ffe1-4257-9708-fbf081bd2234",
-      "store": "mercadolivre",
-      "title": "Teclado Redragon Mitra",
-      "price": "179,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_832289-MLA99452036546_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2nB7XmA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "teclado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T16:04:15.975Z"
-    },
-    {
-      "id": "bead552a-d63a-4333-a4b9-0e34fa7a6588",
-      "store": "mercadolivre",
-      "title": "BOLSA NIKE BRASILIA 40L UNISSEX AZUL",
-      "price": "143,00",
-      "oldPrice": "350,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_935588-MLB120552898733_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2RhGod3",
-      "coupon": "VFMELI",
-      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
-      "category": "bolsa mala",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T16:02:17.322Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

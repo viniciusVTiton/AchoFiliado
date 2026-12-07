@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "996de87f-0bd4-4049-8fdf-c4c135128ac8",
+      "store": "mercadolivre",
+      "title": "COPO TÉRMICO CERVEJA 354ML",
+      "price": "61,00",
+      "oldPrice": "135,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_753346-MLA112194065177_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/16g9NNz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "copo térmico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T17:00:46.388Z"
+    },
+    {
+      "id": "d15b944b-3bcb-422e-a403-5e068b4c9698",
+      "store": "mercadolivre",
+      "title": "SSD M.2 500GB WD Green SN350 2280",
+      "price": "526,00",
+      "oldPrice": "649,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ovxcFg",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T16:57:47.946Z"
+    },
+    {
       "id": "e39aa91e-b92b-477f-9604-ef1552cb8672",
       "store": "mercadolivre",
       "title": "HIPERCALÓRICO 3KG CHOCOLATE MORANGO",
@@ -2099,22 +2131,6 @@
       "addedAt": "2026-12-05T16:07:47.164Z"
     },
     {
-      "id": "d15b944b-3bcb-422e-a403-5e068b4c9698",
-      "store": "mercadolivre",
-      "title": "SSD M.2 500GB WD Green SN3000 2280",
-      "price": "588,00",
-      "oldPrice": "678,60",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ovxcFg",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T16:00:15.937Z"
-    },
-    {
       "id": "14f61951-1125-445a-94e8-c6d2a1f71719",
       "store": "mercadolivre",
       "title": "Tênis Asics Dynablast 5 Feminino",
@@ -2577,38 +2593,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T17:03:20.600Z"
-    },
-    {
-      "id": "d6a7efae-fd85-4199-b4e7-51c4c7ec373f",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Headphone Dapon H02D",
-      "price": "78,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2gr13g1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T16:59:48.535Z"
-    },
-    {
-      "id": "2afe6513-9222-43b9-968a-074fe390f234",
-      "store": "mercadolivre",
-      "title": "COMPLEXO B - FÓRMULA COM MÁXIMA CONCENTRAÇÃO E BIODISPONIBILIDADE - 60 CÁPSULAS SOFTGEL",
-      "price": "29,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_712426-MLA114761517915_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1nzd6Xs",
-      "coupon": "GARANTIDO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "complexo b",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T16:48:02.104Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

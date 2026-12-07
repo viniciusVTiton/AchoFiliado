@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
+      "store": "mercadolivre",
+      "title": "CELULAR 5G 128GB SAMSUNG",
+      "price": "2.213,00",
+      "oldPrice": "3.442,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_630869-MLA121683110201_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/25uTGXp",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T13:09:23.972Z"
+    },
+    {
+      "id": "0b168950-3b2a-4f48-831b-5fa29d879bac",
+      "store": "mercadolivre",
+      "title": "Smart TV AOC 32\" LED HD Roku WiFi",
+      "price": "775,00",
+      "oldPrice": "1.354,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_889703-MLA95830616507_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2i8y8rp",
+      "coupon": "OFERTATECHCASA",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T13:08:54.214Z"
+    },
+    {
       "id": "9ff3652c-5241-4b3e-bb74-6bcdc158b9bb",
       "store": "mercadolivre",
       "title": "ÓCULOS ESPORTIVO CICLISMO UV400",
@@ -175,22 +208,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T00:18:05.928Z"
-    },
-    {
-      "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
-      "store": "mercadolivre",
-      "title": "Samsung A57 5G (128GB) - Cinza + Watch9 BT 40 mm - Grafite",
-      "price": "2.258,00",
-      "oldPrice": "4.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_630869-MLA121683110201_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/25uTGXp",
-      "coupon": "MELIE9",
-      "couponInfo": "R$100 OFF, acima de R$999",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T00:08:02.863Z"
     },
     {
       "id": "d0914d97-62b3-472d-9696-543b0fe1955a",

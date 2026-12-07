@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "03c72e09-1a8f-4e0c-b864-63812c15b1e4",
+      "store": "mercadolivre",
+      "title": "Slide Lacoste Serve - Original",
+      "price": "129,59",
+      "oldPrice": "260,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_687438-MLB120880372297_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1i5ZeZj",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T15:44:30.752Z"
+    },
+    {
+      "id": "da57c29a-55ea-47f5-9d4d-64aafb6ebf48",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Mesa Para Computador Office 9409 Madesa Preto XB94098N",
+      "price": "275,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_818276-MLA96100970593_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1jY3urx",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T15:41:28.921Z"
+    },
+    {
       "id": "f4988a33-5956-4d8c-9232-a8ff17bf5d20",
       "store": "mercadolivre",
       "title": "MEIA 3/4 PUMA ALTA COMPRESSÃO CANO LONGO",
@@ -2657,38 +2689,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-04T15:47:03.569Z"
-    },
-    {
-      "id": "61cbf6da-f640-40e3-84f6-1131a41162ef",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório HomeNow Columbus Presidente Preta",
-      "price": "419,00",
-      "oldPrice": "659,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1C2JVWr",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T15:33:46.508Z"
-    },
-    {
-      "id": "1a1bf018-9826-455f-85d4-87b6e9bc0fc8",
-      "store": "mercadolivre",
-      "title": "Pistola Massageadora Mini Deep Therapy - Relaxmedic",
-      "price": "275,00",
-      "oldPrice": "800,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733401-MLA91374179683_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/1NgUiFs",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "pistola massageadora",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-04T15:31:46.322Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

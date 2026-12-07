@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9d2e5790-fa83-4121-802e-92248a3fdd1f",
+      "store": "mercadolivre",
+      "title": "Kit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit Preto G2 50/52",
+      "price": "53,59",
+      "oldPrice": "127,97",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733970-MLB109322005472_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vJNg6i",
+      "coupon": "PECHINCHA",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T20:03:53.101Z"
+    },
+    {
+      "id": "2bcb8f16-9179-4bf4-8602-f79254b9246c",
+      "store": "amazon",
+      "title": "Samsung Smartwatch Galaxy Fit3 Grafite",
+      "price": "187,00",
+      "oldPrice": "349,00",
+      "image": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T20:00:34.459Z"
+    },
+    {
       "id": "09881f1f-a68a-488b-b9aa-e62876a5aa90",
       "store": "mercadolivre",
       "title": "Gel de Carboidrato 25 Pro Energy c/ 10 unidades - Probiótica",

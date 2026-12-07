@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a5113a83-9f79-492a-a7fe-4643abdef53b",
+      "store": "mercadolivre",
+      "title": "Sutiã Sem Costura Feminino",
+      "price": "39,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_907474-MLB94683573128_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1tUvKSe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sutiã",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-07T14:12:57.826Z"
+    },
+    {
+      "id": "278cd06f-2fa6-4df3-b454-93d2de966603",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Ergonômica Mulltx B500",
+      "price": "340,00",
+      "oldPrice": "526,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_867915-MLA120826623019_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2yDMfHA",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-07T14:09:56.165Z"
+    },
+    {
       "id": "d00b2dd1-3cb3-4f9d-accb-026c0452da75",
       "store": "mercadolivre",
       "title": "Creatina Integralmédica Hardcore em cápsula Sem sabor x 105g de 120 un",

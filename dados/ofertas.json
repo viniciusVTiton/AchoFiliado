@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3c627ac1-c483-4b2f-baec-b5bf18bc4ff4",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN CHOCOLATE 1KG",
+      "price": "125,00",
+      "oldPrice": "429,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_633870-MLA120087942107_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2iUHaek",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T17:57:56.641Z"
+    },
+    {
+      "id": "af304b88-a53b-42fc-8a4f-a9d3d4416378",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Bluetooth Basike Boombox 60W Camuflada RGB IPX6",
+      "price": "285,00",
+      "oldPrice": "483,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_703865-MLA120654137537_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Exte7P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T17:57:55.031Z"
+    },
+    {
       "id": "ce23b876-ae68-4df8-b2f2-069350c1a743",
       "store": "mercadolivre",
       "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
@@ -2662,22 +2694,6 @@
       "addedAt": "2026-12-06T18:50:05.866Z"
     },
     {
-      "id": "3c627ac1-c483-4b2f-baec-b5bf18bc4ff4",
-      "store": "mercadolivre",
-      "title": "Proteína Soldiers Nutrition Suplementação Whey Protein em pó sabor Chocolate x 1kg",
-      "price": "125,91",
-      "oldPrice": "429,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_633870-MLA120087942107_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2iUHaek",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T18:42:20.695Z"
-    },
-    {
       "id": "251512b3-0920-463d-92ef-9e922bb75571",
       "store": "mercadolivre",
       "title": "Gel de Carboidrato Carb Up Black 10 Sachês | ⚡ ENERGIA | longão e prova",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T18:47:53.172Z"
-    },
-    {
-      "id": "8e379cfb-6afe-46d5-9932-f1e126e9f936",
-      "store": "mercadolivre",
-      "title": "Boné Esportivo Dry Fit Proteção UV",
-      "price": "39,90",
-      "oldPrice": "53,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_755305-MLB97102914141_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2BkYs5e",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "boné de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T18:41:09.196Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

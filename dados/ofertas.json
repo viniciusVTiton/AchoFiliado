@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "212e8998-aed9-4740-8ef2-13f1b8cabd12",
+      "store": "mercadolivre",
+      "title": "Motorola Moto G17 128GB",
+      "price": "799,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_607340-MLA105493148188_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1j9UyvK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T01:05:17.919Z"
+    },
+    {
       "id": "1b650751-e4b2-43c6-bb63-fed11ff548f9",
       "store": "mercadolivre",
       "title": "Kit 8 Peças Dry Fit 4 Camisetas + 4 Shorts Academia Sandrini",
@@ -3202,22 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T14:59:29.198Z"
-    },
-    {
-      "id": "018efc1a-8525-41eb-912a-1d3f37b3ee25",
-      "store": "mercadolivre",
-      "title": "Tênis New Balance 1080 v14 Feminino",
-      "price": "799,99",
-      "oldPrice": "1.299,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_744914-MLB118394281239_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1o2b2SK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T14:44:30.403Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

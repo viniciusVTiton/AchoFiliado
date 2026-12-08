@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7072de47-136d-4ddc-980f-7e0b304d60ee",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Maxi Para Computador/Notebook Home Office",
+      "price": "184,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_869568-MLA121576831694_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2DsPBYf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "escrivaninha gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T22:48:03.587Z"
+    },
+    {
+      "id": "5309bf29-5caf-4f4e-a66f-ce4af0170688",
+      "store": "mercadolivre",
+      "title": "COENZIMA Q10 200MG",
+      "price": "46,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_855051-MLA121484298893_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qSUXk5",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "coenzima q10",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T22:47:47.549Z"
+    },
+    {
       "id": "9376d1b8-ab74-4a56-8733-5a05d3b4da15",
       "store": "mercadolivre",
       "title": "Gabinete Gamer Hayom Aquário com 4 Coolers RGB",
@@ -1457,22 +1489,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T21:31:41.294Z"
-    },
-    {
-      "id": "5309bf29-5caf-4f4e-a66f-ce4af0170688",
-      "store": "mercadolivre",
-      "title": "Coenzima Q10 200mg Pura Alta Concentração 60 Cápsulas - Forged Nutrition",
-      "price": "54,53",
-      "oldPrice": "139,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_855051-MLA121484298893_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2qSUXk5",
-      "coupon": "FOIBARATO",
-      "couponInfo": "",
-      "category": "coenzima q10",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T21:20:08.886Z"
     },
     {
       "id": "c918e5ba-14c7-4a63-8109-b45e798973f5",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T19:28:08.835Z"
-    },
-    {
-      "id": "3aa2333f-d312-443a-946a-a8271f910182",
-      "store": "mercadolivre",
-      "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lithium",
-      "price": "99,00",
-      "oldPrice": "395,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2R9GXPD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "parafusadeira",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T19:22:52.129Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

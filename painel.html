@@ -289,6 +289,7 @@
       <button class="nav-item active" data-view="visao"><span class="ico">▦</span>Visão geral</button>
       <button class="nav-item" data-view="metricas"><span class="ico">↗</span>Métricas</button>
       <button class="nav-item" data-view="espelhamento"><span class="ico">⇄</span>Espelhamento</button>
+      <button class="nav-item" data-view="fila"><span class="ico">☰</span>Fila de envio</button>
       <button class="nav-item" data-view="modelos"><span class="ico">✦</span>Modelos</button>
       <button class="nav-item" data-view="vitrine"><span class="ico">◈</span>Vitrine</button>
       <button class="nav-item" data-view="converter"><span class="ico">✎</span>Converter</button>
@@ -367,6 +368,16 @@
         </div>
       </section>
 
+      <!-- Fila de envio -->
+      <section data-section="fila" hidden>
+        <div class="topbar">
+          <div><h1>Fila de envio</h1><p>Na ordem em que vão sair. A primeira é a de maior prioridade: tipo de produto que faz tempo que não aparece no grupo, maior desconto e cupom disponível.</p></div>
+        </div>
+        <p class="form-msg" id="fila-msg" hidden></p>
+        <div id="fila-list"></div>
+        <div class="empty" id="fila-empty" hidden><b>Nenhuma regra usa a fila</b>Em Espelhamento, edite uma regra e ligue "Usar fila" em "Fila de envio".</div>
+      </section>
+
       <!-- Espelhamento -->
       <section data-section="espelhamento" hidden>
         <div class="topbar">
@@ -376,13 +387,6 @@
         <p class="notice-box" id="esp-aviso" hidden></p>
         <p class="form-msg" id="esp-msg" hidden></p>
         <p class="form-msg" id="rules-msg" hidden></p>
-        <div id="fila-box" hidden>
-          <h2 style="margin:6px 0 4px">Fila de envio</h2>
-          <p class="muted small" style="margin:0 0 10px">Na ordem em que vão sair. A primeira é a de maior prioridade: tipo de produto que faz tempo que não aparece no grupo, maior desconto e cupom disponível.</p>
-          <p class="form-msg" id="fila-msg" hidden></p>
-          <div id="fila-list"></div>
-          <h2 style="margin:18px 0 8px">Regras</h2>
-        </div>
         <div id="rules-list"></div>
         <div class="empty" id="rules-empty"><b>Nenhuma regra criada</b>Crie a primeira regra escolhendo os grupos de origem e de destino.</div>
 
@@ -550,7 +554,7 @@
                 <label class="field"><span>Tirar da fila ofertas com mais de (horas)</span>
                   <input id="r-queue-age" type="number" min="1" max="48" step="1" value="6"></label>
               </div>
-              <p class="muted small">Com a fila ligada, a frequência por origem ("uma a cada N min") deixa de valer: todas as ofertas entram na fila. A fila aparece no topo desta página, com "Enviar agora".</p>
+              <p class="muted small">Com a fila ligada, a frequência por origem ("uma a cada N min") deixa de valer: todas as ofertas entram na fila. A fila aparece na página "Fila de envio", no menu, com "Enviar agora".</p>
             </div>
           </div>
 

@@ -1,5 +1,5 @@
 /**
- * Fila de envio (Espelhamento): o que vai sair em cada grupo, na ordem de prioridade.
+ * Fila de envio (página própria, das regras de Espelhamento): o que vai sair em cada grupo, na ordem de prioridade.
  * Você pode enviar uma oferta antes da hora ou tirar da fila.
  */
 const brl = (n) => `R$ ${Number(n || 0).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}`;
@@ -91,16 +91,17 @@ export function initFila({ roboCall }) {
   async function load() {
     try {
       const { queues } = await roboCall('/api/mirror/queue');
-      $('fila-box').hidden = !queues.length;
+      if ($('fila-msg').textContent.startsWith('Não foi possível ler')) msg('');
+      $('fila-empty').hidden = queues.length > 0;
       $('fila-list').replaceChildren(...queues.map(queueCard));
-    } catch {
-      // Robô desconectado: o Espelhamento já mostra o aviso.
+    } catch (e) {
+      msg(`Não foi possível ler a fila: ${e.message}`, true);
     }
   }
 
   return {
     onView(view) {
-      visible = view === 'espelhamento';
+      visible = view === 'fila';
       clearInterval(timer);
       if (!visible) return;
       load();

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
+      "store": "mercadolivre",
+      "title": "RELÓGIO INTELIGENTE 44 MM",
+      "price": "1.070,00",
+      "oldPrice": "3.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2dcP1Sh",
+      "coupon": "15OFFWATCH",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T16:20:07.925Z"
+    },
+    {
+      "id": "5c06a91d-77ba-435d-a203-3d6096888b66",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Ergonômica Marqs Home Arcanis Cinza com Apoio Lombar",
+      "price": "398,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BMT9Ym",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T16:20:05.229Z"
+    },
+    {
       "id": "2a566c58-4205-40cf-b748-bcbdbbb69c66",
       "store": "mercadolivre",
       "title": "KIT 6 PARES MEIA SOQUETE FEMININA",
@@ -15,22 +48,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T16:04:54.293Z"
-    },
-    {
-      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy Watch8 44MM BT",
-      "price": "1.070,00",
-      "oldPrice": "3.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dcP1Sh",
-      "coupon": "15OFFWATCH",
-      "couponInfo": "15% (economize R$ 160,50) OFF",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T16:04:51.045Z"
     },
     {
       "id": "c174e007-ef49-4236-8092-69f8c2039a00",
@@ -2770,22 +2787,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T22:12:44.702Z"
-    },
-    {
-      "id": "5c06a91d-77ba-435d-a203-3d6096888b66",
-      "store": "mercadolivre",
-      "title": "Cadeira Ergonomica Arcanis Presidente Cinza",
-      "price": "415,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BMT9Ym",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T21:54:27.562Z"
     },
     {
       "id": "706ac938-a4ff-419b-8309-6515b5e17d76",

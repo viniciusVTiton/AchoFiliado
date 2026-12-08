@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9376d1b8-ab74-4a56-8733-5a05d3b4da15",
+      "store": "mercadolivre",
+      "title": "Gabinete Gamer Hayom Aquário com 4 Coolers RGB",
+      "price": "299,00",
+      "oldPrice": "350,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_986619-MLA110163968730_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1so84Yr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gabinete gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T22:32:48.113Z"
+    },
+    {
+      "id": "6e5961a7-b3ba-49f4-9da6-d45c166551ee",
+      "store": "mercadolivre",
+      "title": "TOP FEMININO FITNESS 48-50",
+      "price": "34,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_793936-MLB109533946406_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1k4n9qj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T22:32:35.153Z"
+    },
+    {
       "id": "015f55c7-008f-455a-b1fa-5ad00679c20f",
       "store": "shopee",
       "title": "PlayStation 5 Edição Digital",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T19:22:52.129Z"
-    },
-    {
-      "id": "290ca64a-0d07-4d76-b1b7-bb1523381c61",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Versablast 4 Feminino",
-      "price": "375,89",
-      "oldPrice": "529,98",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_921162-MLB113288633358_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ciHpAt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T19:12:53.921Z"
-    },
-    {
-      "id": "447f3f67-99bf-4926-adb0-c6594b156c9f",
-      "store": "mercadolivre",
-      "title": "Suplemento em pasta Dr. Peanut Melhor Pasta de Amendoim cremosa sabor",
-      "price": "38,23",
-      "oldPrice": "62,50",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_887401-MLA112548915309_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2iWbTu4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta de amendoim",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T18:57:36.764Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

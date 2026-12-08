@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "756423bf-dd59-4d55-a3b6-e42b37e4f2b8",
+      "store": "mercadolivre",
+      "title": "TÊNIS NEW BALANCE AZUL 43",
+      "price": "232,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_990265-MLB110831947546_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SLQdFt",
+      "coupon": "",
+      "couponInfo": "R$10 OFF",
+      "category": "tênis casual",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T19:59:47.508Z"
+    },
+    {
+      "id": "02e360a9-2cd7-4dd6-af09-3eb16f5e22ba",
+      "store": "shopee",
+      "title": "Memória RAM HyperX Fury 8GB DDR4 2666MHz",
+      "price": "348,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/5qAMcCCeLm?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T19:59:44.260Z"
+    },
+    {
       "id": "fac801df-575a-4bdc-915e-4d34d70b1be4",
       "store": "mercadolivre",
       "title": "BERMUDA SHORT MASCULINO SPEEDO",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T22:39:13.747Z"
-    },
-    {
-      "id": "55bf172f-9e73-44af-89a0-12cc20849f55",
-      "store": "amazon",
-      "title": "Games PlayStation Hits (Nioh, God of War, The Last of Us e outros)",
-      "price": "59,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81ojGWw4KvL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07T2PFFXJ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de playstation",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T22:24:11.963Z"
-    },
-    {
-      "id": "704fe633-e02e-42e0-a713-96eca41d6a22",
-      "store": "mercadolivre",
-      "title": "Bota Adventure Masculina Coturno Botina",
-      "price": "64,51",
-      "oldPrice": "119,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_900961-MLB99829723301_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1XbbSpt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bota",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T22:12:44.702Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

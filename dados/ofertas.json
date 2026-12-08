@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "2d5de724-3646-49a0-918f-9fba96c8db21",
+      "store": "mercadolivre",
+      "title": "Gabinete Gamer Aquario Clanm Grodd Night Lateral de Vidro Temperado",
+      "price": "276,00",
+      "oldPrice": "297,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_827683-MLA99509470576_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1W7UYUF",
+      "coupon": "PROMOMELI",
+      "couponInfo": "R$15 OFF",
+      "category": "gabinete gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T01:20:36.152Z"
+    },
+    {
       "id": "212e8998-aed9-4740-8ef2-13f1b8cabd12",
       "store": "mercadolivre",
       "title": "Motorola Moto G17 128GB",
@@ -3202,22 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T14:59:45.547Z"
-    },
-    {
-      "id": "e9eec919-e2af-4947-95bc-6e553fd15c33",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Dapon H02D Bluetooth Bege",
-      "price": "68,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_672724-MLA99248419824_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2PGbzng",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T14:59:29.198Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

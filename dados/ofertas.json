@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1b650751-e4b2-43c6-bb63-fed11ff548f9",
+      "store": "mercadolivre",
+      "title": "Kit 8 Peças Dry Fit 4 Camisetas + 4 Shorts Academia Sandrini",
+      "price": "116,99",
+      "oldPrice": "310,38",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_765923-MLB110376576985_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1xHqSQv",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T00:53:49.088Z"
+    },
+    {
+      "id": "8808c05a-bea0-4043-82e6-0c1319734ba3",
+      "store": "mercadolivre",
+      "title": "Nintendo Switch Console OLED 64GB + Super Mario Bros Wonder",
+      "price": "1.979,00",
+      "oldPrice": "2.079,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1gwXvMv",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · R$6 OFF",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T00:50:01.838Z"
+    },
+    {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
       "store": "mercadolivre",
       "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
@@ -3186,22 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T14:44:30.403Z"
-    },
-    {
-      "id": "36255df2-a12e-4ba7-b0bf-c5e5b5987b2c",
-      "store": "mercadolivre",
-      "title": "Water Cooler Gamdias Aura GL360 Lite Preto ARGB",
-      "price": "272,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_830234-MLA84301238818_052025-P.jpg",
-      "affiliateUrl": "https://meli.la/311e2mY",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "water cooler",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T14:44:14.627Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

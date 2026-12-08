@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "015f55c7-008f-455a-b1fa-5ad00679c20f",
+      "store": "shopee",
+      "title": "PlayStation 5 Edição Digital",
+      "price": "4.223,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6VQ3YsxNes?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$90 OFF",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T22:17:33.871Z"
+    },
+    {
+      "id": "041a13e1-6cdd-4060-bdc2-f7572ba88db0",
+      "store": "mercadolivre",
+      "title": "CREME ANTI ATRITO 60G",
+      "price": "26,00",
+      "oldPrice": "42,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_897995-MLA113933195206_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JqGCD8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creme anti atrito",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T22:17:18.629Z"
+    },
+    {
       "id": "3dda9c4a-f81d-4c67-8b92-8dce622b186c",
       "store": "mercadolivre",
       "title": "Luminária LED RGB Regulável Preto 12V",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T18:57:36.764Z"
-    },
-    {
-      "id": "6a8d7308-1225-448f-954e-7adbb6e231ce",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido para Capacete Intercomunicador",
-      "price": "37,00",
-      "oldPrice": "155,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_705624-MLA120956340977_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2hQieHn",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T18:50:05.866Z"
-    },
-    {
-      "id": "251512b3-0920-463d-92ef-9e922bb75571",
-      "store": "mercadolivre",
-      "title": "Gel de Carboidrato Carb Up Black 10 Sachês | ⚡ ENERGIA | longão e prova",
-      "price": "40,00",
-      "oldPrice": "62,19",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_707050-MLA99928133115_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2CiPNAW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de carboidrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T18:27:05.092Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

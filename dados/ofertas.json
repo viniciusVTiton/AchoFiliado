@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c174e007-ef49-4236-8092-69f8c2039a00",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Superblast 2 Masculino",
+      "price": "949,90",
+      "oldPrice": "1.799,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_913475-MLB118418129226_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2dU7aoE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T15:49:37.775Z"
+    },
+    {
+      "id": "548195c8-3766-4a45-9e02-c6d318313d6f",
+      "store": "mercadolivre",
+      "title": "Fonte XPG Kyber 750W 80 Plus Gold Preta",
+      "price": "400,00",
+      "oldPrice": "434,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_869332-MLA112982637901_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/28kN9Zx",
+      "coupon": "OFERTAS",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$200",
+      "category": "fonte de alimentação",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T15:49:34.282Z"
+    },
+    {
       "id": "343e0a91-64ac-4661-9692-37d877da91e9",
       "store": "mercadolivre",
       "title": "WHEY CONCENTRADO 750G",
@@ -3186,38 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T16:15:32.711Z"
-    },
-    {
-      "id": "15aaf412-df21-48da-9a3c-bc6d92bad883",
-      "store": "mercadolivre",
-      "title": "Kit 2 Pares Palmilhas de Gel 4D | IMPACTO | conforto",
-      "price": "29,97",
-      "oldPrice": "59,94",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_792476-MLB113675330945_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1PH69XJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "palmilha",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T16:07:47.164Z"
-    },
-    {
-      "id": "14f61951-1125-445a-94e8-c6d2a1f71719",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Dynablast 5 Feminino",
-      "price": "379,90",
-      "oldPrice": "799,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_600836-MLB114544816106_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/21EQS74",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T15:52:02.346Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

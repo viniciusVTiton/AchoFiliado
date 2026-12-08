@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "56f38dfc-c7e6-41fa-a75c-c992b5a9928e",
+      "store": "amazon",
+      "title": "Controle HORI Split Pad Compact para Nintendo Switch",
+      "price": "284,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61v5yqpnVYL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CLX7SC62?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T21:47:00.317Z"
+    },
+    {
+      "id": "d8f0861e-5a20-479c-ac6b-24e91ffa34bc",
+      "store": "mercadolivre",
+      "title": "CAMISETA MASCULINA ACADEMIA DRY",
+      "price": "59,00",
+      "oldPrice": "118,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932628-MLB123045230749_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qCGRvK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T21:46:47.615Z"
+    },
+    {
       "id": "4150d1e0-f369-45c8-9044-af4a42e10126",
       "store": "amazon",
       "title": "Smart TV LG 55\" 4K Ultra HD AI",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T01:48:34.031Z"
-    },
-    {
-      "id": "c604578e-e8a5-4fa4-bcad-fe93ae2df00e",
-      "store": "shopee",
-      "title": "Memória RAM HyperX Fury 8GB Preto",
-      "price": "331,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/1qe9Qm6C96?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T01:28:49.959Z"
-    },
-    {
-      "id": "b63043c7-1b2e-48d1-9364-b4972963e95e",
-      "store": "mercadolivre",
-      "title": "Colete Refletivo de Corrida",
-      "price": "48,75",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_601429-MLB121661324453_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Me6heU",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colete refletivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T00:48:19.786Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

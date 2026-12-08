@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "343e0a91-64ac-4661-9692-37d877da91e9",
+      "store": "mercadolivre",
+      "title": "WHEY CONCENTRADO 750G",
+      "price": "152,00",
+      "oldPrice": "289,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742475-MLB120523147992_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2azTsva",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T15:34:29.279Z"
+    },
+    {
+      "id": "e4050fd3-6068-46c4-9749-b0fc5060b3ff",
+      "store": "mercadolivre",
+      "title": "Impressora Multifuncional Epson EcoTank L3250",
+      "price": "849,00",
+      "oldPrice": "1.516,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_651792-MLA119927206701_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1jDmeJn",
+      "coupon": "5YMELI",
+      "couponInfo": "",
+      "category": "impressora",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T15:34:23.151Z"
+    },
+    {
       "id": "a6e564cb-3db3-4975-ba3d-9b3b1a37247d",
       "store": "amazon",
       "title": "Controle sem fio PlayStation DualSense – Starlight Blue",
@@ -3186,38 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T15:52:02.346Z"
-    },
-    {
-      "id": "e3ae0ea9-ac5b-4001-ba94-7955e40e1c15",
-      "store": "amazon",
-      "title": "Apple iPhone 16 (256 GB) – Preto",
-      "price": "4.671,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41uUYcqfLxL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFSKVZ5?tag=viniachados0a-20",
-      "coupon": "15IMPERDIVEL",
-      "couponInfo": "15% OFF",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T15:45:13.863Z"
-    },
-    {
-      "id": "31574168-6f81-46c2-80fd-2d0c418bba3d",
-      "store": "mercadolivre",
-      "title": "Repor Salt Atlhetica Kit 2 Potes",
-      "price": "49,90",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_601117-MLB118700565185_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Shg4CK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T15:30:15.108Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

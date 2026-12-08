@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a6e564cb-3db3-4975-ba3d-9b3b1a37247d",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation DualSense – Starlight Blue",
+      "price": "371,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61tRwDlxNrL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FY6Z7K5W?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T02:21:33.128Z"
+    },
+    {
       "id": "d1223567-a232-4b5d-9a11-57b676269d62",
       "store": "mercadolivre",
       "title": "Placa Mãe ASUS B650M AYW Wi-Fi B650 AM5 DDR5 mATX",
@@ -3202,22 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T15:30:15.108Z"
-    },
-    {
-      "id": "fe0a5b0f-7ecf-45df-ac86-242095d90038",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer AOC Série B30 21.5'' Full HD 120Hz 1ms",
-      "price": "288,00",
-      "oldPrice": "449,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/26p2KAb",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T15:30:00.077Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

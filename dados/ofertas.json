@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f3ba5716-6c2a-4560-a894-08d8df7ea0d1",
+      "store": "shopee",
+      "title": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore",
+      "price": "677,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82587-muazuuf0qr5s8f",
+      "affiliateUrl": "https://s.shopee.com.br/9zzvoYXZ8E",
+      "coupon": "CLASSICO50",
+      "couponInfo": "R$50 OFF, a partir de R$249",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T23:33:50.129Z"
+    },
+    {
+      "id": "2de11411-cc3c-423f-a33a-07fcf0614ed5",
+      "store": "mercadolivre",
+      "title": "Jaqueta Corta Vento Feminina Ultra Leve",
+      "price": "45,06",
+      "oldPrice": "97,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_792945-MLB115891105919_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/22B7VMQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "casaco corta vento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T23:33:35.970Z"
+    },
+    {
       "id": "0f1684dd-6e13-4f03-816b-d5eb54d39679",
       "store": "mercadolivre",
       "title": "Cadeira Presidente Ergonômica Mesh Preto HomeNow",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T20:13:55.691Z"
-    },
-    {
-      "id": "2ff2a440-8811-467a-af6f-c9b086ee97a6",
-      "store": "mercadolivre",
-      "title": "Kit Capa para Notebook + Mouse Sem Fio + Suporte",
-      "price": "63,00",
-      "oldPrice": "67,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_675587-MLB117110242076_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/32RSdcN",
-      "coupon": "PROMOTECH",
-      "couponInfo": "",
-      "category": "kit notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T20:11:10.376Z"
-    },
-    {
-      "id": "63225f7c-667e-4a92-a71a-296043037ace",
-      "store": "mercadolivre",
-      "title": "Top Lupo Loba Fitness Confortável Ótima Sustentação Academia",
-      "price": "38,67",
-      "oldPrice": "78,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690710-MLB118739205774_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1npYgVG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T19:58:39.803Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

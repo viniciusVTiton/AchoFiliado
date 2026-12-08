@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9a85d3a1-bf99-4c64-a8bc-9aed3feb13dc",
+      "store": "mercadolivre",
+      "title": "PROTEÍNA EM PÓ 900G",
+      "price": "164,00",
+      "oldPrice": "228,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_671536-MLA120808592365_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1osHQtW",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "proteína em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T20:15:00.954Z"
+    },
+    {
+      "id": "38f7782f-d9b8-4427-9e7c-3a4f9b085e93",
+      "store": "shopee",
+      "title": "Câmbio Logitech G Driving Force Compatível com G923, G29 e G920",
+      "price": "257,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258m-muc44c5xmxhkfd",
+      "affiliateUrl": "https://s.shopee.com.br/4B28eBEjkc",
+      "coupon": "CLASSICO50",
+      "couponInfo": "R$50 OFF, a partir de R$249",
+      "category": "volante",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T20:14:57.545Z"
+    },
+    {
       "id": "756423bf-dd59-4d55-a3b6-e42b37e4f2b8",
       "store": "mercadolivre",
       "title": "TÊNIS NEW BALANCE AZUL 43",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T23:09:00.284Z"
-    },
-    {
-      "id": "ead2a18d-e9c6-452c-8530-18b4bc183f2a",
-      "store": "mercadolivre",
-      "title": "Fonte MSI Mag 650W 80 Plus Bronze Preta",
-      "price": "312,00",
-      "oldPrice": "329,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_620355-MLA99033065284_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1dxbau3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T22:54:29.385Z"
-    },
-    {
-      "id": "8d61a3c8-ab1d-4b7c-9054-e164adc960a9",
-      "store": "amazon",
-      "title": "Base de Carregamento Dualsense PlayStation 5",
-      "price": "177,00",
-      "oldPrice": "249,00",
-      "image": "https://m.media-amazon.com/images/I/41y-G-g+dVL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09JH4PD8Q?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "base de carregamento",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T22:39:13.747Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

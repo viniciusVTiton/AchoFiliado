@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0f1684dd-6e13-4f03-816b-d5eb54d39679",
+      "store": "mercadolivre",
+      "title": "Cadeira Presidente Ergonômica Mesh Preto HomeNow",
+      "price": "445,00",
+      "oldPrice": "465,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1C2JVWr",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T23:18:34.374Z"
+    },
+    {
+      "id": "8c3ec74e-3a35-49f6-af31-a17650b1a625",
+      "store": "mercadolivre",
+      "title": "COLETE MOCHILA HIDRATAÇÃO 2L",
+      "price": "54,00",
+      "oldPrice": "74,89",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601226-MLB110954629377_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/33XX4gG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T23:18:19.822Z"
+    },
+    {
       "id": "26639444-2e80-4347-a165-13603d548616",
       "store": "mercadolivre",
       "title": "Suporte Articulado de Mesa ELG F80N para Monitor",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T19:58:39.803Z"
-    },
-    {
-      "id": "b6112248-6f64-42c6-bf92-0676df3cf229",
-      "store": "mercadolivre",
-      "title": "Parafusadeira Furadeira De Impacto A Bateria 21V The Black Tools",
-      "price": "89,00",
-      "oldPrice": "259,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_660718-MLA99503122958_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1DcAJep",
-      "coupon": "ZTMELI",
-      "couponInfo": "",
-      "category": "parafusadeira",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T19:55:38.235Z"
-    },
-    {
-      "id": "e41f7a2d-aa76-406d-9e32-082f090c5d63",
-      "store": "mercadolivre",
-      "title": "Short Gkd Sem Costura Na Frente Zero Transparência Original",
-      "price": "28,21",
-      "oldPrice": "39,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Sm6Cn6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T19:43:25.399Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

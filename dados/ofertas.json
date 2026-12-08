@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "40fb0b71-db6f-4bad-90a4-ba7492b5395d",
+      "store": "mercadolivre",
+      "title": "Chuteira Umbro Society Fast II",
+      "price": "72,98",
+      "oldPrice": "169,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_921322-MLB120634703337_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RKoKyd",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chuteira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T20:30:18.389Z"
+    },
+    {
+      "id": "717e843b-38e4-4494-88cb-c1c95dc82bff",
+      "store": "shopee",
+      "title": "Pasta Térmica Prata GD900 30g",
+      "price": "19,99",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259e-munoi57kh2pz9b",
+      "affiliateUrl": "https://s.shopee.com.br/1gKngdOX8R",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta térmica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T20:30:13.087Z"
+    },
+    {
       "id": "9a85d3a1-bf99-4c64-a8bc-9aed3feb13dc",
       "store": "mercadolivre",
       "title": "PROTEÍNA EM PÓ 900G",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T23:25:00.522Z"
-    },
-    {
-      "id": "fe768eed-8149-4c73-bbfd-60c105b25f54",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Redragon Zeus Pro Preto Sem Fio 7.1 H510-PRO",
-      "price": "269,00",
-      "oldPrice": "489,66",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1w6bqSW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T23:09:44.913Z"
-    },
-    {
-      "id": "7c81aaa3-164d-443c-b835-f8eaf955433d",
-      "store": "mercadolivre",
-      "title": "Massageador Pistola Elétrica 6 Velocidades",
-      "price": "57,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_901243-MLB91702246603_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2DUwm82",
-      "coupon": "DESCONTODOML25",
-      "couponInfo": "",
-      "category": "pistola massageadora",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T23:09:00.284Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

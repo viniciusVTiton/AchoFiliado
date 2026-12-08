@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ce23b876-ae68-4df8-b2f2-069350c1a743",
+      "store": "mercadolivre",
+      "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
+      "price": "48,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_906724-MLB75371075175_032024-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZysdLx",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T17:42:41.243Z"
+    },
+    {
+      "id": "8ae72066-6d05-4436-91d0-813cc1b8fbf5",
+      "store": "mercadolivre",
+      "title": "Power Bank Aurafit 20000mAh Preto 65W",
+      "price": "142,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1R4SbgW",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T17:42:38.286Z"
+    },
+    {
       "id": "c217d3ce-2723-4eee-aa2d-afb8ae782224",
       "store": "mercadolivre",
       "title": "Saco Protetor para Lavagem de Tênis",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T18:41:09.196Z"
-    },
-    {
-      "id": "4b0a3ecc-c014-4d64-bf6e-a46ed5c9fbd4",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Lancer Preta e Branca Healer",
-      "price": "394,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2M3BX5o",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T18:32:36.170Z"
-    },
-    {
-      "id": "9e1b1c78-b83b-4543-beb4-7c3da88f1fc8",
-      "store": "mercadolivre",
-      "title": "Pré e Intra Treino Nitro 400 — Plant Power (Kit 2 un.)",
-      "price": "221,00",
-      "oldPrice": "380,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_885226-MLA107005581071_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/1edpUCA",
-      "coupon": "CUIDADOESSENSIAL",
-      "couponInfo": "",
-      "category": "pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T18:25:51.028Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

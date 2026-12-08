@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d629c208-a139-439e-a7d3-ba23b7b268db",
+      "store": "mercadolivre",
+      "title": "Gel de Carboidrato 25 PRO Energy (Kit c/ 10 un) - Probiótica",
+      "price": "39,00",
+      "oldPrice": "110,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_914185-MLB111913215190_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mZyMTL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T18:43:45.736Z"
+    },
+    {
+      "id": "1f6ed90d-56d6-46e8-946e-a7a5d9d92d77",
+      "store": "mercadolivre",
+      "title": "Monitor Portátil 15.6\" 1080p FHD 60Hz",
+      "price": "295,00",
+      "oldPrice": "650,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_679072-MLB113431542820_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1yFYFZX",
+      "coupon": "MELIUM",
+      "couponInfo": "15% OFF · acima de R$159, limitado a R$30",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T18:43:25.127Z"
+    },
+    {
       "id": "72380888-335a-4f1c-8a50-6d9b69bc1a3e",
       "store": "mercadolivre",
       "title": "Kit 2 Shorts 2 em 1 Masculino Dry Fit",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T20:10:54.716Z"
-    },
-    {
-      "id": "72719aac-94d9-4be8-98d4-1993d5b98127",
-      "store": "amazon",
-      "title": "Tablet Lenovo Idea Tab 11\" Octa-Core 128GB",
-      "price": "1.439",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61tVQTdW0nL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FN4BK3V7?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T19:48:53.259Z"
-    },
-    {
-      "id": "abe9393d-3859-4fed-8f7d-a61ced658b69",
-      "store": "amazon",
-      "title": "Teclado Mecânico Magnético Gamer Redragon K721RGB-M",
-      "price": "259,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71Wl2Jj2ySL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G4FDBPDG?tag=viniachados0a-20",
-      "coupon": "25IMPERDIVEL",
-      "couponInfo": "25% OFF",
-      "category": "teclado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T19:33:37.997Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

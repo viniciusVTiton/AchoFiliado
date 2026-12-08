@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "33b282df-8499-4eb9-97be-3db3b9269b39",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Sprint Feminino Esportivo Caminhada Confortável",
+      "price": "169,19",
+      "oldPrice": "370,98",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_660624-MLB114956040101_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Ks77JF",
+      "coupon": "LOOKDODIA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "tênis de caminhada",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T00:23:16.464Z"
+    },
+    {
+      "id": "9099b4a3-9905-488e-bf2e-0832ded405b1",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Ergonômica Mônaco BT07 Malha Respirável 200kg",
+      "price": "1.109,00",
+      "oldPrice": "1.624,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_746934-MLA96570636272_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1VzF6wB",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T00:19:30.674Z"
+    },
+    {
       "id": "91fbf63f-def4-42bd-b98c-1cddcc987ade",
       "store": "mercadolivre",
       "title": "PROTETOR SOLAR FACIAL FPS60 40G",

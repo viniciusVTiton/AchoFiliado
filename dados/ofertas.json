@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "72380888-335a-4f1c-8a50-6d9b69bc1a3e",
+      "store": "mercadolivre",
+      "title": "Kit 2 Shorts 2 em 1 Masculino Dry Fit",
+      "price": "48,14",
+      "oldPrice": "119,09",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_703966-MLB109533346728_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/29wUxmM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T18:28:31.940Z"
+    },
+    {
+      "id": "46d3e6a7-331b-4cfe-9d2a-26e37ff1f724",
+      "store": "amazon",
+      "title": "Mouse sem fio Logitech M170 com Design Ambidestro",
+      "price": "44,00",
+      "oldPrice": "171,00",
+      "image": "https://m.media-amazon.com/images/I/51+TpH1VS8L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B074L9L5KZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T18:28:22.732Z"
+    },
+    {
       "id": "21bd5e38-ea19-4427-aac6-5f444f41c8ab",
       "store": "mercadolivre",
       "title": "CREATINA POTE 300G",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T19:33:37.997Z"
-    },
-    {
-      "id": "472b336f-ac34-4960-9f12-097c85bb1dd9",
-      "store": "shopee",
-      "title": "Kit 3 Shorts Tactel Femininos",
-      "price": "38,92",
-      "oldPrice": "63,89",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/70MFBgmJoO?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T19:30:53.419Z"
-    },
-    {
-      "id": "6bb5d4e4-f97c-4357-b514-efaddf3e89a7",
-      "store": "amazon",
-      "title": "Notebook Gamer Lenovo LOQ IRX9 15.6\" 144Hz - Intel Core i5-13450HX, 8GB RAM, 512GB SSD, RTX 3050 6GB",
-      "price": "4.401,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81bU3fbzdzL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GQJM9NJK?tag=viniachados0a-20",
-      "coupon": "25IMPERDIVEL",
-      "couponInfo": "",
-      "category": "notebook gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T19:03:07.151Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

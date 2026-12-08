@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "21bd5e38-ea19-4427-aac6-5f444f41c8ab",
+      "store": "mercadolivre",
+      "title": "CREATINA POTE 300G",
+      "price": "24,00",
+      "oldPrice": "45,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_982197-MLA99599655222_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1gkiZQC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T18:13:12.299Z"
+    },
+    {
+      "id": "fcb07c0b-892d-4672-8828-3b6c27ef8a31",
+      "store": "shopee",
+      "title": "Mouse Gamer ATTACK SHARK R1 Sem Fio 55g 18K DPI Tri-Modo",
+      "price": "128,00",
+      "oldPrice": "170,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6VQ3I6QJc2?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T18:13:09.188Z"
+    },
+    {
       "id": "3c627ac1-c483-4b2f-baec-b5bf18bc4ff4",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN CHOCOLATE 1KG",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T19:03:07.151Z"
-    },
-    {
-      "id": "f9be373e-8431-496d-aa02-998434bb7426",
-      "store": "mercadolivre",
-      "title": "Relógio Amazfit Active 3 AMOLED GPS Integrado",
-      "price": "1.005,09",
-      "oldPrice": "1.899,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_813605-MLA109309782328_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1TUbgrz",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "relógio esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T18:56:22.123Z"
-    },
-    {
-      "id": "b9709354-2cd5-4eec-bf62-84abe959a695",
-      "store": "mercadolivre",
-      "title": "Interruptor Inteligente Matter Ekaza",
-      "price": "45,00",
-      "oldPrice": "48,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_636598-MLA116823679927_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2i66Kyi",
-      "coupon": "GANHEDESCONTO",
-      "couponInfo": "",
-      "category": "interruptor inteligente",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T18:47:53.172Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

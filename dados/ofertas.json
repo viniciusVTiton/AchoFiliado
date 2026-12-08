@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fac801df-575a-4bdc-915e-4d34d70b1be4",
+      "store": "mercadolivre",
+      "title": "BERMUDA SHORT MASCULINO SPEEDO",
+      "price": "37,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_937359-MLB118694688350_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2yE5zcj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T19:44:29.648Z"
+    },
+    {
+      "id": "cd1569ad-207d-4e1e-a804-a4d7e0f8c260",
+      "store": "amazon",
+      "title": "Samsung Galaxy Buds Core",
+      "price": "185,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/31zLQOfTQ2L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T19:44:26.341Z"
+    },
+    {
       "id": "fd86cc76-9c37-4192-a8b2-e2ead97ec0ab",
       "store": "mercadolivre",
       "title": "Garrafa de Água Mole Dobrável 350ml Soft Flask",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T22:12:44.702Z"
-    },
-    {
-      "id": "706ac938-a4ff-419b-8309-6515b5e17d76",
-      "store": "mercadolivre",
-      "title": "Controle Sony DualSense para PlayStation 5 Branco",
-      "price": "368,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_995516-MLB120580947252_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1MMCtmT",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T21:35:26.891Z"
-    },
-    {
-      "id": "3061ff3a-df6f-4b9f-a565-e904666a503c",
-      "store": "mercadolivre",
-      "title": "Meia de Compressão Feminina 3/4 1871 | COMPRESSÃO | 15-20 mmHg",
-      "price": "64,99",
-      "oldPrice": "108,38",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_824087-MLB75887654141_042024-P.jpg",
-      "affiliateUrl": "https://meli.la/1S4gQZu",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T21:30:13.569Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

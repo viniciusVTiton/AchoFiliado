@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7d6ad06b-6784-43f3-9350-7634497a1af7",
+      "store": "mercadolivre",
+      "title": "Dropset Control Trainer adidas",
+      "price": "361,99",
+      "oldPrice": "699,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896617-MLB114278073908_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2emyUWf",
+      "coupon": "USMELI",
+      "couponInfo": "",
+      "category": "aparelho de musculação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T16:35:24.426Z"
+    },
+    {
+      "id": "b94cad11-b88f-49ce-863d-2cfffaadd6e6",
+      "store": "mercadolivre",
+      "title": "Ar Condicionado Gree G-Classic Inverter 12k Frio 220v",
+      "price": "1.999,00",
+      "oldPrice": "3.412,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_606460-MLB117343158806_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Wy8S7B",
+      "coupon": "5YMELI",
+      "couponInfo": "5% OFF",
+      "category": "ar condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T16:35:20.984Z"
+    },
+    {
       "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
       "store": "mercadolivre",
       "title": "RELÓGIO INTELIGENTE 44 MM",
@@ -3187,38 +3219,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T17:01:17.827Z"
-    },
-    {
-      "id": "ee91ad88-4dc4-4eb0-9ee6-5115c07e3915",
-      "store": "shopee",
-      "title": "Pochete Esportiva Corrida Slim Impermeável | celular e chave",
-      "price": "14,99",
-      "oldPrice": "30,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/2VtpeUheyJ?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pochete esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T16:51:48.075Z"
-    },
-    {
-      "id": "0152c4dc-1475-484c-a96e-c2bd8d76a592",
-      "store": "mercadolivre",
-      "title": "Kit 4x Mini Lanterna Refletor LED Potente 3 Modos de Luz Recarregável",
-      "price": "39,00",
-      "oldPrice": "42,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_736771-MLA95960492113_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1wxU4Wh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "lanterna",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T16:46:02.462Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

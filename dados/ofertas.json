@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4150d1e0-f369-45c8-9044-af4a42e10126",
+      "store": "amazon",
+      "title": "Smart TV LG 55\" 4K Ultra HD AI",
+      "price": "2.231,00",
+      "oldPrice": "4.999,00",
+      "image": "https://m.media-amazon.com/images/I/51VHb3hbt0L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8KQ2QXV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T21:31:44.662Z"
+    },
+    {
+      "id": "2a5b88fb-d50e-4e0e-a635-46da16888f4f",
+      "store": "mercadolivre",
+      "title": "POTES HERMÉTICOS VIDRO 640ML",
+      "price": "75,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_942823-MLA113526261849_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qSYRie",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pote hermético",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T21:31:30.220Z"
+    },
+    {
       "id": "6168bb94-f30f-42d5-98ff-60fc0f423742",
       "store": "mercadolivre",
       "title": "Mousepad Gamer Antiderrapante Dragão Chinês 80x30cm",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T00:48:19.786Z"
-    },
-    {
-      "id": "eed82b56-5804-4103-8adc-662d1d3667fd",
-      "store": "mercadolivre",
-      "title": "Tri Magnésio Dimalato e Bisglicinato",
-      "price": "47,77",
-      "oldPrice": "84,77",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_773177-MLA113496734576_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/17LHfbS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "magnésio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T00:33:03.021Z"
-    },
-    {
-      "id": "451d464b-76ff-4bec-8bce-201306ebc687",
-      "store": "mercadolivre",
-      "title": "Creatina Monohidratada Hardcore Integralmédica 300g",
-      "price": "36,79",
-      "oldPrice": "79,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729791-MLB120455153972_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2FaHFmj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T00:17:47.506Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e8f524bd-1675-4986-ab85-a66d8dd2a42f",
+      "store": "mercadolivre",
+      "title": "Notebook Gamer ASUS TUF Gaming A16 Ryzen 7 RTX 4050 16GB RAM 512GB SSD - FA607NUQ-RL167",
+      "price": "6.123",
+      "oldPrice": "7.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_779657-MLA112045545304_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1GvGsvG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T23:49:04.178Z"
+    },
+    {
+      "id": "e42f6ec5-9ab6-4d8c-90da-33ef1a3b8efd",
+      "store": "mercadolivre",
+      "title": "KIT SHORTS COMPRESSÃO FEMININO",
+      "price": "65,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_803227-MLB119480259514_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/31kFW8x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T23:48:52.174Z"
+    },
+    {
       "id": "f3ba5716-6c2a-4560-a894-08d8df7ea0d1",
       "store": "shopee",
       "title": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore",
@@ -2630,22 +2662,6 @@
       "addedAt": "2026-12-07T12:53:38.336Z"
     },
     {
-      "id": "e42f6ec5-9ab6-4d8c-90da-33ef1a3b8efd",
-      "store": "mercadolivre",
-      "title": "Kit 2 Short Duplo Compressão Fitness Bermuda Treino Feminino",
-      "price": "65,93",
-      "oldPrice": "99,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803227-MLB119480259514_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/31kFW8x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T12:38:54.872Z"
-    },
-    {
       "id": "b460d507-3613-479a-a068-7dfdd3c68558",
       "store": "amazon",
       "title": "PlayStation 5 Edição Digital - Edição Limitada Marvel's Wolverine",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T20:26:24.455Z"
-    },
-    {
-      "id": "677e9465-56dd-4e94-9b4d-89747647eb85",
-      "store": "mercadolivre",
-      "title": "Camiseta Feminino Esportiva Essentials Boxy adidas",
-      "price": "88,88",
-      "oldPrice": "149,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_903002-MLB81918217411_012025-P.jpg",
-      "affiliateUrl": "https://meli.la/1NKaKZ5",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T20:13:55.691Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "9d57b8da-9eda-4c3c-a104-fb8fe47ef723",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Basike Bluetooth 5.3",
+      "price": "65,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1g4fwnM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T01:51:03.592Z"
+    },
+    {
       "id": "9bfe0b1e-048e-4229-a27b-4876520626a0",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",
@@ -3202,22 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T15:15:01.350Z"
-    },
-    {
-      "id": "d0089cd9-1334-4b9d-be6b-3630991ad96f",
-      "store": "mercadolivre",
-      "title": "SSD 1TB M.2 NVMe Western Digital SN3000",
-      "price": "952,00",
-      "oldPrice": "999,89",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1kLFE6V",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T15:14:44.707Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

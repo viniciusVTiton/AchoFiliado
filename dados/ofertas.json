@@ -1,6 +1,86 @@
 {
   "items": [
     {
+      "id": "d81bd592-40b6-4696-88ce-d1ffe8d641b5",
+      "store": "mercadolivre",
+      "title": "GARRAFA TÉRMICA 710ML INOX STANLEY",
+      "price": "134,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699984-MLA119782608699_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/18WCdbX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "copo térmico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T16:57:15.569Z"
+    },
+    {
+      "id": "ac3e0e38-5f07-4e25-94c4-8af98529f829",
+      "store": "mercadolivre",
+      "title": "KIT ITENS ESPORTIVOS 20 UNIDADES",
+      "price": "48,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_990345-MLA115532130447_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PgFYtJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T16:57:10.811Z"
+    },
+    {
+      "id": "6e81693a-9beb-4095-8514-20c1fee55687",
+      "store": "mercadolivre",
+      "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
+      "price": "409,00",
+      "oldPrice": "505,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ieNGNm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "placa-mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T16:56:56.889Z"
+    },
+    {
+      "id": "dff9ec23-5a96-4ae9-a6c3-76758929ca3e",
+      "store": "mercadolivre",
+      "title": "FONE BLUETOOTH SOUNDCORE P20I",
+      "price": "120,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1AGz46X",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T16:50:40.765Z"
+    },
+    {
+      "id": "28e145ab-0577-42a8-b4d2-c4ee6f523bf0",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Industrial Em L Berlim Mesa Escritório Home Office",
+      "price": "189,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_730997-MLA97917138200_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1o5Bmpy",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "escrivaninha gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T16:50:37.864Z"
+    },
+    {
       "id": "7d6ad06b-6784-43f3-9350-7634497a1af7",
       "store": "mercadolivre",
       "title": "Dropset Control Trainer adidas",
@@ -3139,86 +3219,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T18:02:06.440Z"
-    },
-    {
-      "id": "d21fe121-ef5e-4f8f-9e00-507fabfba3d9",
-      "store": "mercadolivre",
-      "title": "Smart TV AIWA 43\"",
-      "price": "1.304,00",
-      "oldPrice": "1.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_994322-MLA99533174096_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1C6ceDi",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T17:46:49.616Z"
-    },
-    {
-      "id": "2804b8dd-e195-4272-b74a-e498fd6cfcfa",
-      "store": "amazon",
-      "title": "Monitor Gamer TCL 25\" QD-Mini LED",
-      "price": "854,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/91P194qjQmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPDW9PLB?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T17:31:47.220Z"
-    },
-    {
-      "id": "d08de4e5-2592-478b-ba3b-658d71a669b3",
-      "store": "mercadolivre",
-      "title": "Beta Alanina Soldiers Nutrition 500g",
-      "price": "55,99",
-      "oldPrice": "132,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_859756-MLA111955479677_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bg6XZv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "beta alanina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T17:29:48.728Z"
-    },
-    {
-      "id": "4866489f-2701-4b69-ba0c-b3dc257429f8",
-      "store": "mercadolivre",
-      "title": "Central Multimídia Universal MP5 2 Din 7\"",
-      "price": "179,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_979903-MLA113308551777_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/28x6KSt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "central multimídia",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T17:16:33.535Z"
-    },
-    {
-      "id": "17ce59bb-cff5-40ed-8616-78c626ab8d8a",
-      "store": "mercadolivre",
-      "title": "Carregador Portátil Power Bank 20.000mAh Turbo",
-      "price": "86,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_918189-MLA113906382815_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1NGC6i4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T17:01:17.827Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "ccf82158-e61a-43bd-a313-a5de750bd6c4",
+      "store": "mercadolivre",
+      "title": "CAMISETA TÉRMICA FEMININA UV50",
+      "price": "69,00",
+      "oldPrice": "170,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_755485-MLB116714524527_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dgCuWY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta de proteção solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T17:12:24.994Z"
+    },
+    {
+      "id": "dff9ec23-5a96-4ae9-a6c3-76758929ca3e",
+      "store": "mercadolivre",
+      "title": "Fone De Ouvido Soundcore By Anker P20i",
+      "price": "120,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1AGz46X",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T17:12:08.377Z"
+    },
+    {
       "id": "d81bd592-40b6-4696-88ce-d1ffe8d641b5",
       "store": "mercadolivre",
       "title": "GARRAFA TÉRMICA 710ML INOX STANLEY",
@@ -47,22 +80,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T16:56:56.889Z"
-    },
-    {
-      "id": "dff9ec23-5a96-4ae9-a6c3-76758929ca3e",
-      "store": "mercadolivre",
-      "title": "FONE BLUETOOTH SOUNDCORE P20I",
-      "price": "120,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1AGz46X",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T16:50:40.765Z"
     },
     {
       "id": "28e145ab-0577-42a8-b4d2-c4ee6f523bf0",
@@ -3203,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T18:10:35.725Z"
-    },
-    {
-      "id": "45ac0c5c-3a0d-4386-8e42-6f15c8e1b109",
-      "store": "mercadolivre",
-      "title": "Extensão Coibeu Wkc-541 10 Tomadas 2m 4 USB Bivolt",
-      "price": "39,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649347-MLB91577241345_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/13JMvf1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "extensão elétrica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T18:02:06.440Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

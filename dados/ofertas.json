@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fd86cc76-9c37-4192-a8b2-e2ead97ec0ab",
+      "store": "mercadolivre",
+      "title": "Garrafa de Água Mole Dobrável 350ml Soft Flask",
+      "price": "25,99",
+      "oldPrice": "78,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_927941-MLB119119394137_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/15DZCTM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "garrafa de água",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T19:29:14.900Z"
+    },
+    {
+      "id": "5bc7e86d-fbfe-4a4f-99a8-c0daca6c8c68",
+      "store": "mercadolivre",
+      "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\"",
+      "price": "179,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/135LLT1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T19:29:11.518Z"
+    },
+    {
       "id": "c4a9cc50-4f6c-47e9-8828-769b14273000",
       "store": "mercadolivre",
       "title": "SAPATEIRA 9 PRATELEIRAS TNT",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-05T21:30:13.569Z"
-    },
-    {
-      "id": "bd49be5b-f02f-4172-90f6-c7014029c751",
-      "store": "amazon",
-      "title": "Samsung Galaxy S25 FE 128GB Jetblack",
-      "price": "2.699,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51ydsfiGvOL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FTC96JJ5?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T21:04:55.831Z"
-    },
-    {
-      "id": "e4358a1c-69ef-4728-97ae-127cc01fc731",
-      "store": "mercadolivre",
-      "title": "Memória RAM ADATA XPG Spectrix 16GB 3200MHz Branco",
-      "price": "1.383,00",
-      "oldPrice": "1.705,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_853389-MLA109742326149_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1TJogtu",
-      "coupon": "LARCONECTADO",
-      "couponInfo": "R$18 OFF",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T20:49:42.225Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

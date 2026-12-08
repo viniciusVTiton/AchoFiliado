@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c4a9cc50-4f6c-47e9-8828-769b14273000",
+      "store": "mercadolivre",
+      "title": "SAPATEIRA 9 PRATELEIRAS TNT",
+      "price": "52,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_635979-MLA101185560019_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1xycwiB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sapateira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T19:13:59.059Z"
+    },
+    {
+      "id": "0007b8a8-687b-4f45-87e8-ccb26b65c37b",
+      "store": "mercadolivre",
+      "title": "Central Multimídia Espelhamento 1 Din 7 MP5 USB",
+      "price": "169,00",
+      "oldPrice": "389,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_787840-MLB114538478646_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/28yCGTq",
+      "coupon": "MELIUM",
+      "couponInfo": "15% OFF · acima de R$159, limitado a R$30",
+      "category": "central multimídia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T19:13:55.898Z"
+    },
+    {
       "id": "d082dd58-553b-4391-9f20-d8235024ab66",
       "store": "shopee",
       "title": "Cinto de Corrida Elástico Unissex",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T20:49:42.225Z"
-    },
-    {
-      "id": "5c0bb3ed-bdff-40cd-8113-5dbf7c134424",
-      "store": "mercadolivre",
-      "title": "Short Selene Feminino Sem Costura",
-      "price": "44,95",
-      "oldPrice": "109,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_993093-MLB100787717320_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/34myLEZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T20:47:42.163Z"
-    },
-    {
-      "id": "d7a2fda3-1028-498c-80d4-625d047fe5be",
-      "store": "mercadolivre",
-      "title": "Caixa De Som Bluetooth 50w Rgb Tws",
-      "price": "108,00",
-      "oldPrice": "204,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_756332-MLB119172473980_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1ay7HsP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T20:34:25.491Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

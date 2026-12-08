@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
+      "store": "mercadolivre",
+      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+      "price": "20,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2nSHqFU",
+      "coupon": "HORADOCUPOM",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T00:38:32.749Z"
+    },
+    {
+      "id": "8215741a-e192-4db9-9283-074dfa4f2fe1",
+      "store": "mercadolivre",
+      "title": "Teclado Fio AJazz AK820 Interruptor Vermelho Chave PBT",
+      "price": "210,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_776275-MLA106925855971_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vFPD96",
+      "coupon": "PROMOMELI",
+      "couponInfo": "R$6 OFF",
+      "category": "teclado mecânico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T00:34:44.942Z"
+    },
+    {
       "id": "33b282df-8499-4eb9-97be-3db3b9269b39",
       "store": "mercadolivre",
       "title": "Tênis Fila Sprint Feminino Esportivo Caminhada Confortável",
@@ -3214,20 +3246,6 @@
       "category": "",
       "groups": [],
       "addedAt": "2026-12-07T12:20:20.990Z"
-    },
-    {
-      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
-      "store": "mercadolivre",
-      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-      "price": "22,49",
-      "oldPrice": "59,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-O-calca-legging-fitness-zero-transparncia-cintura-alta-koenig.webp",
-      "affiliateUrl": "https://meli.la/2nSHqFU",
-      "coupon": "HORADOCUPOM",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "",
-      "groups": [],
-      "addedAt": "2026-12-02T16:57:52.629Z"
     },
     {
       "id": "425f7f9a-a2f8-46d3-838c-f4222f7bb946",

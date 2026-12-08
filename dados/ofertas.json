@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3812b155-a315-4a54-8f5e-3026efe49dc0",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Columbus Presidente Ergonômica Cinza Mesh",
+      "price": "327,00",
+      "oldPrice": "589,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2wxFnN7",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T21:01:15.301Z"
+    },
+    {
+      "id": "875f7ea6-df0c-44d1-a895-53f57fdd52ed",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO FITNESS POLIAMIDA FEMININO",
+      "price": "34,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_870798-MLB119366151287_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RFqQBL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macaquinho fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-08T21:01:02.166Z"
+    },
+    {
       "id": "aef07732-069b-4a18-813c-881a7b5b77e3",
       "store": "shopee",
       "title": "Suporte Articulado Zinnia Rust 100 17\" a 32\" - ZNO-RUST100-BL01 - Preto",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T23:55:33.392Z"
-    },
-    {
-      "id": "5fedc7bf-6761-4fc4-bf39-12467aa54b4e",
-      "store": "mercadolivre",
-      "title": "Soundcore C50i da Anker Fone de Ouvido Bluetooth 6.0 Open Ear FlexiClip Titânio",
-      "price": "299,00",
-      "oldPrice": "949,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_865958-MLA100010552115_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1XaoRcS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T23:47:18.243Z"
-    },
-    {
-      "id": "9e29ed50-47f2-48b3-95c7-720a82d3029a",
-      "store": "shopee",
-      "title": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC",
-      "price": "1.379,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
-      "affiliateUrl": "https://s.shopee.com.br/1BOSW5syCE",
-      "coupon": "",
-      "couponInfo": "5% OFF",
-      "category": "volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-05T23:40:17.759Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

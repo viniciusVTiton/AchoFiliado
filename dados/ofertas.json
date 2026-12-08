@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d1223567-a232-4b5d-9a11-57b676269d62",
+      "store": "mercadolivre",
+      "title": "Placa Mãe ASUS B650M AYW Wi-Fi B650 AM5 DDR5 mATX",
+      "price": "745,00",
+      "oldPrice": "809,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_711855-MLA100039534581_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2rdzSbn",
+      "coupon": "PROMOMELI",
+      "couponInfo": "8% OFF · R$15 OFF",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-08T02:06:19.238Z"
+    },
+    {
       "id": "9d57b8da-9eda-4c3c-a104-fb8fe47ef723",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Basike Bluetooth 5.3",
@@ -3202,22 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-05T15:30:00.077Z"
-    },
-    {
-      "id": "077e5141-d9a1-4800-bdaa-abf89ab7dba4",
-      "store": "mercadolivre",
-      "title": "Tênis Olympikus Veloz 3 Feminino",
-      "price": "227,69",
-      "oldPrice": "349,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_818022-MLA98420225192_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1RjcRw4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-05T15:15:01.350Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

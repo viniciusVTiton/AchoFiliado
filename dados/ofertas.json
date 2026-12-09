@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ee7c8607-5e91-4be0-a2aa-ab807f09ce7b",
+      "store": "mercadolivre",
+      "title": "Motorola VM34 Babá Eletrônica com Tela LCD 4.3\" – Branca",
+      "price": "200,00",
+      "oldPrice": "210,92",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_727688-MLU74859767650_032024-P.jpg",
+      "affiliateUrl": "https://meli.la/1MpbG7V",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "babá eletrônica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T21:00:43.683Z"
+    },
+    {
+      "id": "e26084f4-6374-4ae0-b8df-e650995add84",
+      "store": "mercadolivre",
+      "title": "Tênis Masculino Racer Comet 2",
+      "price": "168,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685397-MLB118913479289_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Pc7BzZ",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T20:52:01.890Z"
+    },
+    {
       "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
       "store": "amazon",
       "title": "Fone de Ouvido Sem Fio TWS Philips",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T18:32:18.512Z"
-    },
-    {
-      "id": "aaa73ac6-4955-439d-9855-b4afc7b7bcea",
-      "store": "mercadolivre",
-      "title": "Smart TV PRO LG 65\" 4K UHD AI",
-      "price": "3.459,00",
-      "oldPrice": "5.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_695281-MLA115403895560_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1kxgRVY",
-      "coupon": "KFMELI",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T18:29:03.714Z"
-    },
-    {
-      "id": "ff827f2a-4ddb-42a6-8185-5503483ecb11",
-      "store": "mercadolivre",
-      "title": "CAFÉ EM PÓ CREME DE AVELÃ 3.0",
-      "price": "150,00",
-      "oldPrice": "216,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_789045-MLA118415503260_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RKfAbC",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "café",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T18:17:04.613Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

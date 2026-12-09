@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "246cd30a-e8e4-40a2-992f-b7f9abb5e2c4",
+      "store": "amazon",
+      "title": "Controle DualSense PS5 Edição Limitada Marathon",
+      "price": "428,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/611LeN-YLJL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GJFVK6QV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T20:30:10.725Z"
+    },
+    {
+      "id": "7d8fa10f-89f0-4a25-9882-3a3c4df53b7b",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Esportivo UV400 | CORRIDA | lente leve",
+      "price": "59,99",
+      "oldPrice": "229,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828282-MLB108376480387_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1KzAX4B",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T20:21:29.558Z"
+    },
+    {
       "id": "6a54a250-8537-4b76-a57c-069cd5150f6c",
       "store": "shopee",
       "title": "Console Nintendo Switch 2 + EA Sports FC 27",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T18:13:56.021Z"
-    },
-    {
-      "id": "f9df1546-7e97-4dcf-91ae-f7dd9992b152",
-      "store": "mercadolivre",
-      "title": "CAMISETAS MASCULINAS DRY 3UN",
-      "price": "72,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_619645-MLB103998556775_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1oQzTHj",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "camiseta esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T18:01:49.616Z"
-    },
-    {
-      "id": "0c0a60f2-ec29-4c74-ad53-fd1a36e32555",
-      "store": "mercadolivre",
-      "title": "Console PlayStation 5",
-      "price": "186,00",
-      "oldPrice": "227,71",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_968322-MLB121665855197_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2SdU2MX",
-      "coupon": "Y5MELI",
-      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
-      "category": "jogo de playstation",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T17:58:36.182Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e9bba630-53d1-44d6-9e42-3f46fdfc22e5",
+      "store": "mercadolivre",
+      "title": "Máquina Kemei KM-1845 Sem Fio Recarregável",
+      "price": "71,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_656233-MLA115253747448_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2j8odq3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "máquina de barbear",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T23:32:32.455Z"
+    },
+    {
+      "id": "0c148b93-d403-4377-820f-8d5ae1aa787c",
+      "store": "mercadolivre",
+      "title": "KIT MEIAS INVISÍVEIS ALGODÃO MASCULINO",
+      "price": "41,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608204-MLB98664300606_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2fgTyBR",
+      "coupon": "SEUCUPOM",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T23:24:37.437Z"
+    },
+    {
       "id": "ab23d174-6198-4448-8950-8e6327c88ef2",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Basike TWS Esportivo",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T21:01:21.392Z"
-    },
-    {
-      "id": "c9f2334f-b007-433b-a9f9-82cbd9811f34",
-      "store": "mercadolivre",
-      "title": "SACO PARA LAVAR SAPATOS 2 UNIDADES",
-      "price": "29,00",
-      "oldPrice": "47,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_650145-MLB109036495350_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/147C8XZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "saco para lavar sapatos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T20:49:39.227Z"
-    },
-    {
-      "id": "dccd15d6-beee-4dca-a7ed-18f848fbf7e7",
-      "store": "mercadolivre",
-      "title": "Microfone Gamer Dinâmico Havit GK71 USB XLR RGB",
-      "price": "216,00",
-      "oldPrice": "239,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_601892-MLA105890204504_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2VvRVN8",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "microfone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T20:46:08.960Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

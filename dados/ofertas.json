@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4853a87e-c790-43a5-9171-c473ba15e211",
+      "store": "mercadolivre",
+      "title": "Creatine Protein Bar 12 Un 45g Dark Lab Sabor Frutas vermelhas",
+      "price": "78,92",
+      "oldPrice": "179,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_995393-MLA100021829499_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2WS9bb3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra de proteína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T14:23:46.000Z"
+    },
+    {
+      "id": "a863105e-b100-4435-a107-64a97021a5ac",
+      "store": "amazon",
+      "title": "Console Nintendo Switch Bundle Super Mario Bros",
+      "price": "1.620",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
+      "coupon": "PEGAOSWITCH",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T14:23:41.997Z"
+    },
+    {
       "id": "9abb04f6-f807-48bd-8046-850a9648c582",
       "store": "mercadolivre",
       "title": "SHORT SEM COSTURA FEMININO ZERO TRANSPARÊNCIA",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T12:23:33.582Z"
-    },
-    {
-      "id": "49cb0c1e-84a5-4273-9c30-070cb05c356b",
-      "store": "amazon",
-      "title": "Headset Gamer Redragon Zeus Lite P3 - H510-LT - Preto",
-      "price": "130,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61pvhJpLRRL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F1C3MRMF?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T01:21:17.184Z"
-    },
-    {
-      "id": "ce284952-d1e1-4e29-9a7e-560d07af7386",
-      "store": "amazon",
-      "title": "Mouse Gamer Sem Fio Logitech G703 LIGHTSPEED RGB LIGHTSYNC",
-      "price": "303,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51fgVUBaPRL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07W8X4F48?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T01:06:16.660Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

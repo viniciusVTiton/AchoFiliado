@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "775551ff-da68-40d3-a528-7260e2f1187e",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G CHOCOLATE",
+      "price": "166,00",
+      "oldPrice": "373,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_683095-MLA116188539817_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/346zwpg",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "proteína em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T12:52:09.797Z"
+    },
+    {
+      "id": "df044fde-1bc0-4027-a8f1-705afb48bfab",
+      "store": "mercadolivre",
+      "title": "Cadeira De Escritório Ergonômica Mônaco Luvinco",
+      "price": "862,00",
+      "oldPrice": "1.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1V11yPP",
+      "coupon": "M9MELI",
+      "couponInfo": "",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T12:52:07.835Z"
+    },
+    {
       "id": "fd6323d9-c342-4666-a448-935488319b5c",
       "store": "mercadolivre",
       "title": "Tênis Fila Racer Carbon 3 com Placa de Carbono",
@@ -1779,22 +1811,6 @@
       "addedAt": "2026-12-07T22:36:29.448Z"
     },
     {
-      "id": "df044fde-1bc0-4027-a8f1-705afb48bfab",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Ergonômica Mônaco WT07 Malha Respirável Suporte Lombar Ajustável 200kg",
-      "price": "950,00",
-      "oldPrice": "1.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1V11yPP",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T22:32:41.175Z"
-    },
-    {
       "id": "9f7fd953-744a-4e96-83e4-5d6119eb8c8e",
       "store": "mercadolivre",
       "title": "CASACO CORTA VENTO UNISSEX",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T23:06:59.332Z"
-    },
-    {
-      "id": "80072c40-160e-47c3-8bcc-1d34764b2179",
-      "store": "mercadolivre",
-      "title": "Garmin Forerunner 170 (Black / Amp Yellow)",
-      "price": "1.941,00",
-      "oldPrice": "2.800,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_613537-MLA114223419053_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2aB6zmn",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T23:01:45.557Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "54b84da8-18f8-4693-a9b6-4f1db1ea0a2c",
+      "store": "mercadolivre",
+      "title": "Carregador Power Bank 20000mAh Portátil Turbo",
+      "price": "93,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_955684-MLA122881419257_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1HSE3L9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T01:04:52.753Z"
+    },
+    {
       "id": "f8953ed7-d44c-4833-9c19-34169a01b5da",
       "store": "mercadolivre",
       "title": "KIT 4 SHORTS 2 EM 1 MASCULINO",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T21:45:27.047Z"
-    },
-    {
-      "id": "0d2f7d8b-bf0d-4c62-b656-2a776d2eaecc",
-      "store": "amazon",
-      "title": "Controle DualSense Edição Limitada Lisa do BLACKPINK",
-      "price": "492,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/610QC5o6zIL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HKMD27WX?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T21:30:39.781Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

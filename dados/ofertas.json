@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy Watch8 (bluetooth, 44 mm) preto",
+      "price": "910,60",
+      "oldPrice": "3.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2dcP1Sh",
+      "coupon": "15OFFWATCH",
+      "couponInfo": "15% OFF · acima de R$1.000, limitado a R$210",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T12:21:50.803Z"
+    },
+    {
       "id": "2a259dd5-449c-499f-9999-d00b845bf894",
       "store": "mercadolivre",
       "title": "Galaxy Tab A11, 64/4GB",
@@ -1232,23 +1249,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T16:35:20.984Z"
-    },
-    {
-      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
-      "store": "mercadolivre",
-      "title": "RELÓGIO INTELIGENTE 44 MM",
-      "price": "1.070,00",
-      "oldPrice": "3.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dcP1Sh",
-      "coupon": "15OFFWATCH",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T16:20:07.925Z"
     },
     {
       "id": "5c06a91d-77ba-435d-a203-3d6096888b66",

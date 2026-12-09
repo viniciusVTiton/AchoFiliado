@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "2a259dd5-449c-499f-9999-d00b845bf894",
+      "store": "mercadolivre",
+      "title": "Galaxy Tab A11, 64/4GB",
+      "price": "892,00",
+      "oldPrice": "1.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773027-MLA120614956403_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rJh7Bb",
+      "coupon": "M9MELI",
+      "couponInfo": "",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T12:21:46.229Z"
+    },
+    {
       "id": "367f85e2-2b80-45f1-bbca-d5ebcda29a22",
       "store": "amazon",
       "title": "Monitor Gamer TCL 25\" QHD MiniLED 180Hz 25G64",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T22:46:30.512Z"
-    },
-    {
-      "id": "b5c4ae0e-0062-491e-bafc-1cd8295f0c56",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Boombox Philco Extreme Bluetooth V.5.4 300W PBX01",
-      "price": "755,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_628373-MLA99520261698_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1g8utdq",
-      "coupon": "PROMOTECH",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T22:36:44.310Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "43212be7-017d-48ae-b42f-2befba73f2a6",
+      "store": "mercadolivre",
+      "title": "Monitor AOC AGON G50 27\" 144Hz G-SYNC",
+      "price": "727,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_922246-MLA99988034526_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1HHeBLX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T19:59:41.144Z"
+    },
+    {
+      "id": "96cd250c-bc6e-4fd8-b370-66a2ecf15617",
+      "store": "mercadolivre",
+      "title": "BONÉ ADIDAS DEFENDER 5PNL",
+      "price": "122,00",
+      "oldPrice": "149,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_703044-MLB123122460129_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/14KGNvg",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "boné",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T19:51:00.494Z"
+    },
+    {
       "id": "0552bd65-1f6a-4f45-94bc-f870909fe5b4",
       "store": "amazon",
       "title": "Bundle PS5 com Leitor Astro Bot + Gran Turismo",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T17:43:30.543Z"
-    },
-    {
-      "id": "9cb5f5a0-7f1b-479f-9511-682143239239",
-      "store": "mercadolivre",
-      "title": "Conjunto Academia Feminino Short Top",
-      "price": "74,00",
-      "oldPrice": "139,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1cAj337",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T17:31:19.955Z"
-    },
-    {
-      "id": "630d8bb0-cb9b-48a4-ada8-cd62ebc2461f",
-      "store": "mercadolivre",
-      "title": "Headset Titorion Mintak Pro Tri-Mode",
-      "price": "202,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_958246-MLA105361306359_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1xUTQeR",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T17:28:17.300Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

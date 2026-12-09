@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "cd132d6f-1ec7-4bbc-9524-95f372c8e67d",
+      "store": "amazon",
+      "title": "Smart TV Hisense HI-QLED 4K 65\" 65Q6QV",
+      "price": "3.081,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81uh513gz+L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FL4VDVCV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T22:32:14.651Z"
+    },
+    {
+      "id": "b58c0bee-b339-43ab-a10e-3106654136a5",
+      "store": "mercadolivre",
+      "title": "PALATINOSE PURA 300G BAIXO IG",
+      "price": "34,00",
+      "oldPrice": "53,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_819725-MLA99604299194_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/17LsJDL",
+      "coupon": "QUEROOFF",
+      "couponInfo": "",
+      "category": "adoçante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T22:23:31.363Z"
+    },
+    {
       "id": "fb9ec284-882f-42ca-ae70-610aec45d677",
       "store": "amazon",
       "title": "Mouse sem fio Logitech M196 com Conexão Bluetooth - Branco",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T20:03:53.101Z"
-    },
-    {
-      "id": "2bcb8f16-9179-4bf4-8602-f79254b9246c",
-      "store": "amazon",
-      "title": "Samsung Smartwatch Galaxy Fit3 Grafite",
-      "price": "187,00",
-      "oldPrice": "349,00",
-      "image": "https://m.media-amazon.com/images/I/61o3-pf41tL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CVCLGV1W?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T20:00:34.459Z"
-    },
-    {
-      "id": "09881f1f-a68a-488b-b9aa-e62876a5aa90",
-      "store": "mercadolivre",
-      "title": "Gel de Carboidrato 25 Pro Energy c/ 10 unidades - Probiótica",
-      "price": "39,00",
-      "oldPrice": "110,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_914185-MLB111913215190_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1UsdyUQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de carboidrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T19:48:41.991Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

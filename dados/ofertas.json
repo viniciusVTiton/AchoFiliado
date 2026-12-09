@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fb9ec284-882f-42ca-ae70-610aec45d677",
+      "store": "amazon",
+      "title": "Mouse sem fio Logitech M196 com Conexão Bluetooth - Branco",
+      "price": "50,00",
+      "oldPrice": "79,00",
+      "image": "https://m.media-amazon.com/images/I/51Jrzb7QW4L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DN4DS94D?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T22:16:57.919Z"
+    },
+    {
+      "id": "dff7d434-d91a-4fce-8115-07277c28934d",
+      "store": "mercadolivre",
+      "title": "Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão",
+      "price": "77,99",
+      "oldPrice": "163,30",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.jpg",
+      "affiliateUrl": "https://meli.la/1s56r6d",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T22:08:18.995Z"
+    },
+    {
       "id": "d230d7ae-9aca-4eca-9488-b87de307671f",
       "store": "amazon",
       "title": "Apple iPhone 15 256 GB",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T19:48:41.991Z"
-    },
-    {
-      "id": "8d0a481c-2b6a-4f25-9f14-ad48c1a09bde",
-      "store": "mercadolivre",
-      "title": "Webcam 4K com Microfone Foco Automático 120°",
-      "price": "133,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_994544-MLB111312862178_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1N9FacH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "webcam",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T19:45:20.615Z"
-    },
-    {
-      "id": "8008ade5-6b2a-4352-a019-4bdd57b44453",
-      "store": "mercadolivre",
-      "title": "MULTIVITAMÍNICO 60 CÁPS",
-      "price": "26,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_732271-MLB107471121156_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2eUCSGS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "multivitamínico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T19:33:20.358Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

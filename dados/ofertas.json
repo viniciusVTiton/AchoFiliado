@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d00b2dd1-3cb3-4f9d-accb-026c0452da75",
+      "store": "mercadolivre",
+      "title": "CREATINA CÁPSULA 105G",
+      "price": "29,00",
+      "oldPrice": "58,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_833789-MLA100590939374_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1BcyF1N",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T14:54:31.799Z"
+    },
+    {
+      "id": "079fc177-8df2-439c-906d-90bd3481e009",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Acer 27\" Nitro KG0 Full HD 144Hz 1ms",
+      "price": "565,00",
+      "oldPrice": "999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_991423-MLA118254772481_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ocdNtE",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T14:54:08.235Z"
+    },
+    {
       "id": "77994bf4-4fee-4099-bd31-e15a8991d341",
       "store": "mercadolivre",
       "title": "CALÇAS JOGGER TACTEL ELASTANO",
@@ -3061,22 +3093,6 @@
       "addedAt": "2026-12-07T14:09:56.165Z"
     },
     {
-      "id": "d00b2dd1-3cb3-4f9d-accb-026c0452da75",
-      "store": "mercadolivre",
-      "title": "Creatina Integralmédica Hardcore em cápsula Sem sabor x 105g de 120 un",
-      "price": "29,99",
-      "oldPrice": "78,89",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_833789-MLA100590939374_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1BcyF1N",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T13:57:42.678Z"
-    },
-    {
       "id": "152eab6a-5582-4e23-91c6-c1f3f73a21ba",
       "store": "mercadolivre",
       "title": "Lista de Games PS5 em Oferta",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T12:53:38.336Z"
-    },
-    {
-      "id": "b460d507-3613-479a-a068-7dfdd3c68558",
-      "store": "amazon",
-      "title": "PlayStation 5 Edição Digital - Edição Limitada Marvel's Wolverine",
-      "price": "4.949,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
-      "coupon": "15MARVEL",
-      "couponInfo": "15% OFF",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T12:38:36.417Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "08169cdc-1827-4a18-9ce3-cdad97512815",
+      "store": "amazon",
+      "title": "Processador AMD Ryzen 5 5500 3.6GHz Cache 16MB AM4",
+      "price": "453,00",
+      "oldPrice": "799,00",
+      "image": "https://m.media-amazon.com/images/I/51So7GoGvxL._AC_SL1384_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09VCJ171S?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T21:46:26.896Z"
+    },
+    {
+      "id": "b0fde93e-b127-4330-b059-fdfd89816947",
+      "store": "shopee",
+      "title": "Regata Feminina Alça Fina Poliamida Premium com Bojo Removível",
+      "price": "54,95",
+      "oldPrice": "99,91",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6VQ572iYsD?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T21:37:44.402Z"
+    },
+    {
       "id": "bcfcebdc-12f2-4e03-bef4-f9758d91851f",
       "store": "mercadolivre",
       "title": "Mini Caixa de Som Bluetooth Portátil TWS 20W",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T19:18:06.399Z"
-    },
-    {
-      "id": "5667443d-d77e-4dcf-a416-33faaad34d30",
-      "store": "mercadolivre",
-      "title": "Babá Eletrônica Monitor 2.4 Sem Fio Zoom Baby On Maxi Baby",
-      "price": "178,00",
-      "oldPrice": "447,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_900181-MLA100655071871_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VpyFX6",
-      "coupon": "HORADABRINCADEIRA",
-      "couponInfo": "12% OFF · acima de R$129, limitado a R$50",
-      "category": "babá eletrônica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T19:14:49.701Z"
-    },
-    {
-      "id": "71f8a945-2409-4d4c-8266-d6f99d67cb81",
-      "store": "mercadolivre",
-      "title": "Relógio Smartwatch GPS IP68",
-      "price": "178,00",
-      "oldPrice": "599,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_631327-MLA115895643410_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1JBKb8j",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T19:02:50.720Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

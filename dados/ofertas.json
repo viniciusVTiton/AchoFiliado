@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e21ecb94-dbc4-4bd7-bb6a-bd7c66744d38",
+      "store": "mercadolivre",
+      "title": "Mixer Elétrico Portátil 2 em 1 Recarregável",
+      "price": "20,49",
+      "oldPrice": "89,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_790142-MLA121249881598_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2gnmcaH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mixer elétrico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T13:22:42.541Z"
+    },
+    {
+      "id": "a6ad33e9-bcec-480e-abc8-bb087aa263a7",
+      "store": "mercadolivre",
+      "title": "Placa de Vídeo XFX RX 9050 8GB GDDR6",
+      "price": "2.249,00",
+      "oldPrice": "3.168,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_760206-MLA118145374031_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/17gaYkh",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T13:22:38.887Z"
+    },
+    {
       "id": "f72901b3-1379-482a-939d-939fb675e0b6",
       "store": "mercadolivre",
       "title": "CAMISETAS DRY 5 UNISSEX",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T23:37:31.925Z"
-    },
-    {
-      "id": "16b5ab67-0837-4d90-85ec-29efa91580b2",
-      "store": "mercadolivre",
-      "title": "Garmin Forerunner 255 (Preto)",
-      "price": "1.889,00",
-      "oldPrice": "2.500,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_808648-MLA99474135378_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2o4Yq45",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T23:32:16.750Z"
-    },
-    {
-      "id": "ca09ef6c-9b19-4048-b93d-94b6a20eb059",
-      "store": "mercadolivre",
-      "title": "Projetor Portátil 4K HD",
-      "price": "151,00",
-      "oldPrice": "349,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828936-MLB88748640584_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/2rqGt6E",
-      "coupon": "MELIB5",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "projetor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T23:22:14.920Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a7c58bef-1c16-4927-97fc-27d4dc4f7a59",
+      "store": "amazon",
+      "title": "Headset sem fio PlayStation PULSE Elite – Midnight Black",
+      "price": "766,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61dHx9xitSL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DSWL1FH8?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T18:43:22.520Z"
+    },
+    {
+      "id": "fb49fd56-b5d9-4aa7-a96c-686752045630",
+      "store": "mercadolivre",
+      "title": "KIT CAMISAS DRY-FIT MASCULINO",
+      "price": "110,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SsG1Us",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "camisa dry-fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T18:34:40.562Z"
+    },
+    {
       "id": "8da8a24c-a860-489b-af03-1603258d993a",
       "store": "mercadolivre",
       "title": "Smart TV Samsung 50\" Crystal UHD 4K",
@@ -3200,39 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T16:30:18.353Z"
-    },
-    {
-      "id": "375bd3e2-616e-4624-8466-fb57256b5b0d",
-      "store": "mercadolivre",
-      "title": "Combo Samsung Galaxy A57 5G (128GB) Cinza + Galaxy Watch9 BT 40mm Grafite",
-      "price": "2.213,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_630869-MLA121683110201_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/25uTGXp",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T16:27:16.943Z"
-    },
-    {
-      "id": "3e766b03-2524-4524-bdea-e8173a4b3a56",
-      "store": "mercadolivre",
-      "title": "CALÇA LEGGING FLARE FEMININA",
-      "price": "25,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_931919-MLB90651292121_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VPBDQS",
-      "coupon": "LEVEAGORA25",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T16:15:03.281Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

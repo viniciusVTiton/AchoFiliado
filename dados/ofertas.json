@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4008a0c2-e4d8-4e62-9c7a-fabc0f35aa41",
+      "store": "amazon",
+      "title": "Controle DualSense Edição Especial Wolverine",
+      "price": "489,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71wLTytvfZL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF1FBXSL?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T02:21:08.989Z"
+    },
+    {
       "id": "e83b9d6d-65ff-4a9a-8224-90bbc936b7c4",
       "store": "shopee",
       "title": "Smart TV QLED 4K Toshiba 50M450RS",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T22:21:27.983Z"
-    },
-    {
-      "id": "fd5602a1-717f-4bd7-a33b-61894987a9f5",
-      "store": "mercadolivre",
-      "title": "Proteína bovina isolada Shark Pro Whey Beef Zero Lac 900G sabor Frutas tropicais",
-      "price": "134,01",
-      "oldPrice": "148,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_950045-MLA109025535971_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BTfbW4",
-      "coupon": "CUIDADOESSENCIAL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T22:15:59.507Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

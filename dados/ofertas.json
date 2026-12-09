@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "cd14a49d-1f2b-4b5b-aa84-ff8ad38c4f9f",
+      "store": "mercadolivre",
+      "title": "SSD M.2 500GB WD Green SN350 2280",
+      "price": "579,00",
+      "oldPrice": "629,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Fk5ssX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T00:04:21.010Z"
+    },
+    {
+      "id": "dd6a5fb7-aa43-4acf-86b0-558cab938924",
+      "store": "mercadolivre",
+      "title": "Cinta Cardíaca Igpsport HR50 Bluetooth ANT+",
+      "price": "242,40",
+      "oldPrice": "399,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733051-MLB117360861421_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Dz3tLT",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cinta cardíaca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T00:04:06.422Z"
+    },
+    {
       "id": "e8f524bd-1675-4986-ab85-a66d8dd2a42f",
       "store": "mercadolivre",
       "title": "Notebook Gamer ASUS TUF Gaming A16 Ryzen 7 RTX 4050 16GB RAM 512GB SSD - FA607NUQ-RL167",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T20:44:26.691Z"
-    },
-    {
-      "id": "293b92fb-2f49-4f37-b4b5-48bf7a2cc296",
-      "store": "shopee",
-      "title": "Faixa de Cabelo Esportiva Antiderrapante | suor longe do olho",
-      "price": "15,38",
-      "oldPrice": "21,96",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/AKciohsgKG?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "faixa de cabelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T20:29:11.661Z"
-    },
-    {
-      "id": "c914e375-02dd-44be-819b-01ab7c073045",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Samsung Essential S3 27\" FHD 120Hz 5ms VA",
-      "price": "662,00",
-      "oldPrice": "983,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733778-MLB117108480192_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1V4M5at",
-      "coupon": "PROMOTECH",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T20:26:24.455Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

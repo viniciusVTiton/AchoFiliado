@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bcfcebdc-12f2-4e03-bef4-f9758d91851f",
+      "store": "mercadolivre",
+      "title": "Mini Caixa de Som Bluetooth Portátil TWS 20W",
+      "price": "38,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_889501-MLA118291299304_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2pekDZb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T21:31:17.329Z"
+    },
+    {
+      "id": "76572575-5944-4d40-9cfd-b1c4e89d0004",
+      "store": "mercadolivre",
+      "title": "TERMOGÊNICO 210MG 120CAPS",
+      "price": "40,00",
+      "oldPrice": "70,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_775206-MLA99638334974_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1YqzYv3",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T21:22:28.729Z"
+    },
+    {
       "id": "1aa58f6b-9016-48b1-b853-61bdce91f0f0",
       "store": "mercadolivre",
       "title": "Fonte Cooler Master MWE Gold 650W V3 80 Plus Gold",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T19:02:50.720Z"
-    },
-    {
-      "id": "98979d4a-3b65-4b66-a53b-f901e7fc9007",
-      "store": "mercadolivre",
-      "title": "Suporte de Mesa para TV/Monitor de 17\" até 30\" Preto NB F80",
-      "price": "97,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2BU5ptM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte de monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T18:59:34.160Z"
-    },
-    {
-      "id": "09e766b8-553d-4695-b57d-978e3f245ac5",
-      "store": "mercadolivre",
-      "title": "Tênis Impermeável Masculino De Caminhada Nh100 Quechua",
-      "price": "279,99",
-      "oldPrice": "379,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_988719-MLB91143599169_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/2De24Le",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "tênis de caminhada",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T18:47:37.867Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

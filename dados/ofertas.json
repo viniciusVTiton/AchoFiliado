@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "cea6dd5d-b05a-4ce6-a621-7a1b5931e8ea",
+      "store": "mercadolivre",
+      "title": "Smartwatch Bazik Prime S35 Ultra Max",
+      "price": "141,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_933472-MLA99451552556_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1CcBawU",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T17:42:22.160Z"
+    },
+    {
+      "id": "ed617eb2-5c02-4a18-b4a2-aefc68b6d224",
+      "store": "mercadolivre",
+      "title": "Bermuda Térmica Masculina com Bolso | CORRIDA | anti assadura",
+      "price": "41,22",
+      "oldPrice": "139,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901243-MLB122187040943_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TzsQv1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T17:33:37.917Z"
+    },
+    {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",
       "store": "mercadolivre",
       "title": "Processador Intel Core i7-6700K 4.0GHz Gamer Para PC Cache 8MB DDR3 DDR4",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T15:41:28.921Z"
-    },
-    {
-      "id": "f4988a33-5956-4d8c-9232-a8ff17bf5d20",
-      "store": "mercadolivre",
-      "title": "MEIA 3/4 PUMA ALTA COMPRESSÃO CANO LONGO",
-      "price": "28,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875009-MLB115436398592_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Mva1U7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T15:29:16.362Z"
-    },
-    {
-      "id": "7ed4b033-35d4-4a1d-8ccd-a0429a1bb437",
-      "store": "amazon",
-      "title": "Relógio Smartwatch Bettdow FB051 AI Esportivo GPS 1.28",
-      "price": "115,00",
-      "oldPrice": "199,00",
-      "image": "https://m.media-amazon.com/images/I/61fkN95uKfL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FW5JZM9P?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio esportivo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T15:26:13.119Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

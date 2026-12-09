@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b4354c09-c870-4e84-82a6-6c4fe8874453",
+      "store": "amazon",
+      "title": "Philips Headphone Bluetooth com Microfone, até 55 horas de bateria",
+      "price": "109,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51BmQ8K9sML._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FJMHMCBZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T22:56:29.145Z"
+    },
+    {
+      "id": "b1c27f4b-fa1b-4047-b344-65e1709bf131",
+      "store": "mercadolivre",
+      "title": "WHEY CONCENTRADO 900G",
+      "price": "133,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_624703-MLA113724395816_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TNM6Fh",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "proteína em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T22:54:02.494Z"
+    },
+    {
       "id": "e248540b-5333-45dc-ba5a-8881a394d159",
       "store": "mercadolivre",
       "title": "PROTETOR SOLAR FACIAL FPS 60 30ML",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T20:30:52.360Z"
-    },
-    {
-      "id": "5bf9a75d-d0c0-41b2-98ef-47e848199e37",
-      "store": "mercadolivre",
-      "title": "Fone Soundcore AeroFit Open-Ear",
-      "price": "484,03",
-      "oldPrice": "999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_933033-MLA100899973668_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2W7VQNf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T20:19:08.481Z"
-    },
-    {
-      "id": "8365345f-9419-4c11-9eb0-99a77c7368fd",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 9600X",
-      "price": "1.395,00",
-      "oldPrice": "1.495,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_663745-MLA99988664359_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2hQxXuK",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T20:15:38.363Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

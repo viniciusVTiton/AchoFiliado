@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f038e06d-7143-4b65-ad70-3cd5ab642a2d",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Eardbud AIWA AWS-EB-05-B Bluetooth IPX4",
+      "price": "84,90",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980288-MLA99966340125_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1VYLwvs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T16:17:19.608Z"
+    },
+    {
+      "id": "707e6d12-15ed-4674-b454-515bd068e3af",
+      "store": "mercadolivre",
+      "title": "Mesa Gamer Industrial 150cm Preto",
+      "price": "279,00",
+      "oldPrice": "325,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JaSvKY",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "escrivaninha gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T16:10:47.339Z"
+    },
+    {
       "id": "f217d4e3-0d14-42b2-a93d-5f26773fe54f",
       "store": "mercadolivre",
       "title": "SMARTWATCH 40MM PRATEADO",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T14:12:57.826Z"
-    },
-    {
-      "id": "278cd06f-2fa6-4df3-b454-93d2de966603",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Ergonômica Mulltx B500",
-      "price": "340,00",
-      "oldPrice": "526,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_867915-MLA120826623019_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yDMfHA",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T14:09:56.165Z"
-    },
-    {
-      "id": "152eab6a-5582-4e23-91c6-c1f3f73a21ba",
-      "store": "mercadolivre",
-      "title": "Lista de Games PS5 em Oferta",
-      "price": "165,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_929013-MLB97209173646_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/27npbtq",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "jogo de playstation",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T13:54:52.141Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

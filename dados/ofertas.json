@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
+      "store": "amazon",
+      "title": "Fone de Ouvido Sem Fio TWS Philips",
+      "price": "99,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41fLbiUk-cL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVMZVMYQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T01:20:06.559Z"
+    },
+    {
       "id": "54b84da8-18f8-4693-a9b6-4f1db1ea0a2c",
       "store": "mercadolivre",
       "title": "Carregador Power Bank 20000mAh Portátil Turbo",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T21:51:25.351Z"
-    },
-    {
-      "id": "f5197631-44b5-4e4d-b082-90891646f329",
-      "store": "mercadolivre",
-      "title": "Kit 2 Pochetes Esportivas Estocasa | KIT COM 2 | celular e chave",
-      "price": "27,90",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826696-MLA118156849682_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qjwJT8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pochete esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T21:45:27.047Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

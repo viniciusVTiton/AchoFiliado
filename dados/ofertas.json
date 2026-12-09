@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ba61c249-23a8-4312-bb0a-c82352520468",
+      "store": "mercadolivre",
+      "title": "MOCHILA CARGUEIRA 70L",
+      "price": "95,00",
+      "oldPrice": "239,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_945618-MLB115789804370_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QL6kwa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila de viagem",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T17:03:09.569Z"
+    },
+    {
+      "id": "dc621162-111d-4189-92c7-6a8ab662478c",
+      "store": "mercadolivre",
+      "title": "Câmera de Segurança TP-Link Tapo C510W 360° com Visão Noturna Colorida",
+      "price": "228,00",
+      "oldPrice": "329,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_697635-MLA99933677779_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2pX5eNN",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T16:56:36.803Z"
+    },
+    {
       "id": "b4f6b879-df1c-44a5-8ed5-92a66dc9c67d",
       "store": "mercadolivre",
       "title": "Carb Up Gel Super Fórmula Açaí",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T14:58:43.823Z"
-    },
-    {
-      "id": "fd4f51eb-be44-42a8-af65-0003ba9ee503",
-      "store": "mercadolivre",
-      "title": "Memória RAM DDR4 8GB 3200MHz - UP Gamer",
-      "price": "450,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_791436-MLA111346192959_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2JveW6b",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T14:55:43.707Z"
-    },
-    {
-      "id": "1b160ce0-6aac-4c1e-acda-5be3d4d65621",
-      "store": "mercadolivre",
-      "title": "TÊNIS CASUAL MASCULINO UNISSEX KAPPA",
-      "price": "80,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_692628-MLB119722648743_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SeDdKA",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "tênis casual",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T14:43:28.840Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

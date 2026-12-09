@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "77994bf4-4fee-4099-bd31-e15a8991d341",
+      "store": "mercadolivre",
+      "title": "CALÇAS JOGGER TACTEL ELASTANO",
+      "price": "69,00",
+      "oldPrice": "112,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ThatrH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T14:39:13.330Z"
+    },
+    {
+      "id": "08bec7cb-cc87-48c1-8a27-b71975e6c910",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 5700, 3.7 GHz (4.6GHz Max Turbo)",
+      "price": "769,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.jpg",
+      "affiliateUrl": "https://meli.la/1nT8M65",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T14:38:57.444Z"
+    },
+    {
       "id": "4853a87e-c790-43a5-9171-c473ba15e211",
       "store": "mercadolivre",
       "title": "Creatine Protein Bar 12 Un 45g Dark Lab Sabor Frutas vermelhas",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T12:38:36.417Z"
-    },
-    {
-      "id": "660e8c72-4e36-408e-a888-076bbace3c1e",
-      "store": "mercadolivre",
-      "title": "TÊNIS CORRIDA AZUL-VERDE 41",
-      "price": "540,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_606390-MLB119773263645_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2toMxXt",
-      "coupon": "UDMELI",
-      "couponInfo": "5% OFF",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T12:23:37.266Z"
-    },
-    {
-      "id": "b03985df-27d3-4702-bcec-9ab7106701cd",
-      "store": "mercadolivre",
-      "title": "SSD M.2 1TB Sandisk Plus NVMe",
-      "price": "861",
-      "oldPrice": "1.039",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1dmyqqS",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T12:23:33.582Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

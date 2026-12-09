@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0fa57807-4db6-4a83-bd4d-4c07a4d869a0",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Ergonômica Arcanis Preta",
+      "price": "419,00",
+      "oldPrice": "439,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2aPorJc",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T18:58:42.160Z"
+    },
+    {
+      "id": "a173cce8-cee9-4069-96cf-b62f96a86b5e",
+      "store": "shopee",
+      "title": "CAMISETAS DRY MASCULINA 5 UNIDADES",
+      "price": "127,00",
+      "oldPrice": "249,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/3qPJkcHU2y?lp=aff",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "camisa dry-fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T18:49:55.534Z"
+    },
+    {
       "id": "a7c58bef-1c16-4927-97fc-27d4dc4f7a59",
       "store": "amazon",
       "title": "Headset sem fio PlayStation PULSE Elite – Midnight Black",
@@ -878,22 +910,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T01:50:37.722Z"
-    },
-    {
-      "id": "0fa57807-4db6-4a83-bd4d-4c07a4d869a0",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Ergonômica Arcanis Preta",
-      "price": "449,00",
-      "oldPrice": "469,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2aPorJc",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T01:35:23.925Z"
     },
     {
       "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
@@ -3216,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T16:42:30.661Z"
-    },
-    {
-      "id": "fea06ea1-8e6b-4e02-8a81-5364a4c4d69a",
-      "store": "mercadolivre",
-      "title": "Tênis Kappa Pulse Rx Unissex",
-      "price": "95,99",
-      "oldPrice": "289,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_747746-MLB114087021168_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2n2ugUM",
-      "coupon": "MELI0R",
-      "couponInfo": "20% OFF · acima de R$99, limitado a R$40",
-      "category": "tênis casual",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T16:30:18.353Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

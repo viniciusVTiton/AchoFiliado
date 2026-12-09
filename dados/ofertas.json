@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6a54a250-8537-4b76-a57c-069cd5150f6c",
+      "store": "shopee",
+      "title": "Console Nintendo Switch 2 + EA Sports FC 27",
+      "price": "3.679,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82592-muv60175ljpg2e",
+      "affiliateUrl": "https://s.shopee.com.br/3B9d3ERmZJ",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T20:14:57.706Z"
+    },
+    {
+      "id": "684634a9-6c0c-4e74-b254-fab917b072c7",
+      "store": "shopee",
+      "title": "Pochete Slim Esportiva para Corrida | impermeável",
+      "price": "14,99",
+      "oldPrice": "29,98",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/9pgWysmCtV?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T20:06:11.451Z"
+    },
+    {
       "id": "43212be7-017d-48ae-b42f-2befba73f2a6",
       "store": "mercadolivre",
       "title": "Monitor AOC AGON G50 27\" 144Hz G-SYNC",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T17:58:36.182Z"
-    },
-    {
-      "id": "1eedb7b4-222a-4d07-b8a3-cdebd698a2de",
-      "store": "mercadolivre",
-      "title": "CAMISETA TÉRMICA FEMININA MANGA LONGA PUMA",
-      "price": "89,00",
-      "oldPrice": "198,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_608560-MLB111589142161_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1oLGiQF",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "camiseta térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T17:46:34.115Z"
-    },
-    {
-      "id": "6054d34b-1c13-4e85-a125-5d6c4e883219",
-      "store": "amazon",
-      "title": "Fone De Ouvido Havit TW982",
-      "price": "67,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/5162LXQXQrL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DGGT9PLB?tag=viniachados0a-20",
-      "coupon": "15OFFELETRO",
-      "couponInfo": "15% OFF",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T17:43:30.543Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

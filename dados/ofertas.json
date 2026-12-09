@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "0fa57807-4db6-4a83-bd4d-4c07a4d869a0",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Ergonômica Arcanis Preta",
+      "price": "449,00",
+      "oldPrice": "469,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2aPorJc",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T01:35:23.925Z"
+    },
+    {
       "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
       "store": "amazon",
       "title": "Fone de Ouvido Sem Fio TWS Philips",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T22:00:42.369Z"
-    },
-    {
-      "id": "8ff0376c-de5f-4615-8621-b1655896bd5c",
-      "store": "amazon",
-      "title": "Controle sem fio PlayStation Dualshock 4",
-      "price": "199,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61kwdPH8+xL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07FN1MZBH?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T21:51:25.351Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

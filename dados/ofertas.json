@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "df67ae12-7c22-4de3-937d-35473f3d722a",
+      "store": "mercadolivre",
+      "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
+      "price": "24,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_718401-MLB80817900517_112024-P.jpg",
+      "affiliateUrl": "https://meli.la/1uebkc3",
+      "coupon": "MELIVALEMAIS",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T13:37:59.815Z"
+    },
+    {
+      "id": "121a6c5c-4231-46c4-aa95-2d20f4cde79c",
+      "store": "mercadolivre",
+      "title": "Caixa de Som PartyBox Club 120 JBL Bluetooth",
+      "price": "1.511,00",
+      "oldPrice": "3.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_756087-MLA96107733395_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2FUt2eV",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T13:37:55.572Z"
+    },
+    {
       "id": "e21ecb94-dbc4-4bd7-bb6a-bd7c66744d38",
       "store": "mercadolivre",
       "title": "Mixer Elétrico Portátil 2 em 1 Recarregável",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T00:02:48.303Z"
-    },
-    {
-      "id": "9c3f47fb-0dbc-457e-a96a-332f1273d06d",
-      "store": "mercadolivre",
-      "title": "Kit 3 Salt Reload Cápsulas de Sal",
-      "price": "74,90",
-      "oldPrice": "93,86",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_981182-MLA111446499568_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/19uf9hz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T23:47:30.886Z"
-    },
-    {
-      "id": "dc2ebf77-7c27-4419-b8c7-463e6be5d710",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Gamer Nitro Ergonômica Reclinável Couro Sintético",
-      "price": "499,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_822029-MLA107772756180_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2NbNoZ5",
-      "coupon": "4UMELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T23:37:31.925Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

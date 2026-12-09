@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "367f85e2-2b80-45f1-bbca-d5ebcda29a22",
+      "store": "amazon",
+      "title": "Monitor Gamer TCL 25\" QHD MiniLED 180Hz 25G64",
+      "price": "854,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/91P194qjQmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPDW9PLB?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T02:51:25.147Z"
+    },
+    {
       "id": "9c736c08-c77e-4a3e-b226-5192d1d020fe",
       "store": "amazon",
       "title": "Base de Carregamento Dualsense PlayStation 5",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T22:36:44.310Z"
-    },
-    {
-      "id": "11fa9987-dd99-4430-8f0d-a31c02bc2579",
-      "store": "mercadolivre",
-      "title": "Monitor Cardíaco Garmin HRM (Tam. M)",
-      "price": "679",
-      "oldPrice": "1.200",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_775535-MLA95682124648_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2HR4JJb",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor cardíaco",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T22:31:13.301Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

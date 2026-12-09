@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "9c736c08-c77e-4a3e-b226-5192d1d020fe",
+      "store": "amazon",
+      "title": "Base de Carregamento Dualsense PlayStation 5",
+      "price": "177,00",
+      "oldPrice": "249,00",
+      "image": "https://m.media-amazon.com/images/I/41y-G-g+dVL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09JH4PD8Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "base de carregamento",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T02:36:23.011Z"
+    },
+    {
       "id": "4008a0c2-e4d8-4e62-9c7a-fabc0f35aa41",
       "store": "amazon",
       "title": "Controle DualSense Edição Especial Wolverine",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T22:31:13.301Z"
-    },
-    {
-      "id": "3223aabe-e18a-4ca1-a191-5e73eb826553",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby Audio Wi-Fi HDR10",
-      "price": "2.843,00",
-      "oldPrice": "2.969,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1koH8W1",
-      "coupon": "MELIE9",
-      "couponInfo": "R$100 OFF, acima de R$999",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T22:21:27.983Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

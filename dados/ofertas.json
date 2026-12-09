@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fd6323d9-c342-4666-a448-935488319b5c",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Racer Carbon 3 com Placa de Carbono",
+      "price": "801,99",
+      "oldPrice": "1.199,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_615809-MLB113717771169_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/32e9SLV",
+      "coupon": "MELIVC",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T12:36:57.916Z"
+    },
+    {
+      "id": "7fbcb167-08c4-477d-83d4-97a116590d2c",
+      "store": "mercadolivre",
+      "title": "Power Bank Aurafit 20000mAh Preto 65W",
+      "price": "142,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mhdYp8",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T12:36:54.057Z"
+    },
+    {
       "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
       "store": "mercadolivre",
       "title": "Samsung Galaxy Watch8 (bluetooth, 44 mm) preto",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T23:01:45.557Z"
-    },
-    {
-      "id": "54d76e33-215d-4e9a-964b-29b565c50f97",
-      "store": "amazon",
-      "title": "Smartwatch Samsung Galaxy Watch8 40mm Bluetooth",
-      "price": "799,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61zc3QnQvcL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FDX5NC1G?tag=viniachados0a-20",
-      "coupon": "WATCHES100",
-      "couponInfo": "R$100 OFF",
-      "category": "relógio esportivo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T22:51:57.167Z"
-    },
-    {
-      "id": "c51b0c5c-8bee-42c9-9017-9cefc05957fc",
-      "store": "mercadolivre",
-      "title": "JBL Endurance Peak 4 Fone Bluetooth Esportivo",
-      "price": "649,00",
-      "oldPrice": "1.100,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_972932-MLA108909544866_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1EfKw5o",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T22:46:30.512Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

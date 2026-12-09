@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8330e6bb-c76d-48ca-8e62-425f1ab6a06c",
+      "store": "mercadolivre",
+      "title": "Mouse Gamer Machenike M7 Pro Com Fio e RGB",
+      "price": "31,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_943885-MLA99506680428_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1CTGweu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T19:29:10.745Z"
+    },
+    {
+      "id": "401c7a54-2344-4e6e-8937-e82990a3b4f7",
+      "store": "mercadolivre",
+      "title": "TÊNIS KAPPA MASCULINO FEMININO",
+      "price": "82,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_808109-MLB113427177563_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mxK5hG",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "tênis casual",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T19:20:28.836Z"
+    },
+    {
       "id": "8d3bcfbf-7845-42b4-9141-6b834d6817af",
       "store": "amazon",
       "title": "Base de Carregamento do Controle PlayStation VR2 Sense",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T17:13:02.934Z"
-    },
-    {
-      "id": "996de87f-0bd4-4049-8fdf-c4c135128ac8",
-      "store": "mercadolivre",
-      "title": "COPO TÉRMICO CERVEJA 354ML",
-      "price": "61,00",
-      "oldPrice": "135,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_753346-MLA112194065177_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/16g9NNz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "copo térmico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T17:00:46.388Z"
-    },
-    {
-      "id": "d15b944b-3bcb-422e-a403-5e068b4c9698",
-      "store": "mercadolivre",
-      "title": "SSD M.2 500GB WD Green SN350 2280",
-      "price": "526,00",
-      "oldPrice": "649,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ovxcFg",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T16:57:47.946Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

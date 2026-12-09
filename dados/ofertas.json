@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "30d3e5bf-701c-46de-ba7b-a76212204313",
+      "store": "mercadolivre",
+      "title": "ÓCULOS ESPORTIVO UV400 CICLISMO",
+      "price": "64,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_955280-MLB112441171815_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DfJdwN",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T23:39:52.104Z"
+    },
+    {
       "id": "e9bba630-53d1-44d6-9e42-3f46fdfc22e5",
       "store": "mercadolivre",
       "title": "Máquina Kemei KM-1845 Sem Fio Recarregável",
@@ -3216,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T21:16:24.117Z"
-    },
-    {
-      "id": "50b6954c-c751-45e7-8147-d78b77f33f55",
-      "store": "amazon",
-      "title": "Roku Streaming Stick HD 2025",
-      "price": "189,00",
-      "oldPrice": "299,00",
-      "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "streaming stick",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T21:01:21.392Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

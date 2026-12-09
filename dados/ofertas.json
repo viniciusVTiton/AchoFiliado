@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b4f6b879-df1c-44a5-8ed5-92a66dc9c67d",
+      "store": "mercadolivre",
+      "title": "Carb Up Gel Super Fórmula Açaí",
+      "price": "43,99",
+      "oldPrice": "56,86",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_788233-MLA113103195404_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2WAsmT9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T16:47:50.477Z"
+    },
+    {
+      "id": "33a6dc67-6fbb-4036-b291-43c9613492bd",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Acer Nitro KG243Y 23,8\" Full HD",
+      "price": "450,00",
+      "oldPrice": "699,98",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2hx327T",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T16:41:22.047Z"
+    },
+    {
       "id": "c9a8c6a0-473e-4d62-be88-f558c4f0d329",
       "store": "mercadolivre",
       "title": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T14:43:28.840Z"
-    },
-    {
-      "id": "26f57b83-2e55-4cb9-a0d9-1ba8ce637236",
-      "store": "mercadolivre",
-      "title": "Notebook Positivo Vision C14 Intel",
-      "price": "1.549,00",
-      "oldPrice": "2.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_930963-MLA99519718170_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1oYPs5i",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T14:40:29.065Z"
-    },
-    {
-      "id": "a0f310e4-2a4d-4ddd-9bc2-38d104cf8923",
-      "store": "mercadolivre",
-      "title": "CAMISETA ESTAMPADA MASCULINA",
-      "price": "84,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_880831-MLB111734025852_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1ySvsod",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T14:28:15.092Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

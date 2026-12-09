@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8d3bcfbf-7845-42b4-9141-6b834d6817af",
+      "store": "amazon",
+      "title": "Base de Carregamento do Controle PlayStation VR2 Sense",
+      "price": "139,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51hXdtrNSoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BVGPWVYL?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "base de carregamento",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T19:13:53.549Z"
+    },
+    {
+      "id": "b856cee2-cec8-44ce-b94a-69050ca88177",
+      "store": "mercadolivre",
+      "title": "RELÓGIO G-SHOCK DIGITAL MASCULINO",
+      "price": "245,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_613661-MLB79368247808_092024-P.jpg",
+      "affiliateUrl": "https://meli.la/2tBbGqT",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "relógio digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T19:05:09.550Z"
+    },
+    {
       "id": "0fa57807-4db6-4a83-bd4d-4c07a4d869a0",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Ergonômica Arcanis Preta",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T16:57:47.946Z"
-    },
-    {
-      "id": "e39aa91e-b92b-477f-9604-ef1552cb8672",
-      "store": "mercadolivre",
-      "title": "HIPERCALÓRICO 3KG CHOCOLATE MORANGO",
-      "price": "75,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632621-MLA119426096672_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1sj6rk3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "hipercalórico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T16:45:31.124Z"
-    },
-    {
-      "id": "401b90c9-8de7-4f48-9164-3dad92e19582",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Portátil 15.6\" FHD IPS Preto",
-      "price": "342,00",
-      "oldPrice": "699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2W4YbUR",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T16:42:30.661Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

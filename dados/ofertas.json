@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d230d7ae-9aca-4eca-9488-b87de307671f",
+      "store": "amazon",
+      "title": "Apple iPhone 15 256 GB",
+      "price": "4.443,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CJ8JG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T22:01:43.822Z"
+    },
+    {
+      "id": "00c98aba-2189-41a3-a272-f99b39466938",
+      "store": "shopee",
+      "title": "Viseira Sport Corrida",
+      "price": "12,95",
+      "oldPrice": "39,24",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/qliNg3rXi?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "viseira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T21:52:59.919Z"
+    },
+    {
       "id": "08169cdc-1827-4a18-9ce3-cdad97512815",
       "store": "amazon",
       "title": "Processador AMD Ryzen 5 5500 3.6GHz Cache 16MB AM4",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T19:33:20.358Z"
-    },
-    {
-      "id": "337e54af-34e7-4241-8759-cc192c99045d",
-      "store": "mercadolivre",
-      "title": "Fonte Cooler Master MWE 750W ATX 3.1 Preto",
-      "price": "418,00",
-      "oldPrice": "454,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_663942-MLA116503586141_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2jx1LM4",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T19:30:07.178Z"
-    },
-    {
-      "id": "e74d1d45-00cb-48c1-8d4a-58b90d1b0745",
-      "store": "mercadolivre",
-      "title": "CREATINA MONOHIDRATADA 1KG PURA",
-      "price": "55,00",
-      "oldPrice": "169,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Lut4Vq",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T19:18:06.399Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

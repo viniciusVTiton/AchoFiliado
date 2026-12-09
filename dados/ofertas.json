@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "be0d5d7a-cda6-4c10-a97b-92c43ff9ca29",
+      "store": "mercadolivre",
+      "title": "Bebida Eletrólitos Zero Açúcares 14s",
+      "price": "68,00",
+      "oldPrice": "87,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_877624-MLA100186787127_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2qzAUmR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólito em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T00:34:37.322Z"
+    },
+    {
+      "id": "5625a858-8d7f-446f-8da7-b447cf255f3c",
+      "store": "amazon",
+      "title": "Adaptador de corrente USB-C de 20 W",
+      "price": "129,00",
+      "oldPrice": "219,00",
+      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T00:34:34.049Z"
+    },
+    {
       "id": "d0ecac23-c33a-446b-91f6-2ab2f88f56f2",
       "store": "amazon",
       "title": "Caixa de Som Portátil JBL Go Essential 2 RMS",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T21:14:58.523Z"
-    },
-    {
-      "id": "2ba60289-e33f-40e3-b020-24bfe1bb15aa",
-      "store": "amazon",
-      "title": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B.AWZM",
-      "price": "502,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61LogdhpoWL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HCVW2HPS?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T21:07:39.024Z"
-    },
-    {
-      "id": "a419b48a-0084-42b3-8ce4-6cf29afa0e1f",
-      "store": "mercadolivre",
-      "title": "Magnésio com Inositol Pó Sabor Maracujá 210g",
-      "price": "50,90",
-      "oldPrice": "69,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_870247-MLA119241454376_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2kXUNPq",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "magnésio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T20:59:41.990Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

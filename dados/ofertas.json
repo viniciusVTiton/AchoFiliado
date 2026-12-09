@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d0ecac23-c33a-446b-91f6-2ab2f88f56f2",
+      "store": "amazon",
+      "title": "Caixa de Som Portátil JBL Go Essential 2 RMS",
+      "price": "147,00",
+      "oldPrice": "219,00",
+      "image": "https://m.media-amazon.com/images/I/71QsbFJDVNL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPNTYB2L?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T00:19:33.639Z"
+    },
+    {
+      "id": "3492440e-a6bd-4f70-88d8-f66cb525b285",
+      "store": "mercadolivre",
+      "title": "Camisa Térmica Feminina UV Dry",
+      "price": "36,00",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_625165-MLB120692535685_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1X94Nbz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T00:19:23.266Z"
+    },
+    {
       "id": "cd14a49d-1f2b-4b5b-aa84-ff8ad38c4f9f",
       "store": "mercadolivre",
       "title": "SSD M.2 500GB WD Green SN350 2280",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-06T20:59:41.990Z"
-    },
-    {
-      "id": "f592cef8-5716-4993-8a22-8bb264c62cb1",
-      "store": "amazon",
-      "title": "Controle sem fio PlayStation DualSense – Gray Camouflage",
-      "price": "339,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61yU5LP9zXL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FY6YRGRS?tag=viniachados0a-20",
-      "coupon": "GAMES15OFF",
-      "couponInfo": "15% OFF",
-      "category": "controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T20:48:53.407Z"
-    },
-    {
-      "id": "3c301b1b-b412-4ee8-bb32-3fb93e108be7",
-      "store": "mercadolivre",
-      "title": "Eletrólitos em Pó Ocean Drop 180g",
-      "price": "64,90",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673468-MLB111725539830_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2JRUCrA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T20:44:26.691Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

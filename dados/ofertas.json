@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "be418282-4d35-48b4-ab68-f5bf04b7a14b",
+      "store": "mercadolivre",
+      "title": "ÔMEGA 3 120 CAPS",
+      "price": "58,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882777-MLA99444301404_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1pphwGh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T13:53:12.833Z"
+    },
+    {
+      "id": "3d72eaa2-02ef-4457-8eab-74714dfe0336",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Industrial Em L Berlim Mesa",
+      "price": "183,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_649279-MLA109134352468_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wVrHUQ",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "escrivaninha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T13:53:09.537Z"
+    },
+    {
       "id": "df67ae12-7c22-4de3-937d-35473f3d722a",
       "store": "mercadolivre",
       "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T00:33:19.319Z"
-    },
-    {
-      "id": "b7378576-ea66-48c6-bb78-353bc2b87168",
-      "store": "mercadolivre",
-      "title": "Legging Feminina com Bolso para Corrida",
-      "price": "59,90",
-      "oldPrice": "79,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_678920-MLB111933593758_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/27Q1FF1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T00:18:05.928Z"
-    },
-    {
-      "id": "d0914d97-62b3-472d-9696-543b0fe1955a",
-      "store": "mercadolivre",
-      "title": "Anabolic Mass 28500 3kg Suplemento Profit Labs Sabor Creme De Avelã",
-      "price": "78,28",
-      "oldPrice": "99,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_980834-MLA85053820390_052025-P.jpg",
-      "affiliateUrl": "https://meli.la/269FxYM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "hipercalórico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T00:02:48.303Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "360ac7c0-cd21-4b04-b1d7-3d4a1204caa4",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Float Maxxi 2 Pro Corrida Running Original + Nfe",
+      "price": "399,99",
+      "oldPrice": "899,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_960047-MLB114653627321_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ov5icN",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T15:46:51.052Z"
+    },
+    {
+      "id": "ef65a248-f7e8-49ce-b374-08e33fb5b753",
+      "store": "shopee",
+      "title": "Water Cooler TGT Spartel V2 240mm Rainbow Preto",
+      "price": "185,00",
+      "oldPrice": "295,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/BW1AqEebR?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "water cooler",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T15:40:05.153Z"
+    },
+    {
       "id": "3da6dac3-c1c0-42e8-8e30-81a43616ef39",
       "store": "mercadolivre",
       "title": "VITAMINA D3 2000UI 120 CÁPSULAS",
@@ -3187,39 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T13:39:56.104Z"
-    },
-    {
-      "id": "8acbed21-6997-4aac-9bc7-8104423b8d06",
-      "store": "mercadolivre",
-      "title": "Starlink Mini Kit Antena Internet via Satélite",
-      "price": "337,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_712931-MLA110534781194_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1pt9pVD",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "antena starlink",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T13:39:24.854Z"
-    },
-    {
-      "id": "07cc34b5-1890-4cde-96c0-967b919b549c",
-      "store": "mercadolivre",
-      "title": "Câmera Externa Tudo Forte FHD Proteção IP66",
-      "price": "69,00",
-      "oldPrice": "107,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_941751-MLB121088819698_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FKZvSC",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T13:24:10.939Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

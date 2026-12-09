@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f72901b3-1379-482a-939d-939fb675e0b6",
+      "store": "mercadolivre",
+      "title": "CAMISETAS DRY 5 UNISSEX",
+      "price": "102,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DYhELk",
+      "coupon": "MELI03",
+      "couponInfo": "",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T13:07:27.350Z"
+    },
+    {
+      "id": "12619125-c2f9-4fef-86e4-527e48032df4",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A36 5G, 128GB, 6GB RAM",
+      "price": "1.264,00",
+      "oldPrice": "2.538,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SfAw2j",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T13:07:23.123Z"
+    },
+    {
       "id": "775551ff-da68-40d3-a528-7260e2f1187e",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN 900G CHOCOLATE",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T23:22:14.920Z"
-    },
-    {
-      "id": "9a9f31e7-d417-4226-b40e-99a072cca6ae",
-      "store": "mercadolivre",
-      "title": "Calça Legging Masculina de Compressão com Bolsos",
-      "price": "114,36",
-      "oldPrice": "144,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_834335-MLB112501368830_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1efNEvp",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T23:17:01.375Z"
-    },
-    {
-      "id": "3b61907a-cdd3-4e45-9ebd-530b97e92ff7",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",
-      "price": "770,00",
-      "oldPrice": "2.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.jpg",
-      "affiliateUrl": "https://meli.la/1nT8M65",
-      "coupon": "OFFSEMPREML",
-      "couponInfo": "",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-06T23:06:59.332Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

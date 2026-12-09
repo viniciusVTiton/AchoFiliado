@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f217d4e3-0d14-42b2-a93d-5f26773fe54f",
+      "store": "mercadolivre",
+      "title": "SMARTWATCH 40MM PRATEADO",
+      "price": "1.022,00",
+      "oldPrice": "2.707,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1HHz9Z7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T16:02:03.767Z"
+    },
+    {
+      "id": "a738e748-d48d-4b9e-832e-fb20d70c9046",
+      "store": "amazon",
+      "title": "Games PS4 com Desconto (Amazon)",
+      "price": "58",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81i86Q5t87L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07YLLJK21?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de ps4",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T15:55:15.640Z"
+    },
+    {
       "id": "360ac7c0-cd21-4b04-b1d7-3d4a1204caa4",
       "store": "mercadolivre",
       "title": "Tênis Fila Float Maxxi 2 Pro Corrida Running Original + Nfe",
@@ -3187,38 +3219,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T13:54:52.141Z"
-    },
-    {
-      "id": "be9b5940-b43f-4671-8716-c1c5b1f9ad91",
-      "store": "mercadolivre",
-      "title": "Whey Protein Adaptogen Science Tasty Gourmet 3w 900g",
-      "price": "188,13",
-      "oldPrice": "550,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_786360-MLA117211810828_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bQ6xat",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T13:42:24.812Z"
-    },
-    {
-      "id": "247aaf86-8242-4745-9636-4a533f715478",
-      "store": "mercadolivre",
-      "title": "MOCHILA PUMA AZUL PUMA",
-      "price": "111,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_755128-MLB113686298624_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2uu23wS",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "mochila",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T13:39:56.104Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8da8a24c-a860-489b-af03-1603258d993a",
+      "store": "mercadolivre",
+      "title": "Smart TV Samsung 50\" Crystal UHD 4K",
+      "price": "2.249,00",
+      "oldPrice": "3.284,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_809595-MLA119100243482_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Do6r2V",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T18:28:19.255Z"
+    },
+    {
+      "id": "93aa48bb-76e1-4e02-8f97-616b9a27df3b",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING FEMININA LUPO",
+      "price": "115,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_743930-MLB107841395154_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZXR8Xa",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T18:19:25.680Z"
+    },
+    {
       "id": "bc25a680-73c0-4d17-912c-bc6f426c0bbc",
       "store": "mercadolivre",
       "title": "Relógio Smartwatch QCY GT S8 Tela AMOLED Bluetooth IPX8",
@@ -3201,38 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T16:15:03.281Z"
-    },
-    {
-      "id": "e5fa8406-16ed-41b9-bcc0-762800ccf7d0",
-      "store": "mercadolivre",
-      "title": "Volante Logitech G920 Driving Force Xbox Series | One, PC",
-      "price": "1.449,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/29RQyzK",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T16:12:01.187Z"
-    },
-    {
-      "id": "c7388eb4-757a-4d80-8ea8-61097b3f6788",
-      "store": "mercadolivre",
-      "title": "SHORTS CORRIDA DRY 3 UNIDADES",
-      "price": "99,00",
-      "oldPrice": "209,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_617665-MLB85249401076_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dgE2CP",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "short masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T15:59:47.358Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

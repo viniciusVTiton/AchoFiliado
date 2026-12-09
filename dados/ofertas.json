@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ab23d174-6198-4448-8950-8e6327c88ef2",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Basike TWS Esportivo",
+      "price": "76,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773743-MLA99476068796_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2NKHmtt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T23:11:32.339Z"
+    },
+    {
+      "id": "c68f9d45-d778-41a0-944c-1ea2c6e0156f",
+      "store": "mercadolivre",
+      "title": "GARRAFA TÉRMICA 710ML INOX STANLEY",
+      "price": "153,00",
+      "oldPrice": "309,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632334-MLA112638211624_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ujyq6z",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "garrafa de água",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T23:09:17.375Z"
+    },
+    {
       "id": "b4354c09-c870-4e84-82a6-6c4fe8874453",
       "store": "amazon",
       "title": "Philips Headphone Bluetooth com Microfone, até 55 horas de bateria",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T20:46:08.960Z"
-    },
-    {
-      "id": "8cde8595-7c14-4d00-a2be-d977dd574616",
-      "store": "mercadolivre",
-      "title": "PALMILHA GEL ANATÔMICA 3 UNIDADES",
-      "price": "27,00",
-      "oldPrice": "55,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_915415-MLB121863835337_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yMBWfn",
-      "coupon": "ESPECIAL",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "palmilha",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T20:34:23.918Z"
-    },
-    {
-      "id": "dc61c280-d262-43fc-a997-dc1d5fec320d",
-      "store": "mercadolivre",
-      "title": "Power Bank 20.000mAh 22.5W",
-      "price": "68,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_853504-MLA113906530845_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DExGvH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T20:30:52.360Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

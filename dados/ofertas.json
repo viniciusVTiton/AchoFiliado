@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c9a8c6a0-473e-4d62-be88-f558c4f0d329",
+      "store": "mercadolivre",
+      "title": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
+      "price": "56,99",
+      "oldPrice": "129,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fQQ2c5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T16:32:37.365Z"
+    },
+    {
+      "id": "ff46e645-1e40-44d6-9dd1-2ce50ca9d370",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonomica Levitus Marqs Home Preto 200kg",
+      "price": "822,00",
+      "oldPrice": "1.399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_735120-MLA119283450483_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1pZ1GWw",
+      "coupon": "BASEFORTE",
+      "couponInfo": "12% OFF · acima de R$199, limitado a R$30",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T16:26:06.840Z"
+    },
+    {
       "id": "f038e06d-7143-4b65-ad70-3cd5ab642a2d",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Eardbud AIWA AWS-EB-05-B Bluetooth IPX4",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T14:28:15.092Z"
-    },
-    {
-      "id": "7e9f378f-b127-4e5b-be0d-4bf0d8ee218e",
-      "store": "mercadolivre",
-      "title": "Ar Condicionado Inverter Gree G-Classic 12000 BTU Frio 220V",
-      "price": "1.949,00",
-      "oldPrice": "3.753,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_863004-MLB120875231867_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FeUSWR",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "ar condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T14:25:12.259Z"
-    },
-    {
-      "id": "a5113a83-9f79-492a-a7fe-4643abdef53b",
-      "store": "mercadolivre",
-      "title": "Sutiã Sem Costura Feminino",
-      "price": "39,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907474-MLB94683573128_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1tUvKSe",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "sutiã",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T14:12:57.826Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

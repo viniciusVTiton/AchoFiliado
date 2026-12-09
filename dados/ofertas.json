@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c3908e9a-73a6-461a-a600-7ad941a5dde7",
+      "store": "mercadolivre",
+      "title": "TÊNIS UNISSEX CONFORTÁVEL KAPPA",
+      "price": "113,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742300-MLB117395035107_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NDXUwz",
+      "coupon": "",
+      "couponInfo": "R$6 OFF",
+      "category": "tênis de caminhada",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T17:18:26.689Z"
+    },
+    {
+      "id": "32b3acb0-d7dd-41f4-97b6-05b6bbac66b8",
+      "store": "mercadolivre",
+      "title": "Mesa Camping Dobrável USD Portátil Alumínio",
+      "price": "69,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_654238-MLA115086489491_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2hNsx5j",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de camping",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T17:11:50.977Z"
+    },
+    {
       "id": "ba61c249-23a8-4312-bb0a-c82352520468",
       "store": "mercadolivre",
       "title": "MOCHILA CARGUEIRA 70L",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T15:13:59.324Z"
-    },
-    {
-      "id": "232f47e2-11ce-456b-8bb2-3839070fa56b",
-      "store": "mercadolivre",
-      "title": "Controle Sony DualSense Adamantium Wolverine Edição Limitada",
-      "price": "449,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_794897-MLB120688788360_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ezv69V",
-      "coupon": "OFERTATECHCASA",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T15:10:59.257Z"
-    },
-    {
-      "id": "3d3df0e5-1fe4-4d6e-b378-0523c4618a57",
-      "store": "mercadolivre",
-      "title": "Boné Masculino Vermelho",
-      "price": "118,00",
-      "oldPrice": "319,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_813115-MLB90929800475_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/1qfNkcC",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "boné",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T14:58:43.823Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

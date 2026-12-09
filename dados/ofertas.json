@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9abb04f6-f807-48bd-8046-850a9648c582",
+      "store": "mercadolivre",
+      "title": "SHORT SEM COSTURA FEMININO ZERO TRANSPARÊNCIA",
+      "price": "22,00",
+      "oldPrice": "39,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Sm6Cn6",
+      "coupon": "LEVEAGORA",
+      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
+      "category": "short",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T14:08:34.154Z"
+    },
+    {
+      "id": "aebd271c-19b2-4dc7-a895-2d7f921213f8",
+      "store": "mercadolivre",
+      "title": "Smart TV Hisense 40\" FHD com HDR10, DTS Virtual X",
+      "price": "1.093,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DoEQFC",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T14:08:30.481Z"
+    },
+    {
       "id": "be418282-4d35-48b4-ab68-f5bf04b7a14b",
       "store": "mercadolivre",
       "title": "ÔMEGA 3 120 CAPS",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T01:06:16.660Z"
-    },
-    {
-      "id": "ff7de6cb-782b-44bd-8ed1-34d1d71225db",
-      "store": "mercadolivre",
-      "title": "Kit Growth: Daily Whey Protein Chocolate 800g + Creatina Monohidratada 250g",
-      "price": "132,81",
-      "oldPrice": "139,80",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_902921-MLB111567599332_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/187Y1iZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T00:48:34.635Z"
-    },
-    {
-      "id": "7900bf01-0fb2-4507-80a8-93f488fb650f",
-      "store": "mercadolivre",
-      "title": "Short 2 em 1 Duplo Masculino | 2 EM 1 | bolso interno",
-      "price": "34,90",
-      "oldPrice": "69,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_726274-MLB114903796882_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1QazXUM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T00:33:19.319Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

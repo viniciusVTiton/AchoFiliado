@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f8953ed7-d44c-4833-9c19-34169a01b5da",
+      "store": "mercadolivre",
+      "title": "KIT 4 SHORTS 2 EM 1 MASCULINO",
+      "price": "67,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_969338-MLB118914075317_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2YfA5Kp",
+      "coupon": "MELICOMPRAAI",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "bermuda",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T00:49:42.032Z"
+    },
+    {
+      "id": "741385ba-0c3d-44d6-89fa-eeb4cb2e20b8",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonômica Genebra B500 Preto",
+      "price": "483,00",
+      "oldPrice": "503,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cX5NbU",
+      "coupon": "CANTONOVO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T00:49:37.277Z"
+    },
+    {
       "id": "be0d5d7a-cda6-4c10-a97b-92c43ff9ca29",
       "store": "mercadolivre",
       "title": "Bebida Eletrólitos Zero Açúcares 14s",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T21:30:39.781Z"
-    },
-    {
-      "id": "0f7538c8-7bb2-45c0-b47f-5ab99fcd47c4",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Racer Speedzone Masculino",
-      "price": "280,65",
-      "oldPrice": "749,88",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_952136-MLB99678260678_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2rA5NX4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T21:30:14.927Z"
-    },
-    {
-      "id": "714e00b0-58d0-400a-a2e8-1437ace6714a",
-      "store": "mercadolivre",
-      "title": "Kit 2 Camisas UV Feminina FPS50 Manga Longa",
-      "price": "50,00",
-      "oldPrice": "89,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_862868-MLB111955443059_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1M9AFcp",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta de proteção solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T21:14:58.523Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

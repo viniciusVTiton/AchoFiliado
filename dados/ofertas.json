@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
+      "store": "amazon",
+      "title": "Fone de Ouvido Sem Fio TWS Philips",
+      "price": "96,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41fLbiUk-cL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVMZVMYQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T20:45:24.921Z"
+    },
+    {
+      "id": "701afc6b-35c8-4aac-a5bf-dd3a1f3eaabf",
+      "store": "mercadolivre",
+      "title": "Colete de Hidratação para Corrida | HIDRATAÇÃO | longão e trilha",
+      "price": "46,32",
+      "oldPrice": "109,80",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_641485-MLB115017008247_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2bbDN3k",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T20:36:44.995Z"
+    },
+    {
       "id": "246cd30a-e8e4-40a2-992f-b7f9abb5e2c4",
       "store": "amazon",
       "title": "Controle DualSense PS5 Edição Limitada Marathon",
@@ -1102,22 +1134,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T01:50:37.722Z"
-    },
-    {
-      "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
-      "store": "amazon",
-      "title": "Fone de Ouvido Sem Fio TWS Philips",
-      "price": "99,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41fLbiUk-cL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVMZVMYQ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T01:20:06.559Z"
     },
     {
       "id": "54b84da8-18f8-4693-a9b6-4f1db1ea0a2c",
@@ -3216,22 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T18:17:04.613Z"
-    },
-    {
-      "id": "4a3400f9-b264-4762-8267-806df22a6f33",
-      "store": "mercadolivre",
-      "title": "Smart TV 43\" Philips FHD LED Titan Preto Bivolt",
-      "price": "1.353,00",
-      "oldPrice": "1.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_642796-MLB115645907100_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Bq1Yg9",
-      "coupon": "0UMELI",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T18:13:56.021Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

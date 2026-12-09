@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d76c6e55-359a-4512-be16-16b5d8a953e3",
+      "store": "amazon",
+      "title": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
+      "price": "991,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71iyzdWYAsL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FGDJTN6V?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T01:50:37.722Z"
+    },
+    {
       "id": "0fa57807-4db6-4a83-bd4d-4c07a4d869a0",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Ergonômica Arcanis Preta",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-06T22:06:25.835Z"
-    },
-    {
-      "id": "4a2577cb-5b2c-430c-8702-1275e47385f5",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Racer Skytrail Masculino",
-      "price": "429,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_620877-MLB121866795293_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2sxK2Em",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-06T22:00:42.369Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

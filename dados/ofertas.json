@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",
+      "store": "mercadolivre",
+      "title": "Processador Intel Core i7-6700K 4.0GHz Gamer Para PC Cache 8MB DDR3 DDR4",
+      "price": "337,50",
+      "oldPrice": "999",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_877377-MLU76162036328_052024-O.webp",
+      "affiliateUrl": "https://meli.la/2ZA6eXi",
+      "coupon": "AQUITEMPROMO",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "",
+      "groups": [],
+      "addedAt": "2026-12-09T17:27:20.911Z"
+    },
+    {
+      "id": "9f278a3d-3e6d-4d86-9a50-62d73a511d07",
+      "store": "amazon",
+      "title": "Bettdow SmartWatch com Ecrã tátil AI IP68",
+      "price": "91,00",
+      "oldPrice": "199,00",
+      "image": "https://m.media-amazon.com/images/I/51RZva4qWGL._AC_SL1024_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DCK1M2G2?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T17:27:05.015Z"
+    },
+    {
       "id": "c3908e9a-73a6-461a-a600-7ad941a5dde7",
       "store": "mercadolivre",
       "title": "TÊNIS UNISSEX CONFORTÁVEL KAPPA",
@@ -3203,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T15:26:13.119Z"
-    },
-    {
-      "id": "8f808b9e-cea2-4c29-b539-06844fd63c97",
-      "store": "mercadolivre",
-      "title": "Mala Duffel Adidas",
-      "price": "167,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_966270-MLB113145365997_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/141n8y4",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "mala de viagem",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T15:13:59.324Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

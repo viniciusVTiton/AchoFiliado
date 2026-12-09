@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1aa58f6b-9016-48b1-b853-61bdce91f0f0",
+      "store": "mercadolivre",
+      "title": "Fonte Cooler Master MWE Gold 650W V3 80 Plus Gold",
+      "price": "355,00",
+      "oldPrice": "365,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/11Pj8xZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fonte de alimentação",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T21:15:58.494Z"
+    },
+    {
+      "id": "528b639a-247d-4854-a9bb-3fb11dc069e8",
+      "store": "mercadolivre",
+      "title": "Macacão Macaquinho De Corrida Com Bolsos Marinho Max",
+      "price": "222,59",
+      "oldPrice": "317,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_763379-MLB111623045966_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1b9PNpt",
+      "coupon": "CUPOMPARAVOCE",
+      "couponInfo": "",
+      "category": "macaquinho fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T21:07:16.030Z"
+    },
+    {
       "id": "ee7c8607-5e91-4be0-a2aa-ab807f09ce7b",
       "store": "mercadolivre",
       "title": "Motorola VM34 Babá Eletrônica com Tela LCD 4.3\" – Branca",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T18:47:37.867Z"
-    },
-    {
-      "id": "f72f83cf-f436-4534-ab05-32814795519a",
-      "store": "mercadolivre",
-      "title": "Tablet Lenovo Idea Tab 8GB RAM 128GB 11\" 2.5K 90Hz com Caneta e Capa",
-      "price": "1.468,00",
-      "oldPrice": "2.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_786165-MLA104009600019_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ShPiXq",
-      "coupon": "KFMELI",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T18:44:19.601Z"
-    },
-    {
-      "id": "2883351c-41da-4af0-8501-70eb3ce098e9",
-      "store": "mercadolivre",
-      "title": "Kit 3 Gummy Original Night + Hair + Vitamina D",
-      "price": "114,14",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_622129-MLA116367376085_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2AN8gN9",
-      "coupon": "MEUDESCONTO",
-      "couponInfo": "18% OFF · limitado a R$500",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T18:32:18.512Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

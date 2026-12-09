@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "aca03667-7eb3-4202-9cdc-7d2a8a8bc002",
+      "store": "mercadolivre",
+      "title": "Controle Pro Nintendo Switch",
+      "price": "305,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901414-MLA99504976988_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2DUve8b",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-09T17:57:39.001Z"
+    },
+    {
+      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
+      "store": "mercadolivre",
+      "title": "RELÓGIO INTELIGENTE 44 MM",
+      "price": "902,00",
+      "oldPrice": "3.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2dcP1Sh",
+      "coupon": "15OFFWATCH",
+      "couponInfo": "15% OFF · acima de R$1.000, limitado a R$210",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T17:48:51.996Z"
+    },
+    {
       "id": "cea6dd5d-b05a-4ce6-a621-7a1b5931e8ea",
       "store": "mercadolivre",
       "title": "Smartwatch Bazik Prime S35 Ultra Max",
@@ -653,23 +686,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T12:36:54.057Z"
-    },
-    {
-      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy Watch8 (bluetooth, 44 mm) preto",
-      "price": "910,60",
-      "oldPrice": "3.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dcP1Sh",
-      "coupon": "15OFFWATCH",
-      "couponInfo": "15% OFF · acima de R$1.000, limitado a R$210",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T12:21:50.803Z"
     },
     {
       "id": "2a259dd5-449c-499f-9999-d00b845bf894",
@@ -3217,22 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T15:44:30.752Z"
-    },
-    {
-      "id": "da57c29a-55ea-47f5-9d4d-64aafb6ebf48",
-      "store": "mercadolivre",
-      "title": "Escrivaninha Mesa Para Computador Office 9409 Madesa Preto XB94098N",
-      "price": "275,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_818276-MLA96100970593_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1jY3urx",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
-      "category": "mesa gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T15:41:28.921Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

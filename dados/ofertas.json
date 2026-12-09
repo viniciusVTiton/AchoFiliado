@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e248540b-5333-45dc-ba5a-8881a394d159",
+      "store": "mercadolivre",
+      "title": "PROTETOR SOLAR FACIAL FPS 60 30ML",
+      "price": "49,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_709346-MLA99448475090_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/21nS7H8",
+      "coupon": "ISDIN15",
+      "couponInfo": "",
+      "category": "protetor solar facial",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T22:38:46.474Z"
+    },
+    {
       "id": "cd132d6f-1ec7-4bbc-9524-95f372c8e67d",
       "store": "amazon",
       "title": "Smart TV Hisense HI-QLED 4K 65\" 65Q6QV",
@@ -3216,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T20:15:38.363Z"
-    },
-    {
-      "id": "9d2e5790-fa83-4121-802e-92248a3fdd1f",
-      "store": "mercadolivre",
-      "title": "Kit 2 Calça Tactel Jogger Com Elastano Active Verão Dry Fit Preto G2 50/52",
-      "price": "53,59",
-      "oldPrice": "127,97",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733970-MLB109322005472_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2vJNg6i",
-      "coupon": "PECHINCHA",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "calça jogger",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T20:03:53.101Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "22bb4381-0ce6-4b77-a39d-3196a83eab67",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Boombox Aiwa 200W RMS",
+      "price": "1.121,00",
+      "oldPrice": "1.998,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632103-MLA82938269632_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/1kpJ5Cn",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T14:49:29.280Z"
+    },
+    {
+      "id": "5fe261aa-0890-4620-a791-bc0709b4f938",
+      "store": "mercadolivre",
+      "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
+      "price": "99,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/26hv8c5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T14:40:30.043Z"
+    },
+    {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T16:20:05.229Z"
-    },
-    {
-      "id": "2a566c58-4205-40cf-b748-bcbdbbb69c66",
-      "store": "mercadolivre",
-      "title": "KIT 6 PARES MEIA SOQUETE FEMININA",
-      "price": "39,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FhgaA1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T16:04:54.293Z"
-    },
-    {
-      "id": "c174e007-ef49-4236-8092-69f8c2039a00",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Superblast 2 Masculino",
-      "price": "949,90",
-      "oldPrice": "1.799,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_913475-MLB118418129226_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2dU7aoE",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T15:49:37.775Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

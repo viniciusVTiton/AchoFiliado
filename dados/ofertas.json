@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e2d270b6-9101-4212-891b-22831ee571d9",
+      "store": "mercadolivre",
+      "title": "WHEY 900G BAUNILHA",
+      "price": "159,00",
+      "oldPrice": "373,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_704781-MLB102603863344_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/11mc3YU",
+      "coupon": "2OMELI",
+      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
+      "category": "proteína em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T15:41:40.608Z"
+    },
+    {
+      "id": "90ea216e-fcd4-4388-89c4-10d8fa0c1bb8",
+      "store": "mercadolivre",
+      "title": "Powerbank Samsung Carregador Portátil 10.000mAh 25W",
+      "price": "111,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_925457-MLB118273552272_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1t4RDCZ",
+      "coupon": "2OMELI",
+      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
+      "category": "powerbank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T15:34:45.370Z"
+    },
+    {
       "id": "64341c59-adbe-4cd4-b7f1-65ad6c4bce41",
       "store": "mercadolivre",
       "title": "PASTA DE AMENDOIM 600G",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T17:12:08.377Z"
-    },
-    {
-      "id": "d81bd592-40b6-4696-88ce-d1ffe8d641b5",
-      "store": "mercadolivre",
-      "title": "GARRAFA TÉRMICA 710ML INOX STANLEY",
-      "price": "134,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699984-MLA119782608699_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/18WCdbX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "copo térmico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T16:57:15.569Z"
-    },
-    {
-      "id": "ac3e0e38-5f07-4e25-94c4-8af98529f829",
-      "store": "mercadolivre",
-      "title": "KIT ITENS ESPORTIVOS 20 UNIDADES",
-      "price": "48,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_990345-MLA115532130447_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PgFYtJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T16:57:10.811Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

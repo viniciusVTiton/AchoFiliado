@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "ed1a4949-7ed8-4112-b2f5-77e4b2fda121",
+      "store": "mercadolivre",
+      "title": "Cabo Carregador Turbo Tipo USB-C",
+      "price": "11,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_658550-MLA110156406920_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ipQY9j",
+      "coupon": "OFERTAJA35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "cabo usb",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T21:40:13.378Z"
+    },
+    {
       "id": "5be3aa1f-a0dc-4340-9aee-a9042051340d",
       "store": "mercadolivre",
       "title": "Cadeira Presidente Ergonômica Cinza Columbus",
@@ -3215,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T22:48:03.587Z"
-    },
-    {
-      "id": "5309bf29-5caf-4f4e-a66f-ce4af0170688",
-      "store": "mercadolivre",
-      "title": "COENZIMA Q10 200MG",
-      "price": "46,00",
-      "oldPrice": "139,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_855051-MLA121484298893_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2qSUXk5",
-      "coupon": "TOPACHADO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "coenzima q10",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T22:47:47.549Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

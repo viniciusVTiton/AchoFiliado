@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1da5edc7-0994-4581-a171-c2305a7157fd",
+      "store": "mercadolivre",
+      "title": "Testo Essencial para Mulheres",
+      "price": "56,77",
+      "oldPrice": "104,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_772877-MLA118613528991_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1LD9YZT",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T17:28:20.482Z"
+    },
+    {
+      "id": "37274a4e-9d4a-41d6-8a58-82858c022b66",
+      "store": "amazon",
+      "title": "Toca-Discos Vinil Audio-Technica Automático AT-LP70X-BZ, Bivolt",
+      "price": "1.823,00",
+      "oldPrice": "2.499,00",
+      "image": "https://m.media-amazon.com/images/I/51qXbN1WeWL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJBYMWV9?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "toca-discos",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T17:21:32.390Z"
+    },
+    {
       "id": "4e190aa7-c0fc-444a-ba49-b4ec1de14f9b",
       "store": "mercadolivre",
       "title": "Bermuda Compressão 2 em 1 Masculina",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T18:58:41.998Z"
-    },
-    {
-      "id": "d629c208-a139-439e-a7d3-ba23b7b268db",
-      "store": "mercadolivre",
-      "title": "Gel de Carboidrato 25 PRO Energy (Kit c/ 10 un) - Probiótica",
-      "price": "39,00",
-      "oldPrice": "110,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_914185-MLB111913215190_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2mZyMTL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de carboidrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T18:43:45.736Z"
-    },
-    {
-      "id": "1f6ed90d-56d6-46e8-946e-a7a5d9d92d77",
-      "store": "mercadolivre",
-      "title": "Monitor Portátil 15.6\" 1080p FHD 60Hz",
-      "price": "295,00",
-      "oldPrice": "650,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_679072-MLB113431542820_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1yFYFZX",
-      "coupon": "MELIUM",
-      "couponInfo": "15% OFF · acima de R$159, limitado a R$30",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T18:43:25.127Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

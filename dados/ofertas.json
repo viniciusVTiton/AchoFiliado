@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9abdcdd7-8640-4e34-b3ea-223c9bb112f0",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Novablast 6 Masculino",
+      "price": "749,00",
+      "oldPrice": "999,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653421-MLB112802257882_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2MQB6K7",
+      "coupon": "MELI4A",
+      "couponInfo": "R$50 OFF, acima de R$399",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T12:21:45.908Z"
+    },
+    {
+      "id": "7ac05146-62df-435c-b028-38bcc8d38973",
+      "store": "mercadolivre",
+      "title": "Monitor Philips Evnia 27'' IPS 144Hz 0.5ms FHD 27M2N3200NF Preto",
+      "price": "557,00",
+      "oldPrice": "999,98",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/21BQmwP",
+      "coupon": "MELI4A",
+      "couponInfo": "R$50 OFF, acima de R$399",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T12:16:14.145Z"
+    },
+    {
       "id": "141b881c-2273-41f6-956a-89bf1722a97e",
       "store": "shopee",
       "title": "Calçados De Fitness Da Moda Com Sóis Grossos, Tênis De Corrida Esportivos Respiráveis",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T00:04:13.778Z"
-    },
-    {
-      "id": "6994847f-47c7-4d32-a3e0-f775efb27043",
-      "store": "mercadolivre",
-      "title": "SHORT SAIA FEMININO CINTURA ALTA",
-      "price": "29,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1iji92u",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T23:52:46.749Z"
-    },
-    {
-      "id": "04e969de-36da-490e-8f47-b2b209356f7f",
-      "store": "mercadolivre",
-      "title": "SSD 1TB Western Digital Green SN350 NVMe M.2 2280",
-      "price": "977,00",
-      "oldPrice": "1.131,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2S1SYCG",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T23:49:01.473Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

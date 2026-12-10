@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "78919013-978b-4fcc-9b04-00c95fd06ab6",
+      "store": "shopee",
+      "title": "SSD Kingston NV3 M.2 1TB NVMe PCIe 4.0 até 6000 MB/s",
+      "price": "948,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lh-mt0ulx1h3bwnd9",
+      "affiliateUrl": "https://s.shopee.com.br/3LT55iN9rn",
+      "coupon": "",
+      "couponInfo": "R$90 OFF",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T23:57:33.543Z"
+    },
+    {
+      "id": "20da9bb7-8a52-44fe-9ed6-9f50f64412a9",
+      "store": "mercadolivre",
+      "title": "BICICLETA SPINNING ERGOMÉTRICA 550W",
+      "price": "363,00",
+      "oldPrice": "1.284,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_739131-MLA104766695713_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/22zSksx",
+      "coupon": "",
+      "couponInfo": "R$15 OFF",
+      "category": "bicicleta ergométrica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T23:49:48.330Z"
+    },
+    {
       "id": "6b277966-e2cd-48fa-935b-895387e43c4a",
       "store": "amazon",
       "title": "Headset Gamer sem fio Havit Fuxi H7SE",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T01:04:52.753Z"
-    },
-    {
-      "id": "f8953ed7-d44c-4833-9c19-34169a01b5da",
-      "store": "mercadolivre",
-      "title": "KIT 4 SHORTS 2 EM 1 MASCULINO",
-      "price": "67,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_969338-MLB118914075317_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2YfA5Kp",
-      "coupon": "MELICOMPRAAI",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "bermuda",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T00:49:42.032Z"
-    },
-    {
-      "id": "741385ba-0c3d-44d6-89fa-eeb4cb2e20b8",
-      "store": "mercadolivre",
-      "title": "Cadeira Ergonômica Genebra B500 Preto",
-      "price": "483,00",
-      "oldPrice": "503,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2cX5NbU",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T00:49:37.277Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b1c44081-263f-4106-9c9e-65b61dc5320e",
+      "store": "mercadolivre",
+      "title": "CUECAS BOXER ALGODÃO MASCULINO",
+      "price": "119,00",
+      "oldPrice": "329,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680138-MLB116382829103_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Kya4dP",
+      "coupon": "2OMELI",
+      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
+      "category": "cueca boxer",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T15:56:49.136Z"
+    },
+    {
       "id": "e924d42a-5447-468e-b3bc-94474bb23cce",
       "store": "shopee",
       "title": "Suporte personalizado GTA VI para controle Dualsense ou Xbox",
@@ -3215,22 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T17:27:22.191Z"
-    },
-    {
-      "id": "ccf82158-e61a-43bd-a313-a5de750bd6c4",
-      "store": "mercadolivre",
-      "title": "CAMISETA TÉRMICA FEMININA UV50",
-      "price": "69,00",
-      "oldPrice": "170,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_755485-MLB116714524527_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1dgCuWY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta de proteção solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T17:12:24.994Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

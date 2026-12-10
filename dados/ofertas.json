@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "64341c59-adbe-4cd4-b7f1-65ad6c4bce41",
+      "store": "mercadolivre",
+      "title": "PASTA DE AMENDOIM 600G",
+      "price": "35,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919045-MLA85718106793_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2eSi3eg",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T15:26:15.286Z"
+    },
+    {
+      "id": "72d46cba-5663-400f-9997-668faccd07f4",
+      "store": "amazon",
+      "title": "Fone de Ouvido JBL Tune 530BT Bluetooth",
+      "price": "169,00",
+      "oldPrice": "299,00",
+      "image": "https://m.media-amazon.com/images/I/51VYGGAyXmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GM1GYWR1?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T15:19:43.420Z"
+    },
+    {
       "id": "8a7c6ce6-1eef-48e1-b15e-227b42706ee5",
       "store": "mercadolivre",
       "title": "CREATINA EM PÓ 600G",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T16:57:10.811Z"
-    },
-    {
-      "id": "6e81693a-9beb-4095-8514-20c1fee55687",
-      "store": "mercadolivre",
-      "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
-      "price": "409,00",
-      "oldPrice": "505,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ieNGNm",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "placa-mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T16:56:56.889Z"
-    },
-    {
-      "id": "28e145ab-0577-42a8-b4d2-c4ee6f523bf0",
-      "store": "mercadolivre",
-      "title": "Escrivaninha Industrial Em L Berlim Mesa Escritório Home Office",
-      "price": "189,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_730997-MLA97917138200_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1o5Bmpy",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "escrivaninha gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T16:50:37.864Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

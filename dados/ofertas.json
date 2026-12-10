@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f4616924-f872-48b9-a2b8-f73d422ac4d2",
+      "store": "mercadolivre",
+      "title": "CALÇA FITNESS MASCULINA SLIM ELASTANO",
+      "price": "33,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932078-MLB84393151529_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ZmD9hW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T16:27:18.831Z"
+    },
+    {
+      "id": "d2d9d8d7-c393-479d-8f94-5da909dfca0a",
+      "store": "mercadolivre",
+      "title": "Parafusadeira Furadeira de Impacto The Black Tools Profissional TB-21PX 2 Baterias com Maleta 60Hz Amarelo",
+      "price": "97,00",
+      "oldPrice": "220,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981459-MLA117136184907_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KTCvHB",
+      "coupon": "53MELI",
+      "couponInfo": "20% OFF · acima de R$89, limitado a R$40",
+      "category": "parafusadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T16:20:31.968Z"
+    },
+    {
       "id": "7bdad1a4-d82d-4812-abfd-c030ee54f1d5",
       "store": "mercadolivre",
       "title": "Calças Legging Cintura Alta Feminino",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T17:57:55.031Z"
-    },
-    {
-      "id": "ce23b876-ae68-4df8-b2f2-069350c1a743",
-      "store": "mercadolivre",
-      "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
-      "price": "48,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_906724-MLB75371075175_032024-P.jpg",
-      "affiliateUrl": "https://meli.la/2ZysdLx",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T17:42:41.243Z"
-    },
-    {
-      "id": "8ae72066-6d05-4436-91d0-813cc1b8fbf5",
-      "store": "mercadolivre",
-      "title": "Power Bank Aurafit 20000mAh Preto 65W",
-      "price": "142,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1R4SbgW",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T17:42:38.286Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "595d9695-90da-48b1-b9d7-c4812718247d",
+      "store": "amazon",
+      "title": "Mouse Gamer Sem Fio Logitech G305 X SUPERLIGHT LIGHTSPEED",
+      "price": "382,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61ZC9AIcGzL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HD9BK5PW?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T19:38:21.619Z"
+    },
+    {
+      "id": "2dce93d7-eeb1-4e25-88cf-f673e2601218",
+      "store": "mercadolivre",
+      "title": "BARRA DE PROTEÍNA CHOCOLATE 12 UN",
+      "price": "51,00",
+      "oldPrice": "87,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_847015-MLA99523395136_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2va5TDF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra de proteína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T19:30:24.438Z"
+    },
+    {
       "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
       "store": "mercadolivre",
       "title": "Teclado Mecânico Aula F75 RGB Sem Fio",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T21:01:15.301Z"
-    },
-    {
-      "id": "875f7ea6-df0c-44d1-a895-53f57fdd52ed",
-      "store": "mercadolivre",
-      "title": "MACAQUINHO FITNESS POLIAMIDA FEMININO",
-      "price": "34,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_870798-MLB119366151287_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RFqQBL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "macaquinho fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T21:01:02.166Z"
-    },
-    {
-      "id": "aef07732-069b-4a18-813c-881a7b5b77e3",
-      "store": "shopee",
-      "title": "Suporte Articulado Zinnia Rust 100 17\" a 32\" - ZNO-RUST100-BL01 - Preto",
-      "price": "98,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rdwx-mc6hoqkmox4ze5",
-      "affiliateUrl": "https://s.shopee.com.br/7fc0qk9ghq",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte de monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T20:46:00.972Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

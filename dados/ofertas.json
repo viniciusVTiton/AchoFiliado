@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "905f9bad-7eb0-4976-9b61-8fac29f8bc80",
+      "store": "mercadolivre",
+      "title": "LG UltraGear Monitor Gamer 27\" IPS 200Hz 1ms Full HD",
+      "price": "791,00",
+      "oldPrice": "979,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_890719-MLA119028291406_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1YvyEjL",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T18:52:56.251Z"
+    },
+    {
+      "id": "bdab548c-f52f-49e3-be50-62d1dbebdc0e",
+      "store": "mercadolivre",
+      "title": "BONÉ CORRIDA ABA CURTA ULTRA LEVE",
+      "price": "58,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_839803-MLB115608588675_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/22PsFBa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T18:44:39.959Z"
+    },
+    {
       "id": "143bd80c-8828-451e-bcca-299719147d7a",
       "store": "amazon",
       "title": "PlayStation 5 Edição Digital – Edição Limitada Marvel's Wolverine",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T20:15:00.954Z"
-    },
-    {
-      "id": "38f7782f-d9b8-4427-9e7c-3a4f9b085e93",
-      "store": "shopee",
-      "title": "Câmbio Logitech G Driving Force Compatível com G923, G29 e G920",
-      "price": "257,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258m-muc44c5xmxhkfd",
-      "affiliateUrl": "https://s.shopee.com.br/4B28eBEjkc",
-      "coupon": "CLASSICO50",
-      "couponInfo": "R$50 OFF, a partir de R$249",
-      "category": "volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T20:14:57.545Z"
-    },
-    {
-      "id": "756423bf-dd59-4d55-a3b6-e42b37e4f2b8",
-      "store": "mercadolivre",
-      "title": "TÊNIS NEW BALANCE AZUL 43",
-      "price": "232,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_990265-MLB110831947546_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SLQdFt",
-      "coupon": "",
-      "couponInfo": "R$10 OFF",
-      "category": "tênis casual",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T19:59:47.508Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

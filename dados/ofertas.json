@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ba976ffa-10c2-46ee-9c02-48c17b584b88",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Havit H2002c+ com adaptador - Preto e Roxo",
+      "price": "188,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_795861-MLA99998895275_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ise3u8",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T20:23:55.969Z"
+    },
+    {
+      "id": "c17262a7-552f-4eea-acfb-abe8ba2948c5",
+      "store": "mercadolivre",
+      "title": "VITAMINA C 1000MG",
+      "price": "34,00",
+      "oldPrice": "85,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_854039-MLA114763419387_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1wtxFKm",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "vitamina c",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T20:16:09.648Z"
+    },
+    {
       "id": "3257598d-f92e-4811-9ae6-b95b452bad87",
       "store": "mercadolivre",
       "title": "Câmera De Segurança Dome 1mp 720p HD 25mts Lente 2.8mm Agl",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T21:46:47.615Z"
-    },
-    {
-      "id": "4150d1e0-f369-45c8-9044-af4a42e10126",
-      "store": "amazon",
-      "title": "Smart TV LG 55\" 4K Ultra HD AI",
-      "price": "2.231,00",
-      "oldPrice": "4.999,00",
-      "image": "https://m.media-amazon.com/images/I/51VHb3hbt0L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8KQ2QXV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T21:31:44.662Z"
-    },
-    {
-      "id": "2a5b88fb-d50e-4e0e-a635-46da16888f4f",
-      "store": "mercadolivre",
-      "title": "POTES HERMÉTICOS VIDRO 640ML",
-      "price": "75,00",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_942823-MLA113526261849_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2qSYRie",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pote hermético",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T21:31:30.220Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

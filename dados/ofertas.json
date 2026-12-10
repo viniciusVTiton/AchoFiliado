@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "de973f1c-263d-4a22-9d78-3f97b6ceb210",
+      "store": "shopee",
+      "title": "Conjunto Fitness Feminino Trilobal Canelado – Top Alcinha + Short Brilhoso Cós Alto",
+      "price": "57,90",
+      "oldPrice": "82,71",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/907R2EIztc?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T11:50:56.371Z"
+    },
+    {
+      "id": "01320028-9ec2-4932-90ca-b836b27a0422",
+      "store": "shopee",
+      "title": "Smart TV Hisense 55\" UHD 4K QLED",
+      "price": "2.095,00",
+      "oldPrice": "2.377,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
+      "affiliateUrl": "https://s.shopee.com.br/4Vf1fbEd4b",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T11:45:41.176Z"
+    },
+    {
       "id": "459e79f4-a9ea-4064-9ec3-7568f86cdae1",
       "store": "shopee",
       "title": "Samsung Galaxy Watch8",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T23:33:42.779Z"
-    },
-    {
-      "id": "6777c94f-2879-4082-a4c9-89820f582422",
-      "store": "mercadolivre",
-      "title": "Lanterna de Cabeça Recarregável à Prova d'Água",
-      "price": "111,52",
-      "oldPrice": "217,85",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_934013-MLB92318375101_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dRCHJn",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "lanterna de cabeça",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T23:22:12.812Z"
-    },
-    {
-      "id": "038d85b1-6b27-4412-9cb0-a1a7efa0283a",
-      "store": "mercadolivre",
-      "title": "Fonte Gamemax GS600 600W 80 Plus",
-      "price": "248,00",
-      "oldPrice": "360,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_959510-MLA104803260424_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1vUaYwm",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T23:18:29.475Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

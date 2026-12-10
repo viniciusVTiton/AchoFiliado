@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d2847ed4-1459-4ad5-acfa-9bdb623702ef",
+      "store": "mercadolivre",
+      "title": "TÊNIS MASCULINO KAPPA",
+      "price": "108,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_763425-MLB113713187866_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/32zJ2wT",
+      "coupon": "MELIYR",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T00:10:26.312Z"
+    },
+    {
+      "id": "b7161f6a-8a6a-4464-ba47-2b84a3eb3515",
+      "store": "mercadolivre",
+      "title": "Suporte Articulado para 2 Monitores",
+      "price": "202,00",
+      "oldPrice": "304,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_850490-MLA108023617167_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PUmXd3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T00:05:34.054Z"
+    },
+    {
       "id": "24bc6ec2-4be4-457b-be5c-047da045429e",
       "store": "mercadolivre",
       "title": "PRÉ TREINO ADAPTOGEN 300G",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T21:46:55.882Z"
-    },
-    {
-      "id": "c04bd8ed-5278-4885-96e5-ce0f2a24b76f",
-      "store": "mercadolivre",
-      "title": "Tênis Masculino E Feminino Response Runner 2 adidas",
-      "price": "220,27",
-      "oldPrice": "399,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_829242-MLB114915988989_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/27PxHbN",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T21:35:25.943Z"
-    },
-    {
-      "id": "ad1cd63c-1587-47c0-85a7-2cf43ab1af53",
-      "store": "mercadolivre",
-      "title": "Kit Smartphone Motorola Moto G67 5G 128GB + Fone Moto Buds 2",
-      "price": "1.249,00",
-      "oldPrice": "2.699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_766670-MLB119852505147_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/28VU7wm",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T21:31:41.294Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

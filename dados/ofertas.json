@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8a7c6ce6-1eef-48e1-b15e-227b42706ee5",
+      "store": "mercadolivre",
+      "title": "CREATINA EM PÓ 600G",
+      "price": "76,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_917220-MLB119848214055_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2RtKxjf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T15:10:59.842Z"
+    },
+    {
+      "id": "0a86bac8-8e87-41d2-8bc8-33449459ca7a",
+      "store": "amazon",
+      "title": "Apple iPhone 15 128 GB",
+      "price": "3.499",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T15:04:42.971Z"
+    },
+    {
       "id": "b1132ca7-da7f-4ea1-a879-298a4021cbd2",
       "store": "mercadolivre",
       "title": "Kit 9 Pares De Meias Cano Longo Lisa Trifil Sport Original",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T16:50:37.864Z"
-    },
-    {
-      "id": "7d6ad06b-6784-43f3-9350-7634497a1af7",
-      "store": "mercadolivre",
-      "title": "Dropset Control Trainer adidas",
-      "price": "361,99",
-      "oldPrice": "699,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_896617-MLB114278073908_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2emyUWf",
-      "coupon": "USMELI",
-      "couponInfo": "",
-      "category": "aparelho de musculação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T16:35:24.426Z"
-    },
-    {
-      "id": "b94cad11-b88f-49ce-863d-2cfffaadd6e6",
-      "store": "mercadolivre",
-      "title": "Ar Condicionado Gree G-Classic Inverter 12k Frio 220v",
-      "price": "1.999,00",
-      "oldPrice": "3.412,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_606460-MLB117343158806_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Wy8S7B",
-      "coupon": "5YMELI",
-      "couponInfo": "5% OFF",
-      "category": "ar condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T16:35:20.984Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

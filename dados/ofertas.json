@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3566eaa4-7140-4f89-b097-532184620d4c",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
+      "price": "518,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ra1Cta",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T14:34:13.598Z"
+    },
+    {
+      "id": "87e0f05a-c639-4cef-88c9-eb9a06850ba5",
+      "store": "mercadolivre",
+      "title": "PROTEÍNA WHEY 1KG CHOCOLATE",
+      "price": "78,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_811723-MLA116971940367_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/215wsFJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "proteína em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T14:25:13.704Z"
+    },
+    {
       "id": "3800711e-f665-421b-8a9b-fa866d80445c",
       "store": "mercadolivre",
       "title": "Placa Mãe Gigabyte B550M Aorus Elite Preto",
@@ -3202,22 +3234,6 @@
       "addedAt": "2026-12-08T15:49:37.775Z"
     },
     {
-      "id": "548195c8-3766-4a45-9e02-c6d318313d6f",
-      "store": "mercadolivre",
-      "title": "Fonte XPG Kyber 750W 80 Plus Gold Preta",
-      "price": "400,00",
-      "oldPrice": "434,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_869332-MLA112982637901_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/28kN9Zx",
-      "coupon": "OFERTAS",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$200",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T15:49:34.282Z"
-    },
-    {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
       "store": "mercadolivre",
       "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
@@ -3232,22 +3248,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T00:38:32.749Z"
-    },
-    {
-      "id": "3566eaa4-7140-4f89-b097-532184620d4c",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 5500 3.6GHz 4.2GHz Max Turbo Cache 16MB AM4",
-      "price": "556,00",
-      "oldPrice": "566,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ra1Cta",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-04T15:49:01.441Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

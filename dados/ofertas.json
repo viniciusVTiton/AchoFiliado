@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ca28e3a0-fae3-4520-986e-264b17785ca0",
+      "store": "mercadolivre",
+      "title": "Mini Compressor De Ar Portátil Bateria Emergência",
+      "price": "123,00",
+      "oldPrice": "259,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2jibGXb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "compressor de ar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T23:11:47.192Z"
+    },
+    {
+      "id": "f826bf0e-dfb4-410e-bfc5-1fec6fb516d9",
+      "store": "mercadolivre",
+      "title": "MELATONINA GOMAS MORANGO",
+      "price": "40,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_791277-MLA112803327899_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rddafc",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "melatonina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T23:04:00.770Z"
+    },
+    {
       "id": "aecf1d95-6996-4db3-a735-ffa93ec577f4",
       "store": "mercadolivre",
       "title": "Mochila para Notebook Impermeável",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T00:19:33.639Z"
-    },
-    {
-      "id": "3492440e-a6bd-4f70-88d8-f66cb525b285",
-      "store": "mercadolivre",
-      "title": "Camisa Térmica Feminina UV Dry",
-      "price": "36,00",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_625165-MLB120692535685_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1X94Nbz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T00:19:23.266Z"
-    },
-    {
-      "id": "cd14a49d-1f2b-4b5b-aa84-ff8ad38c4f9f",
-      "store": "mercadolivre",
-      "title": "SSD M.2 500GB WD Green SN350 2280",
-      "price": "579,00",
-      "oldPrice": "629,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Fk5ssX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T00:04:21.010Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

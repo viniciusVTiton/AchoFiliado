@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "e492c541-19e4-4048-bfee-424f24e4aa54",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A27 5G, 128GB, 6GB RAM",
+      "price": "1.160,00",
+      "oldPrice": "1.599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980851-MLA114915974381_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CD3pEK",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T13:48:27.485Z"
+    },
+    {
+      "id": "99a0367e-b078-4beb-bc4a-9e6c0e21ef5d",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Oakley Sutro Lite",
+      "price": "179,70",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_833427-MLA99453211614_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2bCCQvB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T13:39:29.703Z"
+    },
+    {
+      "id": "4c3840e9-5e15-478a-9118-7e71d606b84f",
+      "store": "amazon",
+      "title": "Cadeira Ergonômica Escritório Reclinável Vmstark com Apoio para Pés",
+      "price": "559,00",
+      "oldPrice": "769,00",
+      "image": "https://m.media-amazon.com/images/I/61BH-+U9Z4L._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H1J71CZ9?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T13:33:13.656Z"
+    },
+    {
       "id": "33caefb3-3f55-4645-bdb1-09adee17c4d3",
       "store": "mercadolivre",
       "title": "GARMIN 70",
@@ -3168,54 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T02:06:19.238Z"
-    },
-    {
-      "id": "9d57b8da-9eda-4c3c-a104-fb8fe47ef723",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Basike Bluetooth 5.3",
-      "price": "65,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1g4fwnM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T01:51:03.592Z"
-    },
-    {
-      "id": "9bfe0b1e-048e-4229-a27b-4876520626a0",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",
-      "price": "1.870,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742266-MLA99578794952_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1S5KBce",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · R$15 OFF",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T01:35:48.360Z"
-    },
-    {
-      "id": "2d5de724-3646-49a0-918f-9fba96c8db21",
-      "store": "mercadolivre",
-      "title": "Gabinete Gamer Aquario Clanm Grodd Night Lateral de Vidro Temperado",
-      "price": "276,00",
-      "oldPrice": "297,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_827683-MLA99509470576_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1W7UYUF",
-      "coupon": "PROMOMELI",
-      "couponInfo": "R$15 OFF",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T01:20:36.152Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

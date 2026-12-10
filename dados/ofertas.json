@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3da6166c-ef03-4a2f-bfc9-c64ca9cae14f",
+      "store": "amazon",
+      "title": "Amazon Fire TV Stick (modelo mais recente)",
+      "price": "269,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVK166SV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T17:36:34.086Z"
+    },
+    {
       "id": "1da5edc7-0994-4581-a171-c2305a7157fd",
       "store": "mercadolivre",
       "title": "Testo Essencial para Mulheres",
@@ -3215,22 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T18:58:55.027Z"
-    },
-    {
-      "id": "4ffec498-e087-4fd2-8529-0d302053a43d",
-      "store": "shopee",
-      "title": "Cadeira Gamer Profissional Ergonômica",
-      "price": "436,00",
-      "oldPrice": "700,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/9AQoW88GHW?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T18:58:41.998Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

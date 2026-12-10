@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b96b3394-397a-4b8e-8217-aeb26ffb0a3f",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonômica Genebra G500 Cinza",
+      "price": "497,00",
+      "oldPrice": "705,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980291-MLA97021306639_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Qosueu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T20:39:12.517Z"
+    },
+    {
+      "id": "231bdf4a-3484-417e-9ffc-2315ea4eb427",
+      "store": "mercadolivre",
+      "title": "Fone De Ouvido Clip Aiwa Eb-06 Bluetooth",
+      "price": "159,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981721-MLA122602522413_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JEXukK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T20:31:25.669Z"
+    },
+    {
       "id": "ba976ffa-10c2-46ee-9c02-48c17b584b88",
       "store": "mercadolivre",
       "title": "Headset Gamer Havit H2002c+ com adaptador - Preto e Roxo",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T22:02:01.264Z"
-    },
-    {
-      "id": "56f38dfc-c7e6-41fa-a75c-c992b5a9928e",
-      "store": "amazon",
-      "title": "Controle HORI Split Pad Compact para Nintendo Switch",
-      "price": "284,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61v5yqpnVYL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CLX7SC62?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T21:47:00.317Z"
-    },
-    {
-      "id": "d8f0861e-5a20-479c-ac6b-24e91ffa34bc",
-      "store": "mercadolivre",
-      "title": "CAMISETA MASCULINA ACADEMIA DRY",
-      "price": "59,00",
-      "oldPrice": "118,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932628-MLB123045230749_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qCGRvK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T21:46:47.615Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

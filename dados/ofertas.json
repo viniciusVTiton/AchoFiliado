@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e63c025b-f0ff-4d86-974a-fcc6ee5e3bb8",
+      "store": "mercadolivre",
+      "title": "Tênis adidas Adizero Boston 13 Feminino",
+      "price": "1.069,90",
+      "oldPrice": "1.559,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_725359-MLB104674581344_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QucvxF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T11:06:26.577Z"
+    },
+    {
+      "id": "5e31f789-6d51-4446-9bca-ac445a4bb566",
+      "store": "shopee",
+      "title": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura",
+      "price": "1.484,00",
+      "oldPrice": "1.699,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/4Vf1cTR4IN?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T11:00:09.606Z"
+    },
+    {
       "id": "9430c71d-4346-408b-b312-230a2d496e2e",
       "store": "amazon",
       "title": "Caixa de Som Bluetooth JBL Boombox 4",
@@ -3200,38 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T22:51:43.141Z"
-    },
-    {
-      "id": "4325329d-b73d-4697-ac39-03d3edcd5a01",
-      "store": "mercadolivre",
-      "title": "Impressora 3D Bambu Lab A1 Combo com AMS Original",
-      "price": "3.979,00",
-      "oldPrice": "4.590,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_722348-MLB108103183441_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/28pa6Wk",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "impressora 3d",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T22:47:58.329Z"
-    },
-    {
-      "id": "d23a4f11-aa73-4245-914e-3bc5b699d35e",
-      "store": "mercadolivre",
-      "title": "Canelito de Alta Compressão para Corrida",
-      "price": "42,90",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_806449-MLB121909842523_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1dVCeKs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "canelito",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T22:36:29.448Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

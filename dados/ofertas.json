@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0ff2a332-2577-49d4-833a-42ed838ad1b1",
+      "store": "amazon",
+      "title": "Pilha Alcalina AA 16 Un Elgin",
+      "price": "16,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71RnTuLpZeL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BSVM7QS8?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pilha alcalina",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T21:09:40.668Z"
+    },
+    {
+      "id": "34fdae76-5744-4c0d-b972-dd7b6fe2dfe9",
+      "store": "mercadolivre",
+      "title": "Cafeína Atlhetica Nutrition",
+      "price": "26,95",
+      "oldPrice": "54,52",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_796425-MLA99599579652_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1HW5UMi",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T21:01:57.448Z"
+    },
+    {
       "id": "b9ba3e7d-b76f-45b9-b45f-22d55b617371",
       "store": "amazon",
       "title": "SPRO V3 Cockpit Extreme Simracing Suporte para Volantes Simuladores",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T22:32:35.153Z"
-    },
-    {
-      "id": "015f55c7-008f-455a-b1fa-5ad00679c20f",
-      "store": "shopee",
-      "title": "PlayStation 5 Edição Digital",
-      "price": "4.223,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6VQ3YsxNes?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$90 OFF",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T22:17:33.871Z"
-    },
-    {
-      "id": "041a13e1-6cdd-4060-bdc2-f7572ba88db0",
-      "store": "mercadolivre",
-      "title": "CREME ANTI ATRITO 60G",
-      "price": "26,00",
-      "oldPrice": "42,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_897995-MLA113933195206_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1JqGCD8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creme anti atrito",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T22:17:18.629Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

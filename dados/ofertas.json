@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "33caefb3-3f55-4645-bdb1-09adee17c4d3",
+      "store": "mercadolivre",
+      "title": "GARMIN 70",
+      "price": "1.402,00",
+      "oldPrice": "1.693,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_661447-MLA116863655352_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1UiJ4xZ",
+      "coupon": "HORADAPROMO",
+      "couponInfo": "8% OFF · acima de R$199",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T13:24:16.590Z"
+    },
+    {
+      "id": "3ed29696-e3db-4844-a8b5-2b2829bd7ab5",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Redragon Zeus Pro H510-Pro Wireless Bluetooth",
+      "price": "261,00",
+      "oldPrice": "740,46",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932885-MLB114997449960_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ybyEnq",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T13:17:14.004Z"
+    },
+    {
       "id": "1c56b8c7-cd1e-4c96-ac8e-0bf7acf68371",
       "store": "mercadolivre",
       "title": "GARMIN 165 GPS 43MM",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T01:20:36.152Z"
-    },
-    {
-      "id": "212e8998-aed9-4740-8ef2-13f1b8cabd12",
-      "store": "mercadolivre",
-      "title": "Motorola Moto G17 128GB",
-      "price": "799,00",
-      "oldPrice": "1.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_607340-MLA105493148188_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1j9UyvK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T01:05:17.919Z"
-    },
-    {
-      "id": "1b650751-e4b2-43c6-bb63-fed11ff548f9",
-      "store": "mercadolivre",
-      "title": "Kit 8 Peças Dry Fit 4 Camisetas + 4 Shorts Academia Sandrini",
-      "price": "116,99",
-      "oldPrice": "310,38",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_765923-MLB110376576985_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1xHqSQv",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T00:53:49.088Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

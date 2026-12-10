@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
+      "store": "mercadolivre",
+      "title": "Teclado Mecânico Aula F75 RGB Sem Fio",
+      "price": "309,00",
+      "oldPrice": "335,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ChsHre",
+      "coupon": "HORADAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "teclado mecânico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T19:23:07.868Z"
+    },
+    {
+      "id": "9bc2f656-7ed5-4790-85c9-f98742be2c65",
+      "store": "mercadolivre",
+      "title": "CAFÉINA TERMOGÊNICA 60G",
+      "price": "36,00",
+      "oldPrice": "77,80",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_666446-MLA114215555919_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Qq4tAX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T19:15:09.761Z"
+    },
+    {
       "id": "442aa7fd-3af7-44be-8164-d5c17846744c",
       "store": "amazon",
       "title": "Fone de Ouvido Bluetooth Anker Soundcore P30i",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T20:46:00.972Z"
-    },
-    {
-      "id": "d4b8cac4-e431-4051-8b5f-9af04780262f",
-      "store": "mercadolivre",
-      "title": "COQUETELEIRA SHAKER 600ML BPA FREE",
-      "price": "19,00",
-      "oldPrice": "39,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1KaUVhG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "coqueteleira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T20:45:43.579Z"
-    },
-    {
-      "id": "40fb0b71-db6f-4bad-90a4-ba7492b5395d",
-      "store": "mercadolivre",
-      "title": "Chuteira Umbro Society Fast II",
-      "price": "72,98",
-      "oldPrice": "169,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_921322-MLB120634703337_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RKoKyd",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chuteira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T20:30:18.389Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7bdad1a4-d82d-4812-abfd-c030ee54f1d5",
+      "store": "mercadolivre",
+      "title": "Calças Legging Cintura Alta Feminino",
+      "price": "50,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_732051-MLB116198765985_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1W9MAJm",
+      "coupon": "SUPERDESCONTOS",
+      "couponInfo": "",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T16:12:05.446Z"
+    },
+    {
+      "id": "9ec62fe8-4991-4039-8dcd-a0c9d3064664",
+      "store": "mercadolivre",
+      "title": "Water Cooler Gamdias Aura GL360 Lite Preto ARGB",
+      "price": "266,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_830234-MLA84301238818_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/311e2mY",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "water cooler",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T16:05:18.318Z"
+    },
+    {
       "id": "b1c44081-263f-4106-9c9e-65b61dc5320e",
       "store": "mercadolivre",
       "title": "CUECAS BOXER ALGODÃO MASCULINO",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T17:42:38.286Z"
-    },
-    {
-      "id": "c217d3ce-2723-4eee-aa2d-afb8ae782224",
-      "store": "mercadolivre",
-      "title": "Saco Protetor para Lavagem de Tênis",
-      "price": "21,00",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_653352-MLB112955861203_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1HhkWMZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "saco protetor para lavagem",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T17:27:37.481Z"
-    },
-    {
-      "id": "a14dcbd5-4143-416b-bc52-10ae99d24c04",
-      "store": "amazon",
-      "title": "Smart TV Hisense 75\" HI-QLED 4K",
-      "price": "3.704,00",
-      "oldPrice": "5.699,00",
-      "image": "https://m.media-amazon.com/images/I/81bREGVqLPL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FL4N5RG6?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T17:27:22.191Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b9ba3e7d-b76f-45b9-b45f-22d55b617371",
+      "store": "amazon",
+      "title": "SPRO V3 Cockpit Extreme Simracing Suporte para Volantes Simuladores",
+      "price": "407,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61Yc46n7ciL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07FFBVNYV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para volante",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T20:54:24.069Z"
+    },
+    {
+      "id": "545c9eed-f745-4bdb-bad7-f6ff53e74aee",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO CÁPSULA 100G - 120 cápsulas",
+      "price": "49,00",
+      "oldPrice": "57,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_723031-MLA98380453196_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2vpcU4h",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T20:46:42.834Z"
+    },
+    {
       "id": "b96b3394-397a-4b8e-8217-aeb26ffb0a3f",
       "store": "mercadolivre",
       "title": "Cadeira Ergonômica Genebra G500 Cinza",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T22:17:18.629Z"
-    },
-    {
-      "id": "3dda9c4a-f81d-4c67-8b92-8dce622b186c",
-      "store": "mercadolivre",
-      "title": "Luminária LED RGB Regulável Preto 12V",
-      "price": "78,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2F93UpK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "luminária led",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T22:02:15.895Z"
-    },
-    {
-      "id": "77874601-5eae-4f10-9290-54717768757e",
-      "store": "mercadolivre",
-      "title": "Mochila Borealis The North Face",
-      "price": "863,54",
-      "oldPrice": "1.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_665157-MLB113402072880_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2xcn37b",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "mochila",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T22:02:01.264Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

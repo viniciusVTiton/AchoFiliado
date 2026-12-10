@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "aecf1d95-6996-4db3-a735-ffa93ec577f4",
+      "store": "mercadolivre",
+      "title": "Mochila para Notebook Impermeável",
+      "price": "65,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SkEr2x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila de viagem",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T22:56:30.010Z"
+    },
+    {
+      "id": "77baec7b-469b-4ab3-a798-78b404b018f6",
+      "store": "mercadolivre",
+      "title": "Relógio Feminino Tommy Hilfiger",
+      "price": "420,00",
+      "oldPrice": "990,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_956291-MLU77122926888_062024-P.jpg",
+      "affiliateUrl": "https://meli.la/269byjf",
+      "coupon": "",
+      "couponInfo": "15% OFF",
+      "category": "relógio digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T22:48:45.244Z"
+    },
+    {
       "id": "e38bc9d1-8501-4259-91ff-1f84802c4235",
       "store": "amazon",
       "title": "Apple iPhone 18 Pro (256GB)",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T00:04:21.010Z"
-    },
-    {
-      "id": "dd6a5fb7-aa43-4acf-86b0-558cab938924",
-      "store": "mercadolivre",
-      "title": "Cinta Cardíaca Igpsport HR50 Bluetooth ANT+",
-      "price": "242,40",
-      "oldPrice": "399,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733051-MLB117360861421_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Dz3tLT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cinta cardíaca",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T00:04:06.422Z"
-    },
-    {
-      "id": "e8f524bd-1675-4986-ab85-a66d8dd2a42f",
-      "store": "mercadolivre",
-      "title": "Notebook Gamer ASUS TUF Gaming A16 Ryzen 7 RTX 4050 16GB RAM 512GB SSD - FA607NUQ-RL167",
-      "price": "6.123",
-      "oldPrice": "7.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_779657-MLA112045545304_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1GvGsvG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T23:49:04.178Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

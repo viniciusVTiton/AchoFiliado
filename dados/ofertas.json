@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "288a6b2b-657f-4dba-ae2b-f8d6c0c68955",
+      "store": "amazon",
+      "title": "Tramontina Lâmpada Smart LED Inteligente E27 10W",
+      "price": "23,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71XrlaQ3ScL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "luminária led",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T01:18:03.489Z"
+    },
+    {
       "id": "5f78565e-93d1-4327-86c1-0a2be419fa55",
       "store": "mercadolivre",
       "title": "Conjunto Fitness Feminino Legging Cós Alto Top Academia Nara",
@@ -3216,22 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T22:21:12.206Z"
-    },
-    {
-      "id": "287afbb9-a4b6-4802-af27-01bb82603d90",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
-      "price": "556,00",
-      "oldPrice": "1.096,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/131sSCM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T22:17:25.513Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4dd9b837-466c-415f-845e-1da7d9fb6b05",
+      "store": "mercadolivre",
+      "title": "SAPATEIRA ORGANIZADORA 6 ANDARES",
+      "price": "115,00",
+      "oldPrice": "212,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_726678-MLB85638884735_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cej5Gh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sapateira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T16:42:35.642Z"
+    },
+    {
+      "id": "5bb44153-1c0e-4415-a29e-9882ef5a8973",
+      "store": "mercadolivre",
+      "title": "SSD Kingston NV3 1TB M.2 PCIe 4.0",
+      "price": "1.025,00",
+      "oldPrice": "1.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/2KGVTtT",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T16:35:49.091Z"
+    },
+    {
       "id": "f4616924-f872-48b9-a2b8-f73d422ac4d2",
       "store": "mercadolivre",
       "title": "CALÇA FITNESS MASCULINA SLIM ELASTANO",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T18:13:09.188Z"
-    },
-    {
-      "id": "3c627ac1-c483-4b2f-baec-b5bf18bc4ff4",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN CHOCOLATE 1KG",
-      "price": "125,00",
-      "oldPrice": "429,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_633870-MLA120087942107_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2iUHaek",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T17:57:56.641Z"
-    },
-    {
-      "id": "af304b88-a53b-42fc-8a4f-a9d3d4416378",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Bluetooth Basike Boombox 60W Camuflada RGB IPX6",
-      "price": "285,00",
-      "oldPrice": "483,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_703865-MLA120654137537_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Exte7P",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T17:57:55.031Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

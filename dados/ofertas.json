@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "24bc6ec2-4be4-457b-be5c-047da045429e",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO ADAPTOGEN 300G",
+      "price": "61,00",
+      "oldPrice": "118,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639132-MLA92051244101_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2kFHbmk",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "pré treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-09T23:55:05.248Z"
+    },
+    {
       "id": "30d3e5bf-701c-46de-ba7b-a76212204313",
       "store": "mercadolivre",
       "title": "ÓCULOS ESPORTIVO UV400 CICLISMO",
@@ -3215,23 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T21:31:41.294Z"
-    },
-    {
-      "id": "c918e5ba-14c7-4a63-8109-b45e798973f5",
-      "store": "mercadolivre",
-      "title": "Balança Digital Bioimpedância Bluetooth Corporal",
-      "price": "22,00",
-      "oldPrice": "42,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826038-MLA101185730539_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1jYuyV7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança inteligente",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T21:16:24.117Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

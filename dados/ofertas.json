@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "dd007080-266b-4598-9c5a-a494bd70b712",
+      "store": "mercadolivre",
+      "title": "CAMISETA MASCULINA SLIM 3 UNIDADES",
+      "price": "45,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_904192-MLB83229257304_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/16ZXA2L",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T16:57:51.503Z"
+    },
+    {
+      "id": "6df363cd-1660-41a0-8eaa-744ce77ce278",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Philco Extreme 350W Bluetooth 5.3 com Luzes LED",
+      "price": "313,00",
+      "oldPrice": "489,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_746169-MLA111543090895_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/18dB32B",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T16:51:04.542Z"
+    },
+    {
       "id": "4dd9b837-466c-415f-845e-1da7d9fb6b05",
       "store": "mercadolivre",
       "title": "SAPATEIRA ORGANIZADORA 6 ANDARES",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T18:28:22.732Z"
-    },
-    {
-      "id": "21bd5e38-ea19-4427-aac6-5f444f41c8ab",
-      "store": "mercadolivre",
-      "title": "CREATINA POTE 300G",
-      "price": "24,00",
-      "oldPrice": "45,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_982197-MLA99599655222_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1gkiZQC",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T18:13:12.299Z"
-    },
-    {
-      "id": "fcb07c0b-892d-4672-8828-3b6c27ef8a31",
-      "store": "shopee",
-      "title": "Mouse Gamer ATTACK SHARK R1 Sem Fio 55g 18K DPI Tri-Modo",
-      "price": "128,00",
-      "oldPrice": "170,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6VQ3I6QJc2?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T18:13:09.188Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

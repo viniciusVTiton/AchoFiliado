@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e924d42a-5447-468e-b3bc-94474bb23cce",
+      "store": "shopee",
+      "title": "Suporte personalizado GTA VI para controle Dualsense ou Xbox",
+      "price": "17,49",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mruf4xc9lx5327",
+      "affiliateUrl": "https://s.shopee.com.br/8AYKJ7K7nR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T15:50:02.712Z"
+    },
+    {
       "id": "e2d270b6-9101-4212-891b-22831ee571d9",
       "store": "mercadolivre",
       "title": "WHEY 900G BAUNILHA",
@@ -3215,23 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T17:12:24.994Z"
-    },
-    {
-      "id": "dff9ec23-5a96-4ae9-a6c3-76758929ca3e",
-      "store": "mercadolivre",
-      "title": "Fone De Ouvido Soundcore By Anker P20i",
-      "price": "120,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_730568-MLA99983575997_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1AGz46X",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T17:12:08.377Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

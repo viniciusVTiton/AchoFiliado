@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5be3aa1f-a0dc-4340-9aee-a9042051340d",
+      "store": "mercadolivre",
+      "title": "Cadeira Presidente Ergonômica Cinza Columbus",
+      "price": "319,00",
+      "oldPrice": "589,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2wxFnN7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T21:24:58.749Z"
+    },
+    {
+      "id": "a17173ac-058b-459a-86dd-9e0023e59be3",
+      "store": "mercadolivre",
+      "title": "PORTA MEDALHAS MASCULINO PRETO",
+      "price": "29,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_671000-MLB92044212549_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ZwUE59",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "porta medalhas",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T21:17:13.996Z"
+    },
+    {
       "id": "0ff2a332-2577-49d4-833a-42ed838ad1b1",
       "store": "amazon",
       "title": "Pilha Alcalina AA 16 Un Elgin",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T22:47:47.549Z"
-    },
-    {
-      "id": "9376d1b8-ab74-4a56-8733-5a05d3b4da15",
-      "store": "mercadolivre",
-      "title": "Gabinete Gamer Hayom Aquário com 4 Coolers RGB",
-      "price": "299,00",
-      "oldPrice": "350,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_986619-MLA110163968730_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1so84Yr",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T22:32:48.113Z"
-    },
-    {
-      "id": "6e5961a7-b3ba-49f4-9da6-d45c166551ee",
-      "store": "mercadolivre",
-      "title": "TOP FEMININO FITNESS 48-50",
-      "price": "34,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_793936-MLB109533946406_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1k4n9qj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T22:32:35.153Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

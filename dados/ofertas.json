@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e38bc9d1-8501-4259-91ff-1f84802c4235",
+      "store": "amazon",
+      "title": "Apple iPhone 18 Pro (256GB)",
+      "price": "9.761",
+      "oldPrice": "11.999",
+      "image": "https://m.media-amazon.com/images/I/71WbAwLW7OL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HJB6FZGB?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T22:41:13.547Z"
+    },
+    {
+      "id": "a7cf6c2d-666b-4ad0-b4cc-3c37be2608c0",
+      "store": "mercadolivre",
+      "title": "CHUTEIRA FUTSAL SINTÉTICA 40",
+      "price": "99,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_734555-MLB115037006264_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1j8ziqS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chuteira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T22:33:31.507Z"
+    },
+    {
       "id": "f0802621-3dab-4fc2-9f57-edcebb6f7273",
       "store": "mercadolivre",
       "title": "Smart TV Philco 60\" 4K UHD LED Roku",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T23:49:04.178Z"
-    },
-    {
-      "id": "e42f6ec5-9ab6-4d8c-90da-33ef1a3b8efd",
-      "store": "mercadolivre",
-      "title": "KIT SHORTS COMPRESSÃO FEMININO",
-      "price": "65,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803227-MLB119480259514_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/31kFW8x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T23:48:52.174Z"
-    },
-    {
-      "id": "f3ba5716-6c2a-4560-a894-08d8df7ea0d1",
-      "store": "shopee",
-      "title": "Fone de Ouvido Sem Fio Gamer Sony Pulse Explore",
-      "price": "677,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-82587-muazuuf0qr5s8f",
-      "affiliateUrl": "https://s.shopee.com.br/9zzvoYXZ8E",
-      "coupon": "CLASSICO50",
-      "couponInfo": "R$50 OFF, a partir de R$249",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T23:33:50.129Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

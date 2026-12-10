@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "11444a07-8ac0-4799-be8b-45a3132665d9",
+      "store": "amazon",
+      "title": "Placa de Vídeo ASRock RX 7600 8GB GDDR6",
+      "price": "2.042,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61IW4+4LoCL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G6FCDZMK?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T21:55:25.861Z"
+    },
+    {
+      "id": "59760c25-33a9-479f-9ca6-a0c01ade0593",
+      "store": "mercadolivre",
+      "title": "MEIA COMPRESSÃO CANO ALTO 2 PARES",
+      "price": "33,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_739664-MLB78705468283_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/2RX2hys",
+      "coupon": "SUPERDESCONTO",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "meia de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T21:47:44.983Z"
+    },
+    {
       "id": "ed1a4949-7ed8-4112-b2f5-77e4b2fda121",
       "store": "mercadolivre",
       "title": "Cabo Carregador Turbo Tipo USB-C",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T23:03:19.402Z"
-    },
-    {
-      "id": "f93c3b29-37fc-4017-80e3-1963d1ea0a28",
-      "store": "mercadolivre",
-      "title": "Massageador de Pés Elétrico Buaerfa",
-      "price": "183,33",
-      "oldPrice": "559,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_712312-MLA118103771291_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1a2E1BW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "massageador de pés",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T23:03:02.989Z"
-    },
-    {
-      "id": "7072de47-136d-4ddc-980f-7e0b304d60ee",
-      "store": "mercadolivre",
-      "title": "Escrivaninha Maxi Para Computador/Notebook Home Office",
-      "price": "184,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_869568-MLA121576831694_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2DsPBYf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "escrivaninha gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T22:48:03.587Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

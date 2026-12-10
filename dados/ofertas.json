@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "66f144f1-5ab3-47f2-a5a1-92522b88b115",
+      "store": "amazon",
+      "title": "Compressor de Ar Digital Mini Portátil Recarregável",
+      "price": "56,00",
+      "oldPrice": "76,00",
+      "image": "https://m.media-amazon.com/images/I/717glxc09cL._AC_SL1024_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP9FF295?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "compressor de ar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T00:25:46.925Z"
+    },
+    {
+      "id": "ab23d174-6198-4448-8950-8e6327c88ef2",
+      "store": "mercadolivre",
+      "title": "FONE TWS ESPORTIVO 30H",
+      "price": "76,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773743-MLA99476068796_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2NKHmtt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T00:25:43.933Z"
+    },
+    {
       "id": "d2847ed4-1459-4ad5-acfa-9bdb623702ef",
       "store": "mercadolivre",
       "title": "TÊNIS MASCULINO KAPPA",
@@ -95,22 +128,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T23:24:37.437Z"
-    },
-    {
-      "id": "ab23d174-6198-4448-8950-8e6327c88ef2",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Basike TWS Esportivo",
-      "price": "76,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_773743-MLA99476068796_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2NKHmtt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T23:11:32.339Z"
     },
     {
       "id": "c68f9d45-d778-41a0-944c-1ea2c6e0156f",
@@ -3215,22 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-07T21:50:40.925Z"
-    },
-    {
-      "id": "c67ac9d3-0389-42da-9139-ee39b275ddb7",
-      "store": "mercadolivre",
-      "title": "Escrivaninha Gamer Mesa Para Computador Com Suporte Para CPU Preto",
-      "price": "169,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_648590-MLA111957128605_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2nzV92C",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "escrivaninha gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T21:46:55.882Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c80b204b-0049-4f99-8b2a-457bd354178a",
+      "store": "mercadolivre",
+      "title": "Carregador Indução 3 Em 1 Dobrável Basike 15W",
+      "price": "106,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_829150-MLA99447294690_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/32BcaiS",
+      "coupon": "VANTAGEMMELI",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "carregador por indução",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T18:07:05.463Z"
+    },
+    {
       "id": "0b5337b9-faee-4695-9ba6-5f8b32ab25e6",
       "store": "mercadolivre",
       "title": "Eletrólitos Ocean Drop Sódio Potássio Fósforo Magnésio",
@@ -3215,22 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T19:29:14.900Z"
-    },
-    {
-      "id": "5bc7e86d-fbfe-4a4f-99a8-c0daca6c8c68",
-      "store": "mercadolivre",
-      "title": "Smartwatch Samsung Galaxy Fit3 Display 1.6\"",
-      "price": "179,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/135LLT1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T19:29:11.518Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

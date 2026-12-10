@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "442aa7fd-3af7-44be-8164-d5c17846744c",
+      "store": "amazon",
+      "title": "Fone de Ouvido Bluetooth Anker Soundcore P30i",
+      "price": "151,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T19:08:05.654Z"
+    },
+    {
+      "id": "506df42f-f274-468c-9b73-bdfa0153bfb5",
+      "store": "mercadolivre",
+      "title": "TOP FEMININO ALTA SUSTENTAÇÃO PUMA",
+      "price": "59,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_989478-MLB72917689886_112023-P.jpg",
+      "affiliateUrl": "https://meli.la/1jNeKWP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T18:59:53.867Z"
+    },
+    {
       "id": "905f9bad-7eb0-4976-9b61-8fac29f8bc80",
       "store": "mercadolivre",
       "title": "LG UltraGear Monitor Gamer 27\" IPS 200Hz 1ms Full HD",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T20:30:18.389Z"
-    },
-    {
-      "id": "717e843b-38e4-4494-88cb-c1c95dc82bff",
-      "store": "shopee",
-      "title": "Pasta Térmica Prata GD900 30g",
-      "price": "19,99",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259e-munoi57kh2pz9b",
-      "affiliateUrl": "https://s.shopee.com.br/1gKngdOX8R",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta térmica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T20:30:13.087Z"
-    },
-    {
-      "id": "9a85d3a1-bf99-4c64-a8bc-9aed3feb13dc",
-      "store": "mercadolivre",
-      "title": "PROTEÍNA EM PÓ 900G",
-      "price": "164,00",
-      "oldPrice": "228,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_671536-MLA120808592365_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1osHQtW",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "proteína em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T20:15:00.954Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5caecc77-1220-4e90-941c-0f4a7ebe8d9d",
+      "store": "mercadolivre",
+      "title": "Babá Eletrônica Visão Noturna VB603",
+      "price": "172,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826486-MLA112994427279_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2VpyFX6",
+      "coupon": "HORADABRINCADEIRA",
+      "couponInfo": "12% OFF · acima de R$129, limitado a R$50",
+      "category": "babá eletrônica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T19:53:23.808Z"
+    },
+    {
+      "id": "63325478-c88a-4be1-8b38-f7b7b0485ed9",
+      "store": "mercadolivre",
+      "title": "BT Gel sem Cafeína Sabor Acerola 10un de 30g cada - Dobro",
+      "price": "45,00",
+      "oldPrice": "89,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_761165-MLA95500778262_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZLgksZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T19:45:40.098Z"
+    },
+    {
       "id": "595d9695-90da-48b1-b9d7-c4812718247d",
       "store": "amazon",
       "title": "Mouse Gamer Sem Fio Logitech G305 X SUPERLIGHT LIGHTSPEED",
@@ -3199,38 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T21:16:32.359Z"
-    },
-    {
-      "id": "13a5d5e7-fcc7-4ff7-b397-77645db09b82",
-      "store": "mercadolivre",
-      "title": "Elásticos Hip Bands Kit 3 Estágios Para Pernas E Glúteos",
-      "price": "96,00",
-      "oldPrice": "189,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_915651-MLA105179208253_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2YurykX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "elástico de treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T21:16:14.724Z"
-    },
-    {
-      "id": "3812b155-a315-4a54-8f5e-3026efe49dc0",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Columbus Presidente Ergonômica Cinza Mesh",
-      "price": "327,00",
-      "oldPrice": "589,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2wxFnN7",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T21:01:15.301Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1c56b8c7-cd1e-4c96-ac8e-0bf7acf68371",
+      "store": "mercadolivre",
+      "title": "GARMIN 165 GPS 43MM",
+      "price": "1.354,00",
+      "oldPrice": "1.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_992994-MLA117805451899_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2o4Yq45",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T13:08:43.917Z"
+    },
+    {
+      "id": "c0199b67-cb60-43d8-9c81-7e797437a5fa",
+      "store": "mercadolivre",
+      "title": "SSD M.2 1TB Sandisk Plus NVMe",
+      "price": "936,00",
+      "oldPrice": "1.039,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dmyqqS",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T13:01:58.513Z"
+    },
+    {
       "id": "69dd7ce3-570e-4188-b9ea-f657a849b3b3",
       "store": "mercadolivre",
       "title": "CREATINA MONOHIDRATADA 350G",
@@ -3186,22 +3218,6 @@
       "addedAt": "2026-12-08T00:53:49.088Z"
     },
     {
-      "id": "8808c05a-bea0-4043-82e6-0c1319734ba3",
-      "store": "mercadolivre",
-      "title": "Nintendo Switch Console OLED 64GB + Super Mario Bros Wonder",
-      "price": "1.979,00",
-      "oldPrice": "2.079,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1gwXvMv",
-      "coupon": "PROMOMELI",
-      "couponInfo": "8% OFF · R$6 OFF",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T00:50:01.838Z"
-    },
-    {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
       "store": "mercadolivre",
       "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
@@ -3216,22 +3232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T00:38:32.749Z"
-    },
-    {
-      "id": "8215741a-e192-4db9-9283-074dfa4f2fe1",
-      "store": "mercadolivre",
-      "title": "Teclado Fio AJazz AK820 Interruptor Vermelho Chave PBT",
-      "price": "210,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_776275-MLA106925855971_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2vFPD96",
-      "coupon": "PROMOMELI",
-      "couponInfo": "R$6 OFF",
-      "category": "teclado mecânico",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T00:34:44.942Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

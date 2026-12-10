@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8e76e639-071c-4758-9526-9917620cf811",
+      "store": "amazon",
+      "title": "Headphone Bass 300 i2GO Bluetooth",
+      "price": "79,00",
+      "oldPrice": "149,00",
+      "image": "https://m.media-amazon.com/images/I/61lg3DwB7zL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T11:15:22.977Z"
+    },
+    {
       "id": "e63c025b-f0ff-4d86-974a-fcc6ee5e3bb8",
       "store": "mercadolivre",
       "title": "Tênis adidas Adizero Boston 13 Feminino",
@@ -3216,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T23:03:16.508Z"
-    },
-    {
-      "id": "aed5fcf0-bd69-4e63-9b47-9db210de6dd8",
-      "store": "mercadolivre",
-      "title": "ROLO MASSAGEM MIOFASCIAL PRETO",
-      "price": "39,00",
-      "oldPrice": "78,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_934884-MLB110944220038_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1UG2xQg",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "rolo massagem",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T22:51:43.141Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

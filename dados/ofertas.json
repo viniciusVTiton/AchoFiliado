@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "143bd80c-8828-451e-bcca-299719147d7a",
+      "store": "amazon",
+      "title": "PlayStation 5 Edição Digital – Edição Limitada Marvel's Wolverine",
+      "price": "4.949,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
+      "coupon": "15MARVEL",
+      "couponInfo": "15% OFF",
+      "category": "videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T18:37:36.000Z"
+    },
+    {
+      "id": "7088551f-0ca0-47bd-b012-a8af9720cfed",
+      "store": "mercadolivre",
+      "title": "VITAMINA B12 METILCOBALAMINA 30 DOSES",
+      "price": "29,00",
+      "oldPrice": "85,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680174-MLA114764067791_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XYcLvV",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "vitamina b",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T18:29:21.069Z"
+    },
+    {
       "id": "de05d213-9e3c-49c9-a318-d8202346529d",
       "store": "mercadolivre",
       "title": "Basike Carregador Portátil 20.000mAh",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T19:59:47.508Z"
-    },
-    {
-      "id": "02e360a9-2cd7-4dd6-af09-3eb16f5e22ba",
-      "store": "shopee",
-      "title": "Memória RAM HyperX Fury 8GB DDR4 2666MHz",
-      "price": "348,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/5qAMcCCeLm?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T19:59:44.260Z"
-    },
-    {
-      "id": "fac801df-575a-4bdc-915e-4d34d70b1be4",
-      "store": "mercadolivre",
-      "title": "BERMUDA SHORT MASCULINO SPEEDO",
-      "price": "37,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_937359-MLB118694688350_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yE5zcj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T19:44:29.648Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

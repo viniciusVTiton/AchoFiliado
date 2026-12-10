@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "0b5337b9-faee-4695-9ba6-5f8b32ab25e6",
+      "store": "mercadolivre",
+      "title": "Eletrólitos Ocean Drop Sódio Potássio Fósforo Magnésio",
+      "price": "61,08",
+      "oldPrice": "76,35",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_796421-MLB97367888048_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ykGSxL",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T17:58:50.806Z"
+    },
+    {
       "id": "d2bd54dc-3ba8-4778-a359-c2036e5bf93c",
       "store": "amazon",
       "title": "Memória Desktop Adata XPG Spectrix D35G RGB 8GB DDR4",
@@ -3215,22 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T19:29:11.518Z"
-    },
-    {
-      "id": "c4a9cc50-4f6c-47e9-8828-769b14273000",
-      "store": "mercadolivre",
-      "title": "SAPATEIRA 9 PRATELEIRAS TNT",
-      "price": "52,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_635979-MLA101185560019_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1xycwiB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "sapateira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T19:13:59.059Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

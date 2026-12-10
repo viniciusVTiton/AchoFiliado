@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f0802621-3dab-4fc2-9f57-edcebb6f7273",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 60\" 4K UHD LED Roku",
+      "price": "2.505",
+      "oldPrice": "2.573,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1koH8W1",
+      "coupon": "LYMELI",
+      "couponInfo": "15% OFF · acima de R$999, limitado a R$160",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T22:26:02.098Z"
+    },
+    {
+      "id": "32fb7f40-6ef8-417f-9058-03b6c77a1961",
+      "store": "mercadolivre",
+      "title": "6 PARES MEIAS CANO BAIXO ALGODÃO",
+      "price": "48,00",
+      "oldPrice": "148,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_823715-MLB113313880133_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RNQgJs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T22:18:18.969Z"
+    },
+    {
       "id": "24d1ca75-a641-4b9e-aae9-01fc467a8917",
       "store": "amazon",
       "title": "Controle DualSense Edição Especial Wolverine",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T23:33:50.129Z"
-    },
-    {
-      "id": "2de11411-cc3c-423f-a33a-07fcf0614ed5",
-      "store": "mercadolivre",
-      "title": "Jaqueta Corta Vento Feminina Ultra Leve",
-      "price": "45,06",
-      "oldPrice": "97,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_792945-MLB115891105919_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/22B7VMQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "casaco corta vento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T23:33:35.970Z"
-    },
-    {
-      "id": "0f1684dd-6e13-4f03-816b-d5eb54d39679",
-      "store": "mercadolivre",
-      "title": "Cadeira Presidente Ergonômica Mesh Preto HomeNow",
-      "price": "445,00",
-      "oldPrice": "465,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1C2JVWr",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T23:18:34.374Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

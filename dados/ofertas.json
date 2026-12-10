@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3257598d-f92e-4811-9ae6-b95b452bad87",
+      "store": "mercadolivre",
+      "title": "Câmera De Segurança Dome 1mp 720p HD 25mts Lente 2.8mm Agl",
+      "price": "48,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_714318-MLA112534535094_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1B9yDQS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T20:08:39.926Z"
+    },
+    {
+      "id": "0b5337b9-faee-4695-9ba6-5f8b32ab25e6",
+      "store": "mercadolivre",
+      "title": "ELETRÓLITOS SÓDIO POTÁSSIO 180G",
+      "price": "45,00",
+      "oldPrice": "49,80",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_796421-MLB97367888048_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ykGSxL",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T20:00:53.866Z"
+    },
+    {
       "id": "5caecc77-1220-4e90-941c-0f4a7ebe8d9d",
       "store": "mercadolivre",
       "title": "Babá Eletrônica Visão Noturna VB603",
@@ -239,22 +271,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T18:07:05.463Z"
-    },
-    {
-      "id": "0b5337b9-faee-4695-9ba6-5f8b32ab25e6",
-      "store": "mercadolivre",
-      "title": "Eletrólitos Ocean Drop Sódio Potássio Fósforo Magnésio",
-      "price": "61,08",
-      "oldPrice": "76,35",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_796421-MLB97367888048_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ykGSxL",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T17:58:50.806Z"
     },
     {
       "id": "d2bd54dc-3ba8-4778-a359-c2036e5bf93c",
@@ -3215,22 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T21:31:30.220Z"
-    },
-    {
-      "id": "6168bb94-f30f-42d5-98ff-60fc0f423742",
-      "store": "mercadolivre",
-      "title": "Mousepad Gamer Antiderrapante Dragão Chinês 80x30cm",
-      "price": "23,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_820496-MLB94542866797_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1F9ggU3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mousepad",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T21:16:32.359Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

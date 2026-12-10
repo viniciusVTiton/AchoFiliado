@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3800711e-f665-421b-8a9b-fa866d80445c",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Gigabyte B550M Aorus Elite Preto",
+      "price": "622,00",
+      "oldPrice": "2.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_846714-MLA99464080574_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1oxDjsP",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "placa-mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T14:18:58.129Z"
+    },
+    {
+      "id": "64e3e66d-53f4-4e9d-830d-5b420ad8844f",
+      "store": "mercadolivre",
+      "title": "Sensor Cardíaco Polar H10",
+      "price": "728,59",
+      "oldPrice": "999,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_705573-MLB109891941422_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/22ZvsYf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cinta cardíaca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T14:09:58.145Z"
+    },
+    {
       "id": "a55a3046-38d2-4773-b0bb-af482f6bcc73",
       "store": "mercadolivre",
       "title": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 Preto",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T15:49:34.282Z"
-    },
-    {
-      "id": "343e0a91-64ac-4661-9692-37d877da91e9",
-      "store": "mercadolivre",
-      "title": "WHEY CONCENTRADO 750G",
-      "price": "152,00",
-      "oldPrice": "289,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742475-MLB120523147992_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2azTsva",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T15:34:29.279Z"
-    },
-    {
-      "id": "e4050fd3-6068-46c4-9749-b0fc5060b3ff",
-      "store": "mercadolivre",
-      "title": "Impressora Multifuncional Epson EcoTank L3250",
-      "price": "849,00",
-      "oldPrice": "1.516,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_651792-MLA119927206701_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1jDmeJn",
-      "coupon": "5YMELI",
-      "couponInfo": "",
-      "category": "impressora",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T15:34:23.151Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

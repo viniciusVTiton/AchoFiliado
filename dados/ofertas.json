@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5f78565e-93d1-4327-86c1-0a2be419fa55",
+      "store": "mercadolivre",
+      "title": "Conjunto Fitness Feminino Legging Cós Alto Top Academia Nara",
+      "price": "131,54",
+      "oldPrice": "282,32",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_657149-MLB113414065119_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1iZho9C",
+      "coupon": "CUPOMPARAVOCE",
+      "couponInfo": "",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T00:56:08.016Z"
+    },
+    {
       "id": "139ec5bd-016f-4a27-ba87-4d73a9002219",
       "store": "amazon",
       "title": "Basike Power Bank 65W, Carregador Portátil Universal 20000mAh",
@@ -3216,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T22:17:25.513Z"
-    },
-    {
-      "id": "ae8a4243-a9b6-42ee-9478-bce5b87129e2",
-      "store": "mercadolivre",
-      "title": "ARGININA PÓ 500G",
-      "price": "49,00",
-      "oldPrice": "90,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685100-MLA100117444091_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Z5AdfA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T22:05:56.524Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

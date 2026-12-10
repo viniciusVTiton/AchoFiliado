@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "141b881c-2273-41f6-956a-89bf1722a97e",
+      "store": "shopee",
+      "title": "Calçados De Fitness Da Moda Com Sóis Grossos, Tênis De Corrida Esportivos Respiráveis",
+      "price": "224,96",
+      "oldPrice": "381,94",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/1159WZnwGM?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T12:06:13.772Z"
+    },
+    {
+      "id": "500044a5-ab71-425f-b18a-d4c0d4a0208c",
+      "store": "shopee",
+      "title": "Kit Starlink Mini X Internet Via Satélite (Antena + Roteador)",
+      "price": "350,00",
+      "oldPrice": "399,00",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258h-mtjksexuigw706",
+      "affiliateUrl": "https://s.shopee.com.br/gSJ7bTIMU",
+      "coupon": "",
+      "couponInfo": "R$ 30 OFF OFF",
+      "category": "roteador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T12:00:56.684Z"
+    },
+    {
       "id": "de973f1c-263d-4a22-9d78-3f97b6ceb210",
       "store": "shopee",
       "title": "Conjunto Fitness Feminino Trilobal Canelado – Top Alcinha + Short Brilhoso Cós Alto",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T23:49:01.473Z"
-    },
-    {
-      "id": "07fc2e8d-68ee-4631-a231-afa6a00274e7",
-      "store": "mercadolivre",
-      "title": "TERMOGÊNICO CAFEÍNA 200MG",
-      "price": "29,00",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_904771-MLA99581041994_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2gh7pkh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T23:37:29.729Z"
-    },
-    {
-      "id": "4a5554bc-f197-41d6-8788-56668f924c8b",
-      "store": "amazon",
-      "title": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
-      "price": "346,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81ksnT7oAFL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRHN3M8D?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T23:33:42.779Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

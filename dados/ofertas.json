@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d2bd54dc-3ba8-4778-a359-c2036e5bf93c",
+      "store": "amazon",
+      "title": "Memória Desktop Adata XPG Spectrix D35G RGB 8GB DDR4",
+      "price": "347,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41fJgBqiVtL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C6HX6C4X?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T17:51:49.731Z"
+    },
+    {
+      "id": "a13a0058-8abd-4619-ab83-66760ee544f9",
+      "store": "mercadolivre",
+      "title": "Massageador Recarregável com Calor",
+      "price": "64,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_883522-MLA120793714821_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/254E2hZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "massageador de pescoço",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T17:43:34.821Z"
+    },
+    {
       "id": "3da6166c-ef03-4a2f-bfc9-c64ca9cae14f",
       "store": "amazon",
       "title": "Amazon Fire TV Stick (modelo mais recente)",
@@ -3199,38 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T19:13:59.059Z"
-    },
-    {
-      "id": "0007b8a8-687b-4f45-87e8-ccb26b65c37b",
-      "store": "mercadolivre",
-      "title": "Central Multimídia Espelhamento 1 Din 7 MP5 USB",
-      "price": "169,00",
-      "oldPrice": "389,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_787840-MLB114538478646_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/28yCGTq",
-      "coupon": "MELIUM",
-      "couponInfo": "15% OFF · acima de R$159, limitado a R$30",
-      "category": "central multimídia",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T19:13:55.898Z"
-    },
-    {
-      "id": "d082dd58-553b-4391-9f20-d8235024ab66",
-      "store": "shopee",
-      "title": "Cinto de Corrida Elástico Unissex",
-      "price": "14,99",
-      "oldPrice": "38,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/W8qCDeRFj?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cinto de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T18:58:55.027Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

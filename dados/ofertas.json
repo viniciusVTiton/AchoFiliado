@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b1132ca7-da7f-4ea1-a879-298a4021cbd2",
+      "store": "mercadolivre",
+      "title": "Kit 9 Pares De Meias Cano Longo Lisa Trifil Sport Original",
+      "price": "69,99",
+      "oldPrice": "116,53",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_987373-MLB81487186567_122024-P.jpg",
+      "affiliateUrl": "https://meli.la/2FQuWSn",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T14:55:46.484Z"
+    },
+    {
       "id": "22bb4381-0ce6-4b77-a39d-3196a83eab67",
       "store": "mercadolivre",
       "title": "Caixa de Som Boombox Aiwa 200W RMS",
@@ -3216,22 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T16:35:20.984Z"
-    },
-    {
-      "id": "5c06a91d-77ba-435d-a203-3d6096888b66",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Ergonômica Marqs Home Arcanis Cinza com Apoio Lombar",
-      "price": "398,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_976225-MLA109323074350_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BMT9Ym",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T16:20:05.229Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

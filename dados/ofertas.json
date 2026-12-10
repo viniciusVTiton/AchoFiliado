@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7b92b703-1db7-408c-a8d1-cc41ba78cf7a",
+      "store": "shopee",
+      "title": "Kit 4 Baby Tee Feminina - Blusa Slim Fit Manga Curta",
+      "price": "59,90",
+      "oldPrice": "130,22",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/2gDNXkls7o?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camisa dry-fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T12:37:00.730Z"
+    },
+    {
+      "id": "2dd5adeb-e922-4345-a4d4-b9337389e7ad",
+      "store": "mercadolivre",
+      "title": "Ar-Condicionado Split Hi Wall Inverter Gree G-Side 12.000 BTU/h Frio 220V",
+      "price": "2.049,00",
+      "oldPrice": "3.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_887382-MLB121309098186_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/348XG4u",
+      "coupon": "MELIXD",
+      "couponInfo": "R$110 OFF, acima de R$999",
+      "category": "ar-condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T12:31:32.370Z"
+    },
+    {
       "id": "9abdcdd7-8640-4e34-b3ea-223c9bb112f0",
       "store": "mercadolivre",
       "title": "Tênis Asics Novablast 6 Masculino",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T00:19:30.674Z"
-    },
-    {
-      "id": "91fbf63f-def4-42bd-b98c-1cddcc987ade",
-      "store": "mercadolivre",
-      "title": "PROTETOR SOLAR FACIAL FPS60 40G",
-      "price": "38,00",
-      "oldPrice": "60,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_825430-MLA99420366638_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1NKEq1N",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "protetor solar facial",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T00:08:00.929Z"
-    },
-    {
-      "id": "0684d031-4350-4dc8-be03-6d5856b3c865",
-      "store": "amazon",
-      "title": "Fone de Ouvido JBL Tune 530BT Bluetooth Preto",
-      "price": "160,00",
-      "oldPrice": "299,00",
-      "image": "https://m.media-amazon.com/images/I/61TNh5cVcsL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GM1LSHQF?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T00:04:13.778Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "de05d213-9e3c-49c9-a318-d8202346529d",
+      "store": "mercadolivre",
+      "title": "Basike Carregador Portátil 20.000mAh",
+      "price": "175,00",
+      "oldPrice": "336,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_757014-MLA99938929309_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1epaBEt",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
+      "category": "powerbank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T18:22:22.095Z"
+    },
+    {
       "id": "5085694b-5145-4347-88fa-fe31264dac7d",
       "store": "mercadolivre",
       "title": "CALÇA JOGGER MASCULINA TACTEL",
@@ -3215,22 +3231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-08T19:44:29.648Z"
-    },
-    {
-      "id": "cd1569ad-207d-4e1e-a804-a4d7e0f8c260",
-      "store": "amazon",
-      "title": "Samsung Galaxy Buds Core",
-      "price": "185,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/31zLQOfTQ2L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP8T2RDC?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T19:44:26.341Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6b277966-e2cd-48fa-935b-895387e43c4a",
+      "store": "amazon",
+      "title": "Headset Gamer sem fio Havit Fuxi H7SE",
+      "price": "217,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/718dwZdBSoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GD7PV6K2?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T23:42:15.411Z"
+    },
+    {
+      "id": "7400484a-783b-40bd-b743-cfcbe44ccfca",
+      "store": "mercadolivre",
+      "title": "NOTEBOOK LENOVO I3 8GB 512GB",
+      "price": "2.609,00",
+      "oldPrice": "4.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997206-MLA108509900959_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JhS9uR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "notebook",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T23:34:31.515Z"
+    },
+    {
       "id": "cfe90ade-f5b2-4a0c-b8ca-56a8bae22456",
       "store": "amazon",
       "title": "Impressora 3D Bambu Lab A1 Combo (A1 Mini + AMS Lite / A1 + AMS Lite)",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T00:49:37.277Z"
-    },
-    {
-      "id": "be0d5d7a-cda6-4c10-a97b-92c43ff9ca29",
-      "store": "mercadolivre",
-      "title": "Bebida Eletrólitos Zero Açúcares 14s",
-      "price": "68,00",
-      "oldPrice": "87,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_877624-MLA100186787127_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2qzAUmR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólito em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T00:34:37.322Z"
-    },
-    {
-      "id": "5625a858-8d7f-446f-8da7-b447cf255f3c",
-      "store": "amazon",
-      "title": "Adaptador de corrente USB-C de 20 W",
-      "price": "129,00",
-      "oldPrice": "219,00",
-      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T00:34:34.049Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

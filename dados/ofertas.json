@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "69dd7ce3-570e-4188-b9ea-f657a849b3b3",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 350G",
+      "price": "31,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_850696-MLA99470524832_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/14DBFaF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T12:53:28.511Z"
+    },
+    {
+      "id": "252c55b2-c66b-4a3e-83de-51e6fce6d986",
+      "store": "mercadolivre",
+      "title": "Controle Sem Fio Sony PS5 Midnight Black",
+      "price": "340,00",
+      "oldPrice": "479,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ezv69V",
+      "coupon": "OFFHOJE",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T12:46:42.620Z"
+    },
+    {
       "id": "7b92b703-1db7-408c-a8d1-cc41ba78cf7a",
       "store": "shopee",
       "title": "Kit 4 Baby Tee Feminina - Blusa Slim Fit Manga Curta",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T00:34:44.942Z"
-    },
-    {
-      "id": "33b282df-8499-4eb9-97be-3db3b9269b39",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Sprint Feminino Esportivo Caminhada Confortável",
-      "price": "169,19",
-      "oldPrice": "370,98",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_660624-MLB114956040101_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Ks77JF",
-      "coupon": "LOOKDODIA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
-      "category": "tênis de caminhada",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T00:23:16.464Z"
-    },
-    {
-      "id": "9099b4a3-9905-488e-bf2e-0832ded405b1",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Ergonômica Mônaco BT07 Malha Respirável 200kg",
-      "price": "1.109,00",
-      "oldPrice": "1.624,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_746934-MLA96570636272_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1VzF6wB",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$129, limitado a R$30",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-08T00:19:30.674Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

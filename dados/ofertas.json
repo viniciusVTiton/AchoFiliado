@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "459e79f4-a9ea-4064-9ec3-7568f86cdae1",
+      "store": "shopee",
+      "title": "Samsung Galaxy Watch8",
+      "price": "836,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/9KkHPR0UFW?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T11:30:26.266Z"
+    },
+    {
+      "id": "fd1b12be-969e-49c8-bc00-7ec74369f0a3",
+      "store": "mercadolivre",
+      "title": "Short 2 em 1 Masculino com Bolso | CORRIDA | celular seguro",
+      "price": "39,80",
+      "oldPrice": "64,75",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_646075-CBT89272180308_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1f8wXab",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T11:28:26.985Z"
+    },
+    {
       "id": "8e76e639-071c-4758-9526-9917620cf811",
       "store": "amazon",
       "title": "Headphone Bass 300 i2GO Bluetooth",
@@ -3200,38 +3232,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-07T23:18:29.475Z"
-    },
-    {
-      "id": "75b5b836-0a1e-4957-9c3c-3a4a86b0bd00",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G CHOCOLATE AVELÃ",
-      "price": "197,00",
-      "oldPrice": "407,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_941081-MLA121669399091_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2L9d3NT",
-      "coupon": "02MELI",
-      "couponInfo": "15% OFF · acima de R$159, limitado a R$30",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-07T23:07:00.242Z"
-    },
-    {
-      "id": "a190b63c-8fab-49f3-9c8b-db4a75d2395d",
-      "store": "mercadolivre",
-      "title": "Kit 2 Câmeras Segurança IP Interna Externa WiFi iCSee",
-      "price": "137,00",
-      "oldPrice": "189,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_694546-MLA117038112537_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2mYm2cr",
-      "coupon": "MELI4J",
-      "couponInfo": "15% OFF · acima de R$149, limitado a R$40",
-      "category": "babá eletrônica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-07T23:03:16.508Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

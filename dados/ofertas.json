@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5085694b-5145-4347-88fa-fe31264dac7d",
+      "store": "mercadolivre",
+      "title": "CALÇA JOGGER MASCULINA TACTEL",
+      "price": "93,00",
+      "oldPrice": "185,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_623337-MLB93314572313_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/11PGT94",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T18:14:08.750Z"
+    },
+    {
       "id": "c80b204b-0049-4f99-8b2a-457bd354178a",
       "store": "mercadolivre",
       "title": "Carregador Indução 3 Em 1 Dobrável Basike 15W",
@@ -3215,22 +3231,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-08T19:44:26.341Z"
-    },
-    {
-      "id": "fd86cc76-9c37-4192-a8b2-e2ead97ec0ab",
-      "store": "mercadolivre",
-      "title": "Garrafa de Água Mole Dobrável 350ml Soft Flask",
-      "price": "25,99",
-      "oldPrice": "78,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_927941-MLB119119394137_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/15DZCTM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "garrafa de água",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T19:29:14.900Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

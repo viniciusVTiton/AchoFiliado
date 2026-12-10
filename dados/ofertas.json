@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "cfe90ade-f5b2-4a0c-b8ca-56a8bae22456",
+      "store": "amazon",
+      "title": "Impressora 3D Bambu Lab A1 Combo (A1 Mini + AMS Lite / A1 + AMS Lite)",
+      "price": "3.020",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61m3QB2NHVL._SL1406_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CZ9JXF9L?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "impressora 3d",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-10T23:26:58.540Z"
+    },
+    {
+      "id": "aecf1d95-6996-4db3-a735-ffa93ec577f4",
+      "store": "mercadolivre",
+      "title": "MOCHILA IMPERMEÁVEL REFORÇADA 30-42L",
+      "price": "65,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SkEr2x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila de viagem",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-10T23:19:16.318Z"
+    },
+    {
       "id": "ca28e3a0-fae3-4520-986e-264b17785ca0",
       "store": "mercadolivre",
       "title": "Mini Compressor De Ar Portátil Bateria Emergência",
@@ -31,22 +64,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T23:04:00.770Z"
-    },
-    {
-      "id": "aecf1d95-6996-4db3-a735-ffa93ec577f4",
-      "store": "mercadolivre",
-      "title": "Mochila para Notebook Impermeável",
-      "price": "65,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SkEr2x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila de viagem",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T22:56:30.010Z"
     },
     {
       "id": "77baec7b-469b-4ab3-a798-78b404b018f6",
@@ -3216,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T00:34:34.049Z"
-    },
-    {
-      "id": "d0ecac23-c33a-446b-91f6-2ab2f88f56f2",
-      "store": "amazon",
-      "title": "Caixa de Som Portátil JBL Go Essential 2 RMS",
-      "price": "147,00",
-      "oldPrice": "219,00",
-      "image": "https://m.media-amazon.com/images/I/71QsbFJDVNL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPNTYB2L?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T00:19:33.639Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

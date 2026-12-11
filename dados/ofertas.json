@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c6ef372e-1d68-4598-a323-f679781da50f",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy Watch Ultra2 Smartwatch 47mm LTE",
+      "price": "2.140,00",
+      "oldPrice": "2.340,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_647707-MLA120151282352_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mJd5BB",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T18:02:19.279Z"
+    },
+    {
       "id": "41f88982-3515-46c5-a3d7-f31d841ca891",
       "store": "mercadolivre",
       "title": "KIT POTES VIDRO 640ML HERMÉTICO",
@@ -3218,22 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T18:43:22.520Z"
-    },
-    {
-      "id": "fb49fd56-b5d9-4aa7-a96c-686752045630",
-      "store": "mercadolivre",
-      "title": "KIT CAMISAS DRY-FIT MASCULINO",
-      "price": "110,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_882027-MLB107639375636_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SsG1Us",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "camisa dry-fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T18:34:40.562Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "97893a2a-0366-4da6-9f81-3d3632c09dcb",
+      "store": "mercadolivre",
+      "title": "Garrafa Térmica 1L Inox Stanley",
+      "price": "179,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_615785-MLA112699694553_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Rzqb2x",
+      "coupon": "X0MELI",
+      "couponInfo": "",
+      "category": "garrafa térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T12:40:47.648Z"
+    },
+    {
       "id": "f98c1b42-16e4-4a11-aa04-20775b505e0e",
       "store": "mercadolivre",
       "title": "Mochila Executiva para Notebook 15,6\" USB Expansível e Impermeável",
@@ -3217,22 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T13:07:27.350Z"
-    },
-    {
-      "id": "12619125-c2f9-4fef-86e4-527e48032df4",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A36 5G, 128GB, 6GB RAM",
-      "price": "1.264,00",
-      "oldPrice": "2.538,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2SfAw2j",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T13:07:23.123Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

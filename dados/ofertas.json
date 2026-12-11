@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1cd4af2d-a09b-4cbd-838c-6118779e0c32",
+      "store": "mercadolivre",
+      "title": "Placa-mãe MSI B550M A Pro AM4",
+      "price": "552,00",
+      "oldPrice": "613,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_752599-MLA100010456343_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/23cxYH8",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "placa-mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T14:59:12.506Z"
+    },
+    {
+      "id": "2fd39fe7-1e63-4a02-bc8b-6953321fecf0",
+      "store": "mercadolivre",
+      "title": "CAMISETAS MASCULINAS DRY 3",
+      "price": "70,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_619645-MLB103998556775_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1oQzTHj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camisa dry-fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T14:57:58.942Z"
+    },
+    {
       "id": "b4c1ee50-04bf-47fd-8e85-2ee5cdcffa61",
       "store": "mercadolivre",
       "title": "Fone de ouvido sem fio Redragon H510-PRO preto",
@@ -3201,38 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T15:46:51.052Z"
-    },
-    {
-      "id": "ef65a248-f7e8-49ce-b374-08e33fb5b753",
-      "store": "shopee",
-      "title": "Water Cooler TGT Spartel V2 240mm Rainbow Preto",
-      "price": "185,00",
-      "oldPrice": "295,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/BW1AqEebR?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "water cooler",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T15:40:05.153Z"
-    },
-    {
-      "id": "3da6dac3-c1c0-42e8-8e30-81a43616ef39",
-      "store": "mercadolivre",
-      "title": "VITAMINA D3 2000UI 120 CÁPSULAS",
-      "price": "43,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907138-MLA114453361069_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Wc8Z9V",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "vitamina d",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T15:31:32.551Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

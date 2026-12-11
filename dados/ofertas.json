@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b91b794b-a61d-4380-807a-ad3975ee0ff7",
+      "store": "mercadolivre",
+      "title": "Monitor LG UltraWide 34\" 2K WQHD 1800R 144Hz 5ms VA - 34U620B",
+      "price": "1.673,00",
+      "oldPrice": "2.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_722306-MLB121741268805_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2rfsos4",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T12:56:53.746Z"
+    },
+    {
+      "id": "3e0e1c50-737e-4e71-a733-e68b333df7de",
+      "store": "mercadolivre",
+      "title": "MEIAS PUMA ALGODÃO 9 PARES",
+      "price": "59,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_872253-MLB96642336275_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2QXEjFC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T12:55:54.951Z"
+    },
+    {
       "id": "7546e5f2-b659-4fc6-bd78-c87ee21e82c8",
       "store": "mercadolivre",
       "title": "Ar-condicionado Elgin HW Eco Inverter III WiFi 12000 BTUs",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T13:37:55.572Z"
-    },
-    {
-      "id": "e21ecb94-dbc4-4bd7-bb6a-bd7c66744d38",
-      "store": "mercadolivre",
-      "title": "Mixer Elétrico Portátil 2 em 1 Recarregável",
-      "price": "20,49",
-      "oldPrice": "89,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_790142-MLA121249881598_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2gnmcaH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mixer elétrico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T13:22:42.541Z"
-    },
-    {
-      "id": "a6ad33e9-bcec-480e-abc8-bb087aa263a7",
-      "store": "mercadolivre",
-      "title": "Placa de Vídeo XFX RX 9050 8GB GDDR6",
-      "price": "2.249,00",
-      "oldPrice": "3.168,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_760206-MLA118145374031_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/17gaYkh",
-      "coupon": "AQUITEMPROMO",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T13:22:38.887Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c1453515-77c9-40d1-ab90-63642bf04bc7",
+      "store": "shopee",
+      "title": "Notebook Gamer Acer Nitro V16 Core i5 210H 16GB 512GB SSD RTX506 ANV16-I31-541M",
+      "price": "6.531",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/907RvMp5y3?lp=aff",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T01:13:49.143Z"
+    },
+    {
       "id": "c6672bde-7cb9-4b42-acb3-4dbabae67a22",
       "store": "amazon",
       "title": "Controle sem fio PlayStation DualSense – Midnight Black",
@@ -3217,22 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T12:36:57.916Z"
-    },
-    {
-      "id": "7fbcb167-08c4-477d-83d4-97a116590d2c",
-      "store": "mercadolivre",
-      "title": "Power Bank Aurafit 20000mAh Preto 65W",
-      "price": "142,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2mhdYp8",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T12:36:54.057Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

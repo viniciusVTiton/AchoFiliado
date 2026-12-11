@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "bdf04212-feff-4ab2-aa6a-53a1aef121f6",
+      "store": "mercadolivre",
+      "title": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital SN3000",
+      "price": "928,00",
+      "oldPrice": "1.028,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1kLFE6V",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T14:13:27.330Z"
+    },
+    {
       "id": "1db3e3dd-a140-4641-9ff9-4ee8d2e8a950",
       "store": "mercadolivre",
       "title": "BALANÇA DIGITAL BIOIMPEDÂNCIA 150KG",
@@ -3217,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T14:54:08.235Z"
-    },
-    {
-      "id": "77994bf4-4fee-4099-bd31-e15a8991d341",
-      "store": "mercadolivre",
-      "title": "CALÇAS JOGGER TACTEL ELASTANO",
-      "price": "69,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ThatrH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça jogger",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T14:39:13.330Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

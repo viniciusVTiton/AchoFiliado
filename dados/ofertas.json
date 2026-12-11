@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "673729cf-7959-49df-9496-e5d47090e4a4",
+      "store": "mercadolivre",
+      "title": "Notebook Gamer Acer Nitro V16 ANV16-I31-58MM Intel Core 5 210H 8GB RAM 512GB SSD RTX 5060 Linux 16 WUXGA",
+      "price": "6.649,00",
+      "oldPrice": "9.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_660704-MLA122462448705_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2jo6h7b",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T16:15:31.482Z"
+    },
+    {
+      "id": "aca780fa-99a8-4d63-8fb5-0566f0477d28",
+      "store": "mercadolivre",
+      "title": "Cinto de Hidratação com 2 Garrafinhas",
+      "price": "39,24",
+      "oldPrice": "76,95",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_984176-MLB91787241668_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2DwfxDw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cinto de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T16:14:15.099Z"
+    },
+    {
       "id": "7242f359-5d11-4602-9d1c-b8b442d17ea7",
       "store": "mercadolivre",
       "title": "Samsung Galaxy A08 128GB",
@@ -3217,38 +3249,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T16:56:36.803Z"
-    },
-    {
-      "id": "b4f6b879-df1c-44a5-8ed5-92a66dc9c67d",
-      "store": "mercadolivre",
-      "title": "Carb Up Gel Super Fórmula Açaí",
-      "price": "43,99",
-      "oldPrice": "56,86",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_788233-MLA113103195404_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2WAsmT9",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de carboidrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T16:47:50.477Z"
-    },
-    {
-      "id": "33a6dc67-6fbb-4036-b291-43c9613492bd",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Acer Nitro KG243Y 23,8\" Full HD",
-      "price": "450,00",
-      "oldPrice": "699,98",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2hx327T",
-      "coupon": "AQUITEMPROMO",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T16:41:22.047Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

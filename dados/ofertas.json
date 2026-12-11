@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6020f19f-140e-4169-850b-b64d3d52345c",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
+      "price": "646,00",
+      "oldPrice": "717,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/131sSCM",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T13:58:11.191Z"
+    },
+    {
+      "id": "0b9f215a-e2e9-43d9-a2e8-6daef91245fc",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G CHOCOLATE",
+      "price": "141,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_818025-MLA116031869677_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QGyWDX",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T13:56:56.569Z"
+    },
+    {
       "id": "45a21a36-aa06-4891-b75b-42934683e6f5",
       "store": "mercadolivre",
       "title": "Lista de Games PS5 em Oferta",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T14:38:57.444Z"
-    },
-    {
-      "id": "4853a87e-c790-43a5-9171-c473ba15e211",
-      "store": "mercadolivre",
-      "title": "Creatine Protein Bar 12 Un 45g Dark Lab Sabor Frutas vermelhas",
-      "price": "78,92",
-      "oldPrice": "179,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_995393-MLA100021829499_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2WS9bb3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barra de proteína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T14:23:46.000Z"
-    },
-    {
-      "id": "a863105e-b100-4435-a107-64a97021a5ac",
-      "store": "amazon",
-      "title": "Console Nintendo Switch Bundle Super Mario Bros",
-      "price": "1.620",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
-      "coupon": "PEGAOSWITCH",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T14:23:41.997Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

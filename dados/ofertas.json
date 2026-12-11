@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "81fb9efb-3c73-4520-8fa8-3a87d145e040",
+      "store": "mercadolivre",
+      "title": "Gabinete Gamer Hayom Aquário Com 4 Cooler Fan Led RGB",
+      "price": "269,00",
+      "oldPrice": "395,28",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_986619-MLA110163968730_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1so84Yr",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "gabinete gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T17:01:16.251Z"
+    },
+    {
+      "id": "30989cfe-1397-4974-a9dc-e7b5b543951f",
+      "store": "mercadolivre",
+      "title": "Ômega 3 240 Cápsulas",
+      "price": "74,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_876329-MLA99502619184_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1vxbdMd",
+      "coupon": "OFERTAVIPML",
+      "couponInfo": "",
+      "category": "ômega 3",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T17:00:01.727Z"
+    },
+    {
       "id": "ce40b22c-6396-4374-a753-5d5ab4669735",
       "store": "mercadolivre",
       "title": "Scott Pilgrim Ex",
@@ -3205,22 +3237,6 @@
       "addedAt": "2026-12-09T17:42:22.160Z"
     },
     {
-      "id": "ed617eb2-5c02-4a18-b4a2-aefc68b6d224",
-      "store": "mercadolivre",
-      "title": "Bermuda Térmica Masculina com Bolso | CORRIDA | anti assadura",
-      "price": "41,22",
-      "oldPrice": "139,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_901243-MLB122187040943_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1TzsQv1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T17:33:37.917Z"
-    },
-    {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",
       "store": "mercadolivre",
       "title": "Processador Intel Core i7-6700K 4.0GHz Gamer Para PC Cache 8MB DDR3 DDR4",
@@ -3233,22 +3249,6 @@
       "category": "",
       "groups": [],
       "addedAt": "2026-12-10T03:02:51.601Z"
-    },
-    {
-      "id": "9f278a3d-3e6d-4d86-9a50-62d73a511d07",
-      "store": "amazon",
-      "title": "Bettdow SmartWatch com Ecrã tátil AI IP68",
-      "price": "91,00",
-      "oldPrice": "199,00",
-      "image": "https://m.media-amazon.com/images/I/51RZva4qWGL._AC_SL1024_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DCK1M2G2?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T17:27:05.015Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

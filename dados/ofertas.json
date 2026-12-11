@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b4c1ee50-04bf-47fd-8e85-2ee5cdcffa61",
+      "store": "mercadolivre",
+      "title": "Fone de ouvido sem fio Redragon H510-PRO preto",
+      "price": "261,00",
+      "oldPrice": "290,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1w6bqSW",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T14:43:57.042Z"
+    },
+    {
+      "id": "d2d58ae4-a954-42a4-bf68-639dbf4008ab",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Racer Carbon 3",
+      "price": "749,99",
+      "oldPrice": "1.399,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_693787-MLB113149041300_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/32e9SLV",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T14:42:44.410Z"
+    },
+    {
       "id": "c94ea570-c239-4326-b247-1d73c04fae0b",
       "store": "mercadolivre",
       "title": "Projetor Smart Portátil Full HD 4K Android 11 Wi-Fi",
@@ -3201,38 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T15:31:32.551Z"
-    },
-    {
-      "id": "15dae27b-0435-4c27-b888-ae0767a4536c",
-      "store": "mercadolivre",
-      "title": "Kit 2 Câmeras de Segurança Lente Dupla Wi-Fi A28B",
-      "price": "183,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_684399-MLA113374355923_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/33bVVre",
-      "coupon": "MELIM1",
-      "couponInfo": "20% OFF · acima de R$119",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T15:24:50.934Z"
-    },
-    {
-      "id": "fa4bed01-6e30-4483-add4-a7250a615457",
-      "store": "amazon",
-      "title": "Echo Spot com Alexa (Geração mais recente) Cor Preta",
-      "price": "479,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/718KFI+hBOL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0C2RS4ZG6?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart speaker",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T15:09:30.756Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

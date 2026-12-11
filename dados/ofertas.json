@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c4b15028-23ae-419f-9791-47f80c740ccf",
+      "store": "mercadolivre",
+      "title": "MELHORESPRECOS",
+      "price": "2.699",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_759439-MLA121314456322_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1hieXAC",
+      "coupon": "MELHORESPRECOS",
+      "couponInfo": "R$300 OFF, acima de R$2.699",
+      "category": "cupom mercado livre",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T17:16:32.285Z"
+    },
+    {
+      "id": "305d3bfc-e4bb-4cde-a034-656bcfeb8c0f",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 1KG",
+      "price": "55,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Lut4Vq",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T17:15:18.805Z"
+    },
+    {
       "id": "81fb9efb-3c73-4520-8fa8-3a87d145e040",
       "store": "mercadolivre",
       "title": "Gabinete Gamer Hayom Aquário Com 4 Cooler Fan Led RGB",
@@ -3202,39 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T17:57:39.001Z"
-    },
-    {
-      "id": "33a7f4b2-aa4e-431d-a5ef-23f2555af4fe",
-      "store": "mercadolivre",
-      "title": "RELÓGIO INTELIGENTE 44 MM",
-      "price": "902,00",
-      "oldPrice": "3.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_757706-MLA100013459964_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dcP1Sh",
-      "coupon": "15OFFWATCH",
-      "couponInfo": "15% OFF · acima de R$1.000, limitado a R$210",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T17:48:51.996Z"
-    },
-    {
-      "id": "cea6dd5d-b05a-4ce6-a621-7a1b5931e8ea",
-      "store": "mercadolivre",
-      "title": "Smartwatch Bazik Prime S35 Ultra Max",
-      "price": "141,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_933472-MLA99451552556_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1CcBawU",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T17:42:22.160Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

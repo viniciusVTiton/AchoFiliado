@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7242f359-5d11-4602-9d1c-b8b442d17ea7",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A08 128GB",
+      "price": "737,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_656623-MLA117434374539_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2YGkSkX",
+      "coupon": "7KMELIMAIS",
+      "couponInfo": "R$150 OFF, acima de R$699",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T16:00:14.500Z"
+    },
+    {
+      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
+      "store": "mercadolivre",
+      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+      "price": "22,92",
+      "oldPrice": "59,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2nSHqFU",
+      "coupon": "HORADOCUPOM",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T15:59:01.735Z"
+    },
+    {
       "id": "70b1662d-c251-4d0d-9a23-57fd98700e1c",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Presidente Levitus Marqs Home Ergonômica",
@@ -3217,38 +3249,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T16:41:22.047Z"
-    },
-    {
-      "id": "c9a8c6a0-473e-4d62-be88-f558c4f0d329",
-      "store": "mercadolivre",
-      "title": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
-      "price": "56,99",
-      "oldPrice": "129,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2fQQ2c5",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T16:32:37.365Z"
-    },
-    {
-      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
-      "store": "mercadolivre",
-      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-      "price": "20,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2nSHqFU",
-      "coupon": "HORADOCUPOM",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-08T00:38:32.749Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

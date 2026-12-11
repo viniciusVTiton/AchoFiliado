@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "de433bda-e03e-410b-8b9d-a085a33ef7aa",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Lancer Preta Healer",
+      "price": "344,00",
+      "oldPrice": "382,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Zssqf2",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T20:34:52.210Z"
+    },
+    {
+      "id": "bc4d20e8-0990-4e73-ace9-d874c6a00789",
+      "store": "mercadolivre",
+      "title": "KIT CREMES ROSTO CORPO 2UN",
+      "price": "58,00",
+      "oldPrice": "88,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_706365-MLA109551381775_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2639oiG",
+      "coupon": "VERAO20",
+      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
+      "category": "kit skincare",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T20:33:38.703Z"
+    },
+    {
       "id": "ea4ad6c4-7292-4b2a-b6dd-7a2f6797cee7",
       "store": "mercadolivre",
       "title": "Kit Starlink Mini Internet Via Satélite Antena Mini E Roteador",
@@ -3202,38 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T21:15:58.494Z"
-    },
-    {
-      "id": "528b639a-247d-4854-a9bb-3fb11dc069e8",
-      "store": "mercadolivre",
-      "title": "Macacão Macaquinho De Corrida Com Bolsos Marinho Max",
-      "price": "222,59",
-      "oldPrice": "317,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_763379-MLB111623045966_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1b9PNpt",
-      "coupon": "CUPOMPARAVOCE",
-      "couponInfo": "",
-      "category": "macaquinho fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T21:07:16.030Z"
-    },
-    {
-      "id": "ee7c8607-5e91-4be0-a2aa-ab807f09ce7b",
-      "store": "mercadolivre",
-      "title": "Motorola VM34 Babá Eletrônica com Tela LCD 4.3\" – Branca",
-      "price": "200,00",
-      "oldPrice": "210,92",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_727688-MLU74859767650_032024-P.jpg",
-      "affiliateUrl": "https://meli.la/1MpbG7V",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "babá eletrônica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T21:00:43.683Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "1f6a3bb9-7519-49a4-adcc-dfab61f0a7c0",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Sem Fio TWS Philips",
+      "price": "96,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_918148-MLA99934729459_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2rikH5P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T22:52:13.018Z"
+    },
+    {
+      "id": "865a9925-2a52-4afc-9e07-48715ae2cf20",
+      "store": "mercadolivre",
+      "title": "Óculos Oakley Radar EV Path Prizm",
+      "price": "655,77",
+      "oldPrice": "1.360,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939931-MLA108655542180_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mcEyFq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T22:50:57.796Z"
+    },
+    {
       "id": "7df2eb73-100e-44d1-93a6-2f33c2701c51",
       "store": "mercadolivre",
       "title": "Samsung Smartwatch Galaxy Fit3",
@@ -304,22 +337,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T20:19:38.348Z"
-    },
-    {
-      "id": "1f6a3bb9-7519-49a4-adcc-dfab61f0a7c0",
-      "store": "mercadolivre",
-      "title": "FONE DE OUVIDO TWS BLUETOOTH",
-      "price": "96,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_918148-MLA99934729459_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2rikH5P",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T20:18:22.865Z"
     },
     {
       "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
@@ -3219,22 +3236,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T23:24:37.437Z"
-    },
-    {
-      "id": "c68f9d45-d778-41a0-944c-1ea2c6e0156f",
-      "store": "mercadolivre",
-      "title": "GARRAFA TÉRMICA 710ML INOX STANLEY",
-      "price": "153,00",
-      "oldPrice": "309,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632334-MLA112638211624_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ujyq6z",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "garrafa de água",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T23:09:17.375Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

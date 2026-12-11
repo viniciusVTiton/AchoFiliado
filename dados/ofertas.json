@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "77ada37b-4f66-4020-968a-65bd552a1a95",
+      "store": "mercadolivre",
+      "title": "Smartphone Realme 15T 8/256GB",
+      "price": "1.769,00",
+      "oldPrice": "3.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_974738-MLA97653923753_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1faWPyp",
+      "coupon": "GBMELI",
+      "couponInfo": "R$230 OFF, acima de R$1.599",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T22:21:42.299Z"
+    },
+    {
+      "id": "c4f5a6e8-efd7-4a79-b5fe-af1fcc7107d9",
+      "store": "mercadolivre",
+      "title": "POCHETE FITNESS SLIM 5L UNISSEX",
+      "price": "19,00",
+      "oldPrice": "39,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_880414-MLA100067072531_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2CDPUgm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T22:20:25.810Z"
+    },
+    {
       "id": "b5a90a89-1e74-48e5-8c90-a929efbbb279",
       "store": "mercadolivre",
       "title": "Caixa de Som Boombox Plus Aiwa 200W",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T22:54:02.494Z"
-    },
-    {
-      "id": "e248540b-5333-45dc-ba5a-8881a394d159",
-      "store": "mercadolivre",
-      "title": "PROTETOR SOLAR FACIAL FPS 60 30ML",
-      "price": "49,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_709346-MLA99448475090_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/21nS7H8",
-      "coupon": "ISDIN15",
-      "couponInfo": "",
-      "category": "protetor solar facial",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T22:38:46.474Z"
-    },
-    {
-      "id": "cd132d6f-1ec7-4bbc-9524-95f372c8e67d",
-      "store": "amazon",
-      "title": "Smart TV Hisense HI-QLED 4K 65\" 65Q6QV",
-      "price": "3.081,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81uh513gz+L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FL4VDVCV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T22:32:14.651Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

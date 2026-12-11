@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3cf5894e-8c5d-4b88-af35-41e0b93987b9",
+      "store": "amazon",
+      "title": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB",
+      "price": "353,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51+NEcdWJFL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F3VTCZK8?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cartão microsd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T23:22:42.358Z"
+    },
+    {
+      "id": "9a4feb56-00e4-4940-ba38-cfa41525f925",
+      "store": "mercadolivre",
+      "title": "Protetor Solar Facial FPS60",
+      "price": "64,00",
+      "oldPrice": "98,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690342-MLA120266304738_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sLkMeF",
+      "coupon": "VERAO20",
+      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
+      "category": "protetor solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T23:21:30.471Z"
+    },
+    {
       "id": "329c8962-21fe-4e59-ae7f-29b7a25d2c2a",
       "store": "mercadolivre",
       "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
@@ -3204,38 +3236,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T00:05:34.054Z"
-    },
-    {
-      "id": "24bc6ec2-4be4-457b-be5c-047da045429e",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO ADAPTOGEN 300G",
-      "price": "61,00",
-      "oldPrice": "118,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_639132-MLA92051244101_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2kFHbmk",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "pré treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T23:55:05.248Z"
-    },
-    {
-      "id": "30d3e5bf-701c-46de-ba7b-a76212204313",
-      "store": "mercadolivre",
-      "title": "ÓCULOS ESPORTIVO UV400 CICLISMO",
-      "price": "64,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_955280-MLB112441171815_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DfJdwN",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T23:39:52.104Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

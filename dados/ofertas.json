@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ea4ad6c4-7292-4b2a-b6dd-7a2f6797cee7",
+      "store": "mercadolivre",
+      "title": "Kit Starlink Mini Internet Via Satélite Antena Mini E Roteador",
+      "price": "338,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_906463-MLA118742749100_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/239V6ke",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "roteador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T20:19:38.348Z"
+    },
+    {
+      "id": "1f6a3bb9-7519-49a4-adcc-dfab61f0a7c0",
+      "store": "mercadolivre",
+      "title": "FONE DE OUVIDO TWS BLUETOOTH",
+      "price": "96,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_918148-MLA99934729459_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2rikH5P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T20:18:22.865Z"
+    },
+    {
       "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
       "store": "mercadolivre",
       "title": "Teclado Mecânico Aula F75 RGB",
@@ -3202,38 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T21:00:43.683Z"
-    },
-    {
-      "id": "e26084f4-6374-4ae0-b8df-e650995add84",
-      "store": "mercadolivre",
-      "title": "Tênis Masculino Racer Comet 2",
-      "price": "168,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685397-MLB118913479289_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Pc7BzZ",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T20:52:01.890Z"
-    },
-    {
-      "id": "ea878e19-d477-4769-9e77-fecd5da8dcb4",
-      "store": "amazon",
-      "title": "Fone de Ouvido Sem Fio TWS Philips",
-      "price": "96,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41fLbiUk-cL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVMZVMYQ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T20:45:24.921Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

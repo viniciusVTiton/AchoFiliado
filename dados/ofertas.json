@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "14081052-2360-4788-8189-7336dff9e47e",
+      "store": "mercadolivre",
+      "title": "Kit com 4 Rádios Baofeng 777s Walk Talk Comunicador",
+      "price": "179,00",
+      "oldPrice": "319,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_785403-MLA112599477884_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Z5MWNy",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "rádio comunicador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T21:20:40.087Z"
+    },
+    {
+      "id": "e59fcd57-9f31-4af6-8809-d1a6a9b108a6",
+      "store": "mercadolivre",
+      "title": "BCAA 2044MG 90 CÁPSULAS",
+      "price": "35,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_888128-MLA101186208718_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Bn7HSn",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bcaa",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T21:19:24.303Z"
+    },
+    {
       "id": "ae41f3d6-25f0-4d6a-a3a5-87f931907397",
       "store": "mercadolivre",
       "title": "Water Cooler MSI MAG CoreLiquid A12 360 ARGB",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T21:52:59.919Z"
-    },
-    {
-      "id": "08169cdc-1827-4a18-9ce3-cdad97512815",
-      "store": "amazon",
-      "title": "Processador AMD Ryzen 5 5500 3.6GHz Cache 16MB AM4",
-      "price": "453,00",
-      "oldPrice": "799,00",
-      "image": "https://m.media-amazon.com/images/I/51So7GoGvxL._AC_SL1384_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09VCJ171S?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T21:46:26.896Z"
-    },
-    {
-      "id": "b0fde93e-b127-4330-b059-fdfd89816947",
-      "store": "shopee",
-      "title": "Regata Feminina Alça Fina Poliamida Premium com Bojo Removível",
-      "price": "54,95",
-      "oldPrice": "99,91",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6VQ572iYsD?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "regata feminina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T21:37:44.402Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

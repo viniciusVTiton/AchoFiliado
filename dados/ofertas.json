@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "aba0e9c7-3f9d-41b2-9642-7aa4a5a0736d",
+      "store": "mercadolivre",
+      "title": "Caixa De Som Boombox Plus Aiwa",
+      "price": "1.101,00",
+      "oldPrice": "2.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_856396-MLA99996841071_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1vCJNdg",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T19:49:06.986Z"
+    },
+    {
+      "id": "f830cb33-d0d7-40c8-8809-c388911ab015",
+      "store": "mercadolivre",
+      "title": "SUTIÃ SEM COSTURA FEMININO LUPO",
+      "price": "34,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_907474-MLB94683573128_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1tUvKSe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sutiã",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T19:47:53.511Z"
+    },
+    {
       "id": "ca247d18-ab33-4bc6-a333-b8b403642b45",
       "store": "mercadolivre",
       "title": "Fonte Mancer Thunder 500W Bronze Preto",
@@ -3202,38 +3234,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T20:36:44.995Z"
-    },
-    {
-      "id": "246cd30a-e8e4-40a2-992f-b7f9abb5e2c4",
-      "store": "amazon",
-      "title": "Controle DualSense PS5 Edição Limitada Marathon",
-      "price": "428,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/611LeN-YLJL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GJFVK6QV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T20:30:10.725Z"
-    },
-    {
-      "id": "7d8fa10f-89f0-4a25-9882-3a3c4df53b7b",
-      "store": "mercadolivre",
-      "title": "Óculos de Sol Esportivo UV400 | CORRIDA | lente leve",
-      "price": "59,99",
-      "oldPrice": "229,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828282-MLB108376480387_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1KzAX4B",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos de sol",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T20:21:29.558Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

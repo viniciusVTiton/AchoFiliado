@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "714d4a56-6bea-42c7-8330-c3a6cee952e6",
+      "store": "mercadolivre",
+      "title": "Playstation 5 Slim Com Leitor",
+      "price": "4.799",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_751612-MLB123634035147_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2g69gHK",
+      "coupon": "MELHORESPRECOS",
+      "couponInfo": "R$300 OFF, acima de R$2.699",
+      "category": "videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T17:47:03.414Z"
+    },
+    {
+      "id": "e2d17776-b46f-4af0-b4ef-1d83069406cc",
+      "store": "mercadolivre",
+      "title": "CUECAS BOXER MASCULINO 4 UNIDADES",
+      "price": "72,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_944476-MLB83760989201_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/1rpBuYh",
+      "coupon": "GAMESELLER11",
+      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
+      "category": "cueca boxer",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T17:45:49.459Z"
+    },
+    {
       "id": "f6bcfb8e-e2aa-4101-897f-266f6eca3782",
       "store": "mercadolivre",
       "title": "Carregador Portátil Davely Power Bank 20.000 mAh Turbo",
@@ -3202,38 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T18:28:19.255Z"
-    },
-    {
-      "id": "93aa48bb-76e1-4e02-8f97-616b9a27df3b",
-      "store": "mercadolivre",
-      "title": "CALÇA LEGGING FEMININA LUPO",
-      "price": "115,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_743930-MLB107841395154_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ZXR8Xa",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "calça legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T18:19:25.680Z"
-    },
-    {
-      "id": "bc25a680-73c0-4d17-912c-bc6f426c0bbc",
-      "store": "mercadolivre",
-      "title": "Relógio Smartwatch QCY GT S8 Tela AMOLED Bluetooth IPX8",
-      "price": "201,00",
-      "oldPrice": "349,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919648-MLA99871222133_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1rJhL1H",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T18:12:53.149Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "115d162a-2a21-48dc-bded-680c699ae811",
+      "store": "mercadolivre",
+      "title": "Smart TV 4K 85\" LG QNED Mini LED AI QNED70 2026",
+      "price": "5.997,00",
+      "oldPrice": "8.749,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_779651-MLA115054068762_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1xZuESU",
+      "coupon": "7KMELIMAIS",
+      "couponInfo": "R$150 OFF, acima de R$699",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T15:29:43.663Z"
+    },
+    {
+      "id": "50327c52-87e2-4fe7-bc3a-1157c78af06f",
+      "store": "mercadolivre",
+      "title": "Camisa Térmica UV Masculina",
+      "price": "33,00",
+      "oldPrice": "52,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_749887-MLB93844774361_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/26iE6J8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camisa dry-fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T15:28:31.450Z"
+    },
+    {
       "id": "367404a7-e97e-44bc-a3b4-5cc4731eb5c4",
       "store": "mercadolivre",
       "title": "Placa de Vídeo XFX RX 9050 8GB GDDR6",
@@ -3201,38 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T16:17:19.608Z"
-    },
-    {
-      "id": "707e6d12-15ed-4674-b454-515bd068e3af",
-      "store": "mercadolivre",
-      "title": "Mesa Gamer Industrial 150cm Preto",
-      "price": "279,00",
-      "oldPrice": "325,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2JaSvKY",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "escrivaninha gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T16:10:47.339Z"
-    },
-    {
-      "id": "f217d4e3-0d14-42b2-a93d-5f26773fe54f",
-      "store": "mercadolivre",
-      "title": "SMARTWATCH 40MM PRATEADO",
-      "price": "1.022,00",
-      "oldPrice": "2.707,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1HHz9Z7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T16:02:03.767Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

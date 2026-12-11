@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f98c1b42-16e4-4a11-aa04-20775b505e0e",
+      "store": "mercadolivre",
+      "title": "Mochila Executiva para Notebook 15,6\" USB Expansível e Impermeável",
+      "price": "52,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_782796-MLB121306477839_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1iHBGyK",
+      "coupon": "OFERTAVIPML",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "mochila executiva",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T01:59:37.462Z"
+    },
+    {
       "id": "fde0ae74-df58-44d4-b30a-c30400ebe514",
       "store": "amazon",
       "title": "iPhone 16e",
@@ -3217,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T13:07:23.123Z"
-    },
-    {
-      "id": "775551ff-da68-40d3-a528-7260e2f1187e",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G CHOCOLATE",
-      "price": "166,00",
-      "oldPrice": "373,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_683095-MLA116188539817_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/346zwpg",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "proteína em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T12:52:09.797Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

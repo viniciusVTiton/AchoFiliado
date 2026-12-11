@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "173cef29-43bd-4fa3-ace7-088d571c5cb3",
+      "store": "shopee",
+      "title": "Mousepad Gamer Grande 90x40 Branco Preto Speed Titorion",
+      "price": "48,00",
+      "oldPrice": "99,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/7pvVfWo9F1?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mousepad",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T18:17:34.017Z"
+    },
+    {
+      "id": "25b08c36-199a-40d8-bcd7-77d27e66b11e",
+      "store": "mercadolivre",
+      "title": "TOP FEMININO ALTA SUSTENTAÇÃO PUMA",
+      "price": "39,00",
+      "oldPrice": "138,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1f1ZcxG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T18:16:21.219Z"
+    },
+    {
       "id": "c6ef372e-1d68-4598-a323-f679781da50f",
       "store": "mercadolivre",
       "title": "Samsung Galaxy Watch Ultra2 Smartwatch 47mm LTE",
@@ -3202,38 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T18:58:42.160Z"
-    },
-    {
-      "id": "a173cce8-cee9-4069-96cf-b62f96a86b5e",
-      "store": "shopee",
-      "title": "CAMISETAS DRY MASCULINA 5 UNIDADES",
-      "price": "127,00",
-      "oldPrice": "249,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/3qPJkcHU2y?lp=aff",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "camisa dry-fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T18:49:55.534Z"
-    },
-    {
-      "id": "a7c58bef-1c16-4927-97fc-27d4dc4f7a59",
-      "store": "amazon",
-      "title": "Headset sem fio PlayStation PULSE Elite – Midnight Black",
-      "price": "766,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61dHx9xitSL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DSWL1FH8?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T18:43:22.520Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

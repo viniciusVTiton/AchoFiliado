@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d63d98a9-78ac-47cd-85b2-3874015b4349",
+      "store": "mercadolivre",
+      "title": "Carregador Super Rápido 25W Tipo C",
+      "price": "26,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_638428-MLA121677397488_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/16Fqt6L",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T00:12:48.550Z"
+    },
+    {
+      "id": "89b0079a-c35c-47f7-8a4e-5ee337c71ab0",
+      "store": "mercadolivre",
+      "title": "Braçadeira Esportiva para Celular | CORRIDA | mãos livres",
+      "price": "29,00",
+      "oldPrice": "54,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997829-MLB110080460714_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SMKgJo",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "braçadeira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T00:05:02.910Z"
+    },
+    {
       "id": "78919013-978b-4fcc-9b04-00c95fd06ab6",
       "store": "shopee",
       "title": "SSD Kingston NV3 M.2 1TB NVMe PCIe 4.0 até 6000 MB/s",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T02:05:53.986Z"
-    },
-    {
-      "id": "d76c6e55-359a-4512-be16-16b5d8a953e3",
-      "store": "amazon",
-      "title": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms HDR10 CQ32G4E",
-      "price": "991,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71iyzdWYAsL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FGDJTN6V?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T01:50:37.722Z"
-    },
-    {
-      "id": "54b84da8-18f8-4693-a9b6-4f1db1ea0a2c",
-      "store": "mercadolivre",
-      "title": "Carregador Power Bank 20000mAh Portátil Turbo",
-      "price": "93,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_955684-MLA122881419257_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1HSE3L9",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T01:04:52.753Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

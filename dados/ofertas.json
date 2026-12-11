@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "329c8962-21fe-4e59-ae7f-29b7a25d2c2a",
+      "store": "mercadolivre",
+      "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
+      "price": "312,00",
+      "oldPrice": "389,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ieNGNm",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "placa-mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T23:07:28.334Z"
+    },
+    {
+      "id": "b5104413-9e08-4cd0-bf4e-33331daf5ece",
+      "store": "mercadolivre",
+      "title": "SHORT VÔLEI MASCULINO GG",
+      "price": "49,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_737591-MLB104880483948_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JfoNmu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T23:06:13.845Z"
+    },
+    {
       "id": "1f6a3bb9-7519-49a4-adcc-dfab61f0a7c0",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Sem Fio TWS Philips",
@@ -3204,38 +3236,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T23:39:52.104Z"
-    },
-    {
-      "id": "e9bba630-53d1-44d6-9e42-3f46fdfc22e5",
-      "store": "mercadolivre",
-      "title": "Máquina Kemei KM-1845 Sem Fio Recarregável",
-      "price": "71,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_656233-MLA115253747448_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2j8odq3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "máquina de barbear",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T23:32:32.455Z"
-    },
-    {
-      "id": "0c148b93-d403-4377-820f-8d5ae1aa787c",
-      "store": "mercadolivre",
-      "title": "KIT MEIAS INVISÍVEIS ALGODÃO MASCULINO",
-      "price": "41,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_608204-MLB98664300606_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2fgTyBR",
-      "coupon": "SEUCUPOM",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T23:24:37.437Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

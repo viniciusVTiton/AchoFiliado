@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c94ea570-c239-4326-b247-1d73c04fae0b",
+      "store": "mercadolivre",
+      "title": "Projetor Smart Portátil Full HD 4K Android 11 Wi-Fi",
+      "price": "164,00",
+      "oldPrice": "223,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_952448-MLA123554787041_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1HZ2yET",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "projetor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T14:28:41.606Z"
+    },
+    {
+      "id": "ee381881-2421-4b4a-bbb1-bd4225b1f086",
+      "store": "mercadolivre",
+      "title": "KIT CAMISETAS MASCULINO ALPHA",
+      "price": "116,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_947330-MLB109370482257_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/16kgFKz",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T14:27:29.650Z"
+    },
+    {
       "id": "bdf04212-feff-4ab2-aa6a-53a1aef121f6",
       "store": "mercadolivre",
       "title": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital SN3000",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T15:09:30.756Z"
-    },
-    {
-      "id": "d00b2dd1-3cb3-4f9d-accb-026c0452da75",
-      "store": "mercadolivre",
-      "title": "CREATINA CÁPSULA 105G",
-      "price": "29,00",
-      "oldPrice": "58,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_833789-MLA100590939374_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1BcyF1N",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T14:54:31.799Z"
-    },
-    {
-      "id": "079fc177-8df2-439c-906d-90bd3481e009",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Acer 27\" Nitro KG0 Full HD 144Hz 1ms",
-      "price": "565,00",
-      "oldPrice": "999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_991423-MLA118254772481_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1ocdNtE",
-      "coupon": "AQUITEMPROMO",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T14:54:08.235Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

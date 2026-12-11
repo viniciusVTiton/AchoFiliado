@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b5a90a89-1e74-48e5-8c90-a929efbbb279",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Boombox Plus Aiwa 200W",
+      "price": "1.101,00",
+      "oldPrice": "2.600,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_843555-MLA99943173993_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/281RNCC",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T22:06:26.319Z"
+    },
+    {
+      "id": "7bdad1a4-d82d-4812-abfd-c030ee54f1d5",
+      "store": "mercadolivre",
+      "title": "CALÇAS LEGGING CINTURA ALTA FEMININO",
+      "price": "44,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_732051-MLB116198765985_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1W9MAJm",
+      "coupon": "SUPERDESCONTOS",
+      "couponInfo": "",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T22:05:12.958Z"
+    },
+    {
       "id": "d25205ad-03cc-481c-9e25-d8f6b512889a",
       "store": "mercadolivre",
       "title": "Placa de Vídeo Ninja RTX 2060 Super 8GB",
@@ -2276,22 +2308,6 @@
       "addedAt": "2026-12-10T16:20:31.968Z"
     },
     {
-      "id": "7bdad1a4-d82d-4812-abfd-c030ee54f1d5",
-      "store": "mercadolivre",
-      "title": "Calças Legging Cintura Alta Feminino",
-      "price": "50,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_732051-MLB116198765985_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1W9MAJm",
-      "coupon": "SUPERDESCONTOS",
-      "couponInfo": "",
-      "category": "calça legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T16:12:05.446Z"
-    },
-    {
       "id": "9ec62fe8-4991-4039-8dcd-a0c9d3064664",
       "store": "mercadolivre",
       "title": "Water Cooler Gamdias Aura GL360 Lite Preto ARGB",
@@ -3219,22 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T22:32:14.651Z"
-    },
-    {
-      "id": "b58c0bee-b339-43ab-a10e-3106654136a5",
-      "store": "mercadolivre",
-      "title": "PALATINOSE PURA 300G BAIXO IG",
-      "price": "34,00",
-      "oldPrice": "53,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_819725-MLA99604299194_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/17LsJDL",
-      "coupon": "QUEROOFF",
-      "couponInfo": "",
-      "category": "adoçante",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T22:23:31.363Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "45a21a36-aa06-4891-b75b-42934683e6f5",
+      "store": "mercadolivre",
+      "title": "Lista de Games PS5 em Oferta",
+      "price": "179,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973617-MLA82009638620_022025-P.jpg",
+      "affiliateUrl": "https://meli.la/2o3Naah",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "jogo de ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T13:42:58.639Z"
+    },
+    {
+      "id": "be635933-5c2b-468b-852f-b40f8a409a1b",
+      "store": "mercadolivre",
+      "title": "PALMILHA GEL ANATOMICA CONFORTÁVEL",
+      "price": "19,00",
+      "oldPrice": "26,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_688971-MLB90551657526_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1WMagmr",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "palmilha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T13:41:42.407Z"
+    },
+    {
       "id": "1b9a4a42-ac19-4b33-9577-4eb9ba2a7228",
       "store": "mercadolivre",
       "title": "Controle GameSir G7 Pro",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T14:23:41.997Z"
-    },
-    {
-      "id": "9abb04f6-f807-48bd-8046-850a9648c582",
-      "store": "mercadolivre",
-      "title": "SHORT SEM COSTURA FEMININO ZERO TRANSPARÊNCIA",
-      "price": "22,00",
-      "oldPrice": "39,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Sm6Cn6",
-      "coupon": "LEVEAGORA",
-      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
-      "category": "short",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T14:08:34.154Z"
-    },
-    {
-      "id": "aebd271c-19b2-4dc7-a895-2d7f921213f8",
-      "store": "mercadolivre",
-      "title": "Smart TV Hisense 40\" FHD com HDR10, DTS Virtual X",
-      "price": "1.093,00",
-      "oldPrice": "1.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_617971-MLA117937963418_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DoEQFC",
-      "coupon": "AQUITEMPROMO",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T14:08:30.481Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

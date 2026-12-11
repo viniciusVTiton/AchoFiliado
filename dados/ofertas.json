@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7546e5f2-b659-4fc6-bd78-c87ee21e82c8",
+      "store": "mercadolivre",
+      "title": "Ar-condicionado Elgin HW Eco Inverter III WiFi 12000 BTUs",
+      "price": "1.899,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699729-MLB119359991071_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Z2f1kj",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "ar-condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T12:41:46.735Z"
+    },
+    {
       "id": "97893a2a-0366-4da6-9f81-3d3632c09dcb",
       "store": "mercadolivre",
       "title": "Garrafa Térmica 1L Inox Stanley",
@@ -3217,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T13:22:38.887Z"
-    },
-    {
-      "id": "f72901b3-1379-482a-939d-939fb675e0b6",
-      "store": "mercadolivre",
-      "title": "CAMISETAS DRY 5 UNISSEX",
-      "price": "102,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DYhELk",
-      "coupon": "MELI03",
-      "couponInfo": "",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T13:07:27.350Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

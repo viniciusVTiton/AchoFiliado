@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fde0ae74-df58-44d4-b30a-c30400ebe514",
+      "store": "amazon",
+      "title": "iPhone 16e",
+      "price": "3.035,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T01:44:18.591Z"
+    },
+    {
       "id": "819fd3c5-a133-4c13-b195-49f30e3fdbb0",
       "store": "shopee",
       "title": "Notebook Gamer Acer Nitro V15 Core i5-13420H 13ªG 8GB RAM 512GB SSD RTX4050 ANV15-52-57MC",
@@ -3217,22 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T12:52:09.797Z"
-    },
-    {
-      "id": "df044fde-1bc0-4027-a8f1-705afb48bfab",
-      "store": "mercadolivre",
-      "title": "Cadeira De Escritório Ergonômica Mônaco Luvinco",
-      "price": "862,00",
-      "oldPrice": "1.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_877975-MLA97021078881_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1V11yPP",
-      "coupon": "M9MELI",
-      "couponInfo": "",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T12:52:07.835Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c6672bde-7cb9-4b42-acb3-4dbabae67a22",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation DualSense – Midnight Black",
+      "price": "280,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61GNEp3auhL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FY6Y9WZT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T00:58:32.790Z"
+    },
+    {
+      "id": "6983bd7a-4a67-4699-afc0-a297f8d190ea",
+      "store": "mercadolivre",
+      "title": "Jaqueta Bomber Masculina com Zíper",
+      "price": "57,00",
+      "oldPrice": "110,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963621-MLB106905856790_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CDFmMh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jaqueta bomber",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T00:50:52.401Z"
+    },
+    {
       "id": "8d3bcfbf-7845-42b4-9141-6b834d6817af",
       "store": "amazon",
       "title": "Base de Carregamento do Controle PlayStation VR2 Sense",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T12:36:54.057Z"
-    },
-    {
-      "id": "2a259dd5-449c-499f-9999-d00b845bf894",
-      "store": "mercadolivre",
-      "title": "Galaxy Tab A11, 64/4GB",
-      "price": "892,00",
-      "oldPrice": "1.699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_773027-MLA120614956403_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1rJh7Bb",
-      "coupon": "M9MELI",
-      "couponInfo": "",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T12:21:46.229Z"
-    },
-    {
-      "id": "367f85e2-2b80-45f1-bbca-d5ebcda29a22",
-      "store": "amazon",
-      "title": "Monitor Gamer TCL 25\" QHD MiniLED 180Hz 25G64",
-      "price": "854,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/91P194qjQmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPDW9PLB?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T02:51:25.147Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8d3bcfbf-7845-42b4-9141-6b834d6817af",
+      "store": "amazon",
+      "title": "Base de Carregamento do Controle PlayStation VR2 Sense",
+      "price": "111,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51hXdtrNSoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BVGPWVYL?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "base de carregamento",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T00:43:17.168Z"
+    },
+    {
+      "id": "e3b7acea-18a9-4460-8ff4-fbce22cc0f96",
+      "store": "mercadolivre",
+      "title": "HAVAIANAS BRANCA FEMININA",
+      "price": "33,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_988567-MLB72406048595_102023-P.jpg",
+      "affiliateUrl": "https://meli.la/2CctFa7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T00:35:36.649Z"
+    },
+    {
       "id": "ed30d550-ec76-4798-970d-24230f7823a0",
       "store": "amazon",
       "title": "Bundle Nintendo Switch OLED + Super Mario Bros Wonder + 3 Meses de Assinatura Nintendo Switch Online",
@@ -2340,22 +2372,6 @@
       "addedAt": "2026-12-09T19:20:28.836Z"
     },
     {
-      "id": "8d3bcfbf-7845-42b4-9141-6b834d6817af",
-      "store": "amazon",
-      "title": "Base de Carregamento do Controle PlayStation VR2 Sense",
-      "price": "139,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51hXdtrNSoL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BVGPWVYL?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "base de carregamento",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T19:13:53.549Z"
-    },
-    {
       "id": "b856cee2-cec8-44ce-b94a-69050ca88177",
       "store": "mercadolivre",
       "title": "RELÓGIO G-SHOCK DIGITAL MASCULINO",
@@ -3217,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T02:51:25.147Z"
-    },
-    {
-      "id": "9c736c08-c77e-4a3e-b226-5192d1d020fe",
-      "store": "amazon",
-      "title": "Base de Carregamento Dualsense PlayStation 5",
-      "price": "177,00",
-      "oldPrice": "249,00",
-      "image": "https://m.media-amazon.com/images/I/41y-G-g+dVL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09JH4PD8Q?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "base de carregamento",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T02:36:23.011Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

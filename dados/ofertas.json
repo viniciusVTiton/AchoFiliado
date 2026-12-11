@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ce40b22c-6396-4374-a753-5d5ab4669735",
+      "store": "mercadolivre",
+      "title": "Scott Pilgrim Ex",
+      "price": "231",
+      "oldPrice": "291,10",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980037-MLA115266293127_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/16XPygX",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "jogo de switch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T16:46:03.593Z"
+    },
+    {
+      "id": "c6ab5d45-00be-4a98-8fa7-5c302273ee54",
+      "store": "mercadolivre",
+      "title": "Calças Jeans Masculina com Elastano",
+      "price": "82,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_678085-MLB105339968313_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KGcZiL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jeans",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T16:44:47.345Z"
+    },
+    {
       "id": "de8b0ce4-a2c4-400c-94f2-c9031aa921e4",
       "store": "mercadolivre",
       "title": "Kit Samsung Galaxy A17 + Fone Galaxy Buds Core",
@@ -3217,38 +3249,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T17:27:05.015Z"
-    },
-    {
-      "id": "c3908e9a-73a6-461a-a600-7ad941a5dde7",
-      "store": "mercadolivre",
-      "title": "TÊNIS UNISSEX CONFORTÁVEL KAPPA",
-      "price": "113,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742300-MLB117395035107_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2NDXUwz",
-      "coupon": "",
-      "couponInfo": "R$6 OFF",
-      "category": "tênis de caminhada",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T17:18:26.689Z"
-    },
-    {
-      "id": "32b3acb0-d7dd-41f4-97b6-05b6bbac66b8",
-      "store": "mercadolivre",
-      "title": "Mesa Camping Dobrável USD Portátil Alumínio",
-      "price": "69,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_654238-MLA115086489491_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2hNsx5j",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de camping",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T17:11:50.977Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

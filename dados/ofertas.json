@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "35b97cb7-29db-48b8-ada1-0167d037f330",
+      "store": "mercadolivre",
+      "title": "SSD SanDisk 500GB SN3000",
+      "price": "585,00",
+      "oldPrice": "649,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ovxcFg",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T23:37:59.270Z"
+    },
+    {
+      "id": "35ad3275-3360-4008-abd9-d13669659a7c",
+      "store": "mercadolivre",
+      "title": "TÊNIS MASCULINO RISE UP FILA",
+      "price": "135,00",
+      "oldPrice": "392,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742915-MLB116256276410_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Pc7BzZ",
+      "coupon": "GAMESELLER11",
+      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T23:36:46.420Z"
+    },
+    {
       "id": "3cf5894e-8c5d-4b88-af35-41e0b93987b9",
       "store": "amazon",
       "title": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB",
@@ -3204,38 +3236,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T00:25:43.933Z"
-    },
-    {
-      "id": "d2847ed4-1459-4ad5-acfa-9bdb623702ef",
-      "store": "mercadolivre",
-      "title": "TÊNIS MASCULINO KAPPA",
-      "price": "108,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_763425-MLB113713187866_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/32zJ2wT",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T00:10:26.312Z"
-    },
-    {
-      "id": "b7161f6a-8a6a-4464-ba47-2b84a3eb3515",
-      "store": "mercadolivre",
-      "title": "Suporte Articulado para 2 Monitores",
-      "price": "202,00",
-      "oldPrice": "304,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_850490-MLA108023617167_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PUmXd3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T00:05:34.054Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d099ae50-ba93-4512-88ee-f538a9dbb384",
+      "store": "mercadolivre",
+      "title": "Memória RAM Kingston Fury Beast 8GB 3200MHz Preto",
+      "price": "495,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_929013-MLA117045808355_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2WnnxJv",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T18:32:49.908Z"
+    },
+    {
+      "id": "da04c49f-b2ed-4fb0-981a-1f1d49fc83e7",
+      "store": "mercadolivre",
+      "title": "HUAWEI WATCH GT 7 Pro 46mm Smart Watch",
+      "price": "1.439,10",
+      "oldPrice": "2.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_691630-MLA114994439614_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/22FJZdv",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T18:31:33.761Z"
+    },
+    {
       "id": "173cef29-43bd-4fa3-ace7-088d571c5cb3",
       "store": "shopee",
       "title": "Mousepad Gamer Grande 90x40 Branco Preto Speed Titorion",
@@ -3202,38 +3234,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T19:20:28.836Z"
-    },
-    {
-      "id": "b856cee2-cec8-44ce-b94a-69050ca88177",
-      "store": "mercadolivre",
-      "title": "RELÓGIO G-SHOCK DIGITAL MASCULINO",
-      "price": "245,00",
-      "oldPrice": "599,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_613661-MLB79368247808_092024-P.jpg",
-      "affiliateUrl": "https://meli.la/2tBbGqT",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "relógio digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T19:05:09.550Z"
-    },
-    {
-      "id": "0fa57807-4db6-4a83-bd4d-4c07a4d869a0",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Ergonômica Arcanis Preta",
-      "price": "419,00",
-      "oldPrice": "439,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2aPorJc",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T18:58:42.160Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

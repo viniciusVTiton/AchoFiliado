@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7df2eb73-100e-44d1-93a6-2f33c2701c51",
+      "store": "mercadolivre",
+      "title": "Samsung Smartwatch Galaxy Fit3",
+      "price": "179,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/135LLT1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio gps",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T22:36:57.324Z"
+    },
+    {
+      "id": "3c1e7fef-bf66-4a06-859e-7be040ad8ba9",
+      "store": "mercadolivre",
+      "title": "ANTITRANSPIRANTE DESODORANTE 2 UNIDADES",
+      "price": "54,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_898302-MLA99826467967_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ptpCHq",
+      "coupon": "VERAO20",
+      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
+      "category": "desodorante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T22:35:41.338Z"
+    },
+    {
       "id": "77ada37b-4f66-4020-968a-65bd552a1a95",
       "store": "mercadolivre",
       "title": "Smartphone Realme 15T 8/256GB",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T23:09:17.375Z"
-    },
-    {
-      "id": "b4354c09-c870-4e84-82a6-6c4fe8874453",
-      "store": "amazon",
-      "title": "Philips Headphone Bluetooth com Microfone, até 55 horas de bateria",
-      "price": "109,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51BmQ8K9sML._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FJMHMCBZ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T22:56:29.145Z"
-    },
-    {
-      "id": "b1c27f4b-fa1b-4047-b344-65e1709bf131",
-      "store": "mercadolivre",
-      "title": "WHEY CONCENTRADO 900G",
-      "price": "133,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_624703-MLA113724395816_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1TNM6Fh",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "proteína em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T22:54:02.494Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

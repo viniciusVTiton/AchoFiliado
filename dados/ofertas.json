@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bc5b6b0d-0470-4e8f-a56a-d143b4b8d4df",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 65\" QLED Mini LED Quantum 4K UHD Google Wifi Bluetooth",
+      "price": "3.242,00",
+      "oldPrice": "6.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_658883-MLA110129502465_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2xC2iK4",
+      "coupon": "GBMELI",
+      "couponInfo": "R$230 OFF, acima de R$1.599",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T19:03:19.405Z"
+    },
+    {
+      "id": "6b76ed75-45f5-4792-b98d-3bbe679d0903",
+      "store": "mercadolivre",
+      "title": "BETA ALANINA 500G PURA",
+      "price": "49,00",
+      "oldPrice": "128,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_867993-MLA99549896108_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2BgTrJU",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "beta alanina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T19:02:06.962Z"
+    },
+    {
       "id": "92d3bf6c-33d3-4226-87eb-03434616a6b5",
       "store": "amazon",
       "title": "Filtro de Linha Iclamper Energia 5 Tomadas DPS",
@@ -3202,38 +3234,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T19:51:00.494Z"
-    },
-    {
-      "id": "0552bd65-1f6a-4f45-94bc-f870909fe5b4",
-      "store": "amazon",
-      "title": "Bundle PS5 com Leitor Astro Bot + Gran Turismo",
-      "price": "4.349",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T19:44:26.875Z"
-    },
-    {
-      "id": "a6f3e261-0af9-44e4-ae47-5144217f2972",
-      "store": "mercadolivre",
-      "title": "BOLSA PHASE SMALL 500ML PUMA",
-      "price": "150,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_972259-MLA99998688341_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1E1LkwQ",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "bolsa",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T19:35:42.116Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

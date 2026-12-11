@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f6bcfb8e-e2aa-4101-897f-266f6eca3782",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil Davely Power Bank 20.000 mAh Turbo",
+      "price": "71,00",
+      "oldPrice": "120,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_853504-MLA113906530845_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DExGvH",
+      "coupon": "GAMESELLER11",
+      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
+      "category": "powerbank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T17:31:48.730Z"
+    },
+    {
+      "id": "76ff3ed4-db5c-4b21-be70-f3d677bc7bfb",
+      "store": "mercadolivre",
+      "title": "ESTEIRA ERGOMÉTRICA ELÉTRICA DOBRÁVEL 127/220V",
+      "price": "528,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/282NCbv",
+      "coupon": "GAMESELLER11",
+      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
+      "category": "esteira ergométrica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T17:30:32.265Z"
+    },
+    {
       "id": "c4b15028-23ae-419f-9791-47f80c740ccf",
       "store": "mercadolivre",
       "title": "MELHORESPRECOS",
@@ -3202,38 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T18:12:53.149Z"
-    },
-    {
-      "id": "83d74135-7cd0-4377-bb74-df7763d6414e",
-      "store": "mercadolivre",
-      "title": "COMPLEXO B 60 CÁPSULAS",
-      "price": "29,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_712426-MLA114761517915_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1nzd6Xs",
-      "coupon": "TOPACHADO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "vitamina b",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T18:04:09.715Z"
-    },
-    {
-      "id": "aca03667-7eb3-4202-9cdc-7d2a8a8bc002",
-      "store": "mercadolivre",
-      "title": "Controle Pro Nintendo Switch",
-      "price": "305,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_901414-MLA99504976988_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2DUve8b",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T17:57:39.001Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

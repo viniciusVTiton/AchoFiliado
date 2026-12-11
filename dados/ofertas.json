@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1b9a4a42-ac19-4b33-9577-4eb9ba2a7228",
+      "store": "mercadolivre",
+      "title": "Controle GameSir G7 Pro",
+      "price": "355,00",
+      "oldPrice": "600,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_938708-MLB113328680068_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2aGJY1o",
+      "coupon": "IFPK1HYE",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T13:27:24.750Z"
+    },
+    {
+      "id": "1999e790-c55a-4705-acf0-1db7b2ebfadf",
+      "store": "mercadolivre",
+      "title": "Short Masculino 2 Bolsos Zíper Secagem Rápida",
+      "price": "24,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_913708-MLB79953362788_102024-P.jpg",
+      "affiliateUrl": "https://meli.la/2A7RPtC",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "short",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T13:26:26.227Z"
+    },
+    {
       "id": "5e95bedd-e5ba-4128-9b1d-9d95b5c96753",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 7 5700X OEM Sem Cooler",
@@ -3201,38 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T14:08:30.481Z"
-    },
-    {
-      "id": "be418282-4d35-48b4-ab68-f5bf04b7a14b",
-      "store": "mercadolivre",
-      "title": "ÔMEGA 3 120 CAPS",
-      "price": "58,00",
-      "oldPrice": "139,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_882777-MLA99444301404_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1pphwGh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T13:53:12.833Z"
-    },
-    {
-      "id": "3d72eaa2-02ef-4457-8eab-74714dfe0336",
-      "store": "mercadolivre",
-      "title": "Escrivaninha Industrial Em L Berlim Mesa",
-      "price": "183,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649279-MLA109134352468_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wVrHUQ",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "escrivaninha",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T13:53:09.537Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

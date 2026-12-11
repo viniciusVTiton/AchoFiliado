@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "de8b0ce4-a2c4-400c-94f2-c9031aa921e4",
+      "store": "mercadolivre",
+      "title": "Kit Samsung Galaxy A17 + Fone Galaxy Buds Core",
+      "price": "1.258,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2g8kZ1d",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T16:30:47.483Z"
+    },
+    {
+      "id": "5e6211c2-d462-4e90-af3b-43508d76417e",
+      "store": "mercadolivre",
+      "title": "COENZIMA Q10 200MG ALTA CONCENTRAÇÃO",
+      "price": "45,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_855051-MLA121484298893_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qSUXk5",
+      "coupon": "OFERTAS35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "coenzima q10",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T16:29:30.357Z"
+    },
+    {
       "id": "673729cf-7959-49df-9496-e5d47090e4a4",
       "store": "mercadolivre",
       "title": "Notebook Gamer Acer Nitro V16 ANV16-I31-58MM Intel Core 5 210H 8GB RAM 512GB SSD RTX 5060 Linux 16 WUXGA",
@@ -3217,38 +3249,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T17:11:50.977Z"
-    },
-    {
-      "id": "ba61c249-23a8-4312-bb0a-c82352520468",
-      "store": "mercadolivre",
-      "title": "MOCHILA CARGUEIRA 70L",
-      "price": "95,00",
-      "oldPrice": "239,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_945618-MLB115789804370_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QL6kwa",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila de viagem",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T17:03:09.569Z"
-    },
-    {
-      "id": "dc621162-111d-4189-92c7-6a8ab662478c",
-      "store": "mercadolivre",
-      "title": "Câmera de Segurança TP-Link Tapo C510W 360° com Visão Noturna Colorida",
-      "price": "228,00",
-      "oldPrice": "329,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_697635-MLA99933677779_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2pX5eNN",
-      "coupon": "CANTONOVO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$20",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T16:56:36.803Z"
     },
     {
       "id": "7c3412a7-cc2b-49e7-b19e-2380db7e2fda",

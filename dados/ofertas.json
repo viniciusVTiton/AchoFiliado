@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "25cd4802-fe93-4f3d-a26a-6d419d92655a",
+      "store": "mercadolivre",
+      "title": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha",
+      "price": "417,00",
+      "oldPrice": "497,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cX5NbU",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T21:35:54.152Z"
+    },
+    {
+      "id": "df6dd77a-944f-4c58-8f0e-f34ee500d0d9",
+      "store": "mercadolivre",
+      "title": "CAFEÍNA 200MG TERMOGÊNICO",
+      "price": "39,00",
+      "oldPrice": "64,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_769651-MLA99596985544_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/13Df7X5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T21:34:40.331Z"
+    },
+    {
       "id": "14081052-2360-4788-8189-7336dff9e47e",
       "store": "mercadolivre",
       "title": "Kit com 4 Rádios Baofeng 777s Walk Talk Comunicador",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T22:08:18.995Z"
-    },
-    {
-      "id": "d230d7ae-9aca-4eca-9488-b87de307671f",
-      "store": "amazon",
-      "title": "Apple iPhone 15 256 GB",
-      "price": "4.443,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CJ8JG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T22:01:43.822Z"
-    },
-    {
-      "id": "00c98aba-2189-41a3-a272-f99b39466938",
-      "store": "shopee",
-      "title": "Viseira Sport Corrida",
-      "price": "12,95",
-      "oldPrice": "39,24",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/qliNg3rXi?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "viseira esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T21:52:59.919Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

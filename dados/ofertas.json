@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "367404a7-e97e-44bc-a3b4-5cc4731eb5c4",
+      "store": "mercadolivre",
+      "title": "Placa de Vídeo XFX RX 9050 8GB GDDR6",
+      "price": "2.199,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_760206-MLA118145374031_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/17gaYkh",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T15:14:29.095Z"
+    },
+    {
+      "id": "afadffcc-d337-42e8-82d9-3b86bd323601",
+      "store": "mercadolivre",
+      "title": "Cinta Cardíaca Igpsport HR50 Bluetooth",
+      "price": "242,40",
+      "oldPrice": "399,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733051-MLB117360861421_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1e8vD7Q",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cinta cardíaca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T15:13:13.111Z"
+    },
+    {
       "id": "1cd4af2d-a09b-4cbd-838c-6118779e0c32",
       "store": "mercadolivre",
       "title": "Placa-mãe MSI B550M A Pro AM4",
@@ -3201,38 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T16:02:03.767Z"
-    },
-    {
-      "id": "a738e748-d48d-4b9e-832e-fb20d70c9046",
-      "store": "amazon",
-      "title": "Games PS4 com Desconto (Amazon)",
-      "price": "58",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81i86Q5t87L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07YLLJK21?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de ps4",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T15:55:15.640Z"
-    },
-    {
-      "id": "360ac7c0-cd21-4b04-b1d7-3d4a1204caa4",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Float Maxxi 2 Pro Corrida Running Original + Nfe",
-      "price": "399,99",
-      "oldPrice": "899,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_960047-MLB114653627321_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1ov5icN",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T15:46:51.052Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

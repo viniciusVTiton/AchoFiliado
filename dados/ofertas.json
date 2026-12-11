@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "328ff6b4-3e25-4003-bfe8-9e274011ea7c",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Portátil 15.6 1080p FHD IPS",
+      "price": "286,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1j3kY4Q",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T20:50:07.657Z"
+    },
+    {
+      "id": "f6bcfb8e-e2aa-4101-897f-266f6eca3782",
+      "store": "mercadolivre",
+      "title": "POWER BANK 20.000MAH 22.5W",
+      "price": "71,00",
+      "oldPrice": "120,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_853504-MLA113906530845_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DExGvH",
+      "coupon": "GAMESELLER11",
+      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
+      "category": "powerbank",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T20:48:53.837Z"
+    },
+    {
       "id": "de433bda-e03e-410b-8b9d-a085a33ef7aa",
       "store": "mercadolivre",
       "title": "Cadeira Gamer Lancer Preta Healer",
@@ -383,22 +416,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T17:45:49.459Z"
-    },
-    {
-      "id": "f6bcfb8e-e2aa-4101-897f-266f6eca3782",
-      "store": "mercadolivre",
-      "title": "Carregador Portátil Davely Power Bank 20.000 mAh Turbo",
-      "price": "71,00",
-      "oldPrice": "120,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_853504-MLA113906530845_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DExGvH",
-      "coupon": "GAMESELLER11",
-      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
-      "category": "powerbank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T17:31:48.730Z"
     },
     {
       "id": "76ff3ed4-db5c-4b21-be70-f3d677bc7bfb",
@@ -3218,22 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T21:22:28.729Z"
-    },
-    {
-      "id": "1aa58f6b-9016-48b1-b853-61bdce91f0f0",
-      "store": "mercadolivre",
-      "title": "Fonte Cooler Master MWE Gold 650W V3 80 Plus Gold",
-      "price": "355,00",
-      "oldPrice": "365,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/11Pj8xZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T21:15:58.494Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

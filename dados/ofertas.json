@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "473a7364-e254-4c98-a21b-42da68dbed33",
+      "store": "mercadolivre",
+      "title": "Relógio Smartwatch Bettdow FB050 GPS Amoled",
+      "price": "269,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_984233-MLA105531058053_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1bcDniK",
+      "coupon": "APROVEITAHJ",
+      "couponInfo": "10% OFF · acima de R$199",
+      "category": "relógio gps",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T19:18:34.742Z"
+    },
+    {
+      "id": "75869e55-7cfa-446a-8168-b8619196cf17",
+      "store": "mercadolivre",
+      "title": "MINI MIXER ELÉTRICO 2 EM 1",
+      "price": "17,00",
+      "oldPrice": "49,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_993099-MLA118374430742_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/23qBhTZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mixer elétrico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T19:17:19.935Z"
+    },
+    {
       "id": "bc5b6b0d-0470-4e8f-a56a-d143b4b8d4df",
       "store": "mercadolivre",
       "title": "Smart TV Philco 65\" QLED Mini LED Quantum 4K UHD Google Wifi Bluetooth",
@@ -3202,38 +3234,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T20:06:11.451Z"
-    },
-    {
-      "id": "43212be7-017d-48ae-b42f-2befba73f2a6",
-      "store": "mercadolivre",
-      "title": "Monitor AOC AGON G50 27\" 144Hz G-SYNC",
-      "price": "727,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_922246-MLA99988034526_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1HHeBLX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T19:59:41.144Z"
-    },
-    {
-      "id": "96cd250c-bc6e-4fd8-b370-66a2ecf15617",
-      "store": "mercadolivre",
-      "title": "BONÉ ADIDAS DEFENDER 5PNL",
-      "price": "122,00",
-      "oldPrice": "149,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_703044-MLB123122460129_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/14KGNvg",
-      "coupon": "MELIYR",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "boné",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T19:51:00.494Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

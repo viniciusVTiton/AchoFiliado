@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1db3e3dd-a140-4641-9ff9-4ee8d2e8a950",
+      "store": "mercadolivre",
+      "title": "BALANÇA DIGITAL BIOIMPEDÂNCIA 150KG",
+      "price": "26,00",
+      "oldPrice": "42,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_750371-MLA116617370667_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1jjsXNv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T14:12:12.490Z"
+    },
+    {
       "id": "6020f19f-140e-4169-850b-b64d3d52345c",
       "store": "mercadolivre",
       "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
@@ -3217,22 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T14:39:13.330Z"
-    },
-    {
-      "id": "08bec7cb-cc87-48c1-8a27-b71975e6c910",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 5700, 3.7 GHz (4.6GHz Max Turbo)",
-      "price": "769,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632453-MLU74333182627_012024-P.jpg",
-      "affiliateUrl": "https://meli.la/1nT8M65",
-      "coupon": "AQUITEMPROMO",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T14:38:57.444Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

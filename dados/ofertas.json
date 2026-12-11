@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "41f88982-3515-46c5-a3d7-f31d841ca891",
+      "store": "mercadolivre",
+      "title": "KIT POTES VIDRO 640ML HERMÉTICO",
+      "price": "79,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_967837-MLA114246925459_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vz7q9J",
+      "coupon": "GAMESELLER11",
+      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
+      "category": "pote de vidro",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T18:01:03.140Z"
+    },
+    {
       "id": "714d4a56-6bea-42c7-8330-c3a6cee952e6",
       "store": "mercadolivre",
       "title": "Playstation 5 Slim Com Leitor",
@@ -3218,22 +3234,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T18:34:40.562Z"
-    },
-    {
-      "id": "8da8a24c-a860-489b-af03-1603258d993a",
-      "store": "mercadolivre",
-      "title": "Smart TV Samsung 50\" Crystal UHD 4K",
-      "price": "2.249,00",
-      "oldPrice": "3.284,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_809595-MLA119100243482_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Do6r2V",
-      "coupon": "AQUITEMPROMO",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T18:28:19.255Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
+      "store": "mercadolivre",
+      "title": "Teclado Mecânico Aula F75 RGB",
+      "price": "268,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ChsHre",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "teclado mecânico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T20:04:24.326Z"
+    },
+    {
+      "id": "28aec433-7943-41a0-b9d8-34ae413bb89e",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO 60 CÁPS",
+      "price": "24,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_732271-MLB107471121156_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eUCSGS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T20:03:07.457Z"
+    },
+    {
       "id": "aba0e9c7-3f9d-41b2-9642-7aa4a5a0736d",
       "store": "mercadolivre",
       "title": "Caixa De Som Boombox Plus Aiwa",
@@ -1667,22 +1699,6 @@
       "addedAt": "2026-12-10T19:30:24.438Z"
     },
     {
-      "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
-      "store": "mercadolivre",
-      "title": "Teclado Mecânico Aula F75 RGB Sem Fio",
-      "price": "309,00",
-      "oldPrice": "335,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ChsHre",
-      "coupon": "HORADAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "teclado mecânico",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T19:23:07.868Z"
-    },
-    {
       "id": "9bc2f656-7ed5-4790-85c9-f98742be2c65",
       "store": "mercadolivre",
       "title": "CAFÉINA TERMOGÊNICA 60G",
@@ -3218,22 +3234,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T20:45:24.921Z"
-    },
-    {
-      "id": "701afc6b-35c8-4aac-a5bf-dd3a1f3eaabf",
-      "store": "mercadolivre",
-      "title": "Colete de Hidratação para Corrida | HIDRATAÇÃO | longão e trilha",
-      "price": "46,32",
-      "oldPrice": "109,80",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_641485-MLB115017008247_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bbDN3k",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T20:36:44.995Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

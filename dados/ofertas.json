@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "70b1662d-c251-4d0d-9a23-57fd98700e1c",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Presidente Levitus Marqs Home Ergonômica",
+      "price": "619,00",
+      "oldPrice": "1.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_951342-MLA117268089554_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2nPEtbE",
+      "coupon": "7KMELIMAIS",
+      "couponInfo": "R$150 OFF, acima de R$699",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T15:44:58.925Z"
+    },
+    {
+      "id": "d8da2f09-5c2d-446c-810d-54dfda97a535",
+      "store": "mercadolivre",
+      "title": "Garmin 570",
+      "price": "3.390,00",
+      "oldPrice": "3.590,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_962634-MLA101160612896_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/14yVMb3",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T15:43:45.807Z"
+    },
+    {
       "id": "115d162a-2a21-48dc-bded-680c699ae811",
       "store": "mercadolivre",
       "title": "Smart TV 4K 85\" LG QNED Mini LED AI QNED70 2026",
@@ -3201,38 +3233,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T16:32:37.365Z"
-    },
-    {
-      "id": "ff46e645-1e40-44d6-9dd1-2ce50ca9d370",
-      "store": "mercadolivre",
-      "title": "Cadeira Ergonomica Levitus Marqs Home Preto 200kg",
-      "price": "822,00",
-      "oldPrice": "1.399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_735120-MLA119283450483_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1pZ1GWw",
-      "coupon": "BASEFORTE",
-      "couponInfo": "12% OFF · acima de R$199, limitado a R$30",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T16:26:06.840Z"
-    },
-    {
-      "id": "f038e06d-7143-4b65-ad70-3cd5ab642a2d",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Eardbud AIWA AWS-EB-05-B Bluetooth IPX4",
-      "price": "84,90",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_980288-MLA99966340125_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1VYLwvs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T16:17:19.608Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

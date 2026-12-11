@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ae41f3d6-25f0-4d6a-a3a5-87f931907397",
+      "store": "mercadolivre",
+      "title": "Water Cooler MSI MAG CoreLiquid A12 360 ARGB",
+      "price": "284,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875629-MLA84217866904_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ZwofHv",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "water cooler",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T21:05:23.196Z"
+    },
+    {
+      "id": "012206d6-66cb-4404-b2f6-0d664fedd2b8",
+      "store": "mercadolivre",
+      "title": "Viseira Esportiva Feminina Ajustável",
+      "price": "21,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_817154-MLA95837317007_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2HANKLt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "viseira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T21:04:08.215Z"
+    },
+    {
       "id": "328ff6b4-3e25-4003-bfe8-9e274011ea7c",
       "store": "mercadolivre",
       "title": "Monitor Gamer Portátil 15.6 1080p FHD IPS",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T21:37:44.402Z"
-    },
-    {
-      "id": "bcfcebdc-12f2-4e03-bef4-f9758d91851f",
-      "store": "mercadolivre",
-      "title": "Mini Caixa de Som Bluetooth Portátil TWS 20W",
-      "price": "38,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_889501-MLA118291299304_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2pekDZb",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T21:31:17.329Z"
-    },
-    {
-      "id": "76572575-5944-4d40-9cfd-b1c4e89d0004",
-      "store": "mercadolivre",
-      "title": "TERMOGÊNICO 210MG 120CAPS",
-      "price": "40,00",
-      "oldPrice": "70,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_775206-MLA99638334974_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1YqzYv3",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "termogênico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T21:22:28.729Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

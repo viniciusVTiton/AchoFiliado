@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "819fd3c5-a133-4c13-b195-49f30e3fdbb0",
+      "store": "shopee",
+      "title": "Notebook Gamer Acer Nitro V15 Core i5-13420H 13ªG 8GB RAM 512GB SSD RTX4050 ANV15-52-57MC",
+      "price": "4.875,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/2qWob58FCE?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T01:29:04.486Z"
+    },
+    {
       "id": "c1453515-77c9-40d1-ab90-63642bf04bc7",
       "store": "shopee",
       "title": "Notebook Gamer Acer Nitro V16 Core i5 210H 16GB 512GB SSD RTX506 ANV16-I31-541M",
@@ -3217,22 +3233,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-09T12:52:07.835Z"
-    },
-    {
-      "id": "fd6323d9-c342-4666-a448-935488319b5c",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Racer Carbon 3 com Placa de Carbono",
-      "price": "801,99",
-      "oldPrice": "1.199,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_615809-MLB113717771169_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/32e9SLV",
-      "coupon": "MELIVC",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T12:36:57.916Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

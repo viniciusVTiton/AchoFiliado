@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d25205ad-03cc-481c-9e25-d8f6b512889a",
+      "store": "mercadolivre",
+      "title": "Placa de Vídeo Ninja RTX 2060 Super 8GB",
+      "price": "1.620,00",
+      "oldPrice": "4.071,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_965342-MLB123039971361_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mny414",
+      "coupon": "TECHMELIHJ",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T21:51:10.911Z"
+    },
+    {
+      "id": "1185684e-9233-4855-9fab-2aa122420b46",
+      "store": "mercadolivre",
+      "title": "CONJUNTO ACADEMIA FEMININO TOP E SHORT",
+      "price": "63,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1cAj337",
+      "coupon": "",
+      "couponInfo": "R$ 3 OFF OFF",
+      "category": "top esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T21:49:57.647Z"
+    },
+    {
       "id": "25cd4802-fe93-4f3d-a26a-6d419d92655a",
       "store": "mercadolivre",
       "title": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-09T22:23:31.363Z"
-    },
-    {
-      "id": "fb9ec284-882f-42ca-ae70-610aec45d677",
-      "store": "amazon",
-      "title": "Mouse sem fio Logitech M196 com Conexão Bluetooth - Branco",
-      "price": "50,00",
-      "oldPrice": "79,00",
-      "image": "https://m.media-amazon.com/images/I/51Jrzb7QW4L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DN4DS94D?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-09T22:16:57.919Z"
-    },
-    {
-      "id": "dff7d434-d91a-4fce-8115-07277c28934d",
-      "store": "mercadolivre",
-      "title": "Kit 2 Top Academia Puma Treino Fitness Esportivo Algodão",
-      "price": "77,99",
-      "oldPrice": "163,30",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.jpg",
-      "affiliateUrl": "https://meli.la/1s56r6d",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-09T22:08:18.995Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

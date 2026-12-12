@@ -1,6 +1,54 @@
 {
   "items": [
     {
+      "id": "890f41c4-e3d1-4759-9d00-4f1ecf3f8d3d",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy Buds3 FE",
+      "price": "485,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699738-MLA95961641421_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Hw1zbc",
+      "coupon": "FXMELIMAIS",
+      "couponInfo": "20% OFF · acima de R$249",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T01:35:37.485Z"
+    },
+    {
+      "id": "ac4c8371-b3c1-4b8a-9256-c6e675f5b96f",
+      "store": "amazon",
+      "title": "Controle sem fio DualSense Edição Limitada Black: Ghost of Yōtei",
+      "price": "489,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71-EyqzJmNL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G154TXGX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T01:20:31.742Z"
+    },
+    {
+      "id": "96a7ec8a-0182-4772-b564-50d4bb963024",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO FITNESS ALÇAS LARGAS FEMININO",
+      "price": "67,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919011-MLB112817030094_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1VUWvyQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macacão fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T00:53:03.731Z"
+    },
+    {
       "id": "5be4015f-b94d-43ed-b349-c1017b5dd4e6",
       "store": "shopee",
       "title": "Monitor Gamer Curvo AOC AGON 34\" Ultrawide WQHD 180Hz 0,5ms",
@@ -3187,54 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T11:30:26.266Z"
-    },
-    {
-      "id": "fd1b12be-969e-49c8-bc00-7ec74369f0a3",
-      "store": "mercadolivre",
-      "title": "Short 2 em 1 Masculino com Bolso | CORRIDA | celular seguro",
-      "price": "39,80",
-      "oldPrice": "64,75",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_646075-CBT89272180308_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/1f8wXab",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T11:28:26.985Z"
-    },
-    {
-      "id": "8e76e639-071c-4758-9526-9917620cf811",
-      "store": "amazon",
-      "title": "Headphone Bass 300 i2GO Bluetooth",
-      "price": "79,00",
-      "oldPrice": "149,00",
-      "image": "https://m.media-amazon.com/images/I/61lg3DwB7zL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T11:15:22.977Z"
-    },
-    {
-      "id": "e63c025b-f0ff-4d86-974a-fcc6ee5e3bb8",
-      "store": "mercadolivre",
-      "title": "Tênis adidas Adizero Boston 13 Feminino",
-      "price": "1.069,90",
-      "oldPrice": "1.559,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_725359-MLB104674581344_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QucvxF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T11:06:26.577Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

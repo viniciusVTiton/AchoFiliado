@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "24d1ca75-a641-4b9e-aae9-01fc467a8917",
+      "store": "amazon",
+      "title": "Controle PlayStation DualSense Edição Limitada Adamantium",
+      "price": "391,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/615fs1JkutL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF1XHJ4X?tag=viniachados0a-20",
+      "coupon": "ACESSORIOS10",
+      "couponInfo": "10% (R$ 39,10 de economia) OFF",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T23:32:55.554Z"
+    },
+    {
+      "id": "5d83b62a-9c59-4c7a-a8a2-ca5c85938bc6",
+      "store": "mercadolivre",
+      "title": "2 Meias Corrida Cano Médio",
+      "price": "49,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_987411-MLB120951855225_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fQQ2c5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T23:25:43.212Z"
+    },
+    {
       "id": "6020f19f-140e-4169-850b-b64d3d52345c",
       "store": "mercadolivre",
       "title": "Placa-mãe Asus Prime B550M-A",
@@ -2372,22 +2404,6 @@
       "addedAt": "2026-12-10T22:18:18.969Z"
     },
     {
-      "id": "24d1ca75-a641-4b9e-aae9-01fc467a8917",
-      "store": "amazon",
-      "title": "Controle DualSense Edição Especial Wolverine",
-      "price": "479",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/615fs1JkutL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF1XHJ4X?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T22:10:42.500Z"
-    },
-    {
       "id": "10624033-5a92-4e50-a108-03e5dabc62dc",
       "store": "mercadolivre",
       "title": "TAURINA 1000MG 60 CÁPSULAS",
@@ -3203,22 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T15:10:59.842Z"
-    },
-    {
-      "id": "0a86bac8-8e87-41d2-8bc8-33449459ca7a",
-      "store": "amazon",
-      "title": "Apple iPhone 15 128 GB",
-      "price": "3.499",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T15:04:42.971Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

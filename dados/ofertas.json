@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "364b5811-2bee-495e-9616-23449d33fc1c",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório HomeNow Columbus Presidente Preta",
+      "price": "381,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1C2JVWr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T01:50:54.169Z"
+    },
+    {
       "id": "890f41c4-e3d1-4759-9d00-4f1ecf3f8d3d",
       "store": "mercadolivre",
       "title": "Samsung Galaxy Buds3 FE",
@@ -3219,22 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T11:45:41.176Z"
-    },
-    {
-      "id": "459e79f4-a9ea-4064-9ec3-7568f86cdae1",
-      "store": "shopee",
-      "title": "Samsung Galaxy Watch8",
-      "price": "836,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/9KkHPR0UFW?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T11:30:26.266Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

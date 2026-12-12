@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8a4f584b-b849-4b03-9bd6-a34e7c99e14d",
+      "store": "mercadolivre",
+      "title": "PALMILHA ORTOPÉDICA 4D",
+      "price": "19,00",
+      "oldPrice": "58,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_812570-MLB120373308447_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2q3CEVj",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "palmilha ortopédica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T21:54:09.718Z"
+    },
+    {
+      "id": "9c18bb29-e2ca-4544-a525-1d1b710c024d",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",
+      "price": "1.718,00",
+      "oldPrice": "2.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742266-MLA99578794952_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1S5KBce",
+      "coupon": "OFERTAHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T21:46:07.777Z"
+    },
+    {
       "id": "47836bc6-b4f6-4c79-85dd-da1d3187a155",
       "store": "mercadolivre",
       "title": "CAMISETAS BÁSICAS MASCULINAS 5 UNIDADES",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T13:39:29.703Z"
-    },
-    {
-      "id": "4c3840e9-5e15-478a-9118-7e71d606b84f",
-      "store": "amazon",
-      "title": "Cadeira Ergonômica Escritório Reclinável Vmstark com Apoio para Pés",
-      "price": "559,00",
-      "oldPrice": "769,00",
-      "image": "https://m.media-amazon.com/images/I/61BH-+U9Z4L._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0H1J71CZ9?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T13:33:13.656Z"
-    },
-    {
-      "id": "33caefb3-3f55-4645-bdb1-09adee17c4d3",
-      "store": "mercadolivre",
-      "title": "GARMIN 70",
-      "price": "1.402,00",
-      "oldPrice": "1.693,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_661447-MLA116863655352_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1UiJ4xZ",
-      "coupon": "HORADAPROMO",
-      "couponInfo": "8% OFF · acima de R$199",
-      "category": "relógio gps",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T13:24:16.590Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6020f19f-140e-4169-850b-b64d3d52345c",
+      "store": "mercadolivre",
+      "title": "Placa-mãe Asus Prime B550M-A",
+      "price": "487,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_635642-MLB123491207337_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/131sSCM",
+      "coupon": "CCMELI",
+      "couponInfo": "",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T23:17:41.317Z"
+    },
+    {
+      "id": "5e5c830d-a77f-4f1d-8a63-4232453eec7c",
+      "store": "mercadolivre",
+      "title": "BALANÇA DIGITAL BIOIMPEDÂNCIA BLUETOOTH",
+      "price": "23,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_748851-MLA114016338498_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1miZH2f",
+      "coupon": "ACHEIOFF",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "balança digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T23:10:25.362Z"
+    },
+    {
       "id": "b5f5cb17-ee1b-4a1c-9d4a-0eb2a97bb345",
       "store": "mercadolivre",
       "title": "Soundbar Gamer Caixa De Som Edifier MG250, Bluetooth 5.3 e USB, 5W RMS",
@@ -1779,22 +1811,6 @@
       "addedAt": "2026-12-11T14:12:12.490Z"
     },
     {
-      "id": "6020f19f-140e-4169-850b-b64d3d52345c",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Asus TUF Gaming B550M-Plus mATX RGB",
-      "price": "646,00",
-      "oldPrice": "717,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_920822-MLA99469912962_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/131sSCM",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T13:58:11.191Z"
-    },
-    {
       "id": "0b9f215a-e2e9-43d9-a2e8-6daef91245fc",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN 900G CHOCOLATE",
@@ -3203,22 +3219,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T15:04:42.971Z"
-    },
-    {
-      "id": "b1132ca7-da7f-4ea1-a879-298a4021cbd2",
-      "store": "mercadolivre",
-      "title": "Kit 9 Pares De Meias Cano Longo Lisa Trifil Sport Original",
-      "price": "69,99",
-      "oldPrice": "116,53",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_987373-MLB81487186567_122024-P.jpg",
-      "affiliateUrl": "https://meli.la/2FQuWSn",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T14:55:46.484Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

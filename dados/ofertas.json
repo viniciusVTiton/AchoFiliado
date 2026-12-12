@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "299a87da-f8af-41e8-b1ac-a21eb0b6a401",
+      "store": "shopee",
+      "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB Recarregável",
+      "price": "170,00",
+      "oldPrice": "294,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/8fUd39xRFF?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T00:08:29.576Z"
+    },
+    {
+      "id": "add54280-7209-4a6f-b529-8553922fc789",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G",
+      "price": "123,00",
+      "oldPrice": "279,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_617786-MLA100000347809_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2jJD2zv",
+      "coupon": "VIDASAUDAVEL",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "suplemento em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T00:07:15.740Z"
+    },
+    {
       "id": "f0701a6c-68cb-4de8-b945-f32e7c353b3a",
       "store": "mercadolivre",
       "title": "Notebook Acer Aspire Go 15, Intel Core i5, 8GB RAM, 256GB SSD, Linux 15.3\" FHD",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T00:56:08.016Z"
-    },
-    {
-      "id": "139ec5bd-016f-4a27-ba87-4d73a9002219",
-      "store": "amazon",
-      "title": "Basike Power Bank 65W, Carregador Portátil Universal 20000mAh",
-      "price": "179,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61YyyyDwhXL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G92MZ5F5?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T00:41:03.559Z"
-    },
-    {
-      "id": "df1feadc-4e1c-406d-ae54-191954f4af4f",
-      "store": "mercadolivre",
-      "title": "Vo2 Energy Gel Integralmédica Banana",
-      "price": "55,99",
-      "oldPrice": "84,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733181-MLA98900333235_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2mFy5pu",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de energia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T00:40:49.182Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

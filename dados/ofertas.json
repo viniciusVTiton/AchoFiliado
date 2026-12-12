@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "70549e18-7d8a-4a03-ae3b-7d4fc1a3d46b",
+      "store": "amazon",
+      "title": "Galaxy SmartTag2 (Pacote Unitário)",
+      "price": "150,00",
+      "oldPrice": "349,00",
+      "image": "https://m.media-amazon.com/images/I/41YWoh4H3bL._AC_SL1080_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0156Q085O?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "rastreador bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T19:59:32.852Z"
+    },
+    {
       "id": "364b5811-2bee-495e-9616-23449d33fc1c",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório HomeNow Columbus Presidente Preta",
@@ -3219,22 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T11:50:56.371Z"
-    },
-    {
-      "id": "01320028-9ec2-4932-90ca-b836b27a0422",
-      "store": "shopee",
-      "title": "Smart TV Hisense 55\" UHD 4K QLED",
-      "price": "2.095,00",
-      "oldPrice": "2.377,00",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m4-mnvwdadcy32a16",
-      "affiliateUrl": "https://s.shopee.com.br/4Vf1fbEd4b",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T11:45:41.176Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

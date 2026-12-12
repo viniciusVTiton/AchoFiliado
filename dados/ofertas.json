@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "461b6d0e-3ee9-4c20-a234-d27e84a62430",
+      "store": "mercadolivre",
+      "title": "Top Whey 3W Max Titanium 900g",
+      "price": "175,12",
+      "oldPrice": "349,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896767-MLA114859222237_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FbzR8u",
+      "coupon": "MELHORESOFERTAS",
+      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
+      "category": "suplemento em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T20:22:35.457Z"
+    },
+    {
+      "id": "f0802621-3dab-4fc2-9f57-edcebb6f7273",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby Audio Wi-Fi HDR10",
+      "price": "2.474,00",
+      "oldPrice": "3.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1koH8W1",
+      "coupon": "57MELI",
+      "couponInfo": "R$250 OFF, acima de R$1.599",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T20:14:34.883Z"
+    },
+    {
       "id": "df33087b-129e-44cb-a76d-0dfe874c29c1",
       "store": "mercadolivre",
       "title": "CALÇAS JEANS MASCULINA 3 UNIDADES ELASTANO",
@@ -1972,22 +2004,6 @@
       "addedAt": "2026-12-10T22:33:31.507Z"
     },
     {
-      "id": "f0802621-3dab-4fc2-9f57-edcebb6f7273",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 60\" 4K UHD LED Roku",
-      "price": "2.505",
-      "oldPrice": "2.573,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1koH8W1",
-      "coupon": "LYMELI",
-      "couponInfo": "15% OFF · acima de R$999, limitado a R$160",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T22:26:02.098Z"
-    },
-    {
       "id": "32fb7f40-6ef8-417f-9058-03b6c77a1961",
       "store": "mercadolivre",
       "title": "6 PARES MEIAS CANO BAIXO ALGODÃO",
@@ -3219,22 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T12:06:13.772Z"
-    },
-    {
-      "id": "500044a5-ab71-425f-b18a-d4c0d4a0208c",
-      "store": "shopee",
-      "title": "Kit Starlink Mini X Internet Via Satélite (Antena + Roteador)",
-      "price": "350,00",
-      "oldPrice": "399,00",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258h-mtjksexuigw706",
-      "affiliateUrl": "https://s.shopee.com.br/gSJ7bTIMU",
-      "coupon": "",
-      "couponInfo": "R$ 30 OFF OFF",
-      "category": "roteador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T12:00:56.684Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

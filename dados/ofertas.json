@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b6e339d4-1ef6-46d1-abe9-56ae7a747d54",
+      "store": "mercadolivre",
+      "title": "Cadeira Diretor Flink Healer Com Encosto De Cabeça Preto Plástico E Metal",
+      "price": "269,00",
+      "oldPrice": "489,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_693046-MLB105971519208_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/23hysUB",
+      "coupon": "DATADUPLAMELI",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$30",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T22:16:38.763Z"
+    },
+    {
+      "id": "11608845-4d8d-4b67-ae91-a125673c8e50",
+      "store": "mercadolivre",
+      "title": "SHORT MASCULINO SECAGEM RÁPIDA",
+      "price": "29,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_617250-MLB82961886889_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/1RjSpRP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T22:09:25.717Z"
+    },
+    {
       "id": "bef6b48d-210a-44fb-a31c-f102a6c208dc",
       "store": "mercadolivre",
       "title": "Monitor LG FHD 24\" 1ms 144Hz",
@@ -3203,38 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T14:03:45.551Z"
-    },
-    {
-      "id": "e701b6b1-a3c3-453b-aca9-362e3f7e4da2",
-      "store": "mercadolivre",
-      "title": "ÔMEGA 3 ULTRA 120 CÁPSULAS",
-      "price": "126,00",
-      "oldPrice": "239,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_748911-MLA121596460810_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2iiiQLR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ômega 3",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T13:54:42.798Z"
-    },
-    {
-      "id": "e492c541-19e4-4048-bfee-424f24e4aa54",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A27 5G, 128GB, 6GB RAM",
-      "price": "1.160,00",
-      "oldPrice": "1.599,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_980851-MLA114915974381_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CD3pEK",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T13:48:27.485Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

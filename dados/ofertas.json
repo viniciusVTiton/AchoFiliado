@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bc421c0c-3161-46af-83b1-6ff335ed26fa",
+      "store": "mercadolivre",
+      "title": "iPhone Air 1 TB",
+      "price": "5.849,00",
+      "oldPrice": "13.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_903048-MLA95391801074_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ocjfrq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T22:47:11.243Z"
+    },
+    {
+      "id": "b314bc0c-75be-489b-a600-264fd159868a",
+      "store": "mercadolivre",
+      "title": "Évora Pré Treino Uva 300G Darkness",
+      "price": "76,26",
+      "oldPrice": "144,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_807882-MLA99504836542_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2s8qfDF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T22:39:56.136Z"
+    },
+    {
       "id": "5f172841-d7df-458a-825c-0fd7dc609ec5",
       "store": "mercadolivre",
       "title": "Echo Dot (6ª Geração) Grafite",
@@ -3203,38 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T14:34:13.598Z"
-    },
-    {
-      "id": "87e0f05a-c639-4cef-88c9-eb9a06850ba5",
-      "store": "mercadolivre",
-      "title": "PROTEÍNA WHEY 1KG CHOCOLATE",
-      "price": "78,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_811723-MLA116971940367_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/215wsFJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "proteína em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T14:25:13.704Z"
-    },
-    {
-      "id": "3800711e-f665-421b-8a9b-fa866d80445c",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Gigabyte B550M Aorus Elite Preto",
-      "price": "622,00",
-      "oldPrice": "2.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_846714-MLA99464080574_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1oxDjsP",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "placa-mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T14:18:58.129Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

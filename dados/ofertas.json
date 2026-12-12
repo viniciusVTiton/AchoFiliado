@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b5f5cb17-ee1b-4a1c-9d4a-0eb2a97bb345",
+      "store": "mercadolivre",
+      "title": "Soundbar Gamer Caixa De Som Edifier MG250, Bluetooth 5.3 e USB, 5W RMS",
+      "price": "219,00",
+      "oldPrice": "301,29",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_720712-MLA83227345127_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ww89em",
+      "coupon": "MELHORESOFERTAS",
+      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T23:02:26.975Z"
+    },
+    {
+      "id": "390e1311-6778-49a5-81a2-791f22814034",
+      "store": "mercadolivre",
+      "title": "Mochila Trekking 40l Usb Impermeável Trilha Camping Viagem",
+      "price": "142,47",
+      "oldPrice": "319,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_756659-MLB120559988570_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/33aveq9",
+      "coupon": "CORREAGORA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
+      "category": "mochila executiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T22:55:09.967Z"
+    },
+    {
       "id": "bc421c0c-3161-46af-83b1-6ff335ed26fa",
       "store": "mercadolivre",
       "title": "iPhone Air 1 TB",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T14:55:46.484Z"
-    },
-    {
-      "id": "22bb4381-0ce6-4b77-a39d-3196a83eab67",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Boombox Aiwa 200W RMS",
-      "price": "1.121,00",
-      "oldPrice": "1.998,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632103-MLA82938269632_032025-P.jpg",
-      "affiliateUrl": "https://meli.la/1kpJ5Cn",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T14:49:29.280Z"
-    },
-    {
-      "id": "5fe261aa-0890-4620-a791-bc0709b4f938",
-      "store": "mercadolivre",
-      "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
-      "price": "99,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/26hv8c5",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T14:40:30.043Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

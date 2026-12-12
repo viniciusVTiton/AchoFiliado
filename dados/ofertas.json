@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f0701a6c-68cb-4de8-b945-f32e7c353b3a",
+      "store": "mercadolivre",
+      "title": "Notebook Acer Aspire Go 15, Intel Core i5, 8GB RAM, 256GB SSD, Linux 15.3\" FHD",
+      "price": "2.845,00",
+      "oldPrice": "3.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_841838-MLA99932049263_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2NPWe2c",
+      "coupon": "MELHORESPRECOS",
+      "couponInfo": "R$300 OFF, acima de R$2.699",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-11T23:53:14.725Z"
+    },
+    {
+      "id": "783a3fe6-b245-4074-bac3-f608753ae5d6",
+      "store": "mercadolivre",
+      "title": "KIT SHORTS 2 EM 1 FEMININO",
+      "price": "53,00",
+      "oldPrice": "102,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vB8xAk",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-11T23:52:01.622Z"
+    },
+    {
       "id": "35b97cb7-29db-48b8-ada1-0167d037f330",
       "store": "mercadolivre",
       "title": "SSD SanDisk 500GB SN3000",
@@ -3203,39 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T00:40:49.182Z"
-    },
-    {
-      "id": "66f144f1-5ab3-47f2-a5a1-92522b88b115",
-      "store": "amazon",
-      "title": "Compressor de Ar Digital Mini Portátil Recarregável",
-      "price": "56,00",
-      "oldPrice": "76,00",
-      "image": "https://m.media-amazon.com/images/I/717glxc09cL._AC_SL1024_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP9FF295?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "compressor de ar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T00:25:46.925Z"
-    },
-    {
-      "id": "ab23d174-6198-4448-8950-8e6327c88ef2",
-      "store": "mercadolivre",
-      "title": "FONE TWS ESPORTIVO 30H",
-      "price": "76,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_773743-MLA99476068796_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2NKHmtt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T00:25:43.933Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

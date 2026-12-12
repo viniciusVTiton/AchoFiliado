@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "af379eff-2216-42f6-b772-2cb41d637657",
+      "store": "mercadolivre",
+      "title": "Placa de Vídeo PowerColor RX 9060 XT Reaper 16GB GDDR6",
+      "price": "4.199,00",
+      "oldPrice": "6.455,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_945424-MLA86954553079_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2U6pVcm",
+      "coupon": "TECHPRACASA",
+      "couponInfo": "R$300 OFF, acima de R$2.799",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T21:15:36.914Z"
+    },
+    {
+      "id": "348d8051-7d25-474f-aa86-c181be707819",
+      "store": "mercadolivre",
+      "title": "Top Academia Feminino Algodão Puma",
+      "price": "66,00",
+      "oldPrice": "163,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.jpg",
+      "affiliateUrl": "https://meli.la/1s56r6d",
+      "coupon": "MODAMELI15",
+      "couponInfo": "15% OFF · acima de R$59, limitado a R$15",
+      "category": "top esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T21:08:23.475Z"
+    },
+    {
       "id": "ea2a7484-de5c-4bea-a2d0-3dc8ae443a5c",
       "store": "mercadolivre",
       "title": "Tablet Positivo Vision TAB 11 - 8GB/128GB com Teclado e Caneta",
@@ -3203,38 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T13:01:58.513Z"
-    },
-    {
-      "id": "69dd7ce3-570e-4188-b9ea-f657a849b3b3",
-      "store": "mercadolivre",
-      "title": "CREATINA MONOHIDRATADA 350G",
-      "price": "31,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_850696-MLA99470524832_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/14DBFaF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T12:53:28.511Z"
-    },
-    {
-      "id": "252c55b2-c66b-4a3e-83de-51e6fce6d986",
-      "store": "mercadolivre",
-      "title": "Controle Sem Fio Sony PS5 Midnight Black",
-      "price": "340,00",
-      "oldPrice": "479,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ezv69V",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T12:46:42.620Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

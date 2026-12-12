@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2f37471b-82d4-4785-affa-358c026b8028",
+      "store": "amazon",
+      "title": "Roku Streaming Stick HD",
+      "price": "189,00",
+      "oldPrice": "399,00",
+      "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "streaming",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T00:23:42.994Z"
+    },
+    {
+      "id": "5b30a26e-621e-4394-84cb-54bd1d74eb58",
+      "store": "mercadolivre",
+      "title": "PRÉ-TREINO TERMOGÊNICO 300G MELANCIA",
+      "price": "44,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_874204-MLA99607101834_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29RDhJs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T00:22:32.204Z"
+    },
+    {
       "id": "299a87da-f8af-41e8-b1ac-a21eb0b6a401",
       "store": "shopee",
       "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB Recarregável",
@@ -3203,38 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T01:47:34.346Z"
-    },
-    {
-      "id": "288a6b2b-657f-4dba-ae2b-f8d6c0c68955",
-      "store": "amazon",
-      "title": "Tramontina Lâmpada Smart LED Inteligente E27 10W",
-      "price": "23,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71XrlaQ3ScL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09HXWRWB4?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "luminária led",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T01:18:03.489Z"
-    },
-    {
-      "id": "5f78565e-93d1-4327-86c1-0a2be419fa55",
-      "store": "mercadolivre",
-      "title": "Conjunto Fitness Feminino Legging Cós Alto Top Academia Nara",
-      "price": "131,54",
-      "oldPrice": "282,32",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_657149-MLB113414065119_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1iZho9C",
-      "coupon": "CUPOMPARAVOCE",
-      "couponInfo": "",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T00:56:08.016Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

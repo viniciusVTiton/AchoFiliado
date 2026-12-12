@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ea2a7484-de5c-4bea-a2d0-3dc8ae443a5c",
+      "store": "mercadolivre",
+      "title": "Tablet Positivo Vision TAB 11 - 8GB/128GB com Teclado e Caneta",
+      "price": "1.241,00",
+      "oldPrice": "1.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_970156-MLA120147308608_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/17hpDTG",
+      "coupon": "57MELI",
+      "couponInfo": "R$250 OFF, acima de R$1.599",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T21:00:21.505Z"
+    },
+    {
+      "id": "58332e2f-ae3f-47a8-aa20-26cb0facba6a",
+      "store": "mercadolivre",
+      "title": "RELÓGIO ESPORTIVO ALEXA GPS 1.85",
+      "price": "162,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_836884-MLB115889824955_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JBKb8j",
+      "coupon": "MELHORESOFERTAS",
+      "couponInfo": "12% OFF · a partir de R$129, limitado a R$80",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T20:53:06.111Z"
+    },
+    {
       "id": "87574e0a-bf0c-45f7-822d-bd82739b3ce9",
       "store": "mercadolivre",
       "title": "Console Nintendo Switch OLED + Super Mario Bros Wonder + 3M de Assinatura Nintendo Switch Online",
@@ -3203,38 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T12:46:42.620Z"
-    },
-    {
-      "id": "7b92b703-1db7-408c-a8d1-cc41ba78cf7a",
-      "store": "shopee",
-      "title": "Kit 4 Baby Tee Feminina - Blusa Slim Fit Manga Curta",
-      "price": "59,90",
-      "oldPrice": "130,22",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/2gDNXkls7o?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camisa dry-fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T12:37:00.730Z"
-    },
-    {
-      "id": "2dd5adeb-e922-4345-a4d4-b9337389e7ad",
-      "store": "mercadolivre",
-      "title": "Ar-Condicionado Split Hi Wall Inverter Gree G-Side 12.000 BTU/h Frio 220V",
-      "price": "2.049,00",
-      "oldPrice": "3.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_887382-MLB121309098186_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/348XG4u",
-      "coupon": "MELIXD",
-      "couponInfo": "R$110 OFF, acima de R$999",
-      "category": "ar-condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T12:31:32.370Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

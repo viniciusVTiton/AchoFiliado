@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "87574e0a-bf0c-45f7-822d-bd82739b3ce9",
+      "store": "mercadolivre",
+      "title": "Console Nintendo Switch OLED + Super Mario Bros Wonder + 3M de Assinatura Nintendo Switch Online",
+      "price": "1.626,00",
+      "oldPrice": "2.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_792185-MLB121692228755_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1gwXvMv",
+      "coupon": "57MELI",
+      "couponInfo": "R$250 OFF, acima de R$1.599",
+      "category": "videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T20:45:06.134Z"
+    },
+    {
       "id": "73662cab-1248-43f6-8c77-be30bdb2eae9",
       "store": "mercadolivre",
       "title": "Massageador Orbit Touch Relaxmedic",
@@ -3219,22 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T12:31:32.370Z"
-    },
-    {
-      "id": "9abdcdd7-8640-4e34-b3ea-223c9bb112f0",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Novablast 6 Masculino",
-      "price": "749,00",
-      "oldPrice": "999,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_653421-MLB112802257882_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2MQB6K7",
-      "coupon": "MELI4A",
-      "couponInfo": "R$50 OFF, acima de R$399",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T12:21:45.908Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

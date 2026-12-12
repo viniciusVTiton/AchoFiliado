@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9f106740-5890-4906-bf1d-525220c6c027",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Ergonômica Dunamis Preta",
+      "price": "461,00",
+      "oldPrice": "512,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_797994-MLA115782693417_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2MscshM",
+      "coupon": "OFERTAHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T23:48:12.877Z"
+    },
+    {
+      "id": "b071c023-484f-43a0-98b1-0bb25ae2e158",
+      "store": "shopee",
+      "title": "Par Disco De Deslizamento Slide Funcional Pilates Abdominal Deslizante MBfit",
+      "price": "20,99",
+      "oldPrice": "36,19",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/5AumRj5Fpk?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "disco deslizante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T23:40:57.916Z"
+    },
+    {
       "id": "24d1ca75-a641-4b9e-aae9-01fc467a8917",
       "store": "amazon",
       "title": "Controle PlayStation DualSense Edição Limitada Adamantium",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T15:26:15.286Z"
-    },
-    {
-      "id": "72d46cba-5663-400f-9997-668faccd07f4",
-      "store": "amazon",
-      "title": "Fone de Ouvido JBL Tune 530BT Bluetooth",
-      "price": "169,00",
-      "oldPrice": "299,00",
-      "image": "https://m.media-amazon.com/images/I/51VYGGAyXmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GM1GYWR1?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T15:19:43.420Z"
-    },
-    {
-      "id": "8a7c6ce6-1eef-48e1-b15e-227b42706ee5",
-      "store": "mercadolivre",
-      "title": "CREATINA EM PÓ 600G",
-      "price": "76,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_917220-MLB119848214055_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2RtKxjf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T15:10:59.842Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

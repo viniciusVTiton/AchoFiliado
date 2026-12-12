@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5f172841-d7df-458a-825c-0fd7dc609ec5",
+      "store": "mercadolivre",
+      "title": "Echo Dot (6ª Geração) Grafite",
+      "price": "494,00",
+      "oldPrice": "819,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_711913-MLB121071223492_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1pfXodL",
+      "coupon": "OFERTAHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "assistente de voz",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T22:31:54.234Z"
+    },
+    {
+      "id": "e68d5866-06c3-4e97-81f6-39e40280c44f",
+      "store": "shopee",
+      "title": "Mochila 90L/70L Grande Capacidade para Camping, Trilha, Trekking e Viagem",
+      "price": "75,99",
+      "oldPrice": "199,97",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/70MQXr6Mkp?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T22:24:39.297Z"
+    },
+    {
       "id": "b6e339d4-1ef6-46d1-abe9-56ae7a747d54",
       "store": "mercadolivre",
       "title": "Cadeira Diretor Flink Healer Com Encosto De Cabeça Preto Plástico E Metal",
@@ -3203,38 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T14:18:58.129Z"
-    },
-    {
-      "id": "64e3e66d-53f4-4e9d-830d-5b420ad8844f",
-      "store": "mercadolivre",
-      "title": "Sensor Cardíaco Polar H10",
-      "price": "728,59",
-      "oldPrice": "999,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_705573-MLB109891941422_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/22ZvsYf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cinta cardíaca",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T14:09:58.145Z"
-    },
-    {
-      "id": "a55a3046-38d2-4773-b0bb-af482f6bcc73",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 Preto",
-      "price": "1.449,00",
-      "oldPrice": "2.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_616237-MLB92317046029_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/1pFhBGk",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T14:03:45.551Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "73662cab-1248-43f6-8c77-be30bdb2eae9",
+      "store": "mercadolivre",
+      "title": "Massageador Orbit Touch Relaxmedic",
+      "price": "175,32",
+      "oldPrice": "389,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_635171-MLA115900726149_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2R8uj1E",
+      "coupon": "MELHORESOFERTAS",
+      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
+      "category": "massageador de pescoço",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T20:37:50.981Z"
+    },
+    {
+      "id": "c91b19ab-fcdb-4f5f-9f68-9c201e427532",
+      "store": "mercadolivre",
+      "title": "Suporte Articulado de Mesa ELG F80N para Monitor",
+      "price": "117,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_760778-MLA121600951632_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1YaHeBv",
+      "coupon": "MELHORESOFERTAS",
+      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
+      "category": "suporte para monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T20:29:50.497Z"
+    },
+    {
       "id": "461b6d0e-3ee9-4c20-a234-d27e84a62430",
       "store": "mercadolivre",
       "title": "Top Whey 3W Max Titanium 900g",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T12:21:45.908Z"
-    },
-    {
-      "id": "7ac05146-62df-435c-b028-38bcc8d38973",
-      "store": "mercadolivre",
-      "title": "Monitor Philips Evnia 27'' IPS 144Hz 0.5ms FHD 27M2N3200NF Preto",
-      "price": "557,00",
-      "oldPrice": "999,98",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/21BQmwP",
-      "coupon": "MELI4A",
-      "couponInfo": "R$50 OFF, acima de R$399",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T12:16:14.145Z"
-    },
-    {
-      "id": "141b881c-2273-41f6-956a-89bf1722a97e",
-      "store": "shopee",
-      "title": "Calçados De Fitness Da Moda Com Sóis Grossos, Tênis De Corrida Esportivos Respiráveis",
-      "price": "224,96",
-      "oldPrice": "381,94",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/1159WZnwGM?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T12:06:13.772Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "df33087b-129e-44cb-a76d-0dfe874c29c1",
+      "store": "mercadolivre",
+      "title": "CALÇAS JEANS MASCULINA 3 UNIDADES ELASTANO",
+      "price": "105,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_723695-MLB91226456692_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1mhkhpq",
+      "coupon": "MODA1212",
+      "couponInfo": "",
+      "category": "calça jeans",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T20:07:28.668Z"
+    },
+    {
       "id": "70549e18-7d8a-4a03-ae3b-7d4fc1a3d46b",
       "store": "amazon",
       "title": "Galaxy SmartTag2 (Pacote Unitário)",
@@ -3219,22 +3235,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T12:00:56.684Z"
-    },
-    {
-      "id": "de973f1c-263d-4a22-9d78-3f97b6ceb210",
-      "store": "shopee",
-      "title": "Conjunto Fitness Feminino Trilobal Canelado – Top Alcinha + Short Brilhoso Cós Alto",
-      "price": "57,90",
-      "oldPrice": "82,71",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/907R2EIztc?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T11:50:56.371Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

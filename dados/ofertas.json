@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5be4015f-b94d-43ed-b349-c1017b5dd4e6",
+      "store": "shopee",
+      "title": "Monitor Gamer Curvo AOC AGON 34\" Ultrawide WQHD 180Hz 0,5ms",
+      "price": "1.379,00",
+      "oldPrice": "2.805,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/30qGKpAUD9?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-12T00:38:47.507Z"
+    },
+    {
+      "id": "a17dae50-7f5a-452c-a14c-79c7d6b45fc6",
+      "store": "mercadolivre",
+      "title": "PASTA AMENDOIM INTEGRAL 1KG",
+      "price": "42,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_738150-MLA117461043569_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NwzVJQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T00:37:46.475Z"
+    },
+    {
       "id": "2f37471b-82d4-4785-affa-358c026b8028",
       "store": "amazon",
       "title": "Roku Streaming Stick HD",
@@ -3203,38 +3235,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T11:06:26.577Z"
-    },
-    {
-      "id": "5e31f789-6d51-4446-9bca-ac445a4bb566",
-      "store": "shopee",
-      "title": "Console Nintendo Switch + Super Mario Bros. Wonder + 3 Meses de Assinatura",
-      "price": "1.484,00",
-      "oldPrice": "1.699,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/4Vf1cTR4IN?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T11:00:09.606Z"
-    },
-    {
-      "id": "9430c71d-4346-408b-b312-230a2d496e2e",
-      "store": "amazon",
-      "title": "Caixa de Som Bluetooth JBL Boombox 4",
-      "price": "2.022,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71FPDlwePVL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0H127L18H?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T01:47:34.346Z"
     },
     {
       "id": "a70a99ef-1a12-473e-ab3b-d2a4eab08b0e",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1f4ba7cc-42eb-4b76-a8b8-84651e285e58",
+      "store": "mercadolivre",
+      "title": "iPhone Air 256 GB",
+      "price": "5.414,00",
+      "oldPrice": "10.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_954667-MLA96869549629_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1gQLs9z",
+      "coupon": "DESCONTABF300",
+      "couponInfo": "R$300 OFF, acima de R$301",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T11:00:02.943Z"
+    },
+    {
       "id": "f3b7f3cc-7110-412a-a804-3c8d73140fcf",
       "store": "mercadolivre",
       "title": "Smart TV TCL 65\" QLED 4K",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T17:36:34.086Z"
-    },
-    {
-      "id": "1da5edc7-0994-4581-a171-c2305a7157fd",
-      "store": "mercadolivre",
-      "title": "Testo Essencial para Mulheres",
-      "price": "56,77",
-      "oldPrice": "104,77",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_772877-MLA118613528991_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1LD9YZT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T17:28:20.482Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

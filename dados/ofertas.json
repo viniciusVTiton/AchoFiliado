@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "dac63bfa-2b2e-4bf5-8d8a-f87f612cebae",
+      "store": "mercadolivre",
+      "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms GS24F14",
+      "price": "486,00",
+      "oldPrice": "1.500,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mPyQY5",
+      "coupon": "KSMELI",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T01:19:32.111Z"
+    },
+    {
       "id": "0d670d22-e857-4f40-850a-657e764f1297",
       "store": "amazon",
       "title": "Fone de Ouvido Sem Fio PlayStation PULSE Explore - Midnight Black",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T16:51:04.542Z"
-    },
-    {
-      "id": "4dd9b837-466c-415f-845e-1da7d9fb6b05",
-      "store": "mercadolivre",
-      "title": "SAPATEIRA ORGANIZADORA 6 ANDARES",
-      "price": "115,00",
-      "oldPrice": "212,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_726678-MLB85638884735_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/2cej5Gh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "sapateira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T16:42:35.642Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

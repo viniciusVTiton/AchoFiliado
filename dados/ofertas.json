@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "85ac1b39-3a7f-4b79-88e8-8cec26ff2e3a",
+      "store": "mercadolivre",
+      "title": "Luminária LED RGB Regulável Preto 12V",
+      "price": "78,00",
+      "oldPrice": "112,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1AsTK22",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "luminária led",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T13:36:39.348Z"
+    },
+    {
+      "id": "5b26e5b0-66de-4af9-bb2b-6914d698a383",
+      "store": "mercadolivre",
+      "title": "PERFUME MASCULINO 125ML ULTRA MALE",
+      "price": "512,00",
+      "oldPrice": "829,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_864355-MLA93961726265_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2W8S9mw",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "perfume",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T13:30:52.760Z"
+    },
+    {
       "id": "ede23079-f93f-4af3-85f2-a8fb465c1949",
       "store": "mercadolivre",
       "title": "Fone Bluetooth 5.4 Sem Fio TWS Kaidi KD780",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T19:08:05.654Z"
-    },
-    {
-      "id": "506df42f-f274-468c-9b73-bdfa0153bfb5",
-      "store": "mercadolivre",
-      "title": "TOP FEMININO ALTA SUSTENTAÇÃO PUMA",
-      "price": "59,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_989478-MLB72917689886_112023-P.jpg",
-      "affiliateUrl": "https://meli.la/1jNeKWP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T18:59:53.867Z"
-    },
-    {
-      "id": "905f9bad-7eb0-4976-9b61-8fac29f8bc80",
-      "store": "mercadolivre",
-      "title": "LG UltraGear Monitor Gamer 27\" IPS 200Hz 1ms Full HD",
-      "price": "791,00",
-      "oldPrice": "979,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_890719-MLA119028291406_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1YvyEjL",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T18:52:56.251Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

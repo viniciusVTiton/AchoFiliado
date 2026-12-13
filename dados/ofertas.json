@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2f88b80e-6426-4f89-a944-87d708220cb8",
+      "store": "shopee",
+      "title": "Escrivaninha Industrial 120cm Mesa Computador Home Office",
+      "price": "139,00",
+      "oldPrice": "253,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/2BHCDc9PWU?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T19:55:25.526Z"
+    },
+    {
+      "id": "8ebc954c-9142-45cb-ba59-74a9b176ddeb",
+      "store": "mercadolivre",
+      "title": "GU Energy Gel Caixa 24 Sachês",
+      "price": "227,97",
+      "oldPrice": "319,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_780688-MLA98629540265_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Gafy6M",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T19:52:31.746Z"
+    },
+    {
       "id": "d707278f-8763-45e5-bc2d-b0e2d9b62296",
       "store": "mercadolivre",
       "title": "Notebook Samsung Galaxy Book4 Intel U300 Windows 11 Home 8GB, 256GB SSD, 15.6'' Full HD LED",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T12:40:47.648Z"
-    },
-    {
-      "id": "f98c1b42-16e4-4a11-aa04-20775b505e0e",
-      "store": "mercadolivre",
-      "title": "Mochila Executiva para Notebook 15,6\" USB Expansível e Impermeável",
-      "price": "52,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_782796-MLB121306477839_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1iHBGyK",
-      "coupon": "OFERTAVIPML",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "mochila executiva",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T01:59:37.462Z"
-    },
-    {
-      "id": "fde0ae74-df58-44d4-b30a-c30400ebe514",
-      "store": "amazon",
-      "title": "iPhone 16e",
-      "price": "3.035,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T01:44:18.591Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

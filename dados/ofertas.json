@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5be3aa1f-a0dc-4340-9aee-a9042051340d",
+      "store": "mercadolivre",
+      "title": "Cadeira Presidente Ergonômica Cinza Columbus",
+      "price": "295,00",
+      "oldPrice": "589,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2wxFnN7",
+      "coupon": "MELI8T",
+      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T12:35:37.327Z"
+    },
+    {
+      "id": "76749c43-bf23-4533-80f4-0fa2f9b7a60b",
+      "store": "mercadolivre",
+      "title": "MOCHILA ESPORTIVA PRETO",
+      "price": "63,00",
+      "oldPrice": "160,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_731976-MLA99546704608_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1WQdi44",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T12:29:50.668Z"
+    },
+    {
       "id": "364b5811-2bee-495e-9616-23449d33fc1c",
       "store": "mercadolivre",
       "title": "Cadeira Presidente Ergonômica Mesh Preto HomeNow",
@@ -2791,22 +2823,6 @@
       "addedAt": "2026-12-10T21:40:13.378Z"
     },
     {
-      "id": "5be3aa1f-a0dc-4340-9aee-a9042051340d",
-      "store": "mercadolivre",
-      "title": "Cadeira Presidente Ergonômica Cinza Columbus",
-      "price": "319,00",
-      "oldPrice": "589,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2wxFnN7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T21:24:58.749Z"
-    },
-    {
       "id": "a17173ac-058b-459a-86dd-9e0023e59be3",
       "store": "mercadolivre",
       "title": "PORTA MEDALHAS MASCULINO PRETO",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T18:07:05.463Z"
-    },
-    {
-      "id": "d2bd54dc-3ba8-4778-a359-c2036e5bf93c",
-      "store": "amazon",
-      "title": "Memória Desktop Adata XPG Spectrix D35G RGB 8GB DDR4",
-      "price": "347,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41fJgBqiVtL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0C6HX6C4X?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T17:51:49.731Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

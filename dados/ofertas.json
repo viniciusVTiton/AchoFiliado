@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "846d5053-6863-45a3-bfa3-49f7abdbbafd",
+      "store": "amazon",
+      "title": "Fone de Ouvido Soundcore by Anker P20i",
+      "price": "84,00",
+      "oldPrice": "249,00",
+      "image": "https://m.media-amazon.com/images/I/51ZCYgJNdsL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BTYCJXBK?tag=viniachados0a-20",
+      "coupon": "15OFFELETRO",
+      "couponInfo": "15% OFF",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T20:41:08.507Z"
+    },
+    {
+      "id": "44a8bf90-9d89-469a-bc5b-f282c2908c41",
+      "store": "mercadolivre",
+      "title": "BERMUDA SARJA MASCULINA COM LYCRA",
+      "price": "45,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_654783-MLB81201592224_122024-P.jpg",
+      "affiliateUrl": "https://meli.la/1iTEo4B",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "bermuda",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T20:38:11.847Z"
+    },
+    {
       "id": "3b28a006-7e25-4b6e-a8f0-f121ff4874b8",
       "store": "shopee",
       "title": "Gabinete Gamer Pichau Atom Mini-Tower Lateral Vidro 1 Fan Preto",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T13:26:26.227Z"
-    },
-    {
-      "id": "5e95bedd-e5ba-4128-9b1d-9d95b5c96753",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 5700X OEM Sem Cooler",
-      "price": "1.113,00",
-      "oldPrice": "1.236,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1eH5eH3",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T13:12:09.016Z"
-    },
-    {
-      "id": "13307a90-0a2e-4229-84cf-e86fc4a1ac34",
-      "store": "mercadolivre",
-      "title": "Creatina Monohidratada Power Extra Energy - 300g - 3VS Nutrition",
-      "price": "17,84",
-      "oldPrice": "78,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_754467-MLA114857843925_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yCju5c",
-      "coupon": "CORREAQUINOML",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T13:11:09.336Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

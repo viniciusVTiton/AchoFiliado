@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6a111513-0af2-4605-ac21-e12966c15fa6",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Boombox Aiwa",
+      "price": "1.034,00",
+      "oldPrice": "1.039,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_976349-MLB118209480252_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fgetRc",
+      "coupon": "NKMELI",
+      "couponInfo": "R$180 OFF, acima de R$999",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T22:42:28.959Z"
+    },
+    {
+      "id": "8f52a21f-36a1-40a1-8752-f8dd3814e3ad",
+      "store": "mercadolivre",
+      "title": "CAIXA DE SOM 10W IP67",
+      "price": "109,00",
+      "oldPrice": "289,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815477-MLA99984689331_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1w9Vcwq",
+      "coupon": "MELI21",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "caixa de som",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T22:40:13.894Z"
+    },
+    {
       "id": "adf2c0f6-d80e-4001-aebd-71b760226959",
       "store": "mercadolivre",
       "title": "Unidade de Disco Playstation 5 Slim",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T15:28:31.450Z"
-    },
-    {
-      "id": "367404a7-e97e-44bc-a3b4-5cc4731eb5c4",
-      "store": "mercadolivre",
-      "title": "Placa de Vídeo XFX RX 9050 8GB GDDR6",
-      "price": "2.199,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_760206-MLA118145374031_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/17gaYkh",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T15:14:29.095Z"
-    },
-    {
-      "id": "afadffcc-d337-42e8-82d9-3b86bd323601",
-      "store": "mercadolivre",
-      "title": "Cinta Cardíaca Igpsport HR50 Bluetooth",
-      "price": "242,40",
-      "oldPrice": "399,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733051-MLB117360861421_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1e8vD7Q",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cinta cardíaca",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T15:13:13.111Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ec500636-b6eb-4973-aa29-0b548660e558",
+      "store": "mercadolivre",
+      "title": "LG UltraGear 27\" Monitor Gamer IPS Preto",
+      "price": "714,00",
+      "oldPrice": "1.039,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eQuYME",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T15:23:26.264Z"
+    },
+    {
+      "id": "f3505328-435e-4c3b-9850-6e114fc929cd",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G",
+      "price": "139,00",
+      "oldPrice": "499,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_954013-MLA121123037479_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Rm4okU",
+      "coupon": "EQUILIBRIOML",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "suplemento em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T15:17:41.234Z"
+    },
+    {
       "id": "1339d102-4b57-4f02-b510-e9db651ea463",
       "store": "mercadolivre",
       "title": "Câmera De Segurança Wifi 1080p PTZ 355° IP66 Áudio Yoosee",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T21:01:57.448Z"
-    },
-    {
-      "id": "b9ba3e7d-b76f-45b9-b45f-22d55b617371",
-      "store": "amazon",
-      "title": "SPRO V3 Cockpit Extreme Simracing Suporte para Volantes Simuladores",
-      "price": "407,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61Yc46n7ciL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07FFBVNYV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T20:54:24.069Z"
-    },
-    {
-      "id": "545c9eed-f745-4bdb-bad7-f6ff53e74aee",
-      "store": "mercadolivre",
-      "title": "MULTIVITAMÍNICO CÁPSULA 100G - 120 cápsulas",
-      "price": "49,00",
-      "oldPrice": "57,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_723031-MLA98380453196_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2vpcU4h",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "multivitamínico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T20:46:42.834Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

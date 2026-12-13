@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4f38349d-4061-4cad-870d-b1aea467a669",
+      "store": "shopee",
+      "title": "Console Sony PlayStation 5 Edição Digital Slim",
+      "price": "4.139",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82589-mu2kyrnetxc661",
+      "affiliateUrl": "https://s.shopee.com.br/1BOf6yx4Bg",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T21:11:12.412Z"
+    },
+    {
+      "id": "12ace6ee-3f72-43b7-a644-82536ca176aa",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN CHOCOLATE 1KG",
+      "price": "125,00",
+      "oldPrice": "429,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_633870-MLA120087942107_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2iUHaek",
+      "coupon": "EQUILIBRIOML",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T21:08:42.441Z"
+    },
+    {
       "id": "bb121876-6700-4ab5-88b1-149e729d87d1",
       "store": "amazon",
       "title": "Controle sem fio PlayStation Dualshock 4",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T13:56:56.569Z"
-    },
-    {
-      "id": "45a21a36-aa06-4891-b75b-42934683e6f5",
-      "store": "mercadolivre",
-      "title": "Lista de Games PS5 em Oferta",
-      "price": "179,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973617-MLA82009638620_022025-P.jpg",
-      "affiliateUrl": "https://meli.la/2o3Naah",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "jogo de ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T13:42:58.639Z"
-    },
-    {
-      "id": "be635933-5c2b-468b-852f-b40f8a409a1b",
-      "store": "mercadolivre",
-      "title": "PALMILHA GEL ANATOMICA CONFORTÁVEL",
-      "price": "19,00",
-      "oldPrice": "26,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_688971-MLB90551657526_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/1WMagmr",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "palmilha",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T13:41:42.407Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4ea0f145-493a-4438-983a-b1c238ddabb2",
+      "store": "mercadolivre",
+      "title": "Impressora 3D Bambu Lab A1 Combo com AMS Lite Multicolorida, 4 Cores e Nivelamento Automático",
+      "price": "3.733,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_797993-MLA120073603421_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/31pwwy4",
+      "coupon": "MELIS0",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "impressora 3d",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T18:39:18.691Z"
+    },
+    {
+      "id": "8693c660-21a7-4cb5-ac3f-a32e03d8af62",
+      "store": "mercadolivre",
+      "title": "CORTINA BLACKOUT 2 80X2 30",
+      "price": "61,90",
+      "oldPrice": "69,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_652290-MLB77868683480_072024-P.jpg",
+      "affiliateUrl": "https://meli.la/26dxhe3",
+      "coupon": "MELIOFF18",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "cortina blackout",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T18:36:18.958Z"
+    },
+    {
       "id": "673729cf-7959-49df-9496-e5d47090e4a4",
       "store": "mercadolivre",
       "title": "Notebook Gamer Acer Nitro V16 ANV16-I31-58MM I5 210H 8GB 512GB RTX 5060",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T00:20:17.281Z"
-    },
-    {
-      "id": "d63d98a9-78ac-47cd-85b2-3874015b4349",
-      "store": "mercadolivre",
-      "title": "Carregador Super Rápido 25W Tipo C",
-      "price": "26,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_638428-MLA121677397488_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/16Fqt6L",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T00:12:48.550Z"
-    },
-    {
-      "id": "89b0079a-c35c-47f7-8a4e-5ee337c71ab0",
-      "store": "mercadolivre",
-      "title": "Braçadeira Esportiva para Celular | CORRIDA | mãos livres",
-      "price": "29,00",
-      "oldPrice": "54,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997829-MLB110080460714_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SMKgJo",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "braçadeira esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T00:05:02.910Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "55a6a91f-4cdb-4bbd-a34b-d2b5166d1438",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Superframe 23.8\" FHD 240Hz Preto",
+      "price": "603,00",
+      "oldPrice": "655,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1YH3uuC",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T15:54:42.855Z"
+    },
+    {
+      "id": "84e18973-f48c-4805-b7d7-0f9bad8466cb",
+      "store": "mercadolivre",
+      "title": "TÊNIS MESH MASCULINO PUMA",
+      "price": "169,00",
+      "oldPrice": "349,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_931746-MLB121990592509_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1z5F92f",
+      "coupon": "JRMELI",
+      "couponInfo": "15% OFF · acima de R$159, limitado a R$40",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T15:48:14.027Z"
+    },
+    {
       "id": "9b896e93-a714-41a2-b1d2-54aaa0ed30e3",
       "store": "mercadolivre",
       "title": "Tênis Masculino Response Runner 2 adidas",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T21:40:13.378Z"
-    },
-    {
-      "id": "a17173ac-058b-459a-86dd-9e0023e59be3",
-      "store": "mercadolivre",
-      "title": "PORTA MEDALHAS MASCULINO PRETO",
-      "price": "29,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_671000-MLB92044212549_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ZwUE59",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "porta medalhas",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T21:17:13.996Z"
-    },
-    {
-      "id": "0ff2a332-2577-49d4-833a-42ed838ad1b1",
-      "store": "amazon",
-      "title": "Pilha Alcalina AA 16 Un Elgin",
-      "price": "16,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71RnTuLpZeL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BSVM7QS8?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pilha alcalina",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T21:09:40.668Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

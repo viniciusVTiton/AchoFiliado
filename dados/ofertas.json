@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b54884de-579d-46f0-a044-1fb548782a61",
+      "store": "shopee",
+      "title": "Fonte ATX Gamemax 600W PFC Ativo",
+      "price": "185,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8262u-ml55346ycd8ve4",
+      "affiliateUrl": "https://s.shopee.com.br/80ExwkS9iC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fonte atx",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T01:34:46.581Z"
+    },
+    {
       "id": "dac63bfa-2b2e-4bf5-8d8a-f87f612cebae",
       "store": "mercadolivre",
       "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms GS24F14",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T16:57:51.503Z"
-    },
-    {
-      "id": "6df363cd-1660-41a0-8eaa-744ce77ce278",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Philco Extreme 350W Bluetooth 5.3 com Luzes LED",
-      "price": "313,00",
-      "oldPrice": "489,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_746169-MLA111543090895_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/18dB32B",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T16:51:04.542Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

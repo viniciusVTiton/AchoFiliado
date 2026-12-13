@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a0d9de50-6fa0-4ebe-99a9-4b953c689079",
+      "store": "amazon",
+      "title": "Smart TV LG 65'' 4K Ultra HD NANO AI 65UN85",
+      "price": "2.959,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71JvlwEntGL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRCQ1F3?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T17:07:58.039Z"
+    },
+    {
+      "id": "38b0473e-4987-4c08-908a-990b1c094d5d",
+      "store": "mercadolivre",
+      "title": "Bermuda Térmica Masculina Anti Assadura | CORRIDA | com bolso",
+      "price": "41,22",
+      "oldPrice": "139,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901243-MLB122187040943_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SwFfwm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T17:04:36.942Z"
+    },
+    {
       "id": "5a338d75-d1ba-41f7-8280-5086cd19b2b3",
       "store": "mercadolivre",
       "title": "TÊNIS KAPPA GALAXY MASCULINO FEMININO",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T23:04:00.770Z"
-    },
-    {
-      "id": "77baec7b-469b-4ab3-a798-78b404b018f6",
-      "store": "mercadolivre",
-      "title": "Relógio Feminino Tommy Hilfiger",
-      "price": "420,00",
-      "oldPrice": "990,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_956291-MLU77122926888_062024-P.jpg",
-      "affiliateUrl": "https://meli.la/269byjf",
-      "coupon": "",
-      "couponInfo": "15% OFF",
-      "category": "relógio digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T22:48:45.244Z"
-    },
-    {
-      "id": "e38bc9d1-8501-4259-91ff-1f84802c4235",
-      "store": "amazon",
-      "title": "Apple iPhone 18 Pro (256GB)",
-      "price": "9.761",
-      "oldPrice": "11.999",
-      "image": "https://m.media-amazon.com/images/I/71WbAwLW7OL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HJB6FZGB?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T22:41:13.547Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "0d670d22-e857-4f40-850a-657e764f1297",
+      "store": "amazon",
+      "title": "Fone de Ouvido Sem Fio PlayStation PULSE Explore - Midnight Black",
+      "price": "674,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51rqNXGTmjL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DSWMD7R5?tag=viniachados0a-20",
+      "coupon": "ACESSORIOS10",
+      "couponInfo": "10% OFF",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T01:04:27.139Z"
+    },
+    {
       "id": "278a4b2b-3360-4d9f-9fb2-2a1a8df84bc9",
       "store": "mercadolivre",
       "title": "CELULAR SAMSUNG GALAXY 5G 128GB",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T16:42:35.642Z"
-    },
-    {
-      "id": "5bb44153-1c0e-4415-a29e-9882ef5a8973",
-      "store": "mercadolivre",
-      "title": "SSD Kingston NV3 1TB M.2 PCIe 4.0",
-      "price": "1.025,00",
-      "oldPrice": "1.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2KGVTtT",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T16:35:49.091Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

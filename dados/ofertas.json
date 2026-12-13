@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7c06c0b7-9e84-49d0-b46a-6fa52826619c",
+      "store": "amazon",
+      "title": "Mesa Home Office 73cm x 100cm x 60cm - Cor Mel",
+      "price": "133,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61fhMvCzYyL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C94XLH63?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T14:52:54.935Z"
+    },
+    {
+      "id": "bad62824-054a-4356-a498-415eb97c4139",
+      "store": "mercadolivre",
+      "title": "MÁSCARA SEBASTIAN 145ML",
+      "price": "98,00",
+      "oldPrice": "197,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_701349-MLB109949066248_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1H3goSw",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "máscara capilar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T14:47:10.145Z"
+    },
+    {
       "id": "8125238c-b178-4408-8021-ea467d05dece",
       "store": "shopee",
       "title": "Monitor Gamer MSI MAG 275QF 27\" WQHD",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T20:31:25.669Z"
-    },
-    {
-      "id": "ba976ffa-10c2-46ee-9c02-48c17b584b88",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Havit H2002c+ com adaptador - Preto e Roxo",
-      "price": "188,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_795861-MLA99998895275_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ise3u8",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T20:23:55.969Z"
-    },
-    {
-      "id": "c17262a7-552f-4eea-acfb-abe8ba2948c5",
-      "store": "mercadolivre",
-      "title": "VITAMINA C 1000MG",
-      "price": "34,00",
-      "oldPrice": "85,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_854039-MLA114763419387_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1wtxFKm",
-      "coupon": "TOPACHADO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "vitamina c",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T20:16:09.648Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

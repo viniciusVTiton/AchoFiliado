@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e620af1f-41cd-4a6c-8966-57378186b06f",
+      "store": "mercadolivre",
+      "title": "Fonte Cooler Master MWE Gold 650W V3 80 Plus Gold",
+      "price": "377,00",
+      "oldPrice": "456,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/11Pj8xZ",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "fonte atx",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T17:23:00.503Z"
+    },
+    {
+      "id": "cabbb061-4fb4-4bf2-8f14-5b77326492a6",
+      "store": "mercadolivre",
+      "title": "Massageador Pistola Elétrica Portátil",
+      "price": "29,60",
+      "oldPrice": "76,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_667457-MLB116813335261_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Dkszvf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "massageador de pescoço",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T17:19:50.947Z"
+    },
+    {
       "id": "a0d9de50-6fa0-4ebe-99a9-4b953c689079",
       "store": "amazon",
       "title": "Smart TV LG 65'' 4K Ultra HD NANO AI 65UN85",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T23:19:16.318Z"
-    },
-    {
-      "id": "ca28e3a0-fae3-4520-986e-264b17785ca0",
-      "store": "mercadolivre",
-      "title": "Mini Compressor De Ar Portátil Bateria Emergência",
-      "price": "123,00",
-      "oldPrice": "259,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2jibGXb",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "compressor de ar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T23:11:47.192Z"
-    },
-    {
-      "id": "f826bf0e-dfb4-410e-bfc5-1fec6fb516d9",
-      "store": "mercadolivre",
-      "title": "MELATONINA GOMAS MORANGO",
-      "price": "40,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_791277-MLA112803327899_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1rddafc",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "melatonina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T23:04:00.770Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

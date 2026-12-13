@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f318aefe-3927-4657-99a9-a8421fc84391",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Lancer Preta e Branca Healer",
+      "price": "347,00",
+      "oldPrice": "411,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2M3BX5o",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T20:10:40.230Z"
+    },
+    {
+      "id": "87fd2fda-820d-4cb6-ac83-6bfa091d2605",
+      "store": "mercadolivre",
+      "title": "Pre treino Égide 300g Max Titanium Sabor Frutas vermelhas Suplemento Alimentar",
+      "price": "97,51",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_648417-MLA113252966538_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2W7Agy8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pre treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T20:07:42.399Z"
+    },
+    {
       "id": "2f88b80e-6426-4f89-a944-87d708220cb8",
       "store": "shopee",
       "title": "Escrivaninha Industrial 120cm Mesa Computador Home Office",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T12:55:54.951Z"
-    },
-    {
-      "id": "7546e5f2-b659-4fc6-bd78-c87ee21e82c8",
-      "store": "mercadolivre",
-      "title": "Ar-condicionado Elgin HW Eco Inverter III WiFi 12000 BTUs",
-      "price": "1.899,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699729-MLB119359991071_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Z2f1kj",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "ar-condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T12:41:46.735Z"
-    },
-    {
-      "id": "97893a2a-0366-4da6-9f81-3d3632c09dcb",
-      "store": "mercadolivre",
-      "title": "Garrafa Térmica 1L Inox Stanley",
-      "price": "179,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_615785-MLA112699694553_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Rzqb2x",
-      "coupon": "X0MELI",
-      "couponInfo": "",
-      "category": "garrafa térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T12:40:47.648Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

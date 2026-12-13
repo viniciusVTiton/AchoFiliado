@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ee38e0df-eb41-4e89-992f-e4aa5f235365",
+      "store": "amazon",
+      "title": "Caixa de Som Soundcore Boom 2 Anker 80W IPX7",
+      "price": "768,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71IAZJQBZfL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CQ6WNXKF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T21:26:25.000Z"
+    },
+    {
+      "id": "94312843-16e7-46d3-a133-3f631cd66278",
+      "store": "mercadolivre",
+      "title": "KIT CLAREADOR FACIAL 4 PRODUTOS",
+      "price": "99,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_741625-MLB120430321270_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/24rFykM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit skincare",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T21:23:57.034Z"
+    },
+    {
       "id": "4f38349d-4061-4cad-870d-b1aea467a669",
       "store": "shopee",
       "title": "Console Sony PlayStation 5 Edição Digital Slim",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T14:13:27.330Z"
-    },
-    {
-      "id": "1db3e3dd-a140-4641-9ff9-4ee8d2e8a950",
-      "store": "mercadolivre",
-      "title": "BALANÇA DIGITAL BIOIMPEDÂNCIA 150KG",
-      "price": "26,00",
-      "oldPrice": "42,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_750371-MLA116617370667_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1jjsXNv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T14:12:12.490Z"
-    },
-    {
-      "id": "0b9f215a-e2e9-43d9-a2e8-6daef91245fc",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G CHOCOLATE",
-      "price": "141,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_818025-MLA116031869677_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QGyWDX",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T13:56:56.569Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

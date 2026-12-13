@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1339d102-4b57-4f02-b510-e9db651ea463",
+      "store": "mercadolivre",
+      "title": "Câmera De Segurança Wifi 1080p PTZ 355° IP66 Áudio Yoosee",
+      "price": "79,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729760-MLB115785350568_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1d6GHgy",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T15:08:12.564Z"
+    },
+    {
+      "id": "26251d25-92b7-4a12-8f3b-09a5d945d623",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G",
+      "price": "175,00",
+      "oldPrice": "369,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_658143-MLA117210276732_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1xQ7qrE",
+      "coupon": "EQUILIBRIOML",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T15:02:35.670Z"
+    },
+    {
       "id": "7c06c0b7-9e84-49d0-b46a-6fa52826619c",
       "store": "amazon",
       "title": "Mesa Home Office 73cm x 100cm x 60cm - Cor Mel",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T20:46:42.834Z"
-    },
-    {
-      "id": "b96b3394-397a-4b8e-8217-aeb26ffb0a3f",
-      "store": "mercadolivre",
-      "title": "Cadeira Ergonômica Genebra G500 Cinza",
-      "price": "497,00",
-      "oldPrice": "705,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_980291-MLA97021306639_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Qosueu",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T20:39:12.517Z"
-    },
-    {
-      "id": "231bdf4a-3484-417e-9ffc-2315ea4eb427",
-      "store": "mercadolivre",
-      "title": "Fone De Ouvido Clip Aiwa Eb-06 Bluetooth",
-      "price": "159,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_981721-MLA122602522413_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2JEXukK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T20:31:25.669Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

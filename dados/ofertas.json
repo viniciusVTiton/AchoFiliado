@@ -1,20 +1,37 @@
 {
   "items": [
     {
+      "id": "59db265f-cf24-4f79-9b67-8ae88eed124f",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation DualSense Prism",
+      "price": "497",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71AEN-MVSBL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HPV758PX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T22:11:57.558Z"
+    },
+    {
       "id": "ef3d1103-e892-4c67-bb18-59d50c49219f",
       "store": "mercadolivre",
-      "title": "Kit De Internet Via Satelite Starlink Mini",
+      "title": "ANTENA STARLINK MINI PORTÁTIL",
       "price": "372,00",
-      "oldPrice": "",
+      "oldPrice": "777,00",
       "image": "https://http2.mlstatic.com/D_NQ_NP_723890-MLA116327497310_092026-P.jpg",
       "affiliateUrl": "https://meli.la/11BUmMx",
       "coupon": "CONFEREAPROMO",
       "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
       "category": "kit de internet",
       "groups": [
-        "Tecnologia"
+        "Tecnologia",
+        "Fitness"
       ],
-      "addedAt": "2026-12-13T21:56:43.711Z"
+      "addedAt": "2026-12-13T22:09:42.812Z"
     },
     {
       "id": "2d223ff0-968d-4061-80d5-e92be99b0f2b",
@@ -3204,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T14:57:58.942Z"
-    },
-    {
-      "id": "b4c1ee50-04bf-47fd-8e85-2ee5cdcffa61",
-      "store": "mercadolivre",
-      "title": "Fone de ouvido sem fio Redragon H510-PRO preto",
-      "price": "261,00",
-      "oldPrice": "290,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1w6bqSW",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T14:43:57.042Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "29781829-34f4-4092-98b7-2780869ee3e3",
+      "store": "shopee",
+      "title": "Volante Logitech G920 Driving Force para Xbox e PC",
+      "price": "1.379,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/7Afrmt4GfI?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "volante",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T14:07:10.749Z"
+    },
+    {
+      "id": "ce6dae8b-0bc1-426f-907e-7e07c148e317",
+      "store": "mercadolivre",
+      "title": "DESODORANTE COLÔNIA 100ML UNISSEX",
+      "price": "116,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_862837-MLA82613313665_022025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Aw6tjk",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "desodorante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T14:01:23.775Z"
+    },
+    {
       "id": "ebcbc1e5-5108-425e-b990-e1a53dd44393",
       "store": "mercadolivre",
       "title": "Suporte Articulado para Monitor Zinnia Nimbo 110 Preto",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T19:45:40.098Z"
-    },
-    {
-      "id": "595d9695-90da-48b1-b9d7-c4812718247d",
-      "store": "amazon",
-      "title": "Mouse Gamer Sem Fio Logitech G305 X SUPERLIGHT LIGHTSPEED",
-      "price": "382,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61ZC9AIcGzL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HD9BK5PW?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T19:38:21.619Z"
-    },
-    {
-      "id": "2dce93d7-eeb1-4e25-88cf-f673e2601218",
-      "store": "mercadolivre",
-      "title": "BARRA DE PROTEÍNA CHOCOLATE 12 UN",
-      "price": "51,00",
-      "oldPrice": "87,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_847015-MLA99523395136_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2va5TDF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barra de proteína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T19:30:24.438Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

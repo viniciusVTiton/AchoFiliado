@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ede23079-f93f-4af3-85f2-a8fb465c1949",
+      "store": "mercadolivre",
+      "title": "Fone Bluetooth 5.4 Sem Fio TWS Kaidi KD780",
+      "price": "38,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_827212-MLB104466894488_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1H1J13h",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T13:21:22.375Z"
+    },
+    {
+      "id": "44ddb6ae-e129-4cc6-b165-f94a16cb0cc6",
+      "store": "mercadolivre",
+      "title": "CUECAS BOXER ALGODÃO MASCULINO",
+      "price": "107,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680138-MLB116382829103_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Kya4dP",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "cueca boxer",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T13:15:39.779Z"
+    },
+    {
       "id": "12da2fe0-6a6a-4730-a4b4-48d05eda3336",
       "store": "mercadolivre",
       "title": "Mesa Diretor 1,80m Dynamica Preto Ônix",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T18:52:56.251Z"
-    },
-    {
-      "id": "bdab548c-f52f-49e3-be50-62d1dbebdc0e",
-      "store": "mercadolivre",
-      "title": "BONÉ CORRIDA ABA CURTA ULTRA LEVE",
-      "price": "58,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_839803-MLB115608588675_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/22PsFBa",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "boné",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T18:44:39.959Z"
-    },
-    {
-      "id": "143bd80c-8828-451e-bcca-299719147d7a",
-      "store": "amazon",
-      "title": "PlayStation 5 Edição Digital – Edição Limitada Marvel's Wolverine",
-      "price": "4.949,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
-      "coupon": "15MARVEL",
-      "couponInfo": "15% OFF",
-      "category": "videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T18:37:36.000Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

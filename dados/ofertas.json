@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "278a4b2b-3360-4d9f-9fb2-2a1a8df84bc9",
+      "store": "mercadolivre",
+      "title": "CELULAR SAMSUNG GALAXY 5G 128GB",
+      "price": "1.185,00",
+      "oldPrice": "3.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882194-MLA109667569006_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1KPxhuA",
+      "coupon": "",
+      "couponInfo": "15% OFF",
+      "category": "celular",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T00:57:13.632Z"
+    },
+    {
       "id": "45d73c04-e6cd-47ab-8395-f428dff5e496",
       "store": "mercadolivre",
       "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lith",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T16:35:49.091Z"
-    },
-    {
-      "id": "f4616924-f872-48b9-a2b8-f73d422ac4d2",
-      "store": "mercadolivre",
-      "title": "CALÇA FITNESS MASCULINA SLIM ELASTANO",
-      "price": "33,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932078-MLB84393151529_052025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ZmD9hW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T16:27:18.831Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

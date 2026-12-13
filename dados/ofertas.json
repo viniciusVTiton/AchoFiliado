@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ebcbc1e5-5108-425e-b990-e1a53dd44393",
+      "store": "mercadolivre",
+      "title": "Suporte Articulado para Monitor Zinnia Nimbo 110 Preto",
+      "price": "104,00",
+      "oldPrice": "115,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2mhWNo3",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "suporte para monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T13:51:54.384Z"
+    },
+    {
+      "id": "8c2b928d-1b05-4e9f-84ab-42f277c0d4ed",
+      "store": "mercadolivre",
+      "title": "VITAMINA B12 60UN",
+      "price": "22,00",
+      "oldPrice": "42,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_745981-MLA100089582957_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1f5JXrh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "vitamina b12",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T13:46:08.093Z"
+    },
+    {
       "id": "85ac1b39-3a7f-4b79-88e8-8cec26ff2e3a",
       "store": "mercadolivre",
       "title": "Luminária LED RGB Regulável Preto 12V",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T19:30:24.438Z"
-    },
-    {
-      "id": "9bc2f656-7ed5-4790-85c9-f98742be2c65",
-      "store": "mercadolivre",
-      "title": "CAFÉINA TERMOGÊNICA 60G",
-      "price": "36,00",
-      "oldPrice": "77,80",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_666446-MLA114215555919_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Qq4tAX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "termogênico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T19:15:09.761Z"
-    },
-    {
-      "id": "442aa7fd-3af7-44be-8164-d5c17846744c",
-      "store": "amazon",
-      "title": "Fone de Ouvido Bluetooth Anker Soundcore P30i",
-      "price": "151,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=viniachados0a-20",
-      "coupon": "PRIMEELETRO",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T19:08:05.654Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

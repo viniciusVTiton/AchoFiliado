@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5c034dee-3f02-4778-9eb8-9846fc9b6b3a",
+      "store": "shopee",
+      "title": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 150kg",
+      "price": "363,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/1qeM2ftEKY?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$15 OFF",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T23:14:30.999Z"
+    },
+    {
+      "id": "437179b1-6d2e-40cc-918c-20f06991b797",
+      "store": "mercadolivre",
+      "title": "Bomba elétrica portátil digital",
+      "price": "124,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2jibGXb",
+      "coupon": "MELI21",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "bomba elétrica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T23:10:44.947Z"
+    },
+    {
       "id": "db73e037-acf2-4719-abac-a88d77ecb1a6",
       "store": "mercadolivre",
       "title": "CALÇAS LEGGING FEMININA CINTURA ALTA",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T15:44:58.925Z"
-    },
-    {
-      "id": "d8da2f09-5c2d-446c-810d-54dfda97a535",
-      "store": "mercadolivre",
-      "title": "Garmin 570",
-      "price": "3.390,00",
-      "oldPrice": "3.590,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_962634-MLA101160612896_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/14yVMb3",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "relógio gps",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T15:43:45.807Z"
-    },
-    {
-      "id": "115d162a-2a21-48dc-bded-680c699ae811",
-      "store": "mercadolivre",
-      "title": "Smart TV 4K 85\" LG QNED Mini LED AI QNED70 2026",
-      "price": "5.997,00",
-      "oldPrice": "8.749,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_779651-MLA115054068762_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1xZuESU",
-      "coupon": "7KMELIMAIS",
-      "couponInfo": "R$150 OFF, acima de R$699",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T15:29:43.663Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

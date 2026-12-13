@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "be22aef9-c3f3-44e6-a22a-86a968c6e6b3",
+      "store": "amazon",
+      "title": "Galaxy Buds Core",
+      "price": "173,00",
+      "oldPrice": "399,00",
+      "image": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP8KDP36?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T14:22:23.826Z"
+    },
+    {
+      "id": "1eaddde3-a6ac-4f4d-9586-10d04528c80f",
+      "store": "mercadolivre",
+      "title": "KIT PRESENTE CUIDE-SE BEM 4 ITENS",
+      "price": "125,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_841571-MLB119844249009_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rFC6ZZ",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "kit de presente",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T14:16:40.222Z"
+    },
+    {
       "id": "29781829-34f4-4092-98b7-2780869ee3e3",
       "store": "shopee",
       "title": "Volante Logitech G920 Driving Force para Xbox e PC",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T20:00:53.866Z"
-    },
-    {
-      "id": "5caecc77-1220-4e90-941c-0f4a7ebe8d9d",
-      "store": "mercadolivre",
-      "title": "Babá Eletrônica Visão Noturna VB603",
-      "price": "172,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826486-MLA112994427279_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2VpyFX6",
-      "coupon": "HORADABRINCADEIRA",
-      "couponInfo": "12% OFF · acima de R$129, limitado a R$50",
-      "category": "babá eletrônica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T19:53:23.808Z"
-    },
-    {
-      "id": "63325478-c88a-4be1-8b38-f7b7b0485ed9",
-      "store": "mercadolivre",
-      "title": "BT Gel sem Cafeína Sabor Acerola 10un de 30g cada - Dobro",
-      "price": "45,00",
-      "oldPrice": "89,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_761165-MLA95500778262_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ZLgksZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de energia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T19:45:40.098Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

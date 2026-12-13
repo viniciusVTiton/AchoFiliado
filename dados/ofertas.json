@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ee7bdd7c-bf45-47cd-8ca5-6a8a58eab040",
+      "store": "amazon",
+      "title": "Hisense Ar Condicionado Split Inverter 12000 BTUs Wifi",
+      "price": "1.598",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51piic43GNL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G4R4QZM5?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ar-condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T02:35:46.295Z"
+    },
+    {
       "id": "b1e1830c-8a4e-4977-aef8-a76cd8c18414",
       "store": "shopee",
       "title": "Console Nintendo Switch Bundle Super Mario Bros",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T17:21:32.390Z"
-    },
-    {
-      "id": "4e190aa7-c0fc-444a-ba49-b4ec1de14f9b",
-      "store": "mercadolivre",
-      "title": "Bermuda Compressão 2 em 1 Masculina",
-      "price": "37,60",
-      "oldPrice": "79,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_724361-MLB116603116072_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/14eBHqW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T17:13:07.629Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

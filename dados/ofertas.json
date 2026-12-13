@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "12da2fe0-6a6a-4730-a4b4-48d05eda3336",
+      "store": "mercadolivre",
+      "title": "Mesa Diretor 1,80m Dynamica Preto Ônix",
+      "price": "271,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957476-MLA95686193164_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2UBcwn3",
+      "coupon": "MELI8T",
+      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
+      "category": "mesa de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T13:06:06.985Z"
+    },
+    {
+      "id": "446f5156-a78f-439c-9c89-ff1321b9752a",
+      "store": "mercadolivre",
+      "title": "CREATINA CÁPSULA 105G",
+      "price": "29,00",
+      "oldPrice": "58,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_833789-MLA100590939374_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1BcyF1N",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T13:00:21.751Z"
+    },
+    {
       "id": "a9ee4183-46ac-4c77-ba6a-7547575bbcea",
       "store": "mercadolivre",
       "title": "Porteiro Residencial IPR 1010 Intelbras",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T18:37:36.000Z"
-    },
-    {
-      "id": "7088551f-0ca0-47bd-b012-a8af9720cfed",
-      "store": "mercadolivre",
-      "title": "VITAMINA B12 METILCOBALAMINA 30 DOSES",
-      "price": "29,00",
-      "oldPrice": "85,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680174-MLA114764067791_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XYcLvV",
-      "coupon": "TOPACHADO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "vitamina b",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T18:29:21.069Z"
-    },
-    {
-      "id": "de05d213-9e3c-49c9-a318-d8202346529d",
-      "store": "mercadolivre",
-      "title": "Basike Carregador Portátil 20.000mAh",
-      "price": "175,00",
-      "oldPrice": "336,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_757014-MLA99938929309_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1epaBEt",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "powerbank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T18:22:22.095Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

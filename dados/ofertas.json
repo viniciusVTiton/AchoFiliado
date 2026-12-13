@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ce69e748-571b-472c-9bed-1a88dd5fc169",
+      "store": "mercadolivre",
+      "title": "Power Bank Aurafit Pb0201 20000mAh",
+      "price": "141,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mhdYp8",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "powerbank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T18:08:48.287Z"
+    },
+    {
+      "id": "d0daf852-486c-40aa-a583-c0dda0cc8458",
+      "store": "mercadolivre",
+      "title": "Conjunto Fitness Feminino Calça Top",
+      "price": "51,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_873196-MLB118394761155_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1bqoKTE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T18:05:51.109Z"
+    },
+    {
       "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
       "store": "mercadolivre",
       "title": "Smartwatch Aurafit G12 GPS 3ATM",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T23:57:33.543Z"
-    },
-    {
-      "id": "20da9bb7-8a52-44fe-9ed6-9f50f64412a9",
-      "store": "mercadolivre",
-      "title": "BICICLETA SPINNING ERGOMÉTRICA 550W",
-      "price": "363,00",
-      "oldPrice": "1.284,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_739131-MLA104766695713_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/22zSksx",
-      "coupon": "",
-      "couponInfo": "R$15 OFF",
-      "category": "bicicleta ergométrica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T23:49:48.330Z"
-    },
-    {
-      "id": "6b277966-e2cd-48fa-935b-895387e43c4a",
-      "store": "amazon",
-      "title": "Headset Gamer sem fio Havit Fuxi H7SE",
-      "price": "217,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/718dwZdBSoL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GD7PV6K2?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T23:42:15.411Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

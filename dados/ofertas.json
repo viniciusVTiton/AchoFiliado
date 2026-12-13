@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "db73e037-acf2-4719-abac-a88d77ecb1a6",
+      "store": "mercadolivre",
+      "title": "CALÇAS LEGGING FEMININA CINTURA ALTA",
+      "price": "59,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_874560-MLB114544727782_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XYdJsF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T22:55:31.234Z"
+    },
+    {
       "id": "6a111513-0af2-4605-ac21-e12966c15fa6",
       "store": "mercadolivre",
       "title": "Caixa de Som Boombox Aiwa",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T15:29:43.663Z"
-    },
-    {
-      "id": "50327c52-87e2-4fe7-bc3a-1157c78af06f",
-      "store": "mercadolivre",
-      "title": "Camisa Térmica UV Masculina",
-      "price": "33,00",
-      "oldPrice": "52,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_749887-MLB93844774361_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/26iE6J8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camisa dry-fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T15:28:31.450Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

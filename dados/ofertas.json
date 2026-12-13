@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "adf2c0f6-d80e-4001-aebd-71b760226959",
+      "store": "mercadolivre",
+      "title": "Unidade de Disco Playstation 5 Slim",
+      "price": "484",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_668724-MLA100007892529_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gLNzBm",
+      "coupon": "RNMELI",
+      "couponInfo": "R$65 OFF, acima de R$399",
+      "category": "unidade de disco",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T22:27:14.648Z"
+    },
+    {
+      "id": "0be370fe-9bd9-4ac9-8045-13871dce769a",
+      "store": "mercadolivre",
+      "title": "KIT CUECAS BOXER ALGODÃO MASCULINO",
+      "price": "52,00",
+      "oldPrice": "138,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_876518-MLA92681561000_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/14kYb4q",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cueca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T22:25:02.675Z"
+    },
+    {
       "id": "59db265f-cf24-4f79-9b67-8ae88eed124f",
       "store": "amazon",
       "title": "Controle sem fio PlayStation DualSense Prism",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T15:13:13.111Z"
-    },
-    {
-      "id": "1cd4af2d-a09b-4cbd-838c-6118779e0c32",
-      "store": "mercadolivre",
-      "title": "Placa-mãe MSI B550M A Pro AM4",
-      "price": "552,00",
-      "oldPrice": "613,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_752599-MLA100010456343_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/23cxYH8",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "placa-mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T14:59:12.506Z"
-    },
-    {
-      "id": "2fd39fe7-1e63-4a02-bc8b-6953321fecf0",
-      "store": "mercadolivre",
-      "title": "CAMISETAS MASCULINAS DRY 3",
-      "price": "70,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_619645-MLB103998556775_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1oQzTHj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camisa dry-fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T14:57:58.942Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

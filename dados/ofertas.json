@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
+      "store": "mercadolivre",
+      "title": "Smartwatch Aurafit G12 GPS 3ATM",
+      "price": "207,00",
+      "oldPrice": "419,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2VWvRxa",
+      "coupon": "DESCONTOAQUI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T17:53:33.074Z"
+    },
+    {
       "id": "7e29f0ff-2098-4943-8694-577a7c3de809",
       "store": "mercadolivre",
       "title": "Smart TV AIWA 32\" Android HD Borda Ultrafina HDR10 Dolby Áudio",
@@ -3203,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T23:42:15.411Z"
-    },
-    {
-      "id": "7400484a-783b-40bd-b743-cfcbe44ccfca",
-      "store": "mercadolivre",
-      "title": "NOTEBOOK LENOVO I3 8GB 512GB",
-      "price": "2.609,00",
-      "oldPrice": "4.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997206-MLA108509900959_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1JhS9uR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "notebook",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T23:34:31.515Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

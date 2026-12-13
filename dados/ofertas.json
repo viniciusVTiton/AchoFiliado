@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "45d73c04-e6cd-47ab-8395-f428dff5e496",
+      "store": "mercadolivre",
+      "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lith",
+      "price": "98,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ETiWEn",
+      "coupon": "CORREAGORA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
+      "category": "parafusadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T00:49:14.588Z"
+    },
+    {
+      "id": "497afdb1-9318-429d-b48d-488ed5caf24b",
+      "store": "mercadolivre",
+      "title": "Garrafa Térmica Stanley Quick Flip Rose Quartz 710ml",
+      "price": "139,90",
+      "oldPrice": "289,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_870255-MLA118974286879_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1WykWKs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "garrafa térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T00:41:58.127Z"
+    },
+    {
       "id": "483b7611-ce6d-4c8c-860e-f0b444dc7a6c",
       "store": "mercadolivre",
       "title": "Smartwatch HUAWEI Band 10",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T16:27:18.831Z"
-    },
-    {
-      "id": "d2d9d8d7-c393-479d-8f94-5da909dfca0a",
-      "store": "mercadolivre",
-      "title": "Parafusadeira Furadeira de Impacto The Black Tools Profissional TB-21PX 2 Baterias com Maleta 60Hz Amarelo",
-      "price": "97,00",
-      "oldPrice": "220,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_981459-MLA117136184907_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KTCvHB",
-      "coupon": "53MELI",
-      "couponInfo": "20% OFF · acima de R$89, limitado a R$40",
-      "category": "parafusadeira",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T16:20:31.968Z"
-    },
-    {
-      "id": "9ec62fe8-4991-4039-8dcd-a0c9d3064664",
-      "store": "mercadolivre",
-      "title": "Water Cooler Gamdias Aura GL360 Lite Preto ARGB",
-      "price": "266,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_830234-MLA84301238818_052025-P.jpg",
-      "affiliateUrl": "https://meli.la/311e2mY",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "water cooler",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T16:05:18.318Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

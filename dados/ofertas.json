@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7e29f0ff-2098-4943-8694-577a7c3de809",
+      "store": "mercadolivre",
+      "title": "Smart TV AIWA 32\" Android HD Borda Ultrafina HDR10 Dolby Áudio",
+      "price": "949,00",
+      "oldPrice": "1.399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690159-MLA99542831560_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/331kKBW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T17:38:16.854Z"
+    },
+    {
+      "id": "d84c4854-90a6-4dca-ac96-4c8a653cae4c",
+      "store": "mercadolivre",
+      "title": "JAQUETA COURINO IMPERMEÁVEL MASCULINA",
+      "price": "59,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_626488-MLB114249731168_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2dJU2Bu",
+      "coupon": "",
+      "couponInfo": "65% OFF",
+      "category": "jaqueta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T17:35:02.320Z"
+    },
+    {
       "id": "e620af1f-41cd-4a6c-8966-57378186b06f",
       "store": "mercadolivre",
       "title": "Fonte Cooler Master MWE Gold 650W V3 80 Plus Gold",
@@ -3187,39 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T23:34:31.515Z"
-    },
-    {
-      "id": "cfe90ade-f5b2-4a0c-b8ca-56a8bae22456",
-      "store": "amazon",
-      "title": "Impressora 3D Bambu Lab A1 Combo (A1 Mini + AMS Lite / A1 + AMS Lite)",
-      "price": "3.020",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61m3QB2NHVL._SL1406_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CZ9JXF9L?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "impressora 3d",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T23:26:58.540Z"
-    },
-    {
-      "id": "aecf1d95-6996-4db3-a735-ffa93ec577f4",
-      "store": "mercadolivre",
-      "title": "MOCHILA IMPERMEÁVEL REFORÇADA 30-42L",
-      "price": "65,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SkEr2x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila de viagem",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T23:19:16.318Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

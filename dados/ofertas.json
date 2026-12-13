@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "859054d8-b8a5-4a18-8137-ad9c60479c96",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Esportivo UV400",
+      "price": "79,99",
+      "oldPrice": "229,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828282-MLB108376480387_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/34krPaF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T18:51:34.534Z"
+    },
+    {
       "id": "4ea0f145-493a-4438-983a-b1c238ddabb2",
       "store": "mercadolivre",
       "title": "Impressora 3D Bambu Lab A1 Combo com AMS Lite Multicolorida, 4 Cores e Nivelamento Automático",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T00:28:00.453Z"
-    },
-    {
-      "id": "d9924451-54bb-4fa8-a092-3749a444c05e",
-      "store": "mercadolivre",
-      "title": "PERFUME MASCULINO 100ML",
-      "price": "95,00",
-      "oldPrice": "300,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_956537-MLB46185737416_052021-P.jpg",
-      "affiliateUrl": "https://meli.la/16Xd3bw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "perfume",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T00:20:17.281Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

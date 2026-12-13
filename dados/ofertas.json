@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8125238c-b178-4408-8021-ea467d05dece",
+      "store": "shopee",
+      "title": "Monitor Gamer MSI MAG 275QF 27\" WQHD",
+      "price": "1.062,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/9KkMOxwAIS?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T14:37:42.126Z"
+    },
+    {
+      "id": "8cf75b65-0874-4851-aa55-cad077fa40cd",
+      "store": "mercadolivre",
+      "title": "Chinelo Masculino Anatômico Havaianas",
+      "price": "59,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_975790-MLB88008731382_072025-P.jpg",
+      "affiliateUrl": "https://meli.la/2dXBwNP",
+      "coupon": "VESTIDOSMELI",
+      "couponInfo": "15% OFF · acima de R$59, limitado a R$15",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T14:31:56.178Z"
+    },
+    {
       "id": "be22aef9-c3f3-44e6-a22a-86a968c6e6b3",
       "store": "amazon",
       "title": "Galaxy Buds Core",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T20:16:09.648Z"
-    },
-    {
-      "id": "3257598d-f92e-4811-9ae6-b95b452bad87",
-      "store": "mercadolivre",
-      "title": "Câmera De Segurança Dome 1mp 720p HD 25mts Lente 2.8mm Agl",
-      "price": "48,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_714318-MLA112534535094_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1B9yDQS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T20:08:39.926Z"
-    },
-    {
-      "id": "0b5337b9-faee-4695-9ba6-5f8b32ab25e6",
-      "store": "mercadolivre",
-      "title": "ELETRÓLITOS SÓDIO POTÁSSIO 180G",
-      "price": "45,00",
-      "oldPrice": "49,80",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_796421-MLB97367888048_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ykGSxL",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T20:00:53.866Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

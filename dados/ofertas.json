@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "9b896e93-a714-41a2-b1d2-54aaa0ed30e3",
+      "store": "mercadolivre",
+      "title": "Tênis Masculino Response Runner 2 adidas",
+      "price": "206,15",
+      "oldPrice": "399,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/23mSFsm",
+      "coupon": "W9MELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T15:32:58.571Z"
+    },
+    {
       "id": "ec500636-b6eb-4973-aa29-0b548660e558",
       "store": "mercadolivre",
       "title": "LG UltraGear 27\" Monitor Gamer IPS Preto",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T21:09:40.668Z"
-    },
-    {
-      "id": "34fdae76-5744-4c0d-b972-dd7b6fe2dfe9",
-      "store": "mercadolivre",
-      "title": "Cafeína Atlhetica Nutrition",
-      "price": "26,95",
-      "oldPrice": "54,52",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_796425-MLA99599579652_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1HW5UMi",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pré treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T21:01:57.448Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

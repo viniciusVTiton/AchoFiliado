@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "03374680-bc14-4ebc-bc00-0d61cf435cf8",
+      "store": "shopee",
+      "title": "Kit Starlink Mini X – Internet via Satélite com Antena Mini e Roteador Wi-Fi 6",
+      "price": "303,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/1qeLaYBMIc?lp=aff",
+      "coupon": "70OFFN01212",
+      "couponInfo": "",
+      "category": "roteador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T16:24:58.773Z"
+    },
+    {
+      "id": "ac49e068-47e4-4f74-a84b-a6b85e381cde",
+      "store": "mercadolivre",
+      "title": "MALA VIAGEM 10KG RODAS 360°",
+      "price": "199,00",
+      "oldPrice": "339,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997365-MLB120021998021_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1sqQjLh",
+      "coupon": "JRMELI",
+      "couponInfo": "15% OFF · acima de R$159, limitado a R$40",
+      "category": "mala de viagem",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T16:18:44.883Z"
+    },
+    {
       "id": "0e243492-4d21-4db9-aded-f6178a11c453",
       "store": "mercadolivre",
       "title": "REGATA DRY-FIT MASCULINA 3UN",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T22:03:00.179Z"
-    },
-    {
-      "id": "11444a07-8ac0-4799-be8b-45a3132665d9",
-      "store": "amazon",
-      "title": "Placa de Vídeo ASRock RX 7600 8GB GDDR6",
-      "price": "2.042,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61IW4+4LoCL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G6FCDZMK?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T21:55:25.861Z"
-    },
-    {
-      "id": "59760c25-33a9-479f-9ca6-a0c01ade0593",
-      "store": "mercadolivre",
-      "title": "MEIA COMPRESSÃO CANO ALTO 2 PARES",
-      "price": "33,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_739664-MLB78705468283_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2RX2hys",
-      "coupon": "SUPERDESCONTO",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "meia de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T21:47:44.983Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

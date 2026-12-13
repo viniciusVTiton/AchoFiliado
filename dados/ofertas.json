@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ef3d1103-e892-4c67-bb18-59d50c49219f",
+      "store": "mercadolivre",
+      "title": "Kit De Internet Via Satelite Starlink Mini",
+      "price": "372,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_723890-MLA116327497310_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/11BUmMx",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "kit de internet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T21:56:43.711Z"
+    },
+    {
+      "id": "2d223ff0-968d-4061-80d5-e92be99b0f2b",
+      "store": "mercadolivre",
+      "title": "BLUSA TULE FEMININA ACADEMIA",
+      "price": "25,00",
+      "oldPrice": "29,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_849148-MLB107519832017_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2UGS8HB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "blusa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T21:54:30.280Z"
+    },
+    {
       "id": "8132b1cf-b4aa-485d-94b8-5c08dba83285",
       "store": "mercadolivre",
       "title": "SSD M.2 1TB SanDisk Plus NVMe 2280",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T14:43:57.042Z"
-    },
-    {
-      "id": "d2d58ae4-a954-42a4-bf68-639dbf4008ab",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Racer Carbon 3",
-      "price": "749,99",
-      "oldPrice": "1.399,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_693787-MLB113149041300_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/32e9SLV",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T14:42:44.410Z"
-    },
-    {
-      "id": "c94ea570-c239-4326-b247-1d73c04fae0b",
-      "store": "mercadolivre",
-      "title": "Projetor Smart Portátil Full HD 4K Android 11 Wi-Fi",
-      "price": "164,00",
-      "oldPrice": "223,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_952448-MLA123554787041_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1HZ2yET",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "projetor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T14:28:41.606Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

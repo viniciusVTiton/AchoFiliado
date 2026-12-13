@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "0e243492-4d21-4db9-aded-f6178a11c453",
+      "store": "mercadolivre",
+      "title": "REGATA DRY-FIT MASCULINA 3UN",
+      "price": "59,00",
+      "oldPrice": "128,91",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828161-MLB97789482532_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/17UYeba",
+      "coupon": "VESTIDOSMELI",
+      "couponInfo": "15% OFF · acima de R$59, limitado a R$15",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T16:03:30.496Z"
+    },
+    {
       "id": "55a6a91f-4cdb-4bbd-a34b-d2b5166d1438",
       "store": "mercadolivre",
       "title": "Monitor Gamer Superframe 23.8\" FHD 240Hz Preto",
@@ -3204,23 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T21:47:44.983Z"
-    },
-    {
-      "id": "ed1a4949-7ed8-4112-b2f5-77e4b2fda121",
-      "store": "mercadolivre",
-      "title": "Cabo Carregador Turbo Tipo USB-C",
-      "price": "11,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_658550-MLA110156406920_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1ipQY9j",
-      "coupon": "OFERTAJA35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "cabo usb",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T21:40:13.378Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

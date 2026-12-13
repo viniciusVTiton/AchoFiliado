@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b1e1830c-8a4e-4977-aef8-a76cd8c18414",
+      "store": "shopee",
+      "title": "Console Nintendo Switch Bundle Super Mario Bros",
+      "price": "1.471,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/2LabFTjLC4",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T02:20:34.590Z"
+    },
+    {
       "id": "e215e86e-9dbc-4636-8810-9612ef28562a",
       "store": "shopee",
       "title": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T17:13:07.629Z"
-    },
-    {
-      "id": "26aa5f90-65b3-41be-97e7-c03723114d55",
-      "store": "mercadolivre",
-      "title": "Fonte Cooler Master MWE 750W ATX Preta",
-      "price": "409,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_663942-MLA116503586141_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2jx1LM4",
-      "coupon": "OFFHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$150",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T17:06:18.809Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

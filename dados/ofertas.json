@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a9ee4183-46ac-4c77-ba6a-7547575bbcea",
+      "store": "mercadolivre",
+      "title": "Porteiro Residencial IPR 1010 Intelbras",
+      "price": "118,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_741752-MLA108925322094_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/26hqU2t",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "porteiro residencial",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T12:50:52.238Z"
+    },
+    {
+      "id": "55dd3a08-8959-4665-ac75-5ed3d11ec6ee",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Fotocromático Esportivo | CORRIDA | escurece no sol",
+      "price": "51,99",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973712-MLB118161623099_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2nXCxo3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T12:45:07.715Z"
+    },
+    {
       "id": "5be3aa1f-a0dc-4340-9aee-a9042051340d",
       "store": "mercadolivre",
       "title": "Cadeira Presidente Ergonômica Cinza Columbus",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T18:22:22.095Z"
-    },
-    {
-      "id": "5085694b-5145-4347-88fa-fe31264dac7d",
-      "store": "mercadolivre",
-      "title": "CALÇA JOGGER MASCULINA TACTEL",
-      "price": "93,00",
-      "oldPrice": "185,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_623337-MLB93314572313_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/11PGT94",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça jogger",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T18:14:08.750Z"
-    },
-    {
-      "id": "c80b204b-0049-4f99-8b2a-457bd354178a",
-      "store": "mercadolivre",
-      "title": "Carregador Indução 3 Em 1 Dobrável Basike 15W",
-      "price": "106,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_829150-MLA99447294690_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/32BcaiS",
-      "coupon": "VANTAGEMMELI",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "carregador por indução",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T18:07:05.463Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "364b5811-2bee-495e-9616-23449d33fc1c",
+      "store": "mercadolivre",
+      "title": "Cadeira Presidente Ergonômica Mesh Preto HomeNow",
+      "price": "340,00",
+      "oldPrice": "659,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1C2JVWr",
+      "coupon": "MELI8T",
+      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T12:20:20.386Z"
+    },
+    {
+      "id": "a6f954cc-d2e2-4650-aa1d-475596c5d954",
+      "store": "mercadolivre",
+      "title": "RELÓGIO MASCULINO AÇO 6026",
+      "price": "84,00",
+      "oldPrice": "225,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_780833-MLB98911551623_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Nge3G8",
+      "coupon": "MELICOMPRAAI",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "relógio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T12:14:37.564Z"
+    },
+    {
       "id": "df17d92b-d99b-44e7-95a1-3e72b6c8d0ca",
       "store": "mercadolivre",
       "title": "Mesa Suporte Lateral MDF e Metal",
@@ -769,22 +801,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T19:59:32.852Z"
-    },
-    {
-      "id": "364b5811-2bee-495e-9616-23449d33fc1c",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório HomeNow Columbus Presidente Preta",
-      "price": "381,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1C2JVWr",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T01:50:54.169Z"
     },
     {
       "id": "890f41c4-e3d1-4759-9d00-4f1ecf3f8d3d",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T17:51:49.731Z"
-    },
-    {
-      "id": "a13a0058-8abd-4619-ab83-66760ee544f9",
-      "store": "mercadolivre",
-      "title": "Massageador Recarregável com Calor",
-      "price": "64,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_883522-MLA120793714821_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/254E2hZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "massageador de pescoço",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T17:43:34.821Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

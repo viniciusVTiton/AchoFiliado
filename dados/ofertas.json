@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1a9266bd-27e9-4f22-b1f2-49048013975c",
+      "store": "amazon",
+      "title": "Games PlayStation Hits (Nioh, God of War, The Last of Us e outros)",
+      "price": "58",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81i86Q5t87L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07YLLJK21?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T23:29:45.145Z"
+    },
+    {
+      "id": "2b60a39c-c04d-4985-9fde-1d9bb7f5c053",
+      "store": "mercadolivre",
+      "title": "BARBEADOR ELÉTRICO 35 MIN",
+      "price": "156,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828874-MLA96187210595_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1snrRdC",
+      "coupon": "MELI21",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "barbeador elétrico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T23:26:00.496Z"
+    },
+    {
       "id": "5c034dee-3f02-4778-9eb8-9846fc9b6b3a",
       "store": "shopee",
       "title": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 150kg",
@@ -3175,22 +3207,6 @@
       "addedAt": "2026-12-11T16:14:15.099Z"
     },
     {
-      "id": "7242f359-5d11-4602-9d1c-b8b442d17ea7",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A08 128GB",
-      "price": "737,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_656623-MLA117434374539_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2YGkSkX",
-      "coupon": "7KMELIMAIS",
-      "couponInfo": "R$150 OFF, acima de R$699",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T16:00:14.500Z"
-    },
-    {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
       "store": "mercadolivre",
       "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T15:59:01.735Z"
-    },
-    {
-      "id": "70b1662d-c251-4d0d-9a23-57fd98700e1c",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Presidente Levitus Marqs Home Ergonômica",
-      "price": "619,00",
-      "oldPrice": "1.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_951342-MLA117268089554_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2nPEtbE",
-      "coupon": "7KMELIMAIS",
-      "couponInfo": "R$150 OFF, acima de R$699",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T15:44:58.925Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

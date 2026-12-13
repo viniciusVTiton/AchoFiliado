@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f3b7f3cc-7110-412a-a804-3c8d73140fcf",
+      "store": "mercadolivre",
+      "title": "Smart TV TCL 65\" QLED 4K",
+      "price": "2.873",
+      "oldPrice": "6.300,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_987326-MLA114586175410_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PzxUDY",
+      "coupon": "TECHPRACASA",
+      "couponInfo": "R$300 OFF, acima de R$2.799",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T02:51:04.107Z"
+    },
+    {
       "id": "ee7bdd7c-bf45-47cd-8ca5-6a8a58eab040",
       "store": "amazon",
       "title": "Hisense Ar Condicionado Split Inverter 12000 BTUs Wifi",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T17:28:20.482Z"
-    },
-    {
-      "id": "37274a4e-9d4a-41d6-8a58-82858c022b66",
-      "store": "amazon",
-      "title": "Toca-Discos Vinil Audio-Technica Automático AT-LP70X-BZ, Bivolt",
-      "price": "1.823,00",
-      "oldPrice": "2.499,00",
-      "image": "https://m.media-amazon.com/images/I/51qXbN1WeWL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJBYMWV9?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "toca-discos",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T17:21:32.390Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

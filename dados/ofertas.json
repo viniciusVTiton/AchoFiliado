@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bb2f2b4a-f20f-4210-ab79-fd24e494db57",
+      "store": "amazon",
+      "title": "Tablet Samsung Galaxy Tab A11 + Galaxy Buds Core",
+      "price": "1.324",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51M71JHWbmL._AC_SL1080_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G1TVJWRR?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T23:44:59.224Z"
+    },
+    {
+      "id": "f22842e2-4d89-4e5f-a6c3-a19eaeb6046f",
+      "store": "mercadolivre",
+      "title": "CAMISETAS DRY 5 UNIDADES MASCULINO",
+      "price": "99,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DYhELk",
+      "coupon": "MELI21",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T23:41:18.853Z"
+    },
+    {
       "id": "1a9266bd-27e9-4f22-b1f2-49048013975c",
       "store": "amazon",
       "title": "Games PlayStation Hits (Nioh, God of War, The Last of Us e outros)",
@@ -3173,38 +3205,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T16:30:47.483Z"
-    },
-    {
-      "id": "5e6211c2-d462-4e90-af3b-43508d76417e",
-      "store": "mercadolivre",
-      "title": "COENZIMA Q10 200MG ALTA CONCENTRAÇÃO",
-      "price": "45,00",
-      "oldPrice": "139,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_855051-MLA121484298893_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2qSUXk5",
-      "coupon": "OFERTAS35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "coenzima q10",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T16:29:30.357Z"
-    },
-    {
-      "id": "aca780fa-99a8-4d63-8fb5-0566f0477d28",
-      "store": "mercadolivre",
-      "title": "Cinto de Hidratação com 2 Garrafinhas",
-      "price": "39,24",
-      "oldPrice": "76,95",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_984176-MLB91787241668_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2DwfxDw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cinto de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T16:14:15.099Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

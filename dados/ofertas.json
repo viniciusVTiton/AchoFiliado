@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "dae896c5-1563-4863-a651-53f7c29829d4",
+      "store": "shopee",
+      "title": "Water Cooler TGT Spartel V2 240mm Rainbow Preto",
+      "price": "170,00",
+      "oldPrice": "295,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/9KkMhecpWZ?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$15 OFF",
+      "category": "water cooler",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T19:09:49.328Z"
+    },
+    {
+      "id": "b7d345c5-8025-4f36-b671-4e69029fdb64",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 360G STRAWBERRY",
+      "price": "51,00",
+      "oldPrice": "125,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_993254-MLA115688090969_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fvxjoM",
+      "coupon": "MELIOFF35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T19:06:50.087Z"
+    },
+    {
       "id": "6e56da3f-5858-48fb-a8b9-e8f8fb445f0e",
       "store": "shopee",
       "title": "Mouse X11 Sem Fio Gamer Preto e Branco",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T00:50:52.401Z"
-    },
-    {
-      "id": "8d3bcfbf-7845-42b4-9141-6b834d6817af",
-      "store": "amazon",
-      "title": "Base de Carregamento do Controle PlayStation VR2 Sense",
-      "price": "111,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51hXdtrNSoL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BVGPWVYL?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "base de carregamento",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T00:43:17.168Z"
-    },
-    {
-      "id": "e3b7acea-18a9-4460-8ff4-fbce22cc0f96",
-      "store": "mercadolivre",
-      "title": "HAVAIANAS BRANCA FEMININA",
-      "price": "33,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_988567-MLB72406048595_102023-P.jpg",
-      "affiliateUrl": "https://meli.la/2CctFa7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chinelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T00:35:36.649Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

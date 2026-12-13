@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8132b1cf-b4aa-485d-94b8-5c08dba83285",
+      "store": "mercadolivre",
+      "title": "SSD M.2 1TB SanDisk Plus NVMe 2280",
+      "price": "938,00",
+      "oldPrice": "1.019,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dmyqqS",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T21:41:28.171Z"
+    },
+    {
+      "id": "61016c37-16f2-4bc3-aa65-bff81bdc5ad2",
+      "store": "mercadolivre",
+      "title": "VITAMINA D3 K2 60 CÁPS",
+      "price": "31,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_687399-MLA123670734943_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Z6NfK8",
+      "coupon": "MELIGARANTE35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "vitamina d3",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T21:39:12.384Z"
+    },
+    {
       "id": "ee38e0df-eb41-4e89-992f-e4aa5f235365",
       "store": "amazon",
       "title": "Caixa de Som Soundcore Boom 2 Anker 80W IPX7",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T14:28:41.606Z"
-    },
-    {
-      "id": "ee381881-2421-4b4a-bbb1-bd4225b1f086",
-      "store": "mercadolivre",
-      "title": "KIT CAMISETAS MASCULINO ALPHA",
-      "price": "116,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_947330-MLB109370482257_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/16kgFKz",
-      "coupon": "",
-      "couponInfo": "10% OFF",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T14:27:29.650Z"
-    },
-    {
-      "id": "bdf04212-feff-4ab2-aa6a-53a1aef121f6",
-      "store": "mercadolivre",
-      "title": "SSD 1TB M.2 NVMe PCIe 4.0 Western Digital SN3000",
-      "price": "928,00",
-      "oldPrice": "1.028,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803738-MLA99373438230_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1kLFE6V",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T14:13:27.330Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

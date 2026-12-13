@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "529833b1-e83b-42ff-b0cf-514c9c35b840",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Gamer Mesa Para Computador Com Suporte Para CPU Preto",
+      "price": "153,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_648590-MLA111957128605_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2u27gkd",
+      "coupon": "CORREAGORA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
+      "category": "escrivaninha gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T00:18:44.122Z"
+    },
+    {
+      "id": "fbb80337-bc8b-44b5-994a-ca0cfa933388",
+      "store": "shopee",
+      "title": "CAMISETA MASCULINA LIGHT",
+      "price": "39,00",
+      "oldPrice": "189,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/3VmYUl7taA?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T00:11:27.585Z"
+    },
+    {
       "id": "6b21e039-ac41-43e7-8afe-c0923a3e9236",
       "store": "mercadolivre",
       "title": "Mouse Gamer Sem Fio Delux M900pro Preto",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T15:56:49.136Z"
-    },
-    {
-      "id": "e924d42a-5447-468e-b3bc-94474bb23cce",
-      "store": "shopee",
-      "title": "Suporte personalizado GTA VI para controle Dualsense ou Xbox",
-      "price": "17,49",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mruf4xc9lx5327",
-      "affiliateUrl": "https://s.shopee.com.br/8AYKJ7K7nR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T15:50:02.712Z"
-    },
-    {
-      "id": "e2d270b6-9101-4212-891b-22831ee571d9",
-      "store": "mercadolivre",
-      "title": "WHEY 900G BAUNILHA",
-      "price": "159,00",
-      "oldPrice": "373,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_704781-MLB102603863344_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/11mc3YU",
-      "coupon": "2OMELI",
-      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
-      "category": "proteína em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T15:41:40.608Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

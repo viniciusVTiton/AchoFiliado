@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6b21e039-ac41-43e7-8afe-c0923a3e9236",
+      "store": "mercadolivre",
+      "title": "Mouse Gamer Sem Fio Delux M900pro Preto",
+      "price": "288,00",
+      "oldPrice": "319,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_758487-MLA102960410564_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tpEXeS",
+      "coupon": "OFERTAHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T00:03:28.103Z"
+    },
+    {
+      "id": "f564af99-cb5b-4bc1-a54e-a5aea6155e53",
+      "store": "mercadolivre",
+      "title": "Boné de Corrida Aba Flexível | 🧢 CORRIDA | leve e impermeável",
+      "price": "33,00",
+      "oldPrice": "59,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973866-MLB117664405505_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BUD2ZX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-12T23:56:14.558Z"
+    },
+    {
       "id": "9f106740-5890-4906-bf1d-525220c6c027",
       "store": "mercadolivre",
       "title": "Cadeira Gamer Ergonômica Dunamis Preta",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-10T15:41:40.608Z"
-    },
-    {
-      "id": "90ea216e-fcd4-4388-89c4-10d8fa0c1bb8",
-      "store": "mercadolivre",
-      "title": "Powerbank Samsung Carregador Portátil 10.000mAh 25W",
-      "price": "111,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_925457-MLB118273552272_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1t4RDCZ",
-      "coupon": "2OMELI",
-      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
-      "category": "powerbank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-10T15:34:45.370Z"
-    },
-    {
-      "id": "64341c59-adbe-4cd4-b7f1-65ad6c4bce41",
-      "store": "mercadolivre",
-      "title": "PASTA DE AMENDOIM 600G",
-      "price": "35,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919045-MLA85718106793_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/2eSi3eg",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta de amendoim",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T15:26:15.286Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

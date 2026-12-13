@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "483b7611-ce6d-4c8c-860e-f0b444dc7a6c",
+      "store": "mercadolivre",
+      "title": "Smartwatch HUAWEI Band 10",
+      "price": "173,00",
+      "oldPrice": "359,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2RzWAzU",
+      "coupon": "CORREAGORA",
+      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T00:33:57.774Z"
+    },
+    {
       "id": "529833b1-e83b-42ff-b0cf-514c9c35b840",
       "store": "mercadolivre",
       "title": "Escrivaninha Gamer Mesa Para Computador Com Suporte Para CPU Preto",
@@ -3203,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-10T16:05:18.318Z"
-    },
-    {
-      "id": "b1c44081-263f-4106-9c9e-65b61dc5320e",
-      "store": "mercadolivre",
-      "title": "CUECAS BOXER ALGODÃO MASCULINO",
-      "price": "119,00",
-      "oldPrice": "329,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680138-MLB116382829103_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Kya4dP",
-      "coupon": "2OMELI",
-      "couponInfo": "20% OFF · acima de R$129, limitado a R$50",
-      "category": "cueca boxer",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-10T15:56:49.136Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

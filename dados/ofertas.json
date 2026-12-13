@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bb121876-6700-4ab5-88b1-149e729d87d1",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation Dualshock 4",
+      "price": "199,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61kwdPH8+xL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07FN1MZBH?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T20:56:09.008Z"
+    },
+    {
+      "id": "9bdecf3c-0722-495b-937f-a1ac01ec6cdf",
+      "store": "mercadolivre",
+      "title": "Lanterna de Cabeça LED Recarregável | CORRIDA | treino no escuro",
+      "price": "57,99",
+      "oldPrice": "99,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_663744-MLB92716546805_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1tkEaKb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "lanterna de cabeça",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T20:53:25.637Z"
+    },
+    {
       "id": "846d5053-6863-45a3-bfa3-49f7abdbbafd",
       "store": "amazon",
       "title": "Fone de Ouvido Soundcore by Anker P20i",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T13:41:42.407Z"
-    },
-    {
-      "id": "1b9a4a42-ac19-4b33-9577-4eb9ba2a7228",
-      "store": "mercadolivre",
-      "title": "Controle GameSir G7 Pro",
-      "price": "355,00",
-      "oldPrice": "600,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_938708-MLB113328680068_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2aGJY1o",
-      "coupon": "IFPK1HYE",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T13:27:24.750Z"
-    },
-    {
-      "id": "1999e790-c55a-4705-acf0-1db7b2ebfadf",
-      "store": "mercadolivre",
-      "title": "Short Masculino 2 Bolsos Zíper Secagem Rápida",
-      "price": "24,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_913708-MLB79953362788_102024-P.jpg",
-      "affiliateUrl": "https://meli.la/2A7RPtC",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "short",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T13:26:26.227Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

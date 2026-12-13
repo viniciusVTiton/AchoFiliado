@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3b28a006-7e25-4b6e-a8f0-f121ff4874b8",
+      "store": "shopee",
+      "title": "Gabinete Gamer Pichau Atom Mini-Tower Lateral Vidro 1 Fan Preto",
+      "price": "148,00",
+      "oldPrice": "251,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/8VBFnLh2wi?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$15 OFF",
+      "category": "gabinete gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T20:25:55.860Z"
+    },
+    {
+      "id": "c34ed2de-ceef-4897-8175-0a92d558b4ed",
+      "store": "mercadolivre",
+      "title": "SMARTPHONE 12GB RAM 6500 MAH",
+      "price": "789,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_606528-MLA113734671240_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/19LQjg4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T20:22:57.296Z"
+    },
+    {
       "id": "f318aefe-3927-4657-99a9-a8421fc84391",
       "store": "mercadolivre",
       "title": "Cadeira Gamer Lancer Preta e Branca Healer",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T13:11:09.336Z"
-    },
-    {
-      "id": "b91b794b-a61d-4380-807a-ad3975ee0ff7",
-      "store": "mercadolivre",
-      "title": "Monitor LG UltraWide 34\" 2K WQHD 1800R 144Hz 5ms VA - 34U620B",
-      "price": "1.673,00",
-      "oldPrice": "2.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_722306-MLB121741268805_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2rfsos4",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T12:56:53.746Z"
-    },
-    {
-      "id": "3e0e1c50-737e-4e71-a733-e68b333df7de",
-      "store": "mercadolivre",
-      "title": "MEIAS PUMA ALGODÃO 9 PARES",
-      "price": "59,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_872253-MLB96642336275_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2QXEjFC",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T12:55:54.951Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

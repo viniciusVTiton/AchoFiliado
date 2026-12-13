@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d707278f-8763-45e5-bc2d-b0e2d9b62296",
+      "store": "mercadolivre",
+      "title": "Notebook Samsung Galaxy Book4 Intel U300 Windows 11 Home 8GB, 256GB SSD, 15.6'' Full HD LED",
+      "price": "2.834,00",
+      "oldPrice": "3.449,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_821317-MLA113071923402_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1jYyT5c",
+      "coupon": "MELIS0",
+      "couponInfo": "R$200 OFF, a partir de R$1.599",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-13T19:40:11.315Z"
+    },
+    {
+      "id": "af3cf2df-a6df-40a5-8e82-c89a3a3348a6",
+      "store": "mercadolivre",
+      "title": "WHEY ISOLADO 900G BAUNILHA",
+      "price": "162,00",
+      "oldPrice": "849,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_713021-MLA99466074700_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2vzpTtF",
+      "coupon": "SUPERPROMOS",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T19:37:11.139Z"
+    },
+    {
       "id": "c5ecbbf5-4f75-47a6-9b19-dfc559f4cfa0",
       "store": "mercadolivre",
       "title": "Caixa de Som Portátil JBL PartyBox Club 120",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T01:44:18.591Z"
-    },
-    {
-      "id": "819fd3c5-a133-4c13-b195-49f30e3fdbb0",
-      "store": "shopee",
-      "title": "Notebook Gamer Acer Nitro V15 Core i5-13420H 13ªG 8GB RAM 512GB SSD RTX4050 ANV15-52-57MC",
-      "price": "4.875,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/2qWob58FCE?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T01:29:04.486Z"
-    },
-    {
-      "id": "c1453515-77c9-40d1-ab90-63642bf04bc7",
-      "store": "shopee",
-      "title": "Notebook Gamer Acer Nitro V16 Core i5 210H 16GB 512GB SSD RTX506 ANV16-I31-541M",
-      "price": "6.531",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/907RvMp5y3?lp=aff",
-      "coupon": "",
-      "couponInfo": "5% OFF",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T01:13:49.143Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

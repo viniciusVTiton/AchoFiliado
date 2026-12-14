@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c0ca6ed5-e233-407b-952b-faa7c7c90a6e",
+      "store": "mercadolivre",
+      "title": "Top Cropped Alta Sustentação Feminino",
+      "price": "62,08",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_926664-MLB114428865086_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1eTA29S",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T23:22:26.967Z"
+    },
+    {
       "id": "421a6f7c-04e2-40d8-abfa-c168d5a49124",
       "store": "mercadolivre",
       "title": "BARRA PROTEÍNA 12UNID GROWTH",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T22:01:23.006Z"
-    },
-    {
-      "id": "8a4f584b-b849-4b03-9bd6-a34e7c99e14d",
-      "store": "mercadolivre",
-      "title": "PALMILHA ORTOPÉDICA 4D",
-      "price": "19,00",
-      "oldPrice": "58,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_812570-MLB120373308447_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2q3CEVj",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "palmilha ortopédica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T21:54:09.718Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

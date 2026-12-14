@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c6074eda-1883-4117-b956-13639ddad139",
+      "store": "amazon",
+      "title": "PlayStation 5 Edição Digital – Edição Limitada Marvel's Wolverine",
+      "price": "4.949,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
+      "coupon": "15MARVEL",
+      "couponInfo": "15% OFF",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T22:28:37.066Z"
+    },
+    {
+      "id": "6b4bce16-a825-4989-9a3d-457ba1810e09",
+      "store": "mercadolivre",
+      "title": "Bota de Compressão Pneumática Easezen",
+      "price": "533,00",
+      "oldPrice": "1.000,54",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_955197-MLA113373673578_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dgfc2Y",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bota de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T22:21:23.910Z"
+    },
+    {
       "id": "c7ee0714-0ec4-4d04-b738-6ffe36a2b8c5",
       "store": "mercadolivre",
       "title": "TAURINA 1000MG 60 CÁPSULAS",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T21:15:36.914Z"
-    },
-    {
-      "id": "348d8051-7d25-474f-aa86-c181be707819",
-      "store": "mercadolivre",
-      "title": "Top Academia Feminino Algodão Puma",
-      "price": "66,00",
-      "oldPrice": "163,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_908189-MLB81180363836_122024-P.jpg",
-      "affiliateUrl": "https://meli.la/1s56r6d",
-      "coupon": "MODAMELI15",
-      "couponInfo": "15% OFF · acima de R$59, limitado a R$15",
-      "category": "top esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T21:08:23.475Z"
-    },
-    {
-      "id": "ea2a7484-de5c-4bea-a2d0-3dc8ae443a5c",
-      "store": "mercadolivre",
-      "title": "Tablet Positivo Vision TAB 11 - 8GB/128GB com Teclado e Caneta",
-      "price": "1.241,00",
-      "oldPrice": "1.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_970156-MLA120147308608_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/17hpDTG",
-      "coupon": "57MELI",
-      "couponInfo": "R$250 OFF, acima de R$1.599",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T21:00:21.505Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c33a7516-8769-4686-b528-c9a637ff38b5",
+      "store": "mercadolivre",
+      "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms GS24F14",
+      "price": "502,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_907845-MLA107526357970_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1t7Hbdh",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T12:57:08.894Z"
+    },
+    {
       "id": "b8438a4f-db05-4c69-bb56-56ae0ef89f3c",
       "store": "mercadolivre",
       "title": "Fonte Gamemax GS600 600W 80 Plus",
@@ -3189,22 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T18:16:21.219Z"
-    },
-    {
-      "id": "c6ef372e-1d68-4598-a323-f679781da50f",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy Watch Ultra2 Smartwatch 47mm LTE",
-      "price": "2.140,00",
-      "oldPrice": "2.340,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647707-MLA120151282352_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mJd5BB",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T18:02:19.279Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

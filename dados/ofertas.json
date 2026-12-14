@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8c523322-07af-4a0e-8b9d-6bce34834f7f",
+      "store": "mercadolivre",
+      "title": "TÊNIS CASUAL MASCULINO UNISSEX KAPPA",
+      "price": "76,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632789-MLB116693864997_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SeDdKA",
+      "coupon": "MELICY",
+      "couponInfo": "15% OFF",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T20:19:23.416Z"
+    },
+    {
+      "id": "fd9785cc-f260-4b9e-a113-408aac84e4e9",
+      "store": "mercadolivre",
+      "title": "SSD M.2 500GB WD Green SN350 2280",
+      "price": "538,00",
+      "oldPrice": "649,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Fk5ssX",
+      "coupon": "VALEHOJEMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T20:18:19.540Z"
+    },
+    {
       "id": "0c36bae4-b0bb-479b-989b-402380235ebd",
       "store": "mercadolivre",
       "title": "POTES VIDRO 1040ML COM DIVISÓRIA",
@@ -978,22 +1010,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T00:42:18.113Z"
-    },
-    {
-      "id": "fd9785cc-f260-4b9e-a113-408aac84e4e9",
-      "store": "mercadolivre",
-      "title": "SSD M.2 500GB WD Green SN350 2280",
-      "price": "597,00",
-      "oldPrice": "678,60",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Fk5ssX",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T00:30:32.422Z"
     },
     {
       "id": "5eda3064-b279-435a-8608-0f9018c3995a",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T01:20:31.742Z"
-    },
-    {
-      "id": "96a7ec8a-0182-4772-b564-50d4bb963024",
-      "store": "mercadolivre",
-      "title": "MACAQUINHO FITNESS ALÇAS LARGAS FEMININO",
-      "price": "67,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919011-MLB112817030094_072026-P.webp",
-      "affiliateUrl": "https://meli.la/2be7f8M",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "macacão fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T00:53:03.731Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

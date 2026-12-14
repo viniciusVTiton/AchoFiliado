@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "38da4d11-3bef-43f0-afac-a33113cf5cec",
+      "store": "mercadolivre",
+      "title": "Fone Bluetooth Dobrável Tipo-C",
+      "price": "70,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gr13g1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T16:30:33.294Z"
+    },
+    {
+      "id": "fab56a2e-a4b9-4f1c-ba34-16a814b0e3d8",
+      "store": "mercadolivre",
+      "title": "Cadeira Para Computador Rosa Ergonômica Apoio Lombar 150kg",
+      "price": "435,00",
+      "oldPrice": "880,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_878199-MLB112003702350_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2tPnJv9",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T16:30:01.159Z"
+    },
+    {
       "id": "d7ef1942-8e51-410e-bdae-bbcb4598898c",
       "store": "mercadolivre",
       "title": "GARRAFA TÉRMICA 710ML INOX",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T21:49:57.647Z"
-    },
-    {
-      "id": "25cd4802-fe93-4f3d-a26a-6d419d92655a",
-      "store": "mercadolivre",
-      "title": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha",
-      "price": "417,00",
-      "oldPrice": "497,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.webp",
-      "affiliateUrl": "https://meli.la/17mf5cJ",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T21:35:54.152Z"
-    },
-    {
-      "id": "df6dd77a-944f-4c58-8f0e-f34ee500d0d9",
-      "store": "mercadolivre",
-      "title": "CAFEÍNA 200MG TERMOGÊNICO",
-      "price": "39,00",
-      "oldPrice": "64,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_769651-MLA99596985544_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/13Df7X5",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "termogênico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T21:34:40.331Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "54c7ec2a-859b-47d2-8a1e-92ab585f3216",
+      "store": "mercadolivre",
+      "title": "Mochila Notebook Impermeável",
+      "price": "65,00",
+      "oldPrice": "121,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_879080-MLA123233788651_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fnWdsk",
+      "coupon": "",
+      "couponInfo": "10% (R$ 6,50 de economia) OFF",
+      "category": "mochila executiva",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T00:00:02.628Z"
+    },
+    {
+      "id": "ece41e78-1f11-4900-acb7-05a7c6137162",
+      "store": "mercadolivre",
+      "title": "PERFUME ÁRABE MASCULINO 100ML",
+      "price": "179,00",
+      "oldPrice": "449,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_883855-MLA113719306613_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KDDcPs",
+      "coupon": "MELI21",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "perfume",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-13T23:56:32.653Z"
+    },
+    {
       "id": "bb2f2b4a-f20f-4210-ab79-fd24e494db57",
       "store": "amazon",
       "title": "Tablet Samsung Galaxy Tab A11 + Galaxy Buds Core",
@@ -3173,38 +3205,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T16:46:03.593Z"
-    },
-    {
-      "id": "c6ab5d45-00be-4a98-8fa7-5c302273ee54",
-      "store": "mercadolivre",
-      "title": "Calças Jeans Masculina com Elastano",
-      "price": "82,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_678085-MLB105339968313_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KGcZiL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça jeans",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T16:44:47.345Z"
-    },
-    {
-      "id": "de8b0ce4-a2c4-400c-94f2-c9031aa921e4",
-      "store": "mercadolivre",
-      "title": "Kit Samsung Galaxy A17 + Fone Galaxy Buds Core",
-      "price": "1.258,00",
-      "oldPrice": "1.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2g8kZ1d",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T16:30:47.483Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

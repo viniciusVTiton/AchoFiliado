@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5ce5f613-3bfd-4f28-81d2-0e116bf9d0da",
+      "store": "mercadolivre",
+      "title": "Creatina Integralmédica Monohidratada Hardcore 300g",
+      "price": "34,50",
+      "oldPrice": "79,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_777348-MLA122480290243_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2FaHFmj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T16:45:46.200Z"
+    },
+    {
+      "id": "a17ffdcd-9efa-4a8e-b7af-b82df2945941",
+      "store": "mercadolivre",
+      "title": "Monitor Acer Nitro 23,8\" IPS 144Hz 1ms KG243Y",
+      "price": "486,00",
+      "oldPrice": "807,52",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_777139-MLA99536116310_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2hx327T",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T16:45:16.063Z"
+    },
+    {
       "id": "38da4d11-3bef-43f0-afac-a33113cf5cec",
       "store": "mercadolivre",
       "title": "Fone Bluetooth Dobrável Tipo-C",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T22:05:12.958Z"
-    },
-    {
-      "id": "d25205ad-03cc-481c-9e25-d8f6b512889a",
-      "store": "mercadolivre",
-      "title": "Placa de Vídeo Ninja RTX 2060 Super 8GB",
-      "price": "1.620,00",
-      "oldPrice": "4.071,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_965342-MLB123039971361_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mny414",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T21:51:10.911Z"
-    },
-    {
-      "id": "1185684e-9233-4855-9fab-2aa122420b46",
-      "store": "mercadolivre",
-      "title": "CONJUNTO ACADEMIA FEMININO TOP E SHORT",
-      "price": "63,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1cAj337",
-      "coupon": "",
-      "couponInfo": "R$ 3 OFF OFF",
-      "category": "top esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T21:49:57.647Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
+      "store": "mercadolivre",
+      "title": "SMARTWATCH AURAFIT G12 GPS 3ATM",
+      "price": "228,00",
+      "oldPrice": "419,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-O-smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto.jpg",
+      "affiliateUrl": "https://meli.la/1BVT9YX",
+      "coupon": "ECONOMIZEI",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T21:20:21.467Z"
+    },
+    {
+      "id": "9c3fa82f-56a1-41da-8636-cee91e0cd68f",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Lancer Preta Healer",
+      "price": "423,00",
+      "oldPrice": "1.100,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Zssqf2",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T21:19:21.622Z"
+    },
+    {
       "id": "2b54d018-1c84-474d-9b44-810cd3dcbd76",
       "store": "mercadolivre",
       "title": "MULTI VITAMÍNICO 90 CÁPS DUX",
@@ -368,23 +401,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T18:17:16.489Z"
-    },
-    {
-      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
-      "store": "mercadolivre",
-      "title": "Smartwatch Aurafit G12 GPS 3atm",
-      "price": "228,00",
-      "oldPrice": "419,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BVT9YX",
-      "coupon": "DESCONTOAQUI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "relógio gps",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T18:16:18.044Z"
     },
     {
       "id": "06fade9a-562f-4471-b9f4-0915308b4390",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T20:37:50.981Z"
-    },
-    {
-      "id": "c91b19ab-fcdb-4f5f-9f68-9c201e427532",
-      "store": "mercadolivre",
-      "title": "Suporte Articulado de Mesa ELG F80N para Monitor",
-      "price": "117,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_760778-MLA121600951632_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1YaHeBv",
-      "coupon": "MELHORESOFERTAS",
-      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
-      "category": "suporte para monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T20:29:50.497Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

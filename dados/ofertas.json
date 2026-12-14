@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "da12dede-e546-4038-9ac1-014d479740f1",
+      "store": "amazon",
+      "title": "Acessórios PlayStation (Dualsense, Headset Pulse Elite, Fones Pulse Explore)",
+      "price": "121",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51hXdtrNSoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BVGPWVYL?tag=viniachados0a-20",
+      "coupon": "ACESSORIOS10",
+      "couponInfo": "10% OFF",
+      "category": "acessório para ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T01:00:46.627Z"
+    },
+    {
+      "id": "acc316e1-63fe-451b-82f7-d8e11de8e6b0",
+      "store": "mercadolivre",
+      "title": "Meia Feminina Cano Médio 6 Pares",
+      "price": "56,00",
+      "oldPrice": "167,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_948142-MLB120431631310_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/16eEa4D",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T00:57:34.887Z"
+    },
+    {
       "id": "e8ade12f-e1c4-4353-93f5-167c602a99a9",
       "store": "amazon",
       "title": "Console Nintendo Switch 2",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T18:01:03.140Z"
-    },
-    {
-      "id": "714d4a56-6bea-42c7-8330-c3a6cee952e6",
-      "store": "mercadolivre",
-      "title": "Playstation 5 Slim Com Leitor",
-      "price": "4.799",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_751612-MLB123634035147_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2g69gHK",
-      "coupon": "MELHORESPRECOS",
-      "couponInfo": "R$300 OFF, acima de R$2.699",
-      "category": "videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T17:47:03.414Z"
-    },
-    {
-      "id": "e2d17776-b46f-4af0-b4ef-1d83069406cc",
-      "store": "mercadolivre",
-      "title": "CUECAS BOXER MASCULINO 4 UNIDADES",
-      "price": "72,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_944476-MLB83760989201_042025-P.jpg",
-      "affiliateUrl": "https://meli.la/1rpBuYh",
-      "coupon": "GAMESELLER11",
-      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
-      "category": "cueca boxer",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T17:45:49.459Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

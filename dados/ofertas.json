@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f75f191c-f626-4664-b575-9ccd566a536e",
+      "store": "mercadolivre",
+      "title": "RELÓGIO DIGITAL MASCULINO CASIO",
+      "price": "256,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_613661-MLB79368247808_092024-P.jpg",
+      "affiliateUrl": "https://meli.la/1HrdMRx",
+      "coupon": "A9MELI",
+      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
+      "category": "relógio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T17:01:01.348Z"
+    },
+    {
+      "id": "f885ec73-7d80-460f-8513-2efbb726d4b5",
+      "store": "mercadolivre",
+      "title": "Water Cooler Gamdias Aura Gl360 Lite Preto ARGB",
+      "price": "272,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_830234-MLA84301238818_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/311e2mY",
+      "coupon": "VALEHOJEMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "water cooler",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T17:00:30.369Z"
+    },
+    {
       "id": "5ce5f613-3bfd-4f28-81d2-0e116bf9d0da",
       "store": "mercadolivre",
       "title": "Creatina Integralmédica Monohidratada Hardcore 300g",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T22:20:25.810Z"
-    },
-    {
-      "id": "b5a90a89-1e74-48e5-8c90-a929efbbb279",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Boombox Plus Aiwa 200W",
-      "price": "1.101,00",
-      "oldPrice": "2.600,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_843555-MLA99943173993_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/281RNCC",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T22:06:26.319Z"
-    },
-    {
-      "id": "7bdad1a4-d82d-4812-abfd-c030ee54f1d5",
-      "store": "mercadolivre",
-      "title": "CALÇAS LEGGING CINTURA ALTA FEMININO",
-      "price": "44,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_732051-MLB116198765985_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1W9MAJm",
-      "coupon": "SUPERDESCONTOS",
-      "couponInfo": "",
-      "category": "calça legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T22:05:12.958Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

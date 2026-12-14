@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2b54d018-1c84-474d-9b44-810cd3dcbd76",
+      "store": "mercadolivre",
+      "title": "MULTI VITAMÍNICO 90 CÁPS DUX",
+      "price": "61,00",
+      "oldPrice": "85,41",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_647348-MLA122008455869_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/17a3GoH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T21:05:07.565Z"
+    },
+    {
+      "id": "1399763a-eb92-407c-b578-d6073f8da4d6",
+      "store": "mercadolivre",
+      "title": "Console PlayStation 5 Slim Digital - Bundle Astro Bot + Gran Turismo 7",
+      "price": "4.369,00",
+      "oldPrice": "4.599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789138-MLA92968175729_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1vAuQbK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T21:04:06.083Z"
+    },
+    {
       "id": "6a6b69f5-7c92-47d6-874b-1fedb6220fe2",
       "store": "mercadolivre",
       "title": "CAMISETA TÉRMICA FEMININA UV50",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T20:29:50.497Z"
-    },
-    {
-      "id": "461b6d0e-3ee9-4c20-a234-d27e84a62430",
-      "store": "mercadolivre",
-      "title": "Top Whey 3W Max Titanium 900g",
-      "price": "175,12",
-      "oldPrice": "349,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_896767-MLA114859222237_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FbzR8u",
-      "coupon": "MELHORESOFERTAS",
-      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T20:22:35.457Z"
-    },
-    {
-      "id": "f0802621-3dab-4fc2-9f57-edcebb6f7273",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 60\" P60VIK 4K UHD LED Roku Dolby Audio Wi-Fi HDR10",
-      "price": "2.474,00",
-      "oldPrice": "3.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_749790-MLA114385704722_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1koH8W1",
-      "coupon": "57MELI",
-      "couponInfo": "R$250 OFF, acima de R$1.599",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T20:14:34.883Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

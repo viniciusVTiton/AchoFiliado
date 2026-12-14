@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "26128ee4-3b95-4828-8662-2803eefe1893",
+      "store": "mercadolivre",
+      "title": "PROTEÍNA WHEY 900G",
+      "price": "84,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_908090-MLB123467972053_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1uB75CR",
+      "coupon": "MELICY",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T18:32:31.649Z"
+    },
+    {
+      "id": "03ee853f-3e21-40ea-9ee3-38ad7419e769",
+      "store": "mercadolivre",
+      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android",
+      "price": "175,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_918341-MLA114715055072_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1cfYqSj",
+      "coupon": "MELIASC12",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T18:31:31.667Z"
+    },
+    {
       "id": "9920cade-3695-4f8f-a6b6-15f13d2a0ca1",
       "store": "mercadolivre",
       "title": "CAFÉ LÍNGUA DE GATO 380G",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T23:36:46.420Z"
-    },
-    {
-      "id": "3cf5894e-8c5d-4b88-af35-41e0b93987b9",
-      "store": "amazon",
-      "title": "Cartão Nintendo Switch 2 Samsung microSD Express 256 GB",
-      "price": "353,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51+NEcdWJFL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F3VTCZK8?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cartão microsd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T23:22:42.358Z"
-    },
-    {
-      "id": "9a4feb56-00e4-4940-ba38-cfa41525f925",
-      "store": "mercadolivre",
-      "title": "Protetor Solar Facial FPS60",
-      "price": "64,00",
-      "oldPrice": "98,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690342-MLA120266304738_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2sLkMeF",
-      "coupon": "VERAO20",
-      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
-      "category": "protetor solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T23:21:30.471Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "09bffea6-84f6-4ab1-84f0-147854d84af9",
+      "store": "mercadolivre",
+      "title": "BETA ALANINA 200G 3VS",
+      "price": "24,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_978187-MLA99472533858_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1DzcqgW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T18:47:48.338Z"
+    },
+    {
+      "id": "868ea306-c082-49cf-9110-d8eff9a44798",
+      "store": "mercadolivre",
+      "title": "Torre de Som AIWA T2W-02 2300W",
+      "price": "1.424",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_890923-MLA99524543196_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2frUGFc",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "torre de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T18:46:47.158Z"
+    },
+    {
       "id": "26128ee4-3b95-4828-8662-2803eefe1893",
       "store": "mercadolivre",
       "title": "PROTEÍNA WHEY 900G",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T23:52:01.622Z"
-    },
-    {
-      "id": "35b97cb7-29db-48b8-ada1-0167d037f330",
-      "store": "mercadolivre",
-      "title": "SSD SanDisk 500GB SN3000",
-      "price": "585,00",
-      "oldPrice": "649,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_812511-MLA97274188132_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ovxcFg",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T23:37:59.270Z"
-    },
-    {
-      "id": "35ad3275-3360-4008-abd9-d13669659a7c",
-      "store": "mercadolivre",
-      "title": "TÊNIS MASCULINO RISE UP FILA",
-      "price": "135,00",
-      "oldPrice": "392,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742915-MLB116256276410_092026-P.webp",
-      "affiliateUrl": "https://meli.la/1jN5pMk",
-      "coupon": "GAMESELLER11",
-      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T23:36:46.420Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

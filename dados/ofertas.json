@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "59c2e789-e897-4f96-9735-d28b507e9ba8",
+      "store": "mercadolivre",
+      "title": "Kit 6 Pares Meias Lupo Cano Médio Sport Academia Original",
+      "price": "48,89",
+      "oldPrice": "140,29",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_852229-MLB122807958737_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XEuKgf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T13:12:35.685Z"
+    },
+    {
+      "id": "05188057-96d0-4c08-be2a-981a20e1fb5e",
+      "store": "shopee",
+      "title": "Notebook Gamer Lenovo LOQ IRX9 i5 RTX 3050 512GB",
+      "price": "4.470,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/115Fyg7qHU?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T13:12:20.152Z"
+    },
+    {
       "id": "fa21077a-42f3-4a5c-8c2a-7399a6229abc",
       "store": "mercadolivre",
       "title": "VITAMINA B12 Metilcobalamina - Fórmula com Máxima Pureza e Concentração - 30 Doses",
@@ -3173,38 +3205,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T18:32:49.908Z"
-    },
-    {
-      "id": "da04c49f-b2ed-4fb0-981a-1f1d49fc83e7",
-      "store": "mercadolivre",
-      "title": "HUAWEI WATCH GT 7 Pro 46mm Smart Watch",
-      "price": "1.439,10",
-      "oldPrice": "2.699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_691630-MLA114994439614_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/22FJZdv",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "smartwatch",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T18:31:33.761Z"
-    },
-    {
-      "id": "173cef29-43bd-4fa3-ace7-088d571c5cb3",
-      "store": "shopee",
-      "title": "Mousepad Gamer Grande 90x40 Branco Preto Speed Titorion",
-      "price": "48,00",
-      "oldPrice": "99,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/7pvVfWo9F1?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mousepad",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T18:17:34.017Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

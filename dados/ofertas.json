@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "9920cade-3695-4f8f-a6b6-15f13d2a0ca1",
+      "store": "mercadolivre",
+      "title": "CAFÉ LÍNGUA DE GATO 380G",
+      "price": "146,00",
+      "oldPrice": "226,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_748138-MLA121670658217_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/18BCmNU",
+      "coupon": "MELICY",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "café em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T18:17:16.489Z"
+    },
+    {
+      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
+      "store": "mercadolivre",
+      "title": "Smartwatch Aurafit G12 GPS 3atm",
+      "price": "228,00",
+      "oldPrice": "419,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BVT9YX",
+      "coupon": "DESCONTOAQUI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T18:16:18.044Z"
+    },
+    {
       "id": "06fade9a-562f-4471-b9f4-0915308b4390",
       "store": "mercadolivre",
       "title": "BALANÇA DIGITAL COZINHA 10KG INOX",
@@ -1505,23 +1538,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T18:05:51.109Z"
-    },
-    {
-      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
-      "store": "mercadolivre",
-      "title": "Smartwatch Aurafit G12 GPS 3ATM",
-      "price": "207,00",
-      "oldPrice": "419,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.webp",
-      "affiliateUrl": "https://meli.la/1BVT9YX",
-      "coupon": "DESCONTOAQUI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "relógio gps",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T17:53:33.074Z"
     },
     {
       "id": "7e29f0ff-2098-4943-8694-577a7c3de809",
@@ -3188,22 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T23:21:30.471Z"
-    },
-    {
-      "id": "329c8962-21fe-4e59-ae7f-29b7a25d2c2a",
-      "store": "mercadolivre",
-      "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
-      "price": "312,00",
-      "oldPrice": "389,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ieNGNm",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "placa-mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T23:07:28.334Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

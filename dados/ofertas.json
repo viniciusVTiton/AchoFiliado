@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "470ee999-6c0f-4334-a493-3df76de83c67",
+      "store": "mercadolivre",
+      "title": "CALÇAS JOGGER TACTEL ELASTANO",
+      "price": "60,00",
+      "oldPrice": "112,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ThatrH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jeans",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T14:13:14.638Z"
+    },
+    {
+      "id": "ca457cae-fe8c-4d55-a41c-392ebac7ab74",
+      "store": "amazon",
+      "title": "Smart TV Ambilight 50\" 4K Philips 50PUG8100 2025",
+      "price": "2.188,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPBR8V26?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T14:13:10.351Z"
+    },
+    {
       "id": "a55098fc-de7b-4706-b111-2b69cfcee09c",
       "store": "mercadolivre",
       "title": "HAVAIANAS BRANCA FEMININA",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T19:32:35.411Z"
-    },
-    {
-      "id": "473a7364-e254-4c98-a21b-42da68dbed33",
-      "store": "mercadolivre",
-      "title": "Relógio Smartwatch Bettdow FB050 GPS Amoled",
-      "price": "269,00",
-      "oldPrice": "599,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_984233-MLA105531058053_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1bcDniK",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "relógio gps",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T19:18:34.742Z"
-    },
-    {
-      "id": "75869e55-7cfa-446a-8168-b8619196cf17",
-      "store": "mercadolivre",
-      "title": "MINI MIXER ELÉTRICO 2 EM 1",
-      "price": "17,00",
-      "oldPrice": "49,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_993099-MLA118374430742_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/23qBhTZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mixer elétrico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T19:17:19.935Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

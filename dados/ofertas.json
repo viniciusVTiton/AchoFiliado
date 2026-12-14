@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "629501c8-4af4-4701-8357-4ace7df44bfd",
+      "store": "mercadolivre",
+      "title": "KIT 6 PARES MEIA SOQUETE FEMININA",
+      "price": "32,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FhgaA1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T19:48:50.382Z"
+    },
+    {
+      "id": "edb1ec45-0cbe-44bc-a4fa-ba7eff869a8d",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Havit H2002c+u Usb P2 Drivers 53mm Preto e Roxo",
+      "price": "214,00",
+      "oldPrice": "329,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_795861-MLA99998895275_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ise3u8",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T19:47:50.364Z"
+    },
+    {
       "id": "4b441407-b84b-47c8-934d-908aa6a36e11",
       "store": "mercadolivre",
       "title": "6 PARES MEIAS PUMA CANO MÉDIO ALTO ATOALHADA ACADEMIA SPORT M",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T00:37:46.475Z"
-    },
-    {
-      "id": "2f37471b-82d4-4785-affa-358c026b8028",
-      "store": "amazon",
-      "title": "Roku Streaming Stick HD",
-      "price": "189,00",
-      "oldPrice": "399,00",
-      "image": "https://m.media-amazon.com/images/I/71NIAAVDxML._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FH7LY3R4?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "streaming",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T00:23:42.994Z"
-    },
-    {
-      "id": "5b30a26e-621e-4394-84cb-54bd1d74eb58",
-      "store": "mercadolivre",
-      "title": "PRÉ-TREINO TERMOGÊNICO 300G MELANCIA",
-      "price": "44,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_874204-MLA99607101834_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/29RDhJs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pré treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T00:22:32.204Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

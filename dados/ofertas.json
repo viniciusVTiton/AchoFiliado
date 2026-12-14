@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a55098fc-de7b-4706-b111-2b69cfcee09c",
+      "store": "mercadolivre",
+      "title": "HAVAIANAS BRANCA FEMININA",
+      "price": "33,00",
+      "oldPrice": "64,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_988567-MLB72406048595_102023-P.jpg",
+      "affiliateUrl": "https://meli.la/2CctFa7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T13:58:01.873Z"
+    },
+    {
+      "id": "73ff97d3-3b59-4094-b935-6e32649e6fa0",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 5500 6-Core 3.6GHz",
+      "price": "575,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1q9zP8d",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T13:57:58.230Z"
+    },
+    {
       "id": "01bd6151-d4dd-4027-8c14-41dd12f3bab0",
       "store": "mercadolivre",
       "title": "KIT FIGURINHAS 12 ENVELOPES",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T19:17:19.935Z"
-    },
-    {
-      "id": "bc5b6b0d-0470-4e8f-a56a-d143b4b8d4df",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 65\" QLED Mini LED Quantum 4K UHD Google Wifi Bluetooth",
-      "price": "3.242,00",
-      "oldPrice": "6.699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_658883-MLA110129502465_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2xC2iK4",
-      "coupon": "GBMELI",
-      "couponInfo": "R$230 OFF, acima de R$1.599",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T19:03:19.405Z"
-    },
-    {
-      "id": "6b76ed75-45f5-4792-b98d-3bbe679d0903",
-      "store": "mercadolivre",
-      "title": "BETA ALANINA 500G PURA",
-      "price": "49,00",
-      "oldPrice": "128,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_867993-MLA99549896108_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2BgTrJU",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "beta alanina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T19:02:06.962Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

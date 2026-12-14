@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fa6cf77a-c822-4d97-bbfd-65401f531dad",
+      "store": "mercadolivre",
+      "title": "KIT 3 SHORTS 2 EM 1 MASCULINO",
+      "price": "48,00",
+      "oldPrice": "102,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vB8xAk",
+      "coupon": "OPAECONOMIZEI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T23:37:43.900Z"
+    },
+    {
       "id": "c0ca6ed5-e233-407b-952b-faa7c7c90a6e",
       "store": "mercadolivre",
       "title": "Top Cropped Alta Sustentação Feminino",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T22:09:25.717Z"
-    },
-    {
-      "id": "bef6b48d-210a-44fb-a31c-f102a6c208dc",
-      "store": "mercadolivre",
-      "title": "Monitor LG FHD 24\" 1ms 144Hz",
-      "price": "449,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2W4YbUR",
-      "coupon": "OFERTAHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T22:01:23.006Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

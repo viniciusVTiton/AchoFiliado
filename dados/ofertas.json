@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "421a6f7c-04e2-40d8-abfa-c168d5a49124",
+      "store": "mercadolivre",
+      "title": "BARRA PROTEÍNA 12UNID GROWTH",
+      "price": "28,00",
+      "oldPrice": "76,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729914-MLA107026121777_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NL4xUU",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra de proteína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T23:07:10.162Z"
+    },
+    {
       "id": "3f78d85c-7ec3-4b14-abf4-c5abfa4ade11",
       "store": "mercadolivre",
       "title": "Fonte Cooler Master MWE 750W ATX 3.1 Preto",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T21:54:09.718Z"
-    },
-    {
-      "id": "9c18bb29-e2ca-4544-a525-1d1b710c024d",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",
-      "price": "1.718,00",
-      "oldPrice": "2.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742266-MLA99578794952_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1S5KBce",
-      "coupon": "OFERTAHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T21:46:07.777Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

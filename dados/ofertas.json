@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3f78d85c-7ec3-4b14-abf4-c5abfa4ade11",
+      "store": "mercadolivre",
+      "title": "Fonte Cooler Master MWE 750W ATX 3.1 Preto",
+      "price": "417,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_663942-MLA116503586141_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2jx1LM4",
+      "coupon": "VALEHOJEMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "fonte atx",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T22:59:39.689Z"
+    },
+    {
+      "id": "2e47c947-384f-4572-af01-0883e02e70c5",
+      "store": "mercadolivre",
+      "title": "BETA ALANINA 500G PURA",
+      "price": "41,00",
+      "oldPrice": "128,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_867993-MLA99549896108_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2BgTrJU",
+      "coupon": "OPAECONOMIZEI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "beta alanina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T22:51:56.293Z"
+    },
+    {
       "id": "d131411d-1a79-472e-9903-808cfc861059",
       "store": "amazon",
       "title": "Headphone I2GO Bass 300 Bluetooth",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T21:46:07.777Z"
-    },
-    {
-      "id": "47836bc6-b4f6-4c79-85dd-da1d3187a155",
-      "store": "mercadolivre",
-      "title": "CAMISETAS BÁSICAS MASCULINAS 5 UNIDADES",
-      "price": "49,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_996753-MLB89971829846_082025-P.webp",
-      "affiliateUrl": "https://meli.la/1itg7F9",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T21:38:54.211Z"
-    },
-    {
-      "id": "3187050d-56f6-4526-95c4-4cbc13c27084",
-      "store": "mercadolivre",
-      "title": "Notebook VAIO FE16 AMD Ryzen 3 8GB 256GB 16\" Cinza",
-      "price": "2.416,00",
-      "oldPrice": "2.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_704811-MLA118636981993_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bkNRtL",
-      "coupon": "57MELI",
-      "couponInfo": "R$250 OFF, acima de R$1.599",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T21:30:53.144Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

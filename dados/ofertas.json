@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6fde6ebe-b48d-4bca-9ee3-92082568af3b",
+      "store": "mercadolivre",
+      "title": "Tornozeleira Estabilizadora de Compressão",
+      "price": "34,99",
+      "oldPrice": "79,05",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_760290-MLB110590693660_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/17WdQM6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tornozeleira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T21:50:55.578Z"
+    },
+    {
       "id": "cabbb061-4fb4-4bf2-8f14-5b77326492a6",
       "store": "mercadolivre",
       "title": "MASSAGEADOR PISTOLA ELÉTRICA 127V 220V",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T20:53:06.111Z"
-    },
-    {
-      "id": "87574e0a-bf0c-45f7-822d-bd82739b3ce9",
-      "store": "mercadolivre",
-      "title": "Console Nintendo Switch OLED + Super Mario Bros Wonder + 3M de Assinatura Nintendo Switch Online",
-      "price": "1.626,00",
-      "oldPrice": "2.699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_792185-MLB121692228755_112026-P.webp",
-      "affiliateUrl": "https://meli.la/1oR7Zdt",
-      "coupon": "57MELI",
-      "couponInfo": "R$250 OFF, acima de R$1.599",
-      "category": "videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T20:45:06.134Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

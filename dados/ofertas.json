@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e8ade12f-e1c4-4353-93f5-167c602a99a9",
+      "store": "amazon",
+      "title": "Console Nintendo Switch 2",
+      "price": "3.590",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/714-Fh3ngmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F3GWXLTS?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T00:45:46.170Z"
+    },
+    {
+      "id": "ddc82ac9-8fe7-4c95-ae8d-8dc43466e9ce",
+      "store": "shopee",
+      "title": "Viseira Esportiva Ajustável",
+      "price": "12,95",
+      "oldPrice": "39,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/W8yYFo1MF?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "viseira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T00:42:18.113Z"
+    },
+    {
       "id": "fd9785cc-f260-4b9e-a113-408aac84e4e9",
       "store": "mercadolivre",
       "title": "SSD M.2 500GB WD Green SN350 2280",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T17:45:49.459Z"
-    },
-    {
-      "id": "76ff3ed4-db5c-4b21-be70-f3d677bc7bfb",
-      "store": "mercadolivre",
-      "title": "ESTEIRA ERGOMÉTRICA ELÉTRICA DOBRÁVEL 127/220V",
-      "price": "528,00",
-      "oldPrice": "1.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_773728-MLB116246249633_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/282NCbv",
-      "coupon": "GAMESELLER11",
-      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
-      "category": "esteira ergométrica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T17:30:32.265Z"
-    },
-    {
-      "id": "c4b15028-23ae-419f-9791-47f80c740ccf",
-      "store": "mercadolivre",
-      "title": "MELHORESPRECOS",
-      "price": "2.699",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_759439-MLA121314456322_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1hieXAC",
-      "coupon": "MELHORESPRECOS",
-      "couponInfo": "R$300 OFF, acima de R$2.699",
-      "category": "cupom mercado livre",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T17:16:32.285Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

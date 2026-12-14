@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3e315ebd-472a-4904-9eff-18a060a6ca59",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Gel-Nimbus 27 Feminino",
+      "price": "726,53",
+      "oldPrice": "1.199,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928484-MLB93927841704_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Fi4nHg",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T14:59:00.498Z"
+    },
+    {
+      "id": "c1d945cc-4667-43a1-b89c-43eadc57839c",
+      "store": "mercadolivre",
+      "title": "Mini Compressor Digital Portátil para Pneus",
+      "price": "61,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1QHw7oH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "compressor de ar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T14:58:56.869Z"
+    },
+    {
       "id": "3f3e352b-5af6-4944-9c53-ed24efee3ab2",
       "store": "mercadolivre",
       "title": "SMARTPHONE SAMSUNG 256GB 8GB",
@@ -3174,38 +3206,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T20:04:24.326Z"
-    },
-    {
-      "id": "28aec433-7943-41a0-b9d8-34ae413bb89e",
-      "store": "mercadolivre",
-      "title": "MULTIVITAMÍNICO 60 CÁPS",
-      "price": "24,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_732271-MLB107471121156_032026-P.webp",
-      "affiliateUrl": "https://meli.la/2f5NpWL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "multivitamínico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T20:03:07.457Z"
-    },
-    {
-      "id": "aba0e9c7-3f9d-41b2-9642-7aa4a5a0736d",
-      "store": "mercadolivre",
-      "title": "Caixa De Som Boombox Plus Aiwa",
-      "price": "1.101,00",
-      "oldPrice": "2.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_856396-MLA99996841071_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1vCJNdg",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T19:49:06.986Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

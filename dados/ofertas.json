@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a3552009-f8d2-4a7d-8ec9-9c2c8ada1fe0",
+      "store": "mercadolivre",
+      "title": "Magnésio Treonato",
+      "price": "33,59",
+      "oldPrice": "91,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_944450-MLA113478417300_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Sb1Jzw",
+      "coupon": "OFERTAJA30",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "suplemento em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T17:16:16.344Z"
+    },
+    {
+      "id": "0c1dd19e-735f-4e0d-8f14-dd915da8bba5",
+      "store": "amazon",
+      "title": "Luminária De Emergência 30 LEDS 2W Elgin",
+      "price": "10,90",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41ZC+b6x8ML._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B075X31K7K?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "luminária de emergência",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T17:15:43.559Z"
+    },
+    {
       "id": "f75f191c-f626-4664-b575-9ccd566a536e",
       "store": "mercadolivre",
       "title": "RELÓGIO DIGITAL MASCULINO CASIO",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T22:35:41.338Z"
-    },
-    {
-      "id": "77ada37b-4f66-4020-968a-65bd552a1a95",
-      "store": "mercadolivre",
-      "title": "Smartphone Realme 15T 8/256GB",
-      "price": "1.769,00",
-      "oldPrice": "3.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_974738-MLA97653923753_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1faWPyp",
-      "coupon": "GBMELI",
-      "couponInfo": "R$230 OFF, acima de R$1.599",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T22:21:42.299Z"
-    },
-    {
-      "id": "c4f5a6e8-efd7-4a79-b5fe-af1fcc7107d9",
-      "store": "mercadolivre",
-      "title": "POCHETE FITNESS SLIM 5L UNISSEX",
-      "price": "19,00",
-      "oldPrice": "39,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_880414-MLA100067072531_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2CDPUgm",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pochete fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T22:20:25.810Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

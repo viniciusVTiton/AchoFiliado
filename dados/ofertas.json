@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "aaae0dc0-8b67-46b8-8b83-6913781e2123",
+      "store": "mercadolivre",
+      "title": "SHORT GKD SEM COSTURA FEMININO",
+      "price": "24,00",
+      "oldPrice": "40,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Sm6Cn6",
+      "coupon": "SUPERDESCONTO",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T15:29:32.245Z"
+    },
+    {
+      "id": "4b3a2089-48ca-4e0d-88b2-67234e0344d7",
+      "store": "shopee",
+      "title": "Suporte personalizado GTA VI para controle Dualsense ou Xbox",
+      "price": "17,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mruf4xc9lx5327",
+      "affiliateUrl": "https://s.shopee.com.br/5LEFI3oDBk",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T15:29:28.264Z"
+    },
+    {
       "id": "32eb7876-a8e1-4594-bab0-ab8356a13d8c",
       "store": "mercadolivre",
       "title": "Conjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta",
@@ -3174,38 +3206,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T20:48:53.837Z"
-    },
-    {
-      "id": "de433bda-e03e-410b-8b9d-a085a33ef7aa",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Lancer Preta Healer",
-      "price": "344,00",
-      "oldPrice": "382,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Zssqf2",
-      "coupon": "TECHMELIHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T20:34:52.210Z"
-    },
-    {
-      "id": "bc4d20e8-0990-4e73-ace9-d874c6a00789",
-      "store": "mercadolivre",
-      "title": "KIT CREMES ROSTO CORPO 2UN",
-      "price": "58,00",
-      "oldPrice": "88,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_706365-MLA109551381775_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2639oiG",
-      "coupon": "VERAO20",
-      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
-      "category": "kit skincare",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T20:33:38.703Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

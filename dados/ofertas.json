@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0c36bae4-b0bb-479b-989b-402380235ebd",
+      "store": "mercadolivre",
+      "title": "POTES VIDRO 1040ML COM DIVISÓRIA",
+      "price": "53,00",
+      "oldPrice": "81,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_929213-MLA115998942874_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JUEqbv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pote de vidro",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T20:04:04.271Z"
+    },
+    {
+      "id": "0d4122cb-abc7-4abf-ae1f-e64e5ec1aa06",
+      "store": "mercadolivre",
+      "title": "PROTETORSOLAR",
+      "price": "79,00",
+      "oldPrice": "98,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_869201-MLA96608367971_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Tibew8",
+      "coupon": "",
+      "couponInfo": "15% OFF",
+      "category": "protetor solar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T20:03:04.402Z"
+    },
+    {
       "id": "629501c8-4af4-4701-8357-4ace7df44bfd",
       "store": "mercadolivre",
       "title": "KIT 6 PARES MEIA SOQUETE FEMININA",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T00:53:03.731Z"
-    },
-    {
-      "id": "5be4015f-b94d-43ed-b349-c1017b5dd4e6",
-      "store": "shopee",
-      "title": "Monitor Gamer Curvo AOC AGON 34\" Ultrawide WQHD 180Hz 0,5ms",
-      "price": "1.379,00",
-      "oldPrice": "2.805,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/30qGKpAUD9?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$100 OFF",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T00:38:47.507Z"
-    },
-    {
-      "id": "a17dae50-7f5a-452c-a14c-79c7d6b45fc6",
-      "store": "mercadolivre",
-      "title": "PASTA AMENDOIM INTEGRAL 1KG",
-      "price": "42,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_738150-MLA117461043569_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2NwzVJQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta de amendoim",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T00:37:46.475Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

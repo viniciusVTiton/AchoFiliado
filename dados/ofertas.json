@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
+      "store": "mercadolivre",
+      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+      "price": "19,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2nSHqFU",
+      "coupon": "HORADOCUPOM",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T19:18:21.151Z"
+    },
+    {
+      "id": "38da4d11-3bef-43f0-afac-a33113cf5cec",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Headphone Dapon H02D",
+      "price": "70,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gr13g1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T19:17:18.957Z"
+    },
+    {
       "id": "a6affffb-0ea9-44e6-abd3-79aceac60a2f",
       "store": "mercadolivre",
       "title": "Conjunto Feminino Academia Top E Shorts Poliamida Demillus",
@@ -320,22 +353,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T16:45:16.063Z"
-    },
-    {
-      "id": "38da4d11-3bef-43f0-afac-a33113cf5cec",
-      "store": "mercadolivre",
-      "title": "Fone Bluetooth Dobrável Tipo-C",
-      "price": "70,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2gr13g1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T16:30:33.294Z"
     },
     {
       "id": "fab56a2e-a4b9-4f1c-ba34-16a814b0e3d8",
@@ -3204,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T00:07:15.740Z"
-    },
-    {
-      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
-      "store": "mercadolivre",
-      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-      "price": "22,92",
-      "oldPrice": "59,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2nSHqFU",
-      "coupon": "HORADOCUPOM",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T15:59:01.735Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

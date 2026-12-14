@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c7ee0714-0ec4-4d04-b738-6ffe36a2b8c5",
+      "store": "mercadolivre",
+      "title": "TAURINA 1000MG 60 CÁPSULAS",
+      "price": "27,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_858535-MLA113497815056_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/29s4Bhx",
+      "coupon": "POUPAAGORA35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T22:06:08.330Z"
+    },
+    {
       "id": "6fde6ebe-b48d-4bca-9ee3-92082568af3b",
       "store": "mercadolivre",
       "title": "Tornozeleira Estabilizadora de Compressão",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T21:00:21.505Z"
-    },
-    {
-      "id": "58332e2f-ae3f-47a8-aa20-26cb0facba6a",
-      "store": "mercadolivre",
-      "title": "RELÓGIO ESPORTIVO ALEXA GPS 1.85",
-      "price": "162,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_836884-MLB115889824955_082026-P.webp",
-      "affiliateUrl": "https://meli.la/2U1DNXB",
-      "coupon": "MELHORESOFERTAS",
-      "couponInfo": "12% OFF · a partir de R$129, limitado a R$80",
-      "category": "relógio gps",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T20:53:06.111Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

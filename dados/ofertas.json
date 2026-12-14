@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "06fade9a-562f-4471-b9f4-0915308b4390",
+      "store": "mercadolivre",
+      "title": "BALANÇA DIGITAL COZINHA 10KG INOX",
+      "price": "19,00",
+      "oldPrice": "54,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_934856-MLA115140922057_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1HMt9QT",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T18:02:01.148Z"
+    },
+    {
+      "id": "64b33fef-bf58-4226-b48d-646d55fa76b3",
+      "store": "amazon",
+      "title": "Microfone JBL Quantum Stream Wireless",
+      "price": "340,00",
+      "oldPrice": "599,00",
+      "image": "https://m.media-amazon.com/images/I/61tXFKXjn8L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CVHGG6FG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "microfone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T18:01:14.306Z"
+    },
+    {
       "id": "d991f342-d3df-4c93-948b-8f4d9e86e31a",
       "store": "mercadolivre",
       "title": "MULTIVITAMÍNICO 60 TAB",
@@ -1441,22 +1473,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T18:24:02.209Z"
-    },
-    {
-      "id": "06fade9a-562f-4471-b9f4-0915308b4390",
-      "store": "mercadolivre",
-      "title": "Balança Digital Cozinha 10kg Touch Alta Precisão Portátil",
-      "price": "19,90",
-      "oldPrice": "54,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_934856-MLA115140922057_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1HMt9QT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T18:21:01.989Z"
     },
     {
       "id": "ce69e748-571b-472c-9bed-1a88dd5fc169",
@@ -3188,22 +3204,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T23:07:28.334Z"
-    },
-    {
-      "id": "b5104413-9e08-4cd0-bf4e-33331daf5ece",
-      "store": "mercadolivre",
-      "title": "SHORT VÔLEI MASCULINO GG",
-      "price": "49,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_737591-MLB104880483948_012026-P.webp",
-      "affiliateUrl": "https://meli.la/1ZgsAvS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T23:06:13.845Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "01bd6151-d4dd-4027-8c14-41dd12f3bab0",
+      "store": "mercadolivre",
+      "title": "KIT FIGURINHAS 12 ENVELOPES",
+      "price": "19,00",
+      "oldPrice": "84,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_903022-MLA109894312615_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2xazFRD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "figurinha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T13:42:55.749Z"
+    },
+    {
+      "id": "6d34145d-b796-4878-8cbf-100a2b032f6f",
+      "store": "amazon",
+      "title": "Headset Gamer sem fio Havit Fuxi H7SE",
+      "price": "217,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/718dwZdBSoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GD7PV6K2?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T13:42:53.431Z"
+    },
+    {
       "id": "4d875a97-5397-4fb8-8d41-27e6d8af4e2d",
       "store": "mercadolivre",
       "title": "Saco Protetor Lavagem 5 Unidades",
@@ -3173,22 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T19:02:06.962Z"
-    },
-    {
-      "id": "92d3bf6c-33d3-4226-87eb-03434616a6b5",
-      "store": "amazon",
-      "title": "Filtro de Linha Iclamper Energia 5 Tomadas DPS",
-      "price": "60,00",
-      "oldPrice": "109,00",
-      "image": "https://m.media-amazon.com/images/I/513zBX7OWdL._AC_SL1080_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0D8V17JSG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "filtro de linha",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T18:48:04.446Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

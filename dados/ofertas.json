@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "3f3e352b-5af6-4944-9c53-ed24efee3ab2",
+      "store": "mercadolivre",
+      "title": "SMARTPHONE SAMSUNG 256GB 8GB",
+      "price": "1.298,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1imdQdM",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T14:43:45.966Z"
+    },
+    {
+      "id": "24c20791-676d-4748-a162-abf7515a2fd3",
+      "store": "mercadolivre",
+      "title": "SSD 1TB Western Digital Green SN350 M.2 Azul",
+      "price": "966,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932631-MLA96073227449_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2S1SYCG",
+      "coupon": "VALEHOJEMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T14:43:41.892Z"
+    },
+    {
       "id": "8694dbf2-7961-4ad8-9cbe-e6a0ff41375e",
       "store": "mercadolivre",
       "title": "TÊNIS FEMININO ROSA PRETO",
@@ -15,22 +48,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T14:28:33.461Z"
-    },
-    {
-      "id": "3f3e352b-5af6-4944-9c53-ed24efee3ab2",
-      "store": "mercadolivre",
-      "title": "Kit Samsung Galaxy A17 + Fone Galaxy Buds Core",
-      "price": "1.298,00",
-      "oldPrice": "1.899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1imdQdM",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T14:28:28.172Z"
     },
     {
       "id": "470ee999-6c0f-4334-a493-3df76de83c67",
@@ -3189,22 +3206,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T19:49:06.986Z"
-    },
-    {
-      "id": "f830cb33-d0d7-40c8-8809-c388911ab015",
-      "store": "mercadolivre",
-      "title": "SUTIÃ SEM COSTURA FEMININO LUPO",
-      "price": "34,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907474-MLB94683573128_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1tUvKSe",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "sutiã",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T19:47:53.511Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

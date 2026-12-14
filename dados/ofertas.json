@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fa21077a-42f3-4a5c-8c2a-7399a6229abc",
+      "store": "mercadolivre",
+      "title": "VITAMINA B12 Metilcobalamina - Fórmula com Máxima Pureza e Concentração - 30 Doses",
+      "price": "29,94",
+      "oldPrice": "71,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680174-MLA114764067791_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XYcLvV",
+      "coupon": "CORREQUETEM",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "vitamina b12",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T12:57:25.900Z"
+    },
+    {
       "id": "c33a7516-8769-4686-b528-c9a637ff38b5",
       "store": "mercadolivre",
       "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms GS24F14",
@@ -3189,22 +3205,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T18:17:34.017Z"
-    },
-    {
-      "id": "25b08c36-199a-40d8-bcd7-77d27e66b11e",
-      "store": "mercadolivre",
-      "title": "TOP FEMININO ALTA SUSTENTAÇÃO PUMA",
-      "price": "39,00",
-      "oldPrice": "138,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_899152-MLB113410235826_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1f1ZcxG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T18:16:21.219Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d102cac5-30d7-4be2-afd2-85430aa3223a",
+      "store": "mercadolivre",
+      "title": "SSD Kingston NV3 1TB M.2 2280 NVMe",
+      "price": "920,00",
+      "oldPrice": "1.100,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/2KGVTtT",
+      "coupon": "CONFEREAPROMO",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T00:15:16.743Z"
+    },
+    {
+      "id": "24dbaa02-0341-44eb-a5ea-3602a8e6cc34",
+      "store": "mercadolivre",
+      "title": "CREATINA PÓ 1200G",
+      "price": "76,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_917220-MLB119848214055_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2RtKxjf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T00:11:48.071Z"
+    },
+    {
       "id": "54c7ec2a-859b-47d2-8a1e-92ab585f3216",
       "store": "mercadolivre",
       "title": "Mochila Notebook Impermeável",
@@ -3173,38 +3205,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-11T17:01:16.251Z"
-    },
-    {
-      "id": "30989cfe-1397-4974-a9dc-e7b5b543951f",
-      "store": "mercadolivre",
-      "title": "Ômega 3 240 Cápsulas",
-      "price": "74,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_876329-MLA99502619184_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1vxbdMd",
-      "coupon": "OFERTAVIPML",
-      "couponInfo": "",
-      "category": "ômega 3",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T17:00:01.727Z"
-    },
-    {
-      "id": "ce40b22c-6396-4374-a753-5d5ab4669735",
-      "store": "mercadolivre",
-      "title": "Scott Pilgrim Ex",
-      "price": "231",
-      "oldPrice": "291,10",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_980037-MLA115266293127_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/16XPygX",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "jogo de switch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T16:46:03.593Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

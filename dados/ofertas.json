@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a6affffb-0ea9-44e6-abd3-79aceac60a2f",
+      "store": "mercadolivre",
+      "title": "Conjunto Feminino Academia Top E Shorts Poliamida Demillus",
+      "price": "54,95",
+      "oldPrice": "149,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_938071-MLB114435487146_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1EgGBes",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macacão fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T19:03:05.324Z"
+    },
+    {
+      "id": "58f0d5eb-a9dc-42d8-bcdb-5f4448f2d42b",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Redragon Cragblade H541",
+      "price": "169,00",
+      "oldPrice": "259,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_855642-MLA95702587482_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1pvGmtQ",
+      "coupon": "MELICY",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T19:02:04.811Z"
+    },
+    {
       "id": "09bffea6-84f6-4ab1-84f0-147854d84af9",
       "store": "mercadolivre",
       "title": "BETA ALANINA 200G 3VS",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T00:07:15.740Z"
-    },
-    {
-      "id": "f0701a6c-68cb-4de8-b945-f32e7c353b3a",
-      "store": "mercadolivre",
-      "title": "Notebook Acer Aspire Go 15, Intel Core i5, 8GB RAM, 256GB SSD, Linux 15.3\" FHD",
-      "price": "2.845,00",
-      "oldPrice": "3.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_841838-MLA99932049263_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2NPWe2c",
-      "coupon": "MELHORESPRECOS",
-      "couponInfo": "R$300 OFF, acima de R$2.699",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T23:53:14.725Z"
-    },
-    {
-      "id": "783a3fe6-b245-4074-bac3-f608753ae5d6",
-      "store": "mercadolivre",
-      "title": "KIT SHORTS 2 EM 1 FEMININO",
-      "price": "53,00",
-      "oldPrice": "102,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2vB8xAk",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "short esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T23:52:01.622Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

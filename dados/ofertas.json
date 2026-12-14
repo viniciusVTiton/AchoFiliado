@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8694dbf2-7961-4ad8-9cbe-e6a0ff41375e",
+      "store": "mercadolivre",
+      "title": "TÊNIS FEMININO ROSA PRETO",
+      "price": "359,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662181-MLB105119155362_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QV9436",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T14:28:33.461Z"
+    },
+    {
+      "id": "3f3e352b-5af6-4944-9c53-ed24efee3ab2",
+      "store": "mercadolivre",
+      "title": "Kit Samsung Galaxy A17 + Fone Galaxy Buds Core",
+      "price": "1.298,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1imdQdM",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T14:28:28.172Z"
+    },
+    {
       "id": "470ee999-6c0f-4334-a493-3df76de83c67",
       "store": "mercadolivre",
       "title": "CALÇAS JOGGER TACTEL ELASTANO",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T19:47:53.511Z"
-    },
-    {
-      "id": "ca247d18-ab33-4bc6-a333-b8b403642b45",
-      "store": "mercadolivre",
-      "title": "Fonte Mancer Thunder 500W Bronze Preto",
-      "price": "201,00",
-      "oldPrice": "458,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_751867-MLA99514777726_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Huc4jR",
-      "coupon": "APROVEITAHJ",
-      "couponInfo": "10% OFF · acima de R$199",
-      "category": "fonte de alimentação",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T19:33:51.321Z"
-    },
-    {
-      "id": "08b3eac8-9565-48cd-b2bb-c0abf7b3ffbe",
-      "store": "mercadolivre",
-      "title": "KIT SKINCARE SENSÍVEL COM FPS 60",
-      "price": "78,00",
-      "oldPrice": "137,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_761257-MLA108807654621_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2zzRsKH",
-      "coupon": "VERAO20",
-      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
-      "category": "kit skincare",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T19:32:35.411Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

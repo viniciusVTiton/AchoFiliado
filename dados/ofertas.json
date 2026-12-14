@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "658b7c29-e2a8-436a-ab8f-a03ef1d68c8b",
+      "store": "mercadolivre",
+      "title": "JAQUETAS CORTA VENTO UNISSEX",
+      "price": "70,00",
+      "oldPrice": "208,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1r5Qi5P",
+      "coupon": "BOMDEMAIS25",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "jaqueta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T17:31:33.740Z"
+    },
+    {
+      "id": "826f5089-68b5-4475-aca9-bc7da9d408b2",
+      "store": "mercadolivre",
+      "title": "Caixa De Som Britânia Bluetooth RMS BCX4601 350W",
+      "price": "302,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_646726-MLA96882538671_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/22ZTcme",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T17:30:45.554Z"
+    },
+    {
       "id": "a3552009-f8d2-4a7d-8ec9-9c2c8ada1fe0",
       "store": "mercadolivre",
       "title": "Magnésio Treonato",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T22:50:57.796Z"
-    },
-    {
-      "id": "7df2eb73-100e-44d1-93a6-2f33c2701c51",
-      "store": "mercadolivre",
-      "title": "Samsung Smartwatch Galaxy Fit3",
-      "price": "179,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/135LLT1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio gps",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T22:36:57.324Z"
-    },
-    {
-      "id": "3c1e7fef-bf66-4a06-859e-7be040ad8ba9",
-      "store": "mercadolivre",
-      "title": "ANTITRANSPIRANTE DESODORANTE 2 UNIDADES",
-      "price": "54,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_898302-MLA99826467967_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ptpCHq",
-      "coupon": "VERAO20",
-      "couponInfo": "20% OFF · acima de R$19,99, limitado a R$50",
-      "category": "desodorante",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T22:35:41.338Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

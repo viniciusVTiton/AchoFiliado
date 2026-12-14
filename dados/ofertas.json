@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4b441407-b84b-47c8-934d-908aa6a36e11",
+      "store": "mercadolivre",
+      "title": "6 PARES MEIAS PUMA CANO MÉDIO ALTO ATOALHADA ACADEMIA SPORT M",
+      "price": "48,00",
+      "oldPrice": "170,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_720199-MLB116655968171_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qrpMyo",
+      "coupon": "GARIMPEI",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "meia de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T19:33:34.692Z"
+    },
+    {
+      "id": "d557ac2d-c628-467e-b3c0-474eb97fc6ee",
+      "store": "mercadolivre",
+      "title": "Samsung Smart TV 50\" Mini LED 4K",
+      "price": "2.255,00",
+      "oldPrice": "3.627,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_633218-MLB122943426655_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2naH21K",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T19:32:36.080Z"
+    },
+    {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
       "store": "mercadolivre",
       "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T00:22:32.204Z"
-    },
-    {
-      "id": "299a87da-f8af-41e8-b1ac-a21eb0b6a401",
-      "store": "shopee",
-      "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB Recarregável",
-      "price": "170,00",
-      "oldPrice": "294,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/8fUd39xRFF?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T00:08:29.576Z"
-    },
-    {
-      "id": "add54280-7209-4a6f-b529-8553922fc789",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G",
-      "price": "123,00",
-      "oldPrice": "279,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_617786-MLA100000347809_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2jJD2zv",
-      "coupon": "VIDASAUDAVEL",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T00:07:15.740Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3b11c22e-caf8-42b7-9255-623a06732a76",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 300G ADAPTOGEN",
+      "price": "52,00",
+      "oldPrice": "118,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639132-MLA92051244101_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2kFHbmk",
+      "coupon": "OPAECONOMIZEI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "pre treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T20:34:35.198Z"
+    },
+    {
+      "id": "32e268cf-255e-48f9-bdf8-3c7389a4e2fc",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 5700X OEM Sem Cooler",
+      "price": "1.150,00",
+      "oldPrice": "1.581,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1eH5eH3",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T20:33:36.321Z"
+    },
+    {
       "id": "8c523322-07af-4a0e-8b9d-6bce34834f7f",
       "store": "mercadolivre",
       "title": "TÊNIS CASUAL MASCULINO UNISSEX KAPPA",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T19:59:32.852Z"
-    },
-    {
-      "id": "890f41c4-e3d1-4759-9d00-4f1ecf3f8d3d",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy Buds3 FE",
-      "price": "485,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699738-MLA95961641421_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Hw1zbc",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T01:35:37.485Z"
-    },
-    {
-      "id": "ac4c8371-b3c1-4b8a-9256-c6e675f5b96f",
-      "store": "amazon",
-      "title": "Controle sem fio DualSense Edição Limitada Black: Ghost of Yōtei",
-      "price": "489,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71-EyqzJmNL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G154TXGX?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T01:20:31.742Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

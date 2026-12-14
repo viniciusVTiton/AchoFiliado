@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6a6b69f5-7c92-47d6-874b-1fedb6220fe2",
+      "store": "mercadolivre",
+      "title": "CAMISETA TÉRMICA FEMININA UV50",
+      "price": "69,00",
+      "oldPrice": "225,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_755485-MLB116714524527_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dgCuWY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T20:49:52.441Z"
+    },
+    {
+      "id": "9f1cfd92-a965-426c-803f-3392e57a7ca0",
+      "store": "amazon",
+      "title": "Suporte Vertical ANNSKIN para PS5 FAT, PS5 Slim ou PRO",
+      "price": "46,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61vXUZD8eBL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CTQ6V17N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "acessório para ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T20:48:50.238Z"
+    },
+    {
       "id": "3b11c22e-caf8-42b7-9255-623a06732a76",
       "store": "mercadolivre",
       "title": "PRÉ TREINO 300G ADAPTOGEN",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T20:14:34.883Z"
-    },
-    {
-      "id": "df33087b-129e-44cb-a76d-0dfe874c29c1",
-      "store": "mercadolivre",
-      "title": "CALÇAS JEANS MASCULINA 3 UNIDADES ELASTANO",
-      "price": "105,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_723695-MLB91226456692_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/1mhkhpq",
-      "coupon": "MODA1212",
-      "couponInfo": "",
-      "category": "calça jeans",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T20:07:28.668Z"
-    },
-    {
-      "id": "70549e18-7d8a-4a03-ae3b-7d4fc1a3d46b",
-      "store": "amazon",
-      "title": "Galaxy SmartTag2 (Pacote Unitário)",
-      "price": "150,00",
-      "oldPrice": "349,00",
-      "image": "https://m.media-amazon.com/images/I/41YWoh4H3bL._AC_SL1080_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0156Q085O?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "rastreador bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T19:59:32.852Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

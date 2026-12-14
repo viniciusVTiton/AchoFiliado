@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d991f342-d3df-4c93-948b-8f4d9e86e31a",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO 60 TAB",
+      "price": "39,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733247-MLA99604073708_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1XBt5uY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T17:46:45.988Z"
+    },
+    {
+      "id": "2fdede27-1d35-4ddd-867f-d30e2b690485",
+      "store": "amazon",
+      "title": "Teclado Gamer Redragon Netherbane RGB - K521-RGB - Preto",
+      "price": "109",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71oevbiISHL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DP7NDDQJ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T17:46:00.402Z"
+    },
+    {
       "id": "658b7c29-e2a8-436a-ab8f-a03ef1d68c8b",
       "store": "mercadolivre",
       "title": "JAQUETAS CORTA VENTO UNISSEX",
@@ -3172,39 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T23:06:13.845Z"
-    },
-    {
-      "id": "1f6a3bb9-7519-49a4-adcc-dfab61f0a7c0",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Sem Fio TWS Philips",
-      "price": "96,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_918148-MLA99934729459_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2rikH5P",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T22:52:13.018Z"
-    },
-    {
-      "id": "865a9925-2a52-4afc-9e07-48715ae2cf20",
-      "store": "mercadolivre",
-      "title": "Óculos Oakley Radar EV Path Prizm",
-      "price": "655,77",
-      "oldPrice": "1.360,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_939931-MLA108655542180_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mcEyFq",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T22:50:57.796Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

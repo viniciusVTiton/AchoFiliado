@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d131411d-1a79-472e-9903-808cfc861059",
+      "store": "amazon",
+      "title": "Headphone I2GO Bass 300 Bluetooth",
+      "price": "79,00",
+      "oldPrice": "149,00",
+      "image": "https://m.media-amazon.com/images/I/61lg3DwB7zL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T22:44:37.562Z"
+    },
+    {
+      "id": "34fd414c-d949-447f-b39d-a01f7ed7767e",
+      "store": "mercadolivre",
+      "title": "MOCHILA IMPERMEÁVEL 30-42L",
+      "price": "65,00",
+      "oldPrice": "216,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SkEr2x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T22:36:38.946Z"
+    },
+    {
       "id": "c6074eda-1883-4117-b956-13639ddad139",
       "store": "amazon",
       "title": "PlayStation 5 Edição Digital – Edição Limitada Marvel's Wolverine",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T21:30:53.144Z"
-    },
-    {
-      "id": "e221e575-0cc4-493a-b9b2-c6eb30dd6d9f",
-      "store": "mercadolivre",
-      "title": "TÊNIS UNISSEX CORRIDA CONFORTO",
-      "price": "111,00",
-      "oldPrice": "259,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_802382-MLB117165413363_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mL3bXS",
-      "coupon": "MODAMELI15",
-      "couponInfo": "15% OFF · acima de R$59, limitado a R$15",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T21:23:40.428Z"
-    },
-    {
-      "id": "af379eff-2216-42f6-b772-2cb41d637657",
-      "store": "mercadolivre",
-      "title": "Placa de Vídeo PowerColor RX 9060 XT Reaper 16GB GDDR6",
-      "price": "4.199,00",
-      "oldPrice": "6.455,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_945424-MLA86954553079_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/2U6pVcm",
-      "coupon": "TECHPRACASA",
-      "couponInfo": "R$300 OFF, acima de R$2.799",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T21:15:36.914Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "32eb7876-a8e1-4594-bab0-ab8356a13d8c",
+      "store": "mercadolivre",
+      "title": "Conjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta",
+      "price": "36,10",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_834187-MLA115817400423_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/316Tx73",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T15:14:17.184Z"
+    },
+    {
+      "id": "cbbbf56d-2e59-454f-8996-dbb90329e954",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 Preto",
+      "price": "1.499,00",
+      "oldPrice": "2.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_616237-MLB92317046029_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2CBDQjz",
+      "coupon": "VALEHOJEMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T15:14:13.838Z"
+    },
+    {
       "id": "3e315ebd-472a-4904-9eff-18a060a6ca59",
       "store": "mercadolivre",
       "title": "Tênis Asics Gel-Nimbus 27 Feminino",
@@ -3174,38 +3206,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T20:33:38.703Z"
-    },
-    {
-      "id": "ea4ad6c4-7292-4b2a-b6dd-7a2f6797cee7",
-      "store": "mercadolivre",
-      "title": "Kit Starlink Mini Internet Via Satélite Antena Mini E Roteador",
-      "price": "338,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_906463-MLA118742749100_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/239V6ke",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "roteador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T20:19:38.348Z"
-    },
-    {
-      "id": "5d59a30e-9414-4db3-ab58-e2f1a8480c82",
-      "store": "mercadolivre",
-      "title": "Teclado Mecânico Aula F75 RGB",
-      "price": "268,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_843447-MLA99995615829_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ChsHre",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "teclado mecânico",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T20:04:24.326Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

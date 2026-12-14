@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f2e1b936-9f66-41f8-a956-813cad557c59",
+      "store": "mercadolivre",
+      "title": "CAMISETA BÁSICA MASCULINA SLIM KOENIG",
+      "price": "24,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_797538-MLB98163310072_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1m2mi1i",
+      "coupon": "GARIMPEI",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T15:44:45.280Z"
+    },
+    {
+      "id": "fed24536-33ba-4423-a550-271b41348b6b",
+      "store": "amazon",
+      "title": "Carregador Original de iPhone Apple USB-C 20W",
+      "price": "129,00",
+      "oldPrice": "219,00",
+      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T15:44:41.602Z"
+    },
+    {
       "id": "aaae0dc0-8b67-46b8-8b83-6913781e2123",
       "store": "mercadolivre",
       "title": "SHORT GKD SEM COSTURA FEMININO",
@@ -3173,39 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T21:04:08.215Z"
-    },
-    {
-      "id": "328ff6b4-3e25-4003-bfe8-9e274011ea7c",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Portátil 15.6 1080p FHD IPS",
-      "price": "286,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.webp",
-      "affiliateUrl": "https://meli.la/1u8cBfJ",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T20:50:07.657Z"
-    },
-    {
-      "id": "f6bcfb8e-e2aa-4101-897f-266f6eca3782",
-      "store": "mercadolivre",
-      "title": "POWER BANK 20.000MAH 22.5W",
-      "price": "71,00",
-      "oldPrice": "120,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_853504-MLA113906530845_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DExGvH",
-      "coupon": "GAMESELLER11",
-      "couponInfo": "20% OFF · acima de R$79, limitado a R$150",
-      "category": "powerbank",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T20:48:53.837Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

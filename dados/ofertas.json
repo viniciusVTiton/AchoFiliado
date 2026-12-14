@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1f0ccc09-c628-4d1c-b91b-36f439a80f42",
+      "store": "mercadolivre",
+      "title": "Braçadeira Esportiva para Celular",
+      "price": "29,00",
+      "oldPrice": "54,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997829-MLB110080460714_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1na6iBA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "braçadeira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-14T16:00:01.813Z"
+    },
+    {
+      "id": "74111b1b-7a96-4fb6-a8b4-cf29245941e8",
+      "store": "mercadolivre",
+      "title": "Fone de ouvido sem fio Redragon H510-PRO preto",
+      "price": "272,00",
+      "oldPrice": "366,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1w6bqSW",
+      "coupon": "CORREAQUI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-14T15:59:43.696Z"
+    },
+    {
       "id": "f2e1b936-9f66-41f8-a956-813cad557c59",
       "store": "mercadolivre",
       "title": "CAMISETA BÁSICA MASCULINA SLIM KOENIG",
@@ -3173,38 +3205,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-11T21:19:24.303Z"
-    },
-    {
-      "id": "ae41f3d6-25f0-4d6a-a3a5-87f931907397",
-      "store": "mercadolivre",
-      "title": "Water Cooler MSI MAG CoreLiquid A12 360 ARGB",
-      "price": "284,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875629-MLA84217866904_052025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ZwofHv",
-      "coupon": "FXMELIMAIS",
-      "couponInfo": "20% OFF · acima de R$249",
-      "category": "water cooler",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-11T21:05:23.196Z"
-    },
-    {
-      "id": "012206d6-66cb-4404-b2f6-0d664fedd2b8",
-      "store": "mercadolivre",
-      "title": "Viseira Esportiva Feminina Ajustável",
-      "price": "21,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_817154-MLA95837317007_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2HANKLt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "viseira esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-11T21:04:08.215Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

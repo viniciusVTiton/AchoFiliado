@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9d00a90e-8759-42fa-87bb-a5ba79f3e738",
+      "store": "mercadolivre",
+      "title": "Tênis adidas Supernova Stride 2 Masculino",
+      "price": "453,95",
+      "oldPrice": "799,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728071-MLB115443362677_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/17j1nGw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T11:46:46.205Z"
+    },
+    {
+      "id": "1ecb1c15-23a7-44ea-a3a1-8cc62a31bc55",
+      "store": "amazon",
+      "title": "Apple iPhone 17 Pro 1TB - Laranja",
+      "price": "8.834,00",
+      "oldPrice": "14.499,00",
+      "image": "https://m.media-amazon.com/images/I/41uMcSPiYAL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FQHX64GT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T11:45:28.140Z"
+    },
+    {
       "id": "92e65dfb-1e04-4434-9757-6afe8e30d49e",
       "store": "mercadolivre",
       "title": "TÊNIS FEMININO ESPORTIVO VILI",
@@ -3188,39 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T00:49:14.588Z"
-    },
-    {
-      "id": "497afdb1-9318-429d-b48d-488ed5caf24b",
-      "store": "mercadolivre",
-      "title": "Garrafa Térmica Stanley Quick Flip Rose Quartz 710ml",
-      "price": "139,90",
-      "oldPrice": "289,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_870255-MLA118974286879_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1WykWKs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "garrafa térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T00:41:58.127Z"
-    },
-    {
-      "id": "483b7611-ce6d-4c8c-860e-f0b444dc7a6c",
-      "store": "mercadolivre",
-      "title": "Smartwatch HUAWEI Band 10",
-      "price": "173,00",
-      "oldPrice": "359,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_772291-MLA100008466405_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2RzWAzU",
-      "coupon": "CORREAGORA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
-      "category": "smartwatch",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T00:33:57.774Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

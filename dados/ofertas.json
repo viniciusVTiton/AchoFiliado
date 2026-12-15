@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ce641a32-53fc-463d-9801-a7461369f084",
+      "store": "mercadolivre",
+      "title": "HEADSET BLUETOOTH 60H REPRODUÇÃO",
+      "price": "199,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_989110-MLA99554368722_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2hM2Mvn",
+      "coupon": "Z2MELI",
+      "couponInfo": "25% OFF",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T19:24:31.328Z"
+    },
+    {
+      "id": "d17087ff-aa95-4735-8a10-ef9196f18724",
+      "store": "amazon",
+      "title": "Apple iPhone 17e 256 GB Preto",
+      "price": "4.349,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41aApj0ACOL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTRWMZWZ?tag=viniachados0a-20",
+      "coupon": "150OFF",
+      "couponInfo": "R$ 150 OFF",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T19:22:14.345Z"
+    },
+    {
       "id": "f5d96f8d-853c-4cd0-9803-ae0129dcfc81",
       "store": "mercadolivre",
       "title": "Tênis Corrida Unissex Kappa",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T18:39:18.691Z"
-    },
-    {
-      "id": "8693c660-21a7-4cb5-ac3f-a32e03d8af62",
-      "store": "mercadolivre",
-      "title": "CORTINA BLACKOUT 2 80X2 30",
-      "price": "61,90",
-      "oldPrice": "69,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_652290-MLB77868683480_072024-P.jpg",
-      "affiliateUrl": "https://meli.la/26dxhe3",
-      "coupon": "MELIOFF18",
-      "couponInfo": "18% OFF · limitado a R$500",
-      "category": "cortina blackout",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T18:36:18.958Z"
-    },
-    {
-      "id": "673729cf-7959-49df-9496-e5d47090e4a4",
-      "store": "mercadolivre",
-      "title": "Notebook Gamer Acer Nitro V16 ANV16-I31-58MM I5 210H 8GB 512GB RTX 5060",
-      "price": "6.639,00",
-      "oldPrice": "9.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_660704-MLA122462448705_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2jo6h7b",
-      "coupon": "MELIS0",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T18:24:02.209Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

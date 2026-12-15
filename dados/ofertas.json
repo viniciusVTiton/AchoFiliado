@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9b31a5ab-76b1-4b82-a4fd-adb17ee3f761",
+      "store": "mercadolivre",
+      "title": "KIT CABIDES ADULTO 50 UNIDADES",
+      "price": "29,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_878093-MLA117972500644_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PUNaDS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cabide",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T14:19:19.837Z"
+    },
+    {
+      "id": "7f1a100c-85fb-40ac-b56d-17644e087ce7",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 9600X",
+      "price": "1.299",
+      "oldPrice": "1.419",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_663745-MLA99988664359_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2hQxXuK",
+      "coupon": "VALEPROMOS",
+      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T14:17:35.095Z"
+    },
+    {
       "id": "6eaa2c07-0619-4229-80f5-d12291625e23",
       "store": "mercadolivre",
       "title": "CALÇA JOGGER TACTEL MASCULINA",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T13:00:21.751Z"
-    },
-    {
-      "id": "a9ee4183-46ac-4c77-ba6a-7547575bbcea",
-      "store": "mercadolivre",
-      "title": "Porteiro Residencial IPR 1010 Intelbras",
-      "price": "118,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_741752-MLA108925322094_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/26hqU2t",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "porteiro residencial",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T12:50:52.238Z"
-    },
-    {
-      "id": "55dd3a08-8959-4665-ac75-5ed3d11ec6ee",
-      "store": "mercadolivre",
-      "title": "Óculos de Sol Fotocromático Esportivo | CORRIDA | escurece no sol",
-      "price": "51,99",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973712-MLB118161623099_092026-P.webp",
-      "affiliateUrl": "https://meli.la/2o7hjZN",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T12:45:07.715Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

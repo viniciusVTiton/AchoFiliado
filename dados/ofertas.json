@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "82f6ed34-26ce-4fbd-b766-1c54a3049267",
+      "store": "mercadolivre",
+      "title": "SHAMPOO + CONDICIONADOR + MÁSC 200G",
+      "price": "134,00",
+      "oldPrice": "363,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673144-MLA108702726957_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RaWNB7",
+      "coupon": "",
+      "couponInfo": "12% OFF",
+      "category": "kit de cabelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T23:28:37.540Z"
+    },
+    {
       "id": "488a718b-e916-428a-8888-3093c61ff859",
       "store": "mercadolivre",
       "title": "Mochila Esportiva Defender",
@@ -3204,23 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T22:11:57.558Z"
-    },
-    {
-      "id": "ef3d1103-e892-4c67-bb18-59d50c49219f",
-      "store": "mercadolivre",
-      "title": "ANTENA STARLINK MINI PORTÁTIL",
-      "price": "372,00",
-      "oldPrice": "777,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_723890-MLA116327497310_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/11BUmMx",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "kit de internet",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T22:09:42.812Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

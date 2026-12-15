@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "173be79e-10f2-4717-b4d3-5da5534c81b8",
+      "store": "mercadolivre",
+      "title": "BARRA PROTEINADA OVOMALTINE 12UND",
+      "price": "84,00",
+      "oldPrice": "154,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729089-MLA99448469320_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/13em4kY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra de proteína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T21:41:50.202Z"
+    },
+    {
+      "id": "21d62cee-8359-44ae-90ff-eaaff6729f2a",
+      "store": "mercadolivre",
+      "title": "Mesa Gamer Madesa 9409 - Branco",
+      "price": "339,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_954019-MLB43250391927_082020-P.jpg",
+      "affiliateUrl": "https://meli.la/1o2pU68",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T21:39:51.956Z"
+    },
+    {
       "id": "523af05d-b022-42d1-976d-aaaa2358bb68",
       "store": "mercadolivre",
       "title": "BASTÃO CORPORAL 20G UNISSEX",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T20:56:09.008Z"
-    },
-    {
-      "id": "9bdecf3c-0722-495b-937f-a1ac01ec6cdf",
-      "store": "mercadolivre",
-      "title": "Lanterna de Cabeça LED Recarregável | CORRIDA | treino no escuro",
-      "price": "57,99",
-      "oldPrice": "99,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_663744-MLB92716546805_092025-P.webp",
-      "affiliateUrl": "https://meli.la/1VGLTB1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "lanterna de cabeça",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T20:53:25.637Z"
-    },
-    {
-      "id": "846d5053-6863-45a3-bfa3-49f7abdbbafd",
-      "store": "amazon",
-      "title": "Fone de Ouvido Soundcore by Anker P20i",
-      "price": "84,00",
-      "oldPrice": "249,00",
-      "image": "https://m.media-amazon.com/images/I/51ZCYgJNdsL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BTYCJXBK?tag=viniachados0a-20",
-      "coupon": "15OFFELETRO",
-      "couponInfo": "15% OFF",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T20:41:08.507Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

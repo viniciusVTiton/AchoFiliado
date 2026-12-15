@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e5223648-3419-4b79-818f-e2ccd621c86e",
+      "store": "mercadolivre",
+      "title": "TOP BASIC FEMININO NEW HORIZON",
+      "price": "44,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_862279-MLB109033193642_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2yHVMYY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T15:05:07.854Z"
+    },
+    {
+      "id": "cb489ba2-4e9a-4deb-b9be-d1de8b841fb9",
+      "store": "mercadolivre",
+      "title": "Monitor AOC B30 21.5\" Full HD 120Hz Preto",
+      "price": "366,00",
+      "oldPrice": "849,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/26p2KAb",
+      "coupon": "MELI8R",
+      "couponInfo": "8% OFF · 8% (R$ 29,28 de economia) OFF",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T15:03:23.775Z"
+    },
+    {
       "id": "f39fabe7-f019-4f81-9aaa-7f9c79d3703a",
       "store": "mercadolivre",
       "title": "Smartphone 5G 128GB 6GB",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T13:36:39.348Z"
-    },
-    {
-      "id": "5b26e5b0-66de-4af9-bb2b-6914d698a383",
-      "store": "mercadolivre",
-      "title": "PERFUME MASCULINO 125ML ULTRA MALE",
-      "price": "512,00",
-      "oldPrice": "829,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_864355-MLA93961726265_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2W8S9mw",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "perfume",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T13:30:52.760Z"
-    },
-    {
-      "id": "ede23079-f93f-4af3-85f2-a8fb465c1949",
-      "store": "mercadolivre",
-      "title": "Fone Bluetooth 5.4 Sem Fio TWS Kaidi KD780",
-      "price": "38,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_827212-MLB104466894488_012026-P.webp",
-      "affiliateUrl": "https://meli.la/1T5aCwo",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T13:21:22.375Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8eeba0c6-2e6e-4ba5-8e83-41c28af8e24b",
+      "store": "mercadolivre",
+      "title": "BONÉ CORRIDA ULTRA LEVE",
+      "price": "48,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_936527-MLB114272522416_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1g5WYyw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T20:56:05.015Z"
+    },
+    {
+      "id": "8d853384-9cbc-49ab-aedd-da38e2a125ac",
+      "store": "amazon",
+      "title": "Caixa de Som Portátil JBL Flip 7 Bluetooth",
+      "price": "589",
+      "oldPrice": "829",
+      "image": "https://m.media-amazon.com/images/I/61-TXy6sRTL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F7TCD2JQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T20:54:00.563Z"
+    },
+    {
       "id": "3916c577-91f1-47b4-a72b-2a230dfd5ec4",
       "store": "mercadolivre",
       "title": "VITAMINA D 120 CAPS",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T20:07:42.399Z"
-    },
-    {
-      "id": "2f88b80e-6426-4f89-a944-87d708220cb8",
-      "store": "shopee",
-      "title": "Escrivaninha Industrial 120cm Mesa Computador Home Office",
-      "price": "139,00",
-      "oldPrice": "253,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/2BHCDc9PWU?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T19:55:25.526Z"
-    },
-    {
-      "id": "8ebc954c-9142-45cb-ba59-74a9b176ddeb",
-      "store": "mercadolivre",
-      "title": "GU Energy Gel Caixa 24 Sachês",
-      "price": "227,97",
-      "oldPrice": "319,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_780688-MLA98629540265_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Gafy6M",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de carboidrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T19:52:31.746Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

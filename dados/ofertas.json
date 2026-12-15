@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "523af05d-b022-42d1-976d-aaaa2358bb68",
+      "store": "mercadolivre",
+      "title": "BASTÃO CORPORAL 20G UNISSEX",
+      "price": "39,00",
+      "oldPrice": "72,55",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_886139-MLA109231960004_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1T1riSB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bastão corporal",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T21:26:33.662Z"
+    },
+    {
+      "id": "3050ce0b-f9cf-49aa-a4f7-290c0fd27cf8",
+      "store": "mercadolivre",
+      "title": "Fone De Ouvido Bluetooth Sem Fio",
+      "price": "62,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_726599-MLA121974942703_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fgSZzm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T21:24:42.515Z"
+    },
+    {
       "id": "b71e762f-70df-44e4-8f13-19a475a6a207",
       "store": "mercadolivre",
       "title": "PRÉ TREINO 300G ABACAXI",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T20:41:08.507Z"
-    },
-    {
-      "id": "44a8bf90-9d89-469a-bc5b-f282c2908c41",
-      "store": "mercadolivre",
-      "title": "BERMUDA SARJA MASCULINA COM LYCRA",
-      "price": "45,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_654783-MLB81201592224_122024-P.jpg",
-      "affiliateUrl": "https://meli.la/1iTEo4B",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "bermuda",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T20:38:11.847Z"
-    },
-    {
-      "id": "3b28a006-7e25-4b6e-a8f0-f121ff4874b8",
-      "store": "shopee",
-      "title": "Gabinete Gamer Pichau Atom Mini-Tower Lateral Vidro 1 Fan Preto",
-      "price": "148,00",
-      "oldPrice": "251,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/8VBFnLh2wi?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$15 OFF",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T20:25:55.860Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

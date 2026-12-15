@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4bcb3f91-91ac-494e-bf96-2a4b22bd610f",
+      "store": "mercadolivre",
+      "title": "JBL Partybox Encore Essential 2",
+      "price": "1.064",
+      "oldPrice": "1.120,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_761749-MLB110311307674_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2LZQjjA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T02:00:12.643Z"
+    },
+    {
       "id": "53a89e95-e7b7-4a71-9ec7-fa6506d0c3ad",
       "store": "shopee",
       "title": "Mouse X11 Sem Fio Gamer Preto e Branco",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T23:40:57.916Z"
-    },
-    {
-      "id": "24d1ca75-a641-4b9e-aae9-01fc467a8917",
-      "store": "amazon",
-      "title": "Controle PlayStation DualSense Edição Limitada Adamantium",
-      "price": "391,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/615fs1JkutL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF1XHJ4X?tag=viniachados0a-20",
-      "coupon": "ACESSORIOS10",
-      "couponInfo": "10% (R$ 39,10 de economia) OFF",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T23:32:55.554Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

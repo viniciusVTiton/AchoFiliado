@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "ebf055b9-7725-43bb-b59e-b65442303758",
+      "store": "mercadolivre",
+      "title": "Tablet Positivo Vision TAB 7 Octa-Core 3GB RAM 64GB Preto",
+      "price": "395,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_656533-MLA111594960631_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/26dFM6S",
+      "coupon": "MELI8R",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "tablet",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T13:01:17.299Z"
+    },
+    {
       "id": "fa069cba-1fad-4d66-998d-e82c530ccbac",
       "store": "mercadolivre",
       "title": "Caixa de Som Bluetooth 210W JBL",
@@ -31,22 +48,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T12:46:01.956Z"
-    },
-    {
-      "id": "ebf055b9-7725-43bb-b59e-b65442303758",
-      "store": "mercadolivre",
-      "title": "TABLET 7\" ANDROID 14",
-      "price": "395,00",
-      "oldPrice": "699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_656533-MLA111594960631_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/26dFM6S",
-      "coupon": "MELI8R",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "tablet",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T12:32:31.498Z"
     },
     {
       "id": "a888e0b6-4f29-413e-bf80-d9f7dcaf283c",

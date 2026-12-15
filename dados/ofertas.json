@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5c7cd49f-30cd-499f-b6a8-96ec8c801935",
+      "store": "mercadolivre",
+      "title": "BICICLETA ARO 29 21 VEL AÇO",
+      "price": "589,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_872071-MLB91746760832_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2WPNNPk",
+      "coupon": "MELI8R",
+      "couponInfo": "",
+      "category": "bicicleta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T15:35:40.114Z"
+    },
+    {
+      "id": "a86fd481-5760-4a13-99fb-654d663b9630",
+      "store": "mercadolivre",
+      "title": "Smart TV LG Pro 50'' 4K Ultra HD",
+      "price": "2.042,00",
+      "oldPrice": "3.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_976988-MLA121224480752_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/11rCypz",
+      "coupon": "VEMAGORA",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T15:33:53.195Z"
+    },
+    {
       "id": "d4df74af-2211-41bc-8d8c-d132ce1bd104",
       "store": "mercadolivre",
       "title": "FONE USB-C APPLE",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T14:01:23.775Z"
-    },
-    {
-      "id": "ebcbc1e5-5108-425e-b990-e1a53dd44393",
-      "store": "mercadolivre",
-      "title": "Suporte Articulado para Monitor Zinnia Nimbo 110 Preto",
-      "price": "104,00",
-      "oldPrice": "115,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_696266-MLA97205822349_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2mhWNo3",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "suporte para monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T13:51:54.384Z"
-    },
-    {
-      "id": "8c2b928d-1b05-4e9f-84ab-42f277c0d4ed",
-      "store": "mercadolivre",
-      "title": "VITAMINA B12 60UN",
-      "price": "22,00",
-      "oldPrice": "42,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_745981-MLA100089582957_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1f5JXrh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "vitamina b12",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T13:46:08.093Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

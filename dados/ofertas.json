@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "53a89e95-e7b7-4a71-9ec7-fa6506d0c3ad",
+      "store": "shopee",
+      "title": "Mouse X11 Sem Fio Gamer Preto e Branco",
+      "price": "95,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6L6n6hY7uy?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T00:54:28.635Z"
+    },
+    {
+      "id": "f67593a0-6d92-439a-9151-465a4e51acba",
+      "store": "mercadolivre",
+      "title": "Cinto Porta Número para Corrida | PROVA | sem alfinete",
+      "price": "19,00",
+      "oldPrice": "31,67",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_668514-MLB101090636021_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1cq9gEc",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cinto de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T00:54:00.971Z"
+    },
+    {
       "id": "2dd04329-5b64-4261-b92f-ad5d399f7ed0",
       "store": "mercadolivre",
       "title": "Tablet Vaio TL10 4GB 128GB Octa-Core Tela 10.4\" 2K",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T23:32:55.554Z"
-    },
-    {
-      "id": "6020f19f-140e-4169-850b-b64d3d52345c",
-      "store": "mercadolivre",
-      "title": "Placa-mãe Asus Prime B550M-A",
-      "price": "487,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_635642-MLB123491207337_122026-P.webp",
-      "affiliateUrl": "https://meli.la/2tEDjnh",
-      "coupon": "CCMELI",
-      "couponInfo": "",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T23:17:41.317Z"
-    },
-    {
-      "id": "5e5c830d-a77f-4f1d-8a63-4232453eec7c",
-      "store": "mercadolivre",
-      "title": "BALANÇA DIGITAL BIOIMPEDÂNCIA BLUETOOTH",
-      "price": "23,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_748851-MLA114016338498_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1miZH2f",
-      "coupon": "ACHEIOFF",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "balança digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T23:10:25.362Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

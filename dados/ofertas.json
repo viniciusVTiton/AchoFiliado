@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e633d069-88a6-4fb5-977e-6f3e22c7c586",
+      "store": "amazon",
+      "title": "Games PlayStation 5 em oferta (Amazon)",
+      "price": "108",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81mzJEK4pWL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B08SSC2GHR?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T11:00:11.580Z"
+    },
+    {
       "id": "1e208c43-8c33-43dc-848e-a19bde27584a",
       "store": "amazon",
       "title": "Headset Gamer JBL Quantum 100M2",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T23:56:14.558Z"
-    },
-    {
-      "id": "9f106740-5890-4906-bf1d-525220c6c027",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Ergonômica Dunamis Preta",
-      "price": "461,00",
-      "oldPrice": "512,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_797994-MLA115782693417_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2MscshM",
-      "coupon": "OFERTAHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T23:48:12.877Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

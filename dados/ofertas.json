@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "59c2e789-e897-4f96-9735-d28b507e9ba8",
+      "store": "mercadolivre",
+      "title": "KIT 6 PARES MEIAS CANO MÉDIO",
+      "price": "48,00",
+      "oldPrice": "140,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_948101-MLB112022668667_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XEuKgf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T13:48:50.453Z"
+    },
+    {
+      "id": "d4df74af-2211-41bc-8d8c-d132ce1bd104",
+      "store": "mercadolivre",
+      "title": "Apple EarPods Fone de Ouvido USB-C",
+      "price": "157,00",
+      "oldPrice": "339,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/26XWWUX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T13:47:04.211Z"
+    },
+    {
       "id": "29842c12-5153-4aeb-b7be-47d40cde7b4c",
       "store": "mercadolivre",
       "title": "ÔMEGA 3 120 CAPS",
@@ -1701,22 +1733,6 @@
       "addedAt": "2026-12-14T13:27:38.823Z"
     },
     {
-      "id": "59c2e789-e897-4f96-9735-d28b507e9ba8",
-      "store": "mercadolivre",
-      "title": "Kit 6 Pares Meias Lupo Cano Médio Sport Academia Original",
-      "price": "48,89",
-      "oldPrice": "140,29",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_852229-MLB122807958737_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XEuKgf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T13:12:35.685Z"
-    },
-    {
       "id": "05188057-96d0-4c08-be2a-981a20e1fb5e",
       "store": "shopee",
       "title": "Notebook Gamer Lenovo LOQ IRX9 i5 RTX 3050 512GB",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T12:29:50.668Z"
-    },
-    {
-      "id": "364b5811-2bee-495e-9616-23449d33fc1c",
-      "store": "mercadolivre",
-      "title": "Cadeira Presidente Ergonômica Mesh Preto HomeNow",
-      "price": "340,00",
-      "oldPrice": "659,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_651752-MLA95643261450_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1C2JVWr",
-      "coupon": "MELI8T",
-      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T12:20:20.386Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "58ae9d0c-2ab7-4299-9cc0-0638233370f5",
+      "store": "mercadolivre",
+      "title": "KIT PROTEÇÃO FACIAL 60ML",
+      "price": "82,00",
+      "oldPrice": "118,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_780688-MLA110475281681_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PY6vh1",
+      "coupon": "PROTETORSOLAR",
+      "couponInfo": "15% OFF · acima de R$79, limitado a R$20",
+      "category": "protetor solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T17:52:56.746Z"
+    },
+    {
+      "id": "8530e9f4-a426-43ef-9c21-9250ba6fa09f",
+      "store": "shopee",
+      "title": "Mouse Attack Shark X11 Tri-Mode",
+      "price": "170,00",
+      "oldPrice": "264,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/115HshmMhj?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T17:50:57.278Z"
+    },
+    {
       "id": "cb9e2bb4-5438-4d49-857f-5303afd640fa",
       "store": "mercadolivre",
       "title": "CREATINA CÁPSULA 120UN",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T16:34:02.004Z"
-    },
-    {
-      "id": "03374680-bc14-4ebc-bc00-0d61cf435cf8",
-      "store": "shopee",
-      "title": "Kit Starlink Mini X – Internet via Satélite com Antena Mini e Roteador Wi-Fi 6",
-      "price": "303,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/1qeLaYBMIc?lp=aff",
-      "coupon": "70OFFN01212",
-      "couponInfo": "",
-      "category": "roteador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T16:24:58.773Z"
-    },
-    {
-      "id": "ac49e068-47e4-4f74-a84b-a6b85e381cde",
-      "store": "mercadolivre",
-      "title": "MALA VIAGEM 10KG RODAS 360°",
-      "price": "199,00",
-      "oldPrice": "339,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997365-MLB120021998021_102026-P.webp",
-      "affiliateUrl": "https://meli.la/2dN1nNP",
-      "coupon": "JRMELI",
-      "couponInfo": "15% OFF · acima de R$159, limitado a R$40",
-      "category": "mala de viagem",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T16:18:44.883Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

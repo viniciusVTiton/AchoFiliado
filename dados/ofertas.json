@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "faaf6509-37fd-40b8-aa98-177a7badda6c",
+      "store": "mercadolivre",
+      "title": "Eletrólito Ocean Drop com Vitaminas 180 g sabor limão",
+      "price": "16,90",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_830077-MLA99954405399_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1uCSbhR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólito em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T12:02:00.739Z"
+    },
+    {
+      "id": "fe36ad77-fa04-4907-837e-ab5c11360fdf",
+      "store": "amazon",
+      "title": "Apple iPhone 15 128 GB",
+      "price": "3.499,00",
+      "oldPrice": "5.999,00",
+      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T12:00:28.618Z"
+    },
+    {
       "id": "9d00a90e-8759-42fa-87bb-a5ba79f3e738",
       "store": "mercadolivre",
       "title": "Tênis adidas Supernova Stride 2 Masculino",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T01:19:32.111Z"
-    },
-    {
-      "id": "0d670d22-e857-4f40-850a-657e764f1297",
-      "store": "amazon",
-      "title": "Fone de Ouvido Sem Fio PlayStation PULSE Explore - Midnight Black",
-      "price": "674,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51rqNXGTmjL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DSWMD7R5?tag=viniachados0a-20",
-      "coupon": "ACESSORIOS10",
-      "couponInfo": "10% OFF",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T01:04:27.139Z"
-    },
-    {
-      "id": "45d73c04-e6cd-47ab-8395-f428dff5e496",
-      "store": "mercadolivre",
-      "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lith",
-      "price": "98,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.webp",
-      "affiliateUrl": "https://meli.la/32qGsPG",
-      "coupon": "CORREAGORA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
-      "category": "parafusadeira",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T00:49:14.588Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

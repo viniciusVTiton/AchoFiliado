@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fa069cba-1fad-4d66-998d-e82c530ccbac",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Bluetooth 210W JBL",
+      "price": "2.096,00",
+      "oldPrice": "2.466,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_946596-MLA118535144431_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1KjJWYv",
+      "coupon": "MELI8R",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "caixa de som bluetooth",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T12:47:47.238Z"
+    },
+    {
+      "id": "2d1d9556-29aa-4318-bed3-19f1fb0c90d7",
+      "store": "mercadolivre",
+      "title": "Amazon Alexa Show 5 3ª Geração",
+      "price": "589,00",
+      "oldPrice": "819,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_876529-MLA111154245448_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2FUUFyL",
+      "coupon": "MELI8R",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "assistente de voz",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T12:46:01.956Z"
+    },
+    {
       "id": "ebf055b9-7725-43bb-b59e-b65442303758",
       "store": "mercadolivre",
       "title": "TABLET 7\" ANDROID 14",
@@ -3187,38 +3219,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T02:51:04.107Z"
-    },
-    {
-      "id": "ee7bdd7c-bf45-47cd-8ca5-6a8a58eab040",
-      "store": "amazon",
-      "title": "Hisense Ar Condicionado Split Inverter 12000 BTUs Wifi",
-      "price": "1.598",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51piic43GNL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G4R4QZM5?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ar-condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T02:35:46.295Z"
-    },
-    {
-      "id": "b1e1830c-8a4e-4977-aef8-a76cd8c18414",
-      "store": "shopee",
-      "title": "Console Nintendo Switch Bundle Super Mario Bros",
-      "price": "1.471,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/2LabFTjLC4",
-      "coupon": "",
-      "couponInfo": "R$100 OFF",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T02:20:34.590Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

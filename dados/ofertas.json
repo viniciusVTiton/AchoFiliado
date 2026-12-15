@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "37c768e8-4e9e-4ea1-b172-b949246099d4",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING COMPRESSÃO FEMININA",
+      "price": "101,00",
+      "oldPrice": "228,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_971787-MLB119735418090_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1xbxxrv",
+      "coupon": "Z2MELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T18:23:30.814Z"
+    },
+    {
+      "id": "d92bf915-8e1c-47b8-a87a-3334cb68515b",
+      "store": "mercadolivre",
+      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
+      "price": "183,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_862139-MLB110193148671_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1f4RPDS",
+      "coupon": "Z2MELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T18:21:29.146Z"
+    },
+    {
       "id": "244d3531-3b33-414f-9bce-e274338aa3e0",
       "store": "mercadolivre",
       "title": "CREATINA MONOHIDRATADA 1KG",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T17:07:58.039Z"
-    },
-    {
-      "id": "38b0473e-4987-4c08-908a-990b1c094d5d",
-      "store": "mercadolivre",
-      "title": "Bermuda Térmica Masculina Anti Assadura | CORRIDA | com bolso",
-      "price": "41,22",
-      "oldPrice": "139,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_901243-MLB122187040943_112026-P.webp",
-      "affiliateUrl": "https://meli.la/2f9AaV5",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T17:04:36.942Z"
-    },
-    {
-      "id": "5a338d75-d1ba-41f7-8280-5086cd19b2b3",
-      "store": "mercadolivre",
-      "title": "TÊNIS KAPPA GALAXY MASCULINO FEMININO",
-      "price": "83,00",
-      "oldPrice": "169,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_808109-MLB113427177563_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2mxK5hG",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T16:49:17.256Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

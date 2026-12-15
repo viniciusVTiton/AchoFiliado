@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "23176ed0-f7fa-4e16-936f-c8a6393d72d1",
+      "store": "mercadolivre",
+      "title": "TOP SELENE FITNESS FEMININO SEM COSTURA",
+      "price": "29,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_645923-MLB108883766099_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1zPFMji",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T16:21:26.936Z"
+    },
+    {
+      "id": "04d6346d-1fff-4830-966b-b1270d3a85e9",
+      "store": "mercadolivre",
+      "title": "Mesa Camping Dobrável Portátil Alumínio",
+      "price": "68,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_965196-MLA114422648828_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1x7ZmnB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de camping",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T16:19:38.951Z"
+    },
+    {
       "id": "d6f2e4a9-21de-497d-8e58-d0def4d3ccc0",
       "store": "mercadolivre",
       "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T14:47:10.145Z"
-    },
-    {
-      "id": "8125238c-b178-4408-8021-ea467d05dece",
-      "store": "shopee",
-      "title": "Monitor Gamer MSI MAG 275QF 27\" WQHD",
-      "price": "1.062,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/9KkMOxwAIS?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$100 OFF",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T14:37:42.126Z"
-    },
-    {
-      "id": "8cf75b65-0874-4851-aa55-cad077fa40cd",
-      "store": "mercadolivre",
-      "title": "Chinelo Masculino Anatômico Havaianas",
-      "price": "59,00",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_975790-MLB88008731382_072025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dXBwNP",
-      "coupon": "VESTIDOSMELI",
-      "couponInfo": "15% OFF · acima de R$59, limitado a R$15",
-      "category": "chinelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T14:31:56.178Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

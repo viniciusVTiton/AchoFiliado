@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6eaa2c07-0619-4229-80f5-d12291625e23",
+      "store": "mercadolivre",
+      "title": "CALÇA JOGGER TACTEL MASCULINA",
+      "price": "33,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_677190-MLB117751376771_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1EHzCkL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T14:04:06.137Z"
+    },
+    {
+      "id": "4f7d0e7c-b90e-4c00-936b-2dffd0a9a366",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil 20.000mAh Bahrein Power Bank",
+      "price": "65,00",
+      "oldPrice": "108,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653528-MLA105019441520_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1X1HoG6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T14:02:19.701Z"
+    },
+    {
       "id": "59c2e789-e897-4f96-9735-d28b507e9ba8",
       "store": "mercadolivre",
       "title": "KIT 6 PARES MEIAS CANO MÉDIO",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T12:45:07.715Z"
-    },
-    {
-      "id": "5be3aa1f-a0dc-4340-9aee-a9042051340d",
-      "store": "mercadolivre",
-      "title": "Cadeira Presidente Ergonômica Cinza Columbus",
-      "price": "295,00",
-      "oldPrice": "589,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_905570-MLA95700627584_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2wxFnN7",
-      "coupon": "MELI8T",
-      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T12:35:37.327Z"
-    },
-    {
-      "id": "76749c43-bf23-4533-80f4-0fa2f9b7a60b",
-      "store": "mercadolivre",
-      "title": "MOCHILA ESPORTIVA PRETO",
-      "price": "63,00",
-      "oldPrice": "160,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_731976-MLA99546704608_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1WQdi44",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T12:29:50.668Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

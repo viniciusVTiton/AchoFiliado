@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ebf055b9-7725-43bb-b59e-b65442303758",
+      "store": "mercadolivre",
+      "title": "TABLET 7\" ANDROID 14",
+      "price": "395,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_656533-MLA111594960631_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/26dFM6S",
+      "coupon": "MELI8R",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "tablet",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T12:32:31.498Z"
+    },
+    {
+      "id": "a888e0b6-4f29-413e-bf80-d9f7dcaf283c",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Acer Nitro KG240Y 23.8\" FHD 240Hz IPS",
+      "price": "641,00",
+      "oldPrice": "1.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_767084-MLA116705734366_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2WrWq31",
+      "coupon": "VALEPROMOS",
+      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T12:30:46.542Z"
+    },
+    {
       "id": "7787751e-964d-436d-a97a-7d296a702a6b",
       "store": "mercadolivre",
       "title": "Óculos Esportivo UV400 Ciclismo",
@@ -3187,39 +3219,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T02:20:34.590Z"
-    },
-    {
-      "id": "e215e86e-9dbc-4636-8810-9612ef28562a",
-      "store": "shopee",
-      "title": "Volante Logitech G920 Driving Force para Xbox Series X|S, Xbox One e PC",
-      "price": "1.379,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
-      "affiliateUrl": "https://s.shopee.com.br/1gKuRCm9LE",
-      "coupon": "",
-      "couponInfo": "R$100 OFF",
-      "category": "volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T02:05:17.568Z"
-    },
-    {
-      "id": "278a4b2b-3360-4d9f-9fb2-2a1a8df84bc9",
-      "store": "mercadolivre",
-      "title": "Smartphone Samsung Galaxy A37 5G 128GB",
-      "price": "1.185,00",
-      "oldPrice": "3.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_882194-MLA109667569006_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1KPxhuA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "celular",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T01:50:01.516Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

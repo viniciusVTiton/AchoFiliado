@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "932680e9-d716-4f85-be7c-bdca587022ca",
+      "store": "mercadolivre",
+      "title": "Relógio Amazfit Active 2 GPS integrado",
+      "price": "680,79",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_912087-MLA93456881773_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1bDGG5k",
+      "coupon": "VALEPROMOS",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "relógio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T13:18:19.260Z"
+    },
+    {
+      "id": "e399beec-43fc-4655-b6f6-0f31a47380b8",
+      "store": "mercadolivre",
+      "title": "Soundbar JBL Cinema 2.1 HDMI ARC Bluetooth 110W",
+      "price": "690,00",
+      "oldPrice": "1.262,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_656047-MLA102762309536_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2C4gcgB",
+      "coupon": "VEMAGORA",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "soundbar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T13:16:32.892Z"
+    },
+    {
       "id": "7fc197bb-4bb9-487a-8cc4-8d87d422e9a9",
       "store": "mercadolivre",
       "title": "CAMISETAS RAGLAN UV DRY FIT",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T12:05:06.368Z"
-    },
-    {
-      "id": "5d83b62a-9c59-4c7a-a8a2-ca5c85938bc6",
-      "store": "mercadolivre",
-      "title": "Meia Lupo de Corrida Kit 2 Pares | LUPO | antibolha",
-      "price": "48,89",
-      "oldPrice": "71,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_988135-MLB121004830101_112026-P.webp",
-      "affiliateUrl": "https://meli.la/2H32wxT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T11:59:21.819Z"
-    },
-    {
-      "id": "1f4ba7cc-42eb-4b76-a8b8-84651e285e58",
-      "store": "mercadolivre",
-      "title": "iPhone Air 256 GB",
-      "price": "5.414,00",
-      "oldPrice": "10.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_954667-MLA96869549629_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1gQLs9z",
-      "coupon": "DESCONTABF300",
-      "couponInfo": "R$300 OFF, acima de R$301",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T11:00:02.943Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "d4df74af-2211-41bc-8d8c-d132ce1bd104",
+      "store": "mercadolivre",
+      "title": "FONE USB-C APPLE",
+      "price": "157,00",
+      "oldPrice": "339,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/26XWWUX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T15:20:23.145Z"
+    },
+    {
+      "id": "3a15bf6a-32c5-42d8-a883-e0fc1ce936c6",
+      "store": "mercadolivre",
+      "title": "Filtro de Linha 6 Tomadas Extensão 1m",
+      "price": "18,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685971-MLA95634606208_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Rh8xdo",
+      "coupon": "OPAECONOMIZEI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "filtro de linha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T15:18:37.376Z"
+    },
+    {
       "id": "e5223648-3419-4b79-818f-e2ccd621c86e",
       "store": "mercadolivre",
       "title": "TOP BASIC FEMININO NEW HORIZON",
@@ -175,22 +208,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T13:48:50.453Z"
-    },
-    {
-      "id": "d4df74af-2211-41bc-8d8c-d132ce1bd104",
-      "store": "mercadolivre",
-      "title": "Apple EarPods Fone de Ouvido USB-C",
-      "price": "157,00",
-      "oldPrice": "339,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/26XWWUX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T13:47:04.211Z"
     },
     {
       "id": "29842c12-5153-4aeb-b7be-47d40cde7b4c",
@@ -3204,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T13:46:08.093Z"
-    },
-    {
-      "id": "85ac1b39-3a7f-4b79-88e8-8cec26ff2e3a",
-      "store": "mercadolivre",
-      "title": "Luminária LED RGB Regulável Preto 12V",
-      "price": "78,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.webp",
-      "affiliateUrl": "https://meli.la/1rqnK7C",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "luminária led",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T13:36:39.348Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

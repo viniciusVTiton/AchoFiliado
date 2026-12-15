@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b71e762f-70df-44e4-8f13-19a475a6a207",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 300G ABACAXI",
+      "price": "98,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_945354-MLA113252646868_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2f6KTn7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pre treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T21:11:18.839Z"
+    },
+    {
+      "id": "aa8041ee-8997-4647-b456-a57ac1b41f41",
+      "store": "mercadolivre",
+      "title": "Playstation 4 Slim Sony +1 Jogo a sua escolha (recondicionado)",
+      "price": "1.989",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_649885-MLB122287121893_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ds3Paf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T21:09:06.264Z"
+    },
+    {
       "id": "8eeba0c6-2e6e-4ba5-8e83-41c28af8e24b",
       "store": "mercadolivre",
       "title": "BONÉ CORRIDA ULTRA LEVE",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T20:25:55.860Z"
-    },
-    {
-      "id": "c34ed2de-ceef-4897-8175-0a92d558b4ed",
-      "store": "mercadolivre",
-      "title": "SMARTPHONE 12GB RAM 6500 MAH",
-      "price": "789,00",
-      "oldPrice": "1.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_606528-MLA113734671240_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/19LQjg4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T20:22:57.296Z"
-    },
-    {
-      "id": "87fd2fda-820d-4cb6-ac83-6bfa091d2605",
-      "store": "mercadolivre",
-      "title": "Pre treino Égide 300g Max Titanium Sabor Frutas vermelhas Suplemento Alimentar",
-      "price": "97,51",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_648417-MLA113252966538_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2W7Agy8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pre treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T20:07:42.399Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "95352c81-1a09-41f4-8230-a74a560b0b4a",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol HB Presto Graphene",
+      "price": "445,00",
+      "oldPrice": "720,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_985968-MLA99600354932_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1upwZX2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T22:42:52.156Z"
+    },
+    {
       "id": "1a8ed2f2-bf40-4699-9157-7ae9f3aabeb7",
       "store": "mercadolivre",
       "title": "KIT POTES 750ML PLÁSTICO",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T21:41:28.171Z"
-    },
-    {
-      "id": "61016c37-16f2-4bc3-aa65-bff81bdc5ad2",
-      "store": "mercadolivre",
-      "title": "VITAMINA D3 K2 60 CÁPS",
-      "price": "31,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_687399-MLA123670734943_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Z6NfK8",
-      "coupon": "MELIGARANTE35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "vitamina d3",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T21:39:12.384Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

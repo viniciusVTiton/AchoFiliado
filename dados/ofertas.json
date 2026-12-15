@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1e208c43-8c33-43dc-848e-a19bde27584a",
+      "store": "amazon",
+      "title": "Headset Gamer JBL Quantum 100M2",
+      "price": "148,00",
+      "oldPrice": "219,00",
+      "image": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_SL1486_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0D6NLHV8N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T02:15:24.788Z"
+    },
+    {
       "id": "4bcb3f91-91ac-494e-bf96-2a4b22bd610f",
       "store": "mercadolivre",
       "title": "JBL Partybox Encore Essential 2",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-12T23:48:12.877Z"
-    },
-    {
-      "id": "b071c023-484f-43a0-98b1-0bb25ae2e158",
-      "store": "shopee",
-      "title": "Par Disco De Deslizamento Slide Funcional Pilates Abdominal Deslizante MBfit",
-      "price": "20,99",
-      "oldPrice": "36,19",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/5AumRj5Fpk?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "disco deslizante",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T23:40:57.916Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

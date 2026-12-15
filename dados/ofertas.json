@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fbda008c-cb14-4688-a3dc-cc85cbe2edde",
+      "store": "mercadolivre",
+      "title": "TERMOGÊNICO 120 CAPS 210MG",
+      "price": "34,00",
+      "oldPrice": "70,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_775206-MLA99638334974_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1YqzYv3",
+      "coupon": "OPAECONOMIZEI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T21:57:04.396Z"
+    },
+    {
+      "id": "3de0d19d-6ed4-4d41-ad40-f9f6bcc23609",
+      "store": "amazon",
+      "title": "Apple EarPods USB-C",
+      "price": "146,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51oMc4XRaaL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DDCWX1NX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T21:55:05.331Z"
+    },
+    {
       "id": "173be79e-10f2-4717-b4d3-5da5534c81b8",
       "store": "mercadolivre",
       "title": "BARRA PROTEINADA OVOMALTINE 12UND",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T21:11:12.412Z"
-    },
-    {
-      "id": "12ace6ee-3f72-43b7-a644-82536ca176aa",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN CHOCOLATE 1KG",
-      "price": "125,00",
-      "oldPrice": "429,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_633870-MLA120087942107_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2iUHaek",
-      "coupon": "EQUILIBRIOML",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T21:08:42.441Z"
-    },
-    {
-      "id": "bb121876-6700-4ab5-88b1-149e729d87d1",
-      "store": "amazon",
-      "title": "Controle sem fio PlayStation Dualshock 4",
-      "price": "199,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61kwdPH8+xL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07FN1MZBH?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T20:56:09.008Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d6f2e4a9-21de-497d-8e58-d0def4d3ccc0",
+      "store": "mercadolivre",
+      "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
+      "price": "99,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RhHUEY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T16:06:11.136Z"
+    },
+    {
+      "id": "06308e36-90e8-44a0-994e-b7b69cc01f68",
+      "store": "amazon",
+      "title": "Apple iPhone 16e 128GB",
+      "price": "3.035,00",
+      "oldPrice": "5.740,00",
+      "image": "https://m.media-amazon.com/images/I/412RWxKFt8L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR7GNWJ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T16:04:22.565Z"
+    },
+    {
       "id": "6130ef42-a126-473b-81a4-bd61ce9298e8",
       "store": "mercadolivre",
       "title": "KIT BERMUDA CAMISETA DRY MASCULINO",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T14:31:56.178Z"
-    },
-    {
-      "id": "be22aef9-c3f3-44e6-a22a-86a968c6e6b3",
-      "store": "amazon",
-      "title": "Galaxy Buds Core",
-      "price": "173,00",
-      "oldPrice": "399,00",
-      "image": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP8KDP36?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T14:22:23.826Z"
-    },
-    {
-      "id": "1eaddde3-a6ac-4f4d-9586-10d04528c80f",
-      "store": "mercadolivre",
-      "title": "KIT PRESENTE CUIDE-SE BEM 4 ITENS",
-      "price": "125,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_841571-MLB119844249009_102026-P.webp",
-      "affiliateUrl": "https://meli.la/1HKW2ip",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "kit de presente",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T14:16:40.222Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

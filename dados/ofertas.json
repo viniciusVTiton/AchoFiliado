@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5a4f538c-ec15-4e4f-9ac5-df2ce92a91f2",
+      "store": "mercadolivre",
+      "title": "GEL NITRATO 30G UNISSEX",
+      "price": "93,00",
+      "oldPrice": "127,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_714662-MLA117192832312_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1QDLCcv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de nitrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T22:58:11.650Z"
+    },
+    {
       "id": "95352c81-1a09-41f4-8230-a74a560b0b4a",
       "store": "mercadolivre",
       "title": "Óculos de Sol HB Presto Graphene",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T21:54:30.280Z"
-    },
-    {
-      "id": "8132b1cf-b4aa-485d-94b8-5c08dba83285",
-      "store": "mercadolivre",
-      "title": "SSD M.2 1TB SanDisk Plus NVMe 2280",
-      "price": "938,00",
-      "oldPrice": "1.019,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1dmyqqS",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T21:41:28.171Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

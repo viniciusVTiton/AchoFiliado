@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3916c577-91f1-47b4-a72b-2a230dfd5ec4",
+      "store": "mercadolivre",
+      "title": "VITAMINA D 120 CAPS",
+      "price": "38,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_700082-MLA111894430024_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ojYCy9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "vitamina d3",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T20:40:46.988Z"
+    },
+    {
+      "id": "f318aefe-3927-4657-99a9-a8421fc84391",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Lancer Preta e Branca Healer",
+      "price": "339",
+      "oldPrice": "899",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2M3BX5o",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T20:38:47.012Z"
+    },
+    {
       "id": "8d7e79a2-e2c4-4e3f-85ae-ef53dac9edfd",
       "store": "shopee",
       "title": "Kit 2 Blusas Femininas Dry Fit para Treino",
@@ -3143,22 +3175,6 @@
       "addedAt": "2026-12-13T20:22:57.296Z"
     },
     {
-      "id": "f318aefe-3927-4657-99a9-a8421fc84391",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Lancer Preta e Branca Healer",
-      "price": "347,00",
-      "oldPrice": "411,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_951583-MLA105697862101_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2M3BX5o",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T20:10:40.230Z"
-    },
-    {
       "id": "87fd2fda-820d-4cb6-ac83-6bfa091d2605",
       "store": "mercadolivre",
       "title": "Pre treino Égide 300g Max Titanium Sabor Frutas vermelhas Suplemento Alimentar",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T19:52:31.746Z"
-    },
-    {
-      "id": "d707278f-8763-45e5-bc2d-b0e2d9b62296",
-      "store": "mercadolivre",
-      "title": "Notebook Samsung Galaxy Book4 Intel U300 Windows 11 Home 8GB, 256GB SSD, 15.6'' Full HD LED",
-      "price": "2.834,00",
-      "oldPrice": "3.449,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_821317-MLA113071923402_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1jYyT5c",
-      "coupon": "MELIS0",
-      "couponInfo": "R$200 OFF, a partir de R$1.599",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T19:40:11.315Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

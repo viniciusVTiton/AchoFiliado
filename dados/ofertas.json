@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "26b8c595-2adc-4516-9e4c-da3259da86d2",
+      "store": "mercadolivre",
+      "title": "Balança Digital Bioimpedância Profissional Smart IMC Bluetooth Corporal",
+      "price": "25,19",
+      "oldPrice": "84,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919925-MLA121812155216_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1jjsXNv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T17:07:10.456Z"
+    },
+    {
+      "id": "e280a40e-56e6-46bc-8010-58e0b6bb71d4",
+      "store": "amazon",
+      "title": "Smart TV Toshiba MiniLED QLED 4K 65\" 65M450SS",
+      "price": "3.020,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81AIw4WcIIL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HD25LB1X?tag=viniachados0a-20",
+      "coupon": "15MARVEL",
+      "couponInfo": "15% OFF",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T17:05:26.962Z"
+    },
+    {
       "id": "934c2080-eca2-49c4-ae01-f27e27eb64a1",
       "store": "mercadolivre",
       "title": "Whey Blend Protein Concent / Isolado 900g Soldiers Nutrition Sabor Baunilha",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T15:32:58.571Z"
-    },
-    {
-      "id": "ec500636-b6eb-4973-aa29-0b548660e558",
-      "store": "mercadolivre",
-      "title": "LG UltraGear 27\" Monitor Gamer IPS Preto",
-      "price": "714,00",
-      "oldPrice": "1.039,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_896633-MLA120723721883_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2eQuYME",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T15:23:26.264Z"
-    },
-    {
-      "id": "f3505328-435e-4c3b-9850-6e114fc929cd",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G",
-      "price": "139,00",
-      "oldPrice": "499,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_954013-MLA121123037479_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Rm4okU",
-      "coupon": "EQUILIBRIOML",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T15:17:41.234Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

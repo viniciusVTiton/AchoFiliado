@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7fc197bb-4bb9-487a-8cc4-8d87d422e9a9",
+      "store": "mercadolivre",
+      "title": "CAMISETAS RAGLAN UV DRY FIT",
+      "price": "32,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939202-MLB117045321343_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/22X1CEW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T13:03:03.982Z"
+    },
+    {
       "id": "ebf055b9-7725-43bb-b59e-b65442303758",
       "store": "mercadolivre",
       "title": "Tablet Positivo Vision TAB 7 Octa-Core 3GB RAM 64GB Preto",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T11:00:02.943Z"
-    },
-    {
-      "id": "f3b7f3cc-7110-412a-a804-3c8d73140fcf",
-      "store": "mercadolivre",
-      "title": "Smart TV TCL 65\" QLED 4K",
-      "price": "2.873",
-      "oldPrice": "6.300,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_987326-MLA114586175410_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PzxUDY",
-      "coupon": "TECHPRACASA",
-      "couponInfo": "R$300 OFF, acima de R$2.799",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T02:51:04.107Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

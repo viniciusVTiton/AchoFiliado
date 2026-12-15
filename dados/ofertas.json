@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "558757ca-5c87-4e03-a65e-db736532edba",
+      "store": "mercadolivre",
+      "title": "MEIAS SAPATILHA INVISÍVEL 10 PARES",
+      "price": "58,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_638847-MLB115059720532_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fw8Spm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T16:36:42.507Z"
+    },
+    {
+      "id": "6fab21d9-aa9d-4840-9597-3f992aaeac87",
+      "store": "shopee",
+      "title": "Cadeira Escritório Ergonômica LARUNO Preta com Apoio Lombar e Encosto Mesh",
+      "price": "297",
+      "oldPrice": "1.214",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/3B9mNSufiZ?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T16:34:54.875Z"
+    },
+    {
       "id": "23176ed0-f7fa-4e16-936f-c8a6393d72d1",
       "store": "mercadolivre",
       "title": "TOP SELENE FITNESS FEMININO SEM COSTURA",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T15:02:35.670Z"
-    },
-    {
-      "id": "7c06c0b7-9e84-49d0-b46a-6fa52826619c",
-      "store": "amazon",
-      "title": "Mesa Home Office 73cm x 100cm x 60cm - Cor Mel",
-      "price": "133,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61fhMvCzYyL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0C94XLH63?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T14:52:54.935Z"
-    },
-    {
-      "id": "bad62824-054a-4356-a498-415eb97c4139",
-      "store": "mercadolivre",
-      "title": "MÁSCARA SEBASTIAN 145ML",
-      "price": "98,00",
-      "oldPrice": "197,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_701349-MLB109949066248_042026-P.webp",
-      "affiliateUrl": "https://meli.la/2rvpZrx",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "máscara capilar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T14:47:10.145Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

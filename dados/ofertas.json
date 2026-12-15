@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f5d96f8d-853c-4cd0-9803-ae0129dcfc81",
+      "store": "mercadolivre",
+      "title": "Tênis Corrida Unissex Kappa",
+      "price": "110,00",
+      "oldPrice": "259,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_802382-MLB117165413363_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mL3bXS",
+      "coupon": "MELIRH",
+      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T19:09:17.211Z"
+    },
+    {
+      "id": "e2338a4b-8a72-447b-bbbe-696408aa8a70",
+      "store": "shopee",
+      "title": "CH0COT0N3SH0",
+      "price": "60,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/8fUj6175lo",
+      "coupon": "CH0COT0N3SH0",
+      "couponInfo": "R$20 OFF, acima de R$60",
+      "category": "cupom shopee",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T19:06:59.496Z"
+    },
+    {
       "id": "d476b3fa-c843-4f46-a960-8dbe2bfeb9d7",
       "store": "mercadolivre",
       "title": "VISEIRA ESPORTIVA FEMININA AJUSTÁVEL",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T18:24:02.209Z"
-    },
-    {
-      "id": "ce69e748-571b-472c-9bed-1a88dd5fc169",
-      "store": "mercadolivre",
-      "title": "Power Bank Aurafit Pb0201 20000mAh",
-      "price": "141,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.webp",
-      "affiliateUrl": "https://meli.la/1muxCrJ",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "powerbank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T18:08:48.287Z"
-    },
-    {
-      "id": "d0daf852-486c-40aa-a583-c0dda0cc8458",
-      "store": "mercadolivre",
-      "title": "Conjunto Fitness Feminino Calça Top",
-      "price": "51,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_873196-MLB118394761155_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1bqoKTE",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T18:05:51.109Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

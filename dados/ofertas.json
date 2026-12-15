@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8d7e79a2-e2c4-4e3f-85ae-ef53dac9edfd",
+      "store": "shopee",
+      "title": "Kit 2 Blusas Femininas Dry Fit para Treino",
+      "price": "58,97",
+      "oldPrice": "117,94",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/60Ty0VeeAQ?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "blusa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T20:25:32.181Z"
+    },
+    {
+      "id": "2aab0ab6-8f7d-4a05-ac43-8ab55f68d392",
+      "store": "mercadolivre",
+      "title": "Fonte de Alimentação Gamemax GP750 750W Preto",
+      "price": "305",
+      "oldPrice": "539",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_745807-MLA99452288324_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/17MCewz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fonte atx",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T20:23:31.415Z"
+    },
+    {
       "id": "64e1740c-5aca-4c3f-ab9e-fae29d8b196a",
       "store": "mercadolivre",
       "title": "SHORT MASCULINO SPEEDO",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T19:40:11.315Z"
-    },
-    {
-      "id": "af3cf2df-a6df-40a5-8e82-c89a3a3348a6",
-      "store": "mercadolivre",
-      "title": "WHEY ISOLADO 900G BAUNILHA",
-      "price": "162,00",
-      "oldPrice": "849,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_713021-MLA99466074700_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2vzpTtF",
-      "coupon": "SUPERPROMOS",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T19:37:11.139Z"
-    },
-    {
-      "id": "c5ecbbf5-4f75-47a6-9b19-dfc559f4cfa0",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Portátil JBL PartyBox Club 120",
-      "price": "1.764,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_979881-MLA118519661275_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1eQnaR1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T19:24:55.936Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

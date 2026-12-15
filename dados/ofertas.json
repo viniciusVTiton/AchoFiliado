@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6130ef42-a126-473b-81a4-bd61ce9298e8",
+      "store": "mercadolivre",
+      "title": "KIT BERMUDA CAMISETA DRY MASCULINO",
+      "price": "67,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_852153-MLB104911095090_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RjRfsa",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "kit de roupa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T15:50:54.215Z"
+    },
+    {
+      "id": "31643f0f-0f8a-428c-9cbb-a0343829d19f",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Philips Evnia 27\" FHD 144Hz Preto",
+      "price": "589,00",
+      "oldPrice": "1.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/21BQmwP",
+      "coupon": "MELI8R",
+      "couponInfo": "8% OFF",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T15:49:10.025Z"
+    },
+    {
       "id": "5c7cd49f-30cd-499f-b6a8-96ec8c801935",
       "store": "mercadolivre",
       "title": "BICICLETA ARO 29 21 VEL AÇO",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T14:16:40.222Z"
-    },
-    {
-      "id": "29781829-34f4-4092-98b7-2780869ee3e3",
-      "store": "shopee",
-      "title": "Volante Logitech G920 Driving Force para Xbox e PC",
-      "price": "1.379,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/7Afrmt4GfI?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF",
-      "category": "volante",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T14:07:10.749Z"
-    },
-    {
-      "id": "ce6dae8b-0bc1-426f-907e-7e07c148e317",
-      "store": "mercadolivre",
-      "title": "DESODORANTE COLÔNIA 100ML UNISSEX",
-      "price": "116,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_862837-MLA82613313665_022025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Aw6tjk",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "desodorante",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T14:01:23.775Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

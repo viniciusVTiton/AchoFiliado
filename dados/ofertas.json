@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2dd04329-5b64-4261-b92f-ad5d399f7ed0",
+      "store": "mercadolivre",
+      "title": "Tablet Vaio TL10 4GB 128GB Octa-Core Tela 10.4\" 2K",
+      "price": "1.176,00",
+      "oldPrice": "2.212,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_606484-MLA120431858206_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/23ooNoq",
+      "coupon": "VALEHOJEMELI",
+      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T00:39:12.561Z"
+    },
+    {
+      "id": "542aff89-eef2-47aa-81ff-5a287b51fcd7",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING FLARE FEMININA",
+      "price": "23,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VLSx15",
+      "coupon": "OPAECONOMIZEI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T00:38:45.938Z"
+    },
+    {
       "id": "108e276e-00d4-4a7f-b36c-c48c74535efb",
       "store": "shopee",
       "title": "Cadeira Gamer Profissional Ergonômica",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T23:10:25.362Z"
-    },
-    {
-      "id": "b5f5cb17-ee1b-4a1c-9d4a-0eb2a97bb345",
-      "store": "mercadolivre",
-      "title": "Soundbar Gamer Caixa De Som Edifier MG250, Bluetooth 5.3 e USB, 5W RMS",
-      "price": "219,00",
-      "oldPrice": "301,29",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_720712-MLA83227345127_032025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ww89em",
-      "coupon": "MELHORESOFERTAS",
-      "couponInfo": "12% OFF · acima de R$129, limitado a R$80",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T23:02:26.975Z"
-    },
-    {
-      "id": "390e1311-6778-49a5-81a2-791f22814034",
-      "store": "mercadolivre",
-      "title": "Mochila Trekking 40l Usb Impermeável Trilha Camping Viagem",
-      "price": "142,47",
-      "oldPrice": "319,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_756659-MLB120559988570_112026-P.webp",
-      "affiliateUrl": "https://meli.la/1GSZiqN",
-      "coupon": "CORREAGORA",
-      "couponInfo": "10% OFF · acima de R$79, limitado a R$60",
-      "category": "mochila executiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T22:55:09.967Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

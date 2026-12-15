@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8ac14aa3-a7bc-45c7-a8f0-d53b41d7e23e",
+      "store": "mercadolivre",
+      "title": "DEO PARFUM FEMININO 75ML FLORATTA",
+      "price": "199,00",
+      "oldPrice": "391,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_956057-MLB118147559476_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/32nnVgu",
+      "coupon": "KITSDEPRESENTE",
+      "couponInfo": "15% OFF · acima de R$129, limitado a R$35",
+      "category": "perfume",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T23:43:54.635Z"
+    },
+    {
       "id": "82f6ed34-26ce-4fbd-b766-1c54a3049267",
       "store": "mercadolivre",
       "title": "SHAMPOO + CONDICIONADOR + MÁSC 200G",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T22:25:02.675Z"
-    },
-    {
-      "id": "59db265f-cf24-4f79-9b67-8ae88eed124f",
-      "store": "amazon",
-      "title": "Controle sem fio PlayStation DualSense Prism",
-      "price": "497",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71AEN-MVSBL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HPV758PX?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "10% OFF",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T22:11:57.558Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f39ce0d3-300b-4269-813c-07cbd1bff1fe",
+      "store": "mercadolivre",
+      "title": "Porta Medalhas Masculino Preto",
+      "price": "29,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_671000-MLB92044212549_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2DYLcNX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "porta medalhas",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T22:12:21.126Z"
+    },
+    {
+      "id": "36abc8f5-a597-4c23-a019-1ee55c6f68be",
+      "store": "amazon",
+      "title": "Cadeira Gamer Kalkan Astri Eclipse",
+      "price": "588,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51vTro4k3OL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G6FJCDTK?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T22:10:19.308Z"
+    },
+    {
       "id": "fbda008c-cb14-4688-a3dc-cc85cbe2edde",
       "store": "mercadolivre",
       "title": "TERMOGÊNICO 120 CAPS 210MG",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T21:26:25.000Z"
-    },
-    {
-      "id": "94312843-16e7-46d3-a133-3f631cd66278",
-      "store": "mercadolivre",
-      "title": "KIT CLAREADOR FACIAL 4 PRODUTOS",
-      "price": "99,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_741625-MLB120430321270_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/24rFykM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit skincare",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T21:23:57.034Z"
-    },
-    {
-      "id": "4f38349d-4061-4cad-870d-b1aea467a669",
-      "store": "shopee",
-      "title": "Console Sony PlayStation 5 Edição Digital Slim",
-      "price": "4.139",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-82589-mu2kyrnetxc661",
-      "affiliateUrl": "https://s.shopee.com.br/1BOf6yx4Bg",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T21:11:12.412Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

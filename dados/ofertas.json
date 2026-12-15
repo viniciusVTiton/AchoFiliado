@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "64e1740c-5aca-4c3f-ab9e-fae29d8b196a",
+      "store": "mercadolivre",
+      "title": "SHORT MASCULINO SPEEDO",
+      "price": "37,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_937359-MLB118694688350_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2yE5zcj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T20:10:19.460Z"
+    },
+    {
+      "id": "83ec459c-6aab-4636-a438-9c84bd928d35",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Havit H2230D",
+      "price": "80,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_638002-MLA99508042592_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/15HAoaR",
+      "coupon": "MELIRH",
+      "couponInfo": "15% OFF",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T20:08:17.688Z"
+    },
+    {
       "id": "5c414637-3c14-444e-a39d-ecd4cf010285",
       "store": "mercadolivre",
       "title": "SUPLEMENTO PRÉ TREINO 300G",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T19:24:55.936Z"
-    },
-    {
-      "id": "54d6edcb-e47f-468c-919d-8bc6247155f7",
-      "store": "mercadolivre",
-      "title": "CAFÉ EM PÓ CREME AVELÃ 3.0",
-      "price": "162,00",
-      "oldPrice": "216,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_789045-MLA118415503260_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RKfAbC",
-      "coupon": "EQUILIBRIOML",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "café em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T19:22:03.981Z"
-    },
-    {
-      "id": "dae896c5-1563-4863-a651-53f7c29829d4",
-      "store": "shopee",
-      "title": "Water Cooler TGT Spartel V2 240mm Rainbow Preto",
-      "price": "170,00",
-      "oldPrice": "295,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/9KkMhecpWZ?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$15 OFF",
-      "category": "water cooler",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T19:09:49.328Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

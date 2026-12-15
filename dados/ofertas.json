@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "29842c12-5153-4aeb-b7be-47d40cde7b4c",
+      "store": "mercadolivre",
+      "title": "ÔMEGA 3 120 CAPS",
+      "price": "58,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882777-MLA99444301404_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1pphwGh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T13:33:33.419Z"
+    },
+    {
+      "id": "d687859b-fecf-4134-b94d-1068ba1939b1",
+      "store": "mercadolivre",
+      "title": "Filtro De Linha Extensão Régua Elétrica Bivolt Usb Tipo C 127/220v",
+      "price": "29,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_983182-MLB121289954557_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tZsQ66",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "filtro de linha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T13:31:51.688Z"
+    },
+    {
       "id": "932680e9-d716-4f85-be7c-bdca587022ca",
       "store": "mercadolivre",
       "title": "Relógio Amazfit Active 2 GPS integrado",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T12:20:20.386Z"
-    },
-    {
-      "id": "a6f954cc-d2e2-4650-aa1d-475596c5d954",
-      "store": "mercadolivre",
-      "title": "RELÓGIO MASCULINO AÇO 6026",
-      "price": "84,00",
-      "oldPrice": "225,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_780833-MLB98911551623_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Nge3G8",
-      "coupon": "MELICOMPRAAI",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "relógio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T12:14:37.564Z"
-    },
-    {
-      "id": "df17d92b-d99b-44e7-95a1-3e72b6c8d0ca",
-      "store": "mercadolivre",
-      "title": "Mesa Suporte Lateral MDF e Metal",
-      "price": "64,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_621761-MLB116503884246_092026-P.webp",
-      "affiliateUrl": "https://meli.la/2GKvU4q",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa suporte lateral",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T12:05:06.368Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

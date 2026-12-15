@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d476b3fa-c843-4f46-a960-8dbe2bfeb9d7",
+      "store": "mercadolivre",
+      "title": "VISEIRA ESPORTIVA FEMININA AJUSTÁVEL",
+      "price": "21,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_817154-MLA95837317007_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2HANKLt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "viseira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T18:54:00.161Z"
+    },
+    {
+      "id": "a8c87a32-ac6b-4c8a-bb85-132701bed6d4",
+      "store": "shopee",
+      "title": "Mesa Escrivaninha Industrial Gamer",
+      "price": "139,00",
+      "oldPrice": "253,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/115Hwsa8Yc?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T18:51:44.073Z"
+    },
+    {
       "id": "0b359830-acb2-4118-a3a9-48b6427a24d4",
       "store": "mercadolivre",
       "title": "CAFEÍNA 200MG 60 CÁPS",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T18:05:51.109Z"
-    },
-    {
-      "id": "7e29f0ff-2098-4943-8694-577a7c3de809",
-      "store": "mercadolivre",
-      "title": "Smart TV AIWA 32\" Android HD Borda Ultrafina HDR10 Dolby Áudio",
-      "price": "949,00",
-      "oldPrice": "1.399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690159-MLA99542831560_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/331kKBW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T17:38:16.854Z"
-    },
-    {
-      "id": "d84c4854-90a6-4dca-ac96-4c8a653cae4c",
-      "store": "mercadolivre",
-      "title": "JAQUETA COURINO IMPERMEÁVEL MASCULINA",
-      "price": "59,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_626488-MLB114249731168_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2dJU2Bu",
-      "coupon": "",
-      "couponInfo": "65% OFF",
-      "category": "jaqueta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T17:35:02.320Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5c414637-3c14-444e-a39d-ecd4cf010285",
+      "store": "mercadolivre",
+      "title": "SUPLEMENTO PRÉ TREINO 300G",
+      "price": "87,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_819740-MLA99948347253_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2vZph8K",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T19:55:04.799Z"
+    },
+    {
       "id": "27ff74bf-8f25-4818-8123-f672ff70b02f",
       "store": "mercadolivre",
       "title": "Power Bank Aurafit 20000mAh Preto 65W",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T19:09:49.328Z"
-    },
-    {
-      "id": "b7d345c5-8025-4f36-b671-4e69029fdb64",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO 360G STRAWBERRY",
-      "price": "51,00",
-      "oldPrice": "125,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_993254-MLA115688090969_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1fvxjoM",
-      "coupon": "MELIOFF35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T19:06:50.087Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

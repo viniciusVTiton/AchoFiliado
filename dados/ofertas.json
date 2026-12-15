@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "488a718b-e916-428a-8888-3093c61ff859",
+      "store": "mercadolivre",
+      "title": "Mochila Esportiva Defender",
+      "price": "130,00",
+      "oldPrice": "349,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_787504-MLB110805706567_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SqRfXa",
+      "coupon": "",
+      "couponInfo": "20% OFF",
+      "category": "mochila esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T23:13:23.597Z"
+    },
+    {
       "id": "5a4f538c-ec15-4e4f-9ac5-df2ce92a91f2",
       "store": "mercadolivre",
       "title": "GEL NITRATO 30G UNISSEX",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T22:09:42.812Z"
-    },
-    {
-      "id": "2d223ff0-968d-4061-80d5-e92be99b0f2b",
-      "store": "mercadolivre",
-      "title": "BLUSA TULE FEMININA ACADEMIA",
-      "price": "25,00",
-      "oldPrice": "29,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_849148-MLB107519832017_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2UGS8HB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "blusa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T21:54:30.280Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

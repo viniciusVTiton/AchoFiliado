@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "108e276e-00d4-4a7f-b36c-c48c74535efb",
+      "store": "shopee",
+      "title": "Cadeira Gamer Profissional Ergonômica",
+      "price": "427,00",
+      "oldPrice": "695,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6fjdTDaUc9?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T00:23:57.731Z"
+    },
+    {
+      "id": "589ca7ac-1839-4a37-8ab4-98a5b175da51",
+      "store": "shopee",
+      "title": "Pochete Porta Garrafa para Corrida",
+      "price": "19,99",
+      "oldPrice": "35,07",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/4qHzHoZtRG?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T00:23:27.914Z"
+    },
+    {
       "id": "19c3fe5d-53ce-4158-8b5f-8956614d8821",
       "store": "mercadolivre",
       "title": "Carregador Turbo Para iPhone",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T22:55:09.967Z"
-    },
-    {
-      "id": "bc421c0c-3161-46af-83b1-6ff335ed26fa",
-      "store": "mercadolivre",
-      "title": "iPhone Air 1 TB",
-      "price": "5.849,00",
-      "oldPrice": "13.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_903048-MLA95391801074_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ocjfrq",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T22:47:11.243Z"
-    },
-    {
-      "id": "b314bc0c-75be-489b-a600-264fd159868a",
-      "store": "mercadolivre",
-      "title": "Évora Pré Treino Uva 300G Darkness",
-      "price": "76,26",
-      "oldPrice": "144,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_807882-MLA99504836542_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2s8qfDF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pré treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T22:39:56.136Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

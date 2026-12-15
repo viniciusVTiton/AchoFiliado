@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f8bd971b-a410-4880-8b20-8024d0066ca5",
+      "store": "mercadolivre",
+      "title": "BOTA COMPRESSAO PNEUMATICA 6 MODOS",
+      "price": "924,00",
+      "oldPrice": "1.600,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_656025-MLA115174771933_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CzrcuZ",
+      "coupon": "EQUILIBRIOML",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "bota de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T19:39:46.224Z"
+    },
+    {
       "id": "a6abec24-5b7b-4275-a763-d471671224ae",
       "store": "mercadolivre",
       "title": "Extensão Elétrica Filtro de Linha 6 Tomadas 4 USB Bivolt Cabo 1,5 Metros",
@@ -3205,22 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T18:54:34.158Z"
-    },
-    {
-      "id": "859054d8-b8a5-4a18-8137-ad9c60479c96",
-      "store": "mercadolivre",
-      "title": "Óculos de Sol Esportivo UV400",
-      "price": "79,99",
-      "oldPrice": "229,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828282-MLB108376480387_032026-P.webp",
-      "affiliateUrl": "https://meli.la/2jFMEAw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos de sol",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T18:51:34.534Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

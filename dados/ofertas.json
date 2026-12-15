@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a6abec24-5b7b-4275-a763-d471671224ae",
+      "store": "mercadolivre",
+      "title": "Extensão Elétrica Filtro de Linha 6 Tomadas 4 USB Bivolt Cabo 1,5 Metros",
+      "price": "37,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_612533-MLA119359383681_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fhraUu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "extensão elétrica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T19:37:29.942Z"
+    },
+    {
       "id": "ce641a32-53fc-463d-9801-a7461369f084",
       "store": "mercadolivre",
       "title": "HEADSET BLUETOOTH 60H REPRODUÇÃO",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T18:51:34.534Z"
-    },
-    {
-      "id": "4ea0f145-493a-4438-983a-b1c238ddabb2",
-      "store": "mercadolivre",
-      "title": "Impressora 3D Bambu Lab A1 Combo com AMS Lite Multicolorida, 4 Cores e Nivelamento Automático",
-      "price": "3.733,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_797993-MLA120073603421_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/31pwwy4",
-      "coupon": "MELIS0",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "impressora 3d",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T18:39:18.691Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

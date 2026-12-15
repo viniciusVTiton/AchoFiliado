@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "593404b2-b84e-4be0-84a3-88eb67bb7b3d",
+      "store": "mercadolivre",
+      "title": "CHINELO MASCULINO ANATÔMICO HAVAIANAS",
+      "price": "58,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_975790-MLB88008731382_072025-P.jpg",
+      "affiliateUrl": "https://meli.la/2dXBwNP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T17:22:27.881Z"
+    },
+    {
+      "id": "d36109b9-7f2a-47eb-bec5-89da2877ef97",
+      "store": "amazon",
+      "title": "Headset Gamer Logitech G335",
+      "price": "322,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71YEF3ZjzkL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B08KKBSDTY?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T17:20:39.073Z"
+    },
+    {
       "id": "26b8c595-2adc-4516-9e4c-da3259da86d2",
       "store": "mercadolivre",
       "title": "Balança Digital Bioimpedância Profissional Smart IMC Bluetooth Corporal",
@@ -3189,38 +3221,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T15:54:42.855Z"
-    },
-    {
-      "id": "84e18973-f48c-4805-b7d7-0f9bad8466cb",
-      "store": "mercadolivre",
-      "title": "TÊNIS MESH MASCULINO PUMA",
-      "price": "169,00",
-      "oldPrice": "349,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_931746-MLB121990592509_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1z5F92f",
-      "coupon": "JRMELI",
-      "couponInfo": "15% OFF · acima de R$159, limitado a R$40",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T15:48:14.027Z"
-    },
-    {
-      "id": "9b896e93-a714-41a2-b1d2-54aaa0ed30e3",
-      "store": "mercadolivre",
-      "title": "Tênis Masculino Response Runner 2 adidas",
-      "price": "206,15",
-      "oldPrice": "399,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_636843-MLB119939538532_112026-P.webp",
-      "affiliateUrl": "https://meli.la/1M7ppwq",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T15:32:58.571Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

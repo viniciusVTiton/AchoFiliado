@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0b359830-acb2-4118-a3a9-48b6427a24d4",
+      "store": "mercadolivre",
+      "title": "CAFEÍNA 200MG 60 CÁPS",
+      "price": "27,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_783498-MLA116626364726_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/11qdUM1",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "cafeína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T18:38:43.781Z"
+    },
+    {
+      "id": "1e1d1f51-31f7-4154-98ab-49e474c282fb",
+      "store": "amazon",
+      "title": "Tampas do console PlayStation 5 Slim - Midnight Black",
+      "price": "319",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41iAvPZ-3AL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CSF244P6?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "acessório para ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T18:36:41.456Z"
+    },
+    {
       "id": "37c768e8-4e9e-4ea1-b172-b949246099d4",
       "store": "mercadolivre",
       "title": "CALÇA LEGGING COMPRESSÃO FEMININA",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T17:35:02.320Z"
-    },
-    {
-      "id": "e620af1f-41cd-4a6c-8966-57378186b06f",
-      "store": "mercadolivre",
-      "title": "Fonte Cooler Master MWE Gold 650W V3 80 Plus Gold",
-      "price": "377,00",
-      "oldPrice": "456,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_870522-MLA100008316699_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/11Pj8xZ",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "fonte atx",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T17:23:00.503Z"
-    },
-    {
-      "id": "a0d9de50-6fa0-4ebe-99a9-4b953c689079",
-      "store": "amazon",
-      "title": "Smart TV LG 65'' 4K Ultra HD NANO AI 65UN85",
-      "price": "2.959,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71JvlwEntGL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRCQ1F3?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T17:07:58.039Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

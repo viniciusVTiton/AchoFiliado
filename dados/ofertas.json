@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7787751e-964d-436d-a97a-7d296a702a6b",
+      "store": "mercadolivre",
+      "title": "Óculos Esportivo UV400 Ciclismo",
+      "price": "79,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_625966-MLB121577793296_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DfJdwN",
+      "coupon": "FORTUNAVERAO20",
+      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T12:17:18.152Z"
+    },
+    {
+      "id": "4b49c475-cb48-4d2e-b40c-0f3d50927f3c",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Gigabyte B550M Aorus Elite DDR4",
+      "price": "671,00",
+      "oldPrice": "2.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_802354-MLB116335652232_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/28YAqVn",
+      "coupon": "VALEPROMOS",
+      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T12:15:33.032Z"
+    },
+    {
       "id": "faaf6509-37fd-40b8-aa98-177a7badda6c",
       "store": "mercadolivre",
       "title": "Eletrólito Ocean Drop com Vitaminas 180 g sabor limão",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T01:50:01.516Z"
-    },
-    {
-      "id": "b54884de-579d-46f0-a044-1fb548782a61",
-      "store": "shopee",
-      "title": "Fonte ATX Gamemax 600W PFC Ativo",
-      "price": "185,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8262u-ml55346ycd8ve4",
-      "affiliateUrl": "https://s.shopee.com.br/80ExwkS9iC",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fonte atx",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T01:34:46.581Z"
-    },
-    {
-      "id": "dac63bfa-2b2e-4bf5-8d8a-f87f612cebae",
-      "store": "mercadolivre",
-      "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms GS24F14",
-      "price": "486,00",
-      "oldPrice": "1.500,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mPyQY5",
-      "coupon": "KSMELI",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T01:19:32.111Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

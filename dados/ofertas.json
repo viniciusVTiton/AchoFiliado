@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "19c3fe5d-53ce-4158-8b5f-8956614d8821",
+      "store": "mercadolivre",
+      "title": "Carregador Turbo Para iPhone",
+      "price": "19,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_862309-MLA113300750227_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/171BezX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T00:08:41.731Z"
+    },
+    {
+      "id": "b53b2562-a52a-4bad-b5ff-3be09173eb19",
+      "store": "mercadolivre",
+      "title": "Aparador e Barbeador 5 em 1",
+      "price": "112,00",
+      "oldPrice": "212,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_750670-MLA118429558724_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2tmXxYZ",
+      "coupon": "",
+      "couponInfo": "12% OFF",
+      "category": "barbeador elétrico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T00:08:14.757Z"
+    },
+    {
       "id": "2d3a1934-087a-4fb5-8e8d-a9a06eb40985",
       "store": "amazon",
       "title": "Caixa De Som Bluetooth I2GO Essential Sound Go 10W RMS",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-12T22:39:56.136Z"
-    },
-    {
-      "id": "5f172841-d7df-458a-825c-0fd7dc609ec5",
-      "store": "mercadolivre",
-      "title": "Echo Dot (6ª Geração) Grafite",
-      "price": "494,00",
-      "oldPrice": "819,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_711913-MLB121071223492_122026-P.webp",
-      "affiliateUrl": "https://meli.la/2sDJcwA",
-      "coupon": "OFERTAHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "assistente de voz",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-12T22:31:54.234Z"
-    },
-    {
-      "id": "e68d5866-06c3-4e97-81f6-39e40280c44f",
-      "store": "shopee",
-      "title": "Mochila 90L/70L Grande Capacidade para Camping, Trilha, Trekking e Viagem",
-      "price": "75,99",
-      "oldPrice": "199,97",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/70MQXr6Mkp?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T22:24:39.297Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

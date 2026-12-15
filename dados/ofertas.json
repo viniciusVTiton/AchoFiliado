@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "27ff74bf-8f25-4818-8123-f672ff70b02f",
+      "store": "mercadolivre",
+      "title": "Power Bank Aurafit 20000mAh Preto 65W",
+      "price": "89,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1muxCrJ",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T19:53:04.648Z"
+    },
+    {
       "id": "f8bd971b-a410-4880-8b20-8024d0066ca5",
       "store": "mercadolivre",
       "title": "BOTA COMPRESSAO PNEUMATICA 6 MODOS",
@@ -3205,22 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T19:06:50.087Z"
-    },
-    {
-      "id": "6e56da3f-5858-48fb-a8b9-e8f8fb445f0e",
-      "store": "shopee",
-      "title": "Mouse X11 Sem Fio Gamer Preto e Branco",
-      "price": "95,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ls-mq6gdzjywbgh5d",
-      "affiliateUrl": "https://s.shopee.com.br/20xlx84C4J",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T18:54:34.158Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

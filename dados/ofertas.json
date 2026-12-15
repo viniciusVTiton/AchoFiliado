@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1e7e92dc-6ff8-4c49-a4b2-3482f90e5104",
+      "store": "amazon",
+      "title": "Smart TV Hisense Hi-QLED UHD 4K 75\" 75Q6QV",
+      "price": "3.704",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81bREGVqLPL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FL4N5RG6?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T11:15:12.129Z"
+    },
+    {
+      "id": "cc9753fd-0436-4206-8739-0b2121ccd4aa",
+      "store": "mercadolivre",
+      "title": "Kit 2 Pochetes de Corrida para Celular | CORRIDA | mãos livres",
+      "price": "28,29",
+      "oldPrice": "59,97",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_863200-MLB105412790632_012026-O-kit-2-pochetes-corrida-celular-treino-exercicios-impermeavel.jpg",
+      "affiliateUrl": "https://meli.la/32guyP3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T11:14:28.783Z"
+    },
+    {
       "id": "e633d069-88a6-4fb5-977e-6f3e22c7c586",
       "store": "amazon",
       "title": "Games PlayStation 5 em oferta (Amazon)",
@@ -3189,38 +3221,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T00:11:27.585Z"
-    },
-    {
-      "id": "6b21e039-ac41-43e7-8afe-c0923a3e9236",
-      "store": "mercadolivre",
-      "title": "Mouse Gamer Sem Fio Delux M900pro Preto",
-      "price": "288,00",
-      "oldPrice": "319,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_758487-MLA102960410564_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1tpEXeS",
-      "coupon": "OFERTAHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$200",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T00:03:28.103Z"
-    },
-    {
-      "id": "f564af99-cb5b-4bc1-a54e-a5aea6155e53",
-      "store": "mercadolivre",
-      "title": "Boné de Corrida Aba Flexível | 🧢 CORRIDA | leve e impermeável",
-      "price": "33,00",
-      "oldPrice": "59,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973866-MLB117664405505_092026-P.webp",
-      "affiliateUrl": "https://meli.la/31g4inS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "boné de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-12T23:56:14.558Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

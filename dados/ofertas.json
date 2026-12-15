@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f39fabe7-f019-4f81-9aaa-7f9c79d3703a",
+      "store": "mercadolivre",
+      "title": "Smartphone 5G 128GB 6GB",
+      "price": "1.279,00",
+      "oldPrice": "2.538,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_925275-MLA99995733515_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Ni5mQ8",
+      "coupon": "VALEPROMOS",
+      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
+      "category": "smartphone",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T14:49:50.749Z"
+    },
+    {
+      "id": "a9b08fe3-4e2c-4323-8627-8487f7be8899",
+      "store": "mercadolivre",
+      "title": "SSD Patriot 512GB M.2 NVMe PCIe Gen3x4 P300 2280",
+      "price": "632,00",
+      "oldPrice": "709,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_610560-MLA99465929804_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1C6mGQZ",
+      "coupon": "VALEPROMOS",
+      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-15T14:48:05.644Z"
+    },
+    {
       "id": "e293476e-79d6-44e0-8ce9-b8909de8d301",
       "store": "mercadolivre",
       "title": "Conjunto Academia Feminino Compact Top E Short",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T13:21:22.375Z"
-    },
-    {
-      "id": "44ddb6ae-e129-4cc6-b165-f94a16cb0cc6",
-      "store": "mercadolivre",
-      "title": "CUECAS BOXER ALGODÃO MASCULINO",
-      "price": "107,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680138-MLB116382829103_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Kya4dP",
-      "coupon": "W9MELI",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "cueca boxer",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T13:15:39.779Z"
-    },
-    {
-      "id": "12da2fe0-6a6a-4730-a4b4-48d05eda3336",
-      "store": "mercadolivre",
-      "title": "Mesa Diretor 1,80m Dynamica Preto Ônix",
-      "price": "271,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_957476-MLA95686193164_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2UBcwn3",
-      "coupon": "MELI8T",
-      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
-      "category": "mesa de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T13:06:06.985Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

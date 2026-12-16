@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "60c70f75-5d0b-4610-ad97-e872028838c8",
+      "store": "mercadolivre",
+      "title": "PASTA AMENDOIM NATURAL 1KG",
+      "price": "29,00",
+      "oldPrice": "57,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963210-MLB119118044941_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QtVjgW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T20:00:50.362Z"
+    },
+    {
+      "id": "0162ec0b-3bd4-480a-9d45-c2b55d1a776a",
+      "store": "mercadolivre",
+      "title": "Câmera De Segurança Dome 1mp 720p HD 25mts Lente 2.8mm Agl",
+      "price": "46,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_714318-MLA112534535094_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1B9yDQS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T19:52:18.577Z"
+    },
+    {
       "id": "3a42d504-75aa-47fd-96b5-e94b6e4c48fc",
       "store": "mercadolivre",
       "title": "TÊNIS UNISSEX ACADEMIA CAMINHADA",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T20:18:19.540Z"
-    },
-    {
-      "id": "0c36bae4-b0bb-479b-989b-402380235ebd",
-      "store": "mercadolivre",
-      "title": "POTES VIDRO 1040ML COM DIVISÓRIA",
-      "price": "53,00",
-      "oldPrice": "81,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_929213-MLA115998942874_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2JUEqbv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pote de vidro",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T20:04:04.271Z"
-    },
-    {
-      "id": "0d4122cb-abc7-4abf-ae1f-e64e5ec1aa06",
-      "store": "mercadolivre",
-      "title": "PROTETORSOLAR",
-      "price": "79,00",
-      "oldPrice": "98,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_869201-MLA96608367971_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Tibew8",
-      "coupon": "",
-      "couponInfo": "15% OFF",
-      "category": "protetor solar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T20:03:04.402Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

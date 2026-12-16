@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1d915f7b-d336-4055-9fc5-3f0919817797",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonômica Genebra G500 Cinza",
+      "price": "489,00",
+      "oldPrice": "705,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980291-MLA97021306639_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Qosueu",
+      "coupon": "M26ELI",
+      "couponInfo": "R$ 216 OFF",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T17:50:28.934Z"
+    },
+    {
+      "id": "c4b04501-499f-4d71-8080-ced5d29cfd8a",
+      "store": "mercadolivre",
+      "title": "Cinta Cardíaca Polar H9 | POLAR | Bluetooth e ANT+",
+      "price": "536,74",
+      "oldPrice": "759,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_788784-MLA104012488435_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2rtKYj6",
+      "coupon": "ESPORTE1212",
+      "couponInfo": "5% OFF · acima de R$299, limitado a R$50",
+      "category": "cinta cardíaca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T17:43:29.394Z"
+    },
+    {
       "id": "5f3aa9f9-09da-412c-a6a9-6c8a1eef5fa0",
       "store": "shopee",
       "title": "Cupons Shopee",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T18:01:14.306Z"
-    },
-    {
-      "id": "d991f342-d3df-4c93-948b-8f4d9e86e31a",
-      "store": "mercadolivre",
-      "title": "MULTIVITAMÍNICO 60 TAB",
-      "price": "39,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_733247-MLA99604073708_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1XBt5uY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "multivitamínico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T17:46:45.988Z"
-    },
-    {
-      "id": "2fdede27-1d35-4ddd-867f-d30e2b690485",
-      "store": "amazon",
-      "title": "Teclado Gamer Redragon Netherbane RGB - K521-RGB - Preto",
-      "price": "109",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71oevbiISHL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DP7NDDQJ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "teclado gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T17:46:00.402Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

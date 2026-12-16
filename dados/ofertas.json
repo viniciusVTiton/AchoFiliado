@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4961a835-d3e2-43e7-92ca-e5396f1ec8fc",
+      "store": "mercadolivre",
+      "title": "FONE SEM FIO BLUETOOTH 5.3",
+      "price": "66,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Xtmj7n",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T16:11:57.011Z"
+    },
+    {
+      "id": "70d6a5dd-04dc-4ad1-b1a9-21c26cad5ff8",
+      "store": "amazon",
+      "title": "Marvel's Spider-Man 2 PS5",
+      "price": "133",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81RfcW3Ml-L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CHZ18WJW?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T16:04:07.398Z"
+    },
+    {
       "id": "309e37a6-8a9a-4971-be15-d8c365a49576",
       "store": "mercadolivre",
       "title": "KIT ITENS ESPORTIVOS 20 UNIDADES",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T16:15:14.134Z"
-    },
-    {
-      "id": "344dcd24-1387-472d-9591-46558f9d6aac",
-      "store": "amazon",
-      "title": "Smart TV PRO LG 55\" 4K Ultra HD AI",
-      "price": "2.231,00",
-      "oldPrice": "4.999,00",
-      "image": "https://m.media-amazon.com/images/I/51VHb3hbt0L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8KQ2QXV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T16:14:57.317Z"
-    },
-    {
-      "id": "1f0ccc09-c628-4d1c-b91b-36f439a80f42",
-      "store": "mercadolivre",
-      "title": "Braçadeira Esportiva para Celular",
-      "price": "29,00",
-      "oldPrice": "54,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997829-MLB110080460714_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1na6iBA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "braçadeira esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T16:00:01.813Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

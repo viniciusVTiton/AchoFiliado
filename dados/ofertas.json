@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "05f000f7-9b1d-4839-b034-22419e1eb887",
+      "store": "mercadolivre",
+      "title": "Conjunto fitness feminino top e short",
+      "price": "46,00",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699054-MLB119471170945_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Yvjvx3",
+      "coupon": "ECONOMIAML25",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "kit de roupa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T00:44:57.357Z"
+    },
+    {
+      "id": "ac586426-0470-4f48-be38-8bde13abb834",
+      "store": "mercadolivre",
+      "title": "Luminária LED RGB para Monitor",
+      "price": "78,00",
+      "oldPrice": "112,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rqnK7C",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "luminária de monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T00:37:11.586Z"
+    },
+    {
       "id": "a58333b3-6cd1-4ee1-b4d6-ef7058c94373",
       "store": "mercadolivre",
       "title": "Cookies & Cream 40g",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T23:26:00.496Z"
-    },
-    {
-      "id": "5c034dee-3f02-4778-9eb8-9846fc9b6b3a",
-      "store": "shopee",
-      "title": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 150kg",
-      "price": "363,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/1qeM2ftEKY?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$15 OFF",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T23:14:30.999Z"
-    },
-    {
-      "id": "437179b1-6d2e-40cc-918c-20f06991b797",
-      "store": "mercadolivre",
-      "title": "Bomba elétrica portátil digital",
-      "price": "124,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919649-MLA112122698633_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2jibGXb",
-      "coupon": "MELI21",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "bomba elétrica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T23:10:44.947Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

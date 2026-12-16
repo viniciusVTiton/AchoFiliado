@@ -1,9 +1,25 @@
 {
   "items": [
     {
+      "id": "87b0b768-5f31-4ad5-9757-3813ea82256d",
+      "store": "mercadolivre",
+      "title": "SHORT COMPRESSÃO FEMININO 2 UNIDADES",
+      "price": "65,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_803227-MLB119480259514_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/31kFW8x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T16:27:11.672Z"
+    },
+    {
       "id": "4961a835-d3e2-43e7-92ca-e5396f1ec8fc",
       "store": "mercadolivre",
-      "title": "FONE SEM FIO BLUETOOTH 5.3",
+      "title": "Fone de Ouvido Basike Bluetooth 5.3",
       "price": "66,00",
       "oldPrice": "119,00",
       "image": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.jpg",
@@ -12,9 +28,10 @@
       "couponInfo": "",
       "category": "fone de ouvido bluetooth",
       "groups": [
-        "Fitness"
+        "Fitness",
+        "Tecnologia"
       ],
-      "addedAt": "2026-12-16T16:11:57.011Z"
+      "addedAt": "2026-12-16T16:19:11.617Z"
     },
     {
       "id": "70d6a5dd-04dc-4ad1-b1a9-21c26cad5ff8",
@@ -3203,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T16:30:01.159Z"
-    },
-    {
-      "id": "d7ef1942-8e51-410e-bdae-bbcb4598898c",
-      "store": "mercadolivre",
-      "title": "GARRAFA TÉRMICA 710ML INOX",
-      "price": "155,00",
-      "oldPrice": "309,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_918326-MLA99989846523_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2eeKqeR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "garrafa térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T16:15:14.134Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

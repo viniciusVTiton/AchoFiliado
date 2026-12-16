@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "17d2ac0b-f27f-44e8-b16d-3706c7f5774c",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Kaidi KD-780 Bluetooth",
+      "price": "38,00",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_827212-MLB104466894488_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1T5aCwo",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T23:10:25.411Z"
+    },
+    {
+      "id": "c56681cc-74aa-446e-98b8-7c514273a7f1",
+      "store": "mercadolivre",
+      "title": "CHINELO UNISSEX BORRACHA KAPPA",
+      "price": "28,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_968330-MLB119863386042_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2BamB4J",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T23:03:53.897Z"
+    },
+    {
       "id": "0e2f48ef-2242-4295-a08c-45c3863427b8",
       "store": "mercadolivre",
       "title": "SSD M.2 1TB Sandisk Plus NVMe",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T00:08:41.731Z"
-    },
-    {
-      "id": "b53b2562-a52a-4bad-b5ff-3be09173eb19",
-      "store": "mercadolivre",
-      "title": "Aparador e Barbeador 5 em 1",
-      "price": "112,00",
-      "oldPrice": "212,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_750670-MLA118429558724_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2tmXxYZ",
-      "coupon": "",
-      "couponInfo": "12% OFF",
-      "category": "barbeador elétrico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T00:08:14.757Z"
-    },
-    {
-      "id": "2d3a1934-087a-4fb5-8e8d-a9a06eb40985",
-      "store": "amazon",
-      "title": "Caixa De Som Bluetooth I2GO Essential Sound Go 10W RMS",
-      "price": "79",
-      "oldPrice": "92",
-      "image": "https://m.media-amazon.com/images/I/71OoV05kdyL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B085YDLGFR?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T23:53:39.666Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

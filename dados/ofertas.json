@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3a42d504-75aa-47fd-96b5-e94b6e4c48fc",
+      "store": "mercadolivre",
+      "title": "TÊNIS UNISSEX ACADEMIA CAMINHADA",
+      "price": "97,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932856-MLB113427111477_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/11T75PF",
+      "coupon": "MELIVO",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T19:45:35.035Z"
+    },
+    {
+      "id": "db963f8a-356e-4ddb-9f5e-85f6f43ff08b",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido para Capacete Intercomunicador",
+      "price": "38,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_622276-MLA121203733431_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2bBQWQv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido para capacete",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T19:37:03.504Z"
+    },
+    {
       "id": "57be40cb-f808-46be-9c89-de50f862e5ef",
       "store": "mercadolivre",
       "title": "ELETRÓLITOS EM PÓ 14X5G",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T20:03:04.402Z"
-    },
-    {
-      "id": "629501c8-4af4-4701-8357-4ace7df44bfd",
-      "store": "mercadolivre",
-      "title": "KIT 6 PARES MEIA SOQUETE FEMININA",
-      "price": "32,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FhgaA1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T19:48:50.382Z"
-    },
-    {
-      "id": "edb1ec45-0cbe-44bc-a4fa-ba7eff869a8d",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Havit H2002c+u Usb P2 Drivers 53mm Preto e Roxo",
-      "price": "214,00",
-      "oldPrice": "329,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_795861-MLA99998895275_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ise3u8",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "teclado gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T19:47:50.364Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

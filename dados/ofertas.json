@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "40796e64-ca26-45bd-a26a-40ca91325e58",
+      "store": "shopee",
+      "title": "Caixa De Som Bluetooth JBL Partybox Club 130",
+      "price": "1.686",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/4LLkM3nuhc?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 96 (aprox. 5,7%) OFF",
+      "category": "caixa de som bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T01:25:41.802Z"
+    },
+    {
       "id": "d3400f36-3928-4b36-a60e-a6b0f5d0055d",
       "store": "amazon",
       "title": "Câmera de Segurança TP-Link Tapo C200 Wifi 1080P 360° Visão Noturna Alexa",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T23:41:18.853Z"
-    },
-    {
-      "id": "1a9266bd-27e9-4f22-b1f2-49048013975c",
-      "store": "amazon",
-      "title": "Games PlayStation Hits (Nioh, God of War, The Last of Us e outros)",
-      "price": "58",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81i86Q5t87L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07YLLJK21?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T23:29:45.145Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

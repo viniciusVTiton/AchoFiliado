@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a9524035-fa4f-49be-976b-0afdab31a9a8",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Diretor Flink Healer",
+      "price": "349,00",
+      "oldPrice": "489,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2T4dwad",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T23:25:40.349Z"
+    },
+    {
+      "id": "43beb44c-6f56-4f52-bfe8-52d43e9aac49",
+      "store": "mercadolivre",
+      "title": "Relógio masculino minimalista",
+      "price": "63,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_937434-MLB123987607447_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JBfiqz",
+      "coupon": "FORTUNAVERAO20",
+      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
+      "category": "relógio masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T23:19:09.402Z"
+    },
+    {
       "id": "17d2ac0b-f27f-44e8-b16d-3706c7f5774c",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Kaidi KD-780 Bluetooth",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T00:23:57.731Z"
-    },
-    {
-      "id": "589ca7ac-1839-4a37-8ab4-98a5b175da51",
-      "store": "shopee",
-      "title": "Pochete Porta Garrafa para Corrida",
-      "price": "19,99",
-      "oldPrice": "35,07",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/4qHzHoZtRG?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pochete fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T00:23:27.914Z"
-    },
-    {
-      "id": "19c3fe5d-53ce-4158-8b5f-8956614d8821",
-      "store": "mercadolivre",
-      "title": "Carregador Turbo Para iPhone",
-      "price": "19,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_862309-MLA113300750227_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/171BezX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T00:08:41.731Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

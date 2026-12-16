@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "98f8d7aa-1413-4a4d-8a9d-b6c53aeb8ac4",
+      "store": "mercadolivre",
+      "title": "GARRAFA TÉRMICA 500ML INFANTIL",
+      "price": "104,00",
+      "oldPrice": "245,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_708569-MLA99505010538_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ZtApJy",
+      "coupon": "MELIVO",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "garrafa térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T18:59:44.904Z"
+    },
+    {
       "id": "23152513-b628-4436-a62d-65f131d2549b",
       "store": "mercadolivre",
       "title": "Cadeira Escritório Ergonômica Mesh Nr17",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T19:17:18.957Z"
-    },
-    {
-      "id": "a6affffb-0ea9-44e6-abd3-79aceac60a2f",
-      "store": "mercadolivre",
-      "title": "Conjunto Feminino Academia Top E Shorts Poliamida Demillus",
-      "price": "54,95",
-      "oldPrice": "149,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_938071-MLB114435487146_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1EgGBes",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "macacão fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T19:03:05.324Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

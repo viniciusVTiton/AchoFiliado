@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a58333b3-6cd1-4ee1-b4d6-ef7058c94373",
+      "store": "mercadolivre",
+      "title": "Cookies & Cream 40g",
+      "price": "77,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_770804-MLA99412788182_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/19MGnFQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chocolate",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T00:29:50.414Z"
+    },
+    {
       "id": "6f34dcd6-d9b4-4fe4-a13c-0489eca84702",
       "store": "amazon",
       "title": "Amazon Fire TV Stick HD (modelo mais recente)",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-13T23:10:44.947Z"
-    },
-    {
-      "id": "db73e037-acf2-4719-abac-a88d77ecb1a6",
-      "store": "mercadolivre",
-      "title": "CALÇAS LEGGING FEMININA CINTURA ALTA",
-      "price": "59,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_874560-MLB114544727782_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XYdJsF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T22:55:31.234Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ad0f4720-a2c1-40d0-8769-e652a2dc173c",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING FEMININA TRIFIL",
+      "price": "75,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981662-MLB120564782035_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ysGcTH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T15:26:09.532Z"
+    },
+    {
+      "id": "55a2e9de-34f0-4c98-ab71-bac818d8d9a7",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Nitro Ergonômica Branco",
+      "price": "509,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_735771-MLA101424826453_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Bdhq4D",
+      "coupon": "M26ELI",
+      "couponInfo": "R$ 390,00 OFF",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T15:18:37.703Z"
+    },
+    {
       "id": "551ffd1b-a56e-4e3c-8198-3628643057d6",
       "store": "mercadolivre",
       "title": "Whey Protein Gourmet Growth Supplements Banana Toffee 800g",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T15:29:32.245Z"
-    },
-    {
-      "id": "4b3a2089-48ca-4e0d-88b2-67234e0344d7",
-      "store": "shopee",
-      "title": "Suporte personalizado GTA VI para controle Dualsense ou Xbox",
-      "price": "17,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l5-mruf4xc9lx5327",
-      "affiliateUrl": "https://s.shopee.com.br/5LEFI3oDBk",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T15:29:28.264Z"
-    },
-    {
-      "id": "32eb7876-a8e1-4594-bab0-ab8356a13d8c",
-      "store": "mercadolivre",
-      "title": "Conjunto Fitness Virginia Top Shorts Meia Coxa Cintura Alta",
-      "price": "36,10",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_834187-MLA115817400423_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/316Tx73",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T15:14:17.184Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d6f2e4a9-21de-497d-8e58-d0def4d3ccc0",
+      "store": "mercadolivre",
+      "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
+      "price": "89,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RhHUEY",
+      "coupon": "MELIVO",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T19:15:02.344Z"
+    },
+    {
+      "id": "db026cbf-7772-462e-a714-10dd312d05e8",
+      "store": "mercadolivre",
+      "title": "Base de Carregamento para Dualsense - PS5",
+      "price": "156,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_876385-MLA95733481138_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2C5ei3F",
+      "coupon": "BDMEL18",
+      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
+      "category": "acessório para ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T19:06:30.727Z"
+    },
+    {
       "id": "98f8d7aa-1413-4a4d-8a9d-b6c53aeb8ac4",
       "store": "mercadolivre",
       "title": "GARRAFA TÉRMICA 500ML INFANTIL",
@@ -1971,22 +2003,6 @@
       "addedAt": "2026-12-15T16:19:38.951Z"
     },
     {
-      "id": "d6f2e4a9-21de-497d-8e58-d0def4d3ccc0",
-      "store": "mercadolivre",
-      "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
-      "price": "99,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RhHUEY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T16:06:11.136Z"
-    },
-    {
       "id": "06308e36-90e8-44a0-994e-b7b69cc01f68",
       "store": "amazon",
       "title": "Apple iPhone 16e 128GB",
@@ -3203,23 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T19:18:21.151Z"
-    },
-    {
-      "id": "38da4d11-3bef-43f0-afac-a33113cf5cec",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Headphone Dapon H02D",
-      "price": "70,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2gr13g1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T19:17:18.957Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

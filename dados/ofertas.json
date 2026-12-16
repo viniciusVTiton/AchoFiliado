@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3b716a05-fe32-4c5b-9cd1-e9f73429b4f1",
+      "store": "amazon",
+      "title": "Headset Gamer Sem Fio JBL Quantum 360",
+      "price": "372,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/619S-amD2VL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0D8QJRBV3?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T21:54:04.872Z"
+    },
+    {
       "id": "99473253-0667-47bf-9e81-ae93f3787483",
       "store": "mercadolivre",
       "title": "TERMOGÊNICO 200MG 60CAPS",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T22:36:38.946Z"
-    },
-    {
-      "id": "c6074eda-1883-4117-b956-13639ddad139",
-      "store": "amazon",
-      "title": "PlayStation 5 Edição Digital – Edição Limitada Marvel's Wolverine",
-      "price": "4.949,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
-      "coupon": "15MARVEL",
-      "couponInfo": "15% OFF",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T22:28:37.066Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

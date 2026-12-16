@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c635bb62-78df-4be3-b540-7d790f1faa5f",
+      "store": "mercadolivre",
+      "title": "Smartwatch Amazfit BIP 6 GPS",
+      "price": "475,00",
+      "oldPrice": "549,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_779376-MLA99457419982_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2kCwhHo",
+      "coupon": "M26ELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T13:01:34.961Z"
+    },
+    {
+      "id": "e12412c3-78fe-4482-a54f-7ace34c72212",
+      "store": "mercadolivre",
+      "title": "ÔMEGA 3 ULTRA 120 CÁPS",
+      "price": "126,00",
+      "oldPrice": "239,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_748911-MLA121596460810_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2iiiQLR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T12:53:33.313Z"
+    },
+    {
       "id": "cb489ba2-4e9a-4deb-b9be-d1de8b841fb9",
       "store": "mercadolivre",
       "title": "Monitor Gamer AOC 21.5'' Full HD 120Hz 1ms 22B30HM23",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T13:12:20.152Z"
-    },
-    {
-      "id": "fa21077a-42f3-4a5c-8c2a-7399a6229abc",
-      "store": "mercadolivre",
-      "title": "VITAMINA B12 Metilcobalamina - Fórmula com Máxima Pureza e Concentração - 30 Doses",
-      "price": "29,94",
-      "oldPrice": "71,77",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680174-MLA114764067791_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XYcLvV",
-      "coupon": "CORREQUETEM",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "vitamina b12",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T12:57:25.900Z"
-    },
-    {
-      "id": "c33a7516-8769-4686-b528-c9a637ff38b5",
-      "store": "mercadolivre",
-      "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms GS24F14",
-      "price": "502,00",
-      "oldPrice": "699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907845-MLA107526357970_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1t7Hbdh",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T12:57:08.894Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

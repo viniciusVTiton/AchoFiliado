@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d01422c0-5338-4873-ba30-6095b00419ec",
+      "store": "mercadolivre",
+      "title": "PRÉ-TREINO TERMOGÊNICO 300G",
+      "price": "44,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_874204-MLA99607101834_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29RDhJs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pre treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T11:52:31.259Z"
+    },
+    {
+      "id": "2d7694dc-d19d-4923-b11a-1dabb168b682",
+      "store": "shopee",
+      "title": "SSD Sata 2TB Western Digital WD",
+      "price": "1.334",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9ke1983qbmd7",
+      "affiliateUrl": "https://s.shopee.com.br/8fUkCZWXFl",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "unidade de disco",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T11:45:16.037Z"
+    },
+    {
       "id": "cd4dc7ee-3b51-4797-96cc-1bc45c91b00b",
       "store": "mercadolivre",
       "title": "Tênis Mizuno Wave Inspire 6 Masculino",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T00:42:18.113Z"
-    },
-    {
-      "id": "5eda3064-b279-435a-8608-0f9018c3995a",
-      "store": "mercadolivre",
-      "title": "CUECAS BOXER MASCULINO POLIAMIDA LUPO",
-      "price": "108,00",
-      "oldPrice": "289,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_797944-MLB82978249605_032025-P.jpg",
-      "affiliateUrl": "https://meli.la/1oBDeNd",
-      "coupon": "MELI21",
-      "couponInfo": "",
-      "category": "cueca",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T00:27:05.261Z"
-    },
-    {
-      "id": "d102cac5-30d7-4be2-afd2-85430aa3223a",
-      "store": "mercadolivre",
-      "title": "SSD Kingston NV3 1TB M.2 2280 NVMe",
-      "price": "920,00",
-      "oldPrice": "1.100,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2KGVTtT",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T00:15:16.743Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

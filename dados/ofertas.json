@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "33ef73da-664f-456f-af1f-b7d58de76ee5",
+      "store": "mercadolivre",
+      "title": "COPO FROST 887ML STANLEY",
+      "price": "131,00",
+      "oldPrice": "319,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_869407-MLA119928865312_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1GgQp2k",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "copo térmico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T14:55:37.559Z"
+    },
+    {
       "id": "0d54192c-3c86-445e-89fb-2817a2d1c532",
       "store": "mercadolivre",
       "title": "Caixa de Som Philco Extreme 350W Bluetooth 5.3 Luzes Led",
@@ -3203,22 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T14:59:00.498Z"
-    },
-    {
-      "id": "c1d945cc-4667-43a1-b89c-43eadc57839c",
-      "store": "mercadolivre",
-      "title": "Mini Compressor Digital Portátil para Pneus",
-      "price": "61,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826381-MLA110944602250_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1QHw7oH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "compressor de ar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T14:58:56.869Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

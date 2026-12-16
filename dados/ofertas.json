@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "cd4dc7ee-3b51-4797-96cc-1bc45c91b00b",
+      "store": "mercadolivre",
+      "title": "Tênis Mizuno Wave Inspire 6 Masculino",
+      "price": "197,77",
+      "oldPrice": "333,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_888011-MLB70155085208_062023-P.jpg",
+      "affiliateUrl": "https://meli.la/21jcAPv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T11:37:17.625Z"
+    },
+    {
+      "id": "23450e04-2086-41fe-927f-3e1b28f5318a",
+      "store": "amazon",
+      "title": "Cadeira de Escritório Redragon Office Hela",
+      "price": "419,00",
+      "oldPrice": "499,00",
+      "image": "https://m.media-amazon.com/images/I/41mypw98hFL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJCFVZ3H?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para computador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T11:30:13.946Z"
+    },
+    {
       "id": "55bcc28e-38c3-4b29-ab36-062486926613",
       "store": "mercadolivre",
       "title": "CAMISETA DRY-FIT MASCULINA 4UN",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T00:15:16.743Z"
-    },
-    {
-      "id": "24dbaa02-0341-44eb-a5ea-3602a8e6cc34",
-      "store": "mercadolivre",
-      "title": "CREATINA PÓ 1200G",
-      "price": "76,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_917220-MLB119848214055_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2RtKxjf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T00:11:48.071Z"
-    },
-    {
-      "id": "54c7ec2a-859b-47d2-8a1e-92ab585f3216",
-      "store": "mercadolivre",
-      "title": "Mochila Notebook Impermeável",
-      "price": "65,00",
-      "oldPrice": "121,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_879080-MLA123233788651_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2fnWdsk",
-      "coupon": "",
-      "couponInfo": "10% (R$ 6,50 de economia) OFF",
-      "category": "mochila executiva",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T00:00:02.628Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

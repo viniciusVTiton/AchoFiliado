@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "31643f0f-0f8a-428c-9cbb-a0343829d19f",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Philips Evnia 27\" FHD 144Hz",
+      "price": "569",
+      "oldPrice": "1.248",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/21BQmwP",
+      "coupon": "M26ELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T12:31:02.360Z"
+    },
+    {
+      "id": "d23333da-a5c0-44b5-b7b0-8d3e2cb63518",
+      "store": "mercadolivre",
+      "title": "CUECA BOXER MASCULINA 10 UNIDADES",
+      "price": "158,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_930284-MLB122882527433_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/17HKAzR",
+      "coupon": "JMELIL18",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "cueca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T12:23:04.598Z"
+    },
+    {
       "id": "4e747c3e-5c86-42f6-8ce2-138c355b347b",
       "store": "mercadolivre",
       "title": "Controle PS5 Sony DualSense Midnight Black",
@@ -1199,22 +1231,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T15:50:54.215Z"
-    },
-    {
-      "id": "31643f0f-0f8a-428c-9cbb-a0343829d19f",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Philips Evnia 27\" FHD 144Hz Preto",
-      "price": "589,00",
-      "oldPrice": "1.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997395-MLA114299889989_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/21BQmwP",
-      "coupon": "MELI8R",
-      "couponInfo": "8% OFF",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T15:49:10.025Z"
     },
     {
       "id": "5c7cd49f-30cd-499f-b6a8-96ec8c801935",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T01:15:50.137Z"
-    },
-    {
-      "id": "da12dede-e546-4038-9ac1-014d479740f1",
-      "store": "amazon",
-      "title": "Acessórios PlayStation (Dualsense, Headset Pulse Elite, Fones Pulse Explore)",
-      "price": "121",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51hXdtrNSoL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BVGPWVYL?tag=viniachados0a-20",
-      "coupon": "ACESSORIOS10",
-      "couponInfo": "10% OFF",
-      "category": "acessório para ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T01:00:46.627Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

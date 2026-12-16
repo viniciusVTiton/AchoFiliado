@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "67fafaa1-6950-4e58-9c3f-5ac36f1f2d7b",
+      "store": "mercadolivre",
+      "title": "Starlink Mini X Internet Via Satélite Com Antena Mini e Roteador Wi-fi 6",
+      "price": "395,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_906463-MLA118742749100_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/239V6ke",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "kit de internet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T22:09:20.673Z"
+    },
+    {
+      "id": "3fec47aa-12da-4913-9952-4e801fd875a0",
+      "store": "mercadolivre",
+      "title": "PERFUME MASCULINO 200ML ACQUA DI GIÒ",
+      "price": "596,00",
+      "oldPrice": "1.099,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685506-MLA99749900880_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1zZEUEn",
+      "coupon": "BOASFESTAS",
+      "couponInfo": "10% OFF · acima de R$10, limitado a R$300",
+      "category": "perfume",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T22:02:50.744Z"
+    },
+    {
       "id": "3b716a05-fe32-4c5b-9cd1-e9f73429b4f1",
       "store": "amazon",
       "title": "Headset Gamer Sem Fio JBL Quantum 360",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T22:51:56.293Z"
-    },
-    {
-      "id": "d131411d-1a79-472e-9903-808cfc861059",
-      "store": "amazon",
-      "title": "Headphone I2GO Bass 300 Bluetooth",
-      "price": "79,00",
-      "oldPrice": "149,00",
-      "image": "https://m.media-amazon.com/images/I/61lg3DwB7zL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0C3DMVVVZ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T22:44:37.562Z"
-    },
-    {
-      "id": "34fd414c-d949-447f-b39d-a01f7ed7767e",
-      "store": "mercadolivre",
-      "title": "MOCHILA IMPERMEÁVEL 30-42L",
-      "price": "65,00",
-      "oldPrice": "216,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SkEr2x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T22:36:38.946Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

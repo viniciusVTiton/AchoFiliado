@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8c9e1a88-20e4-4f92-9c7c-cef276085fa8",
+      "store": "mercadolivre",
+      "title": "TRANS-RESVERATROL 60 CAP",
+      "price": "107,00",
+      "oldPrice": "185,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_890767-MLA120069979321_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/12KMh4j",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento antienvelhecimento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-15T23:59:09.852Z"
+    },
+    {
       "id": "8ac14aa3-a7bc-45c7-a8f0-d53b41d7e23e",
       "store": "mercadolivre",
       "title": "DEO PARFUM FEMININO 75ML FLORATTA",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T22:27:14.648Z"
-    },
-    {
-      "id": "0be370fe-9bd9-4ac9-8045-13871dce769a",
-      "store": "mercadolivre",
-      "title": "KIT CUECAS BOXER ALGODÃO MASCULINO",
-      "price": "52,00",
-      "oldPrice": "138,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_876518-MLA92681561000_092025-P.webp",
-      "affiliateUrl": "https://meli.la/2ypMsZX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cueca",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T22:25:02.675Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0e2f48ef-2242-4295-a08c-45c3863427b8",
+      "store": "mercadolivre",
+      "title": "SSD M.2 1TB Sandisk Plus NVMe",
+      "price": "913,00",
+      "oldPrice": "1.183,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1dmyqqS",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "unidade de disco",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T22:55:08.584Z"
+    },
+    {
+      "id": "c4173cc8-e7f5-475f-8f0b-658a6b6b96dc",
+      "store": "mercadolivre",
+      "title": "Mochila de Hidratação Hurley 8L",
+      "price": "197,96",
+      "oldPrice": "599,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_967584-MLU74181384913_012024-P.jpg",
+      "affiliateUrl": "https://meli.la/2NHzn5u",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T22:48:37.150Z"
+    },
+    {
       "id": "17fba369-2c3b-4d53-8201-3405d67a8dbf",
       "store": "mercadolivre",
       "title": "Carregador Portátil Power Bank I2go 10.000mAh",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T23:53:39.666Z"
-    },
-    {
-      "id": "c8a91d20-f64a-4f34-a1e6-8c72105a9c2f",
-      "store": "mercadolivre",
-      "title": "Kit Rolo e Bastão de Liberação Miofascial",
-      "price": "78,49",
-      "oldPrice": "129,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_715428-MLA115762836930_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2TmdNbB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "rolo de liberação miofascial",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T23:52:56.510Z"
-    },
-    {
-      "id": "fa6cf77a-c822-4d97-bbfd-65401f531dad",
-      "store": "mercadolivre",
-      "title": "KIT 3 SHORTS 2 EM 1 MASCULINO",
-      "price": "48,00",
-      "oldPrice": "102,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_661954-MLB108142855433_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2vB8xAk",
-      "coupon": "OPAECONOMIZEI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "short esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T23:37:43.900Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "09438015-3551-44ac-a265-eccc5beded28",
+      "store": "mercadolivre",
+      "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms",
+      "price": "496,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mPyQY5",
+      "coupon": "M26ELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T13:16:49.961Z"
+    },
+    {
       "id": "f2c7db04-4f45-4c79-8a1a-3cfc215f3fe4",
       "store": "mercadolivre",
       "title": "Garmin 165",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T13:27:41.040Z"
-    },
-    {
-      "id": "151f02f3-78d3-4808-bcf9-5ef9eb553527",
-      "store": "mercadolivre",
-      "title": "Cadeira Ergonômica de Escritório Giratória com Suporte Lombar Branco Malha",
-      "price": "409,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_860512-MLB117639923831_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2N6VNHM",
-      "coupon": "MELIRO",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T13:27:38.823Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

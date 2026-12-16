@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "09fb3b64-26b6-4a37-8b80-f6bade5e627e",
+      "store": "mercadolivre",
+      "title": "Teclado Magnético Akko Monsgeek Fun60 Pro",
+      "price": "219,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sigZJa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T16:49:41.686Z"
+    },
+    {
       "id": "835e7be2-6c06-45ac-8e90-0c5853b5afa6",
       "store": "mercadolivre",
       "title": "ESTEIRA DOBRAVEL 120KG INCLINAÇÃO ELÉTRICA",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T17:00:30.369Z"
-    },
-    {
-      "id": "5ce5f613-3bfd-4f28-81d2-0e116bf9d0da",
-      "store": "mercadolivre",
-      "title": "Creatina Integralmédica Monohidratada Hardcore 300g",
-      "price": "34,50",
-      "oldPrice": "79,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_777348-MLA122480290243_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2FaHFmj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T16:45:46.200Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "65441228-0ec4-40bd-8058-0e4140c4067e",
+      "store": "mercadolivre",
+      "title": "Mouse Gamer Sem Fio Delux M900pro Preto",
+      "price": "288,00",
+      "oldPrice": "490,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_758487-MLA102960410564_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tpEXeS",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T14:32:51.373Z"
+    },
+    {
+      "id": "6101b692-58ee-47d9-8edb-09053fd8e417",
+      "store": "mercadolivre",
+      "title": "Creatina Espartanos em pó Sem sabor x 1kg",
+      "price": "67,92",
+      "oldPrice": "197,55",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680182-MLA99461750902_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/14kuHYB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T14:25:05.970Z"
+    },
+    {
       "id": "6f34dcd6-d9b4-4fe4-a13c-0489eca84702",
       "store": "amazon",
       "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T14:43:41.892Z"
-    },
-    {
-      "id": "8694dbf2-7961-4ad8-9cbe-e6a0ff41375e",
-      "store": "mercadolivre",
-      "title": "TÊNIS FEMININO ROSA PRETO",
-      "price": "359,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662181-MLB105119155362_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QV9436",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T14:28:33.461Z"
-    },
-    {
-      "id": "470ee999-6c0f-4334-a493-3df76de83c67",
-      "store": "mercadolivre",
-      "title": "CALÇAS JOGGER TACTEL ELASTANO",
-      "price": "60,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ThatrH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça jeans",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T14:13:14.638Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

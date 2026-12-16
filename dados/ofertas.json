@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "abb48fc9-4671-4a5b-a58e-7ca62bd830dd",
+      "store": "mercadolivre",
+      "title": "COLÁGENO TIPO 2 45MG 60 CÁPS",
+      "price": "27,00",
+      "oldPrice": "77,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932274-MLA113497076692_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1AfmDbE",
+      "coupon": "GARANTIDO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "colágeno",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T20:46:33.172Z"
+    },
+    {
+      "id": "313ef06a-e4b2-4ceb-9703-9b2729980f10",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Philco Extreme",
+      "price": "104,00",
+      "oldPrice": "269,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_953913-MLA110463647450_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1jhjFxX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T20:37:47.978Z"
+    },
+    {
       "id": "e47e4ec2-40b1-44c6-8453-ec0f2426d743",
       "store": "mercadolivre",
       "title": "NAC 600MG 60 CÁPSULAS",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T21:04:06.083Z"
-    },
-    {
-      "id": "6a6b69f5-7c92-47d6-874b-1fedb6220fe2",
-      "store": "mercadolivre",
-      "title": "CAMISETA TÉRMICA FEMININA UV50",
-      "price": "69,00",
-      "oldPrice": "225,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_755485-MLB116714524527_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1dgCuWY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta feminina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T20:49:52.441Z"
-    },
-    {
-      "id": "9f1cfd92-a965-426c-803f-3392e57a7ca0",
-      "store": "amazon",
-      "title": "Suporte Vertical ANNSKIN para PS5 FAT, PS5 Slim ou PRO",
-      "price": "46,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61vXUZD8eBL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CTQ6V17N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "acessório para ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T20:48:50.238Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

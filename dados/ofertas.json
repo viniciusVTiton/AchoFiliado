@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e47e4ec2-40b1-44c6-8453-ec0f2426d743",
+      "store": "mercadolivre",
+      "title": "NAC 600MG 60 CÁPSULAS",
+      "price": "34,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690214-MLA113495617962_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CJDHpw",
+      "coupon": "GARANTIDO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento antioxidante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T20:31:17.738Z"
+    },
+    {
+      "id": "7010dede-2398-434b-93f9-58e6090b601f",
+      "store": "amazon",
+      "title": "Apple iPhone 16 128GB Preto",
+      "price": "4.776,00",
+      "oldPrice": "9.299,00",
+      "image": "https://m.media-amazon.com/images/I/41uUYcqfLxL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFTJ6LX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T20:22:45.673Z"
+    },
+    {
       "id": "3a1153df-6b17-4720-a0d6-132c32dd03cf",
       "store": "shopee",
       "title": "Viseira Esportiva Franzida",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T20:48:50.238Z"
-    },
-    {
-      "id": "3b11c22e-caf8-42b7-9255-623a06732a76",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO 300G ADAPTOGEN",
-      "price": "52,00",
-      "oldPrice": "118,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_639132-MLA92051244101_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2kFHbmk",
-      "coupon": "OPAECONOMIZEI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "pre treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T20:34:35.198Z"
-    },
-    {
-      "id": "32e268cf-255e-48f9-bdf8-3c7389a4e2fc",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 5700X OEM Sem Cooler",
-      "price": "1.150,00",
-      "oldPrice": "1.581,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1eH5eH3",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T20:33:36.321Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

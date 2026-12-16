@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "17fba369-2c3b-4d53-8201-3405d67a8dbf",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil Power Bank I2go 10.000mAh",
+      "price": "69,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qjRc3c",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T22:39:53.341Z"
+    },
+    {
+      "id": "3ae7afda-6c45-4664-bc00-817ebbfae705",
+      "store": "mercadolivre",
+      "title": "PERFUME FEMININO 100ML LA VIE EST BELLE",
+      "price": "597,00",
+      "oldPrice": "1.129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774774-MLA93502236706_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1qWSuPd",
+      "coupon": "BOASFESTAS",
+      "couponInfo": "10% OFF · acima de R$10, limitado a R$300",
+      "category": "perfume feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T22:33:21.740Z"
+    },
+    {
       "id": "e2b437c8-6d09-4368-abe9-e5082941222a",
       "store": "mercadolivre",
       "title": "Pro Controller Nintendo Switch",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T23:37:43.900Z"
-    },
-    {
-      "id": "c0ca6ed5-e233-407b-952b-faa7c7c90a6e",
-      "store": "mercadolivre",
-      "title": "Top Cropped Alta Sustentação Feminino",
-      "price": "62,08",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_926664-MLB114428865086_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1eTA29S",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T23:22:26.967Z"
-    },
-    {
-      "id": "421a6f7c-04e2-40d8-abfa-c168d5a49124",
-      "store": "mercadolivre",
-      "title": "BARRA PROTEÍNA 12UNID GROWTH",
-      "price": "28,00",
-      "oldPrice": "76,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729914-MLA107026121777_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2NL4xUU",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barra de proteína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T23:07:10.162Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

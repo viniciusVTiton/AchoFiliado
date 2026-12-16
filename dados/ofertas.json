@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e2b437c8-6d09-4368-abe9-e5082941222a",
+      "store": "mercadolivre",
+      "title": "Pro Controller Nintendo Switch",
+      "price": "266,00",
+      "oldPrice": "323,75",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901414-MLA99504976988_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2DUve8b",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T22:24:36.537Z"
+    },
+    {
+      "id": "ded6e2aa-bcfc-4cc2-aeac-89403af01018",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G",
+      "price": "125,00",
+      "oldPrice": "499,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_954013-MLA121123037479_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Rm4okU",
+      "coupon": "AGORAPROMO",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T22:18:06.036Z"
+    },
+    {
       "id": "67fafaa1-6950-4e58-9c3f-5ac36f1f2d7b",
       "store": "mercadolivre",
       "title": "Starlink Mini X Internet Via Satélite Com Antena Mini e Roteador Wi-fi 6",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T23:07:10.162Z"
-    },
-    {
-      "id": "3f78d85c-7ec3-4b14-abf4-c5abfa4ade11",
-      "store": "mercadolivre",
-      "title": "Fonte Cooler Master MWE 750W ATX 3.1 Preto",
-      "price": "417,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_663942-MLA116503586141_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2jx1LM4",
-      "coupon": "VALEHOJEMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "fonte atx",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T22:59:39.689Z"
-    },
-    {
-      "id": "2e47c947-384f-4572-af01-0883e02e70c5",
-      "store": "mercadolivre",
-      "title": "BETA ALANINA 500G PURA",
-      "price": "41,00",
-      "oldPrice": "128,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_867993-MLA99549896108_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2BgTrJU",
-      "coupon": "OPAECONOMIZEI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "beta alanina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T22:51:56.293Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

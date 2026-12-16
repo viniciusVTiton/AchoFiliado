@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "23152513-b628-4436-a62d-65f131d2549b",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Ergonômica Mesh Nr17",
+      "price": "251,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_652742-MLB120367481597_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kwqLU7",
+      "coupon": "JMLH18",
+      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T18:51:18.044Z"
+    },
+    {
+      "id": "813e034d-45a0-4a3b-a33d-f6a20d87ee12",
+      "store": "mercadolivre",
+      "title": "LEGGING CÓS ALTO FEMININO",
+      "price": "52,00",
+      "oldPrice": "84,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_861485-MLB108325937552_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Te6Zsp",
+      "coupon": "MELIPROMOJA",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T18:44:30.844Z"
+    },
+    {
       "id": "f1011422-29f4-4f01-9429-2b451b8ef591",
       "store": "mercadolivre",
       "title": "iPhone Air 256 GB - Dourado",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T19:03:05.324Z"
-    },
-    {
-      "id": "58f0d5eb-a9dc-42d8-bcdb-5f4448f2d42b",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Redragon Cragblade H541",
-      "price": "169,00",
-      "oldPrice": "259,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_855642-MLA95702587482_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1pvGmtQ",
-      "coupon": "MELICY",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T19:02:04.811Z"
-    },
-    {
-      "id": "09bffea6-84f6-4ab1-84f0-147854d84af9",
-      "store": "mercadolivre",
-      "title": "BETA ALANINA 200G 3VS",
-      "price": "24,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_978187-MLA99472533858_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1DzcqgW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T18:47:48.338Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

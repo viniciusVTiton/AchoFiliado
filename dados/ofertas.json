@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "cb489ba2-4e9a-4deb-b9be-d1de8b841fb9",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer AOC 21.5'' Full HD 120Hz 1ms 22B30HM23",
+      "price": "350,00",
+      "oldPrice": "629,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/26p2KAb",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T12:46:19.060Z"
+    },
+    {
+      "id": "cebc527a-d883-4aa3-9def-f88ea6031c00",
+      "store": "mercadolivre",
+      "title": "BLUSAS MOLETOM UNISSEX 3 PEÇAS",
+      "price": "139,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_736880-MLB110126387273_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/14fSFVY",
+      "coupon": "JMELIL18",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "blusa de moletom",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T12:38:20.502Z"
+    },
+    {
       "id": "31643f0f-0f8a-428c-9cbb-a0343829d19f",
       "store": "mercadolivre",
       "title": "Monitor Gamer Philips Evnia 27\" FHD 144Hz",
@@ -1312,22 +1344,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T15:05:07.854Z"
-    },
-    {
-      "id": "cb489ba2-4e9a-4deb-b9be-d1de8b841fb9",
-      "store": "mercadolivre",
-      "title": "Monitor AOC B30 21.5\" Full HD 120Hz Preto",
-      "price": "366,00",
-      "oldPrice": "849,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/26p2KAb",
-      "coupon": "MELI8R",
-      "couponInfo": "8% OFF · 8% (R$ 29,28 de economia) OFF",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T15:03:23.775Z"
     },
     {
       "id": "f39fabe7-f019-4f81-9aaa-7f9c79d3703a",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T12:57:08.894Z"
-    },
-    {
-      "id": "b8438a4f-db05-4c69-bb56-56ae0ef89f3c",
-      "store": "mercadolivre",
-      "title": "Fonte Gamemax GS600 600W 80 Plus",
-      "price": "246,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_959510-MLA104803260424_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1vUaYwm",
-      "coupon": "CONFEREAPROMO",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "fonte atx",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T01:15:50.137Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

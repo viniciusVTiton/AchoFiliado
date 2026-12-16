@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ce38bcaa-c1ae-4d58-a85a-d08e475809b2",
+      "store": "amazon",
+      "title": "Console Nintendo Switch (Bundle Super Mario Bros)",
+      "price": "1.599",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "console de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T12:00:31.617Z"
+    },
+    {
       "id": "d01422c0-5338-4873-ba30-6095b00419ec",
       "store": "mercadolivre",
       "title": "PRÉ-TREINO TERMOGÊNICO 300G",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T00:45:46.170Z"
-    },
-    {
-      "id": "ddc82ac9-8fe7-4c95-ae8d-8dc43466e9ce",
-      "store": "shopee",
-      "title": "Viseira Esportiva Ajustável",
-      "price": "12,95",
-      "oldPrice": "39,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/W8yYFo1MF?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "viseira esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T00:42:18.113Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

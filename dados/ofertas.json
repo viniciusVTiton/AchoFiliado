@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4ef57105-9752-49c6-b77c-fa003d5f4543",
+      "store": "amazon",
+      "title": "Smart TV Hisense ULED Mini Led 65\" 4K - 65U6QV",
+      "price": "3.599",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81Iokhae1dL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FQWCGQMV?tag=viniachados0a-20",
+      "coupon": "15MARVEL",
+      "couponInfo": "15% OFF",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T11:00:12.938Z"
+    },
+    {
       "id": "40796e64-ca26-45bd-a26a-40ca91325e58",
       "store": "shopee",
       "title": "Caixa De Som Bluetooth JBL Partybox Club 130",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T23:44:59.224Z"
-    },
-    {
-      "id": "f22842e2-4d89-4e5f-a6c3-a19eaeb6046f",
-      "store": "mercadolivre",
-      "title": "CAMISETAS DRY 5 UNIDADES MASCULINO",
-      "price": "99,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_800634-MLB104003692977_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DYhELk",
-      "coupon": "MELI21",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T23:41:18.853Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

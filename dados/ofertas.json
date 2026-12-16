@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3a1153df-6b17-4720-a0d6-132c32dd03cf",
+      "store": "shopee",
+      "title": "Viseira Esportiva Franzida",
+      "price": "14,59",
+      "oldPrice": "30,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/8KruN2M6Fw?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "viseira esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T20:16:04.113Z"
+    },
+    {
+      "id": "10a31d5f-2d57-47e8-b4fd-c61d80479c83",
+      "store": "mercadolivre",
+      "title": "Controle sem fio Xbox - X25 Edição Especial de 25 anos",
+      "price": "669,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_708719-MLA119986897081_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DjnJrx",
+      "coupon": "BDMEL18",
+      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T20:07:33.443Z"
+    },
+    {
       "id": "60c70f75-5d0b-4610-ad97-e872028838c8",
       "store": "mercadolivre",
       "title": "PASTA AMENDOIM NATURAL 1KG",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T20:33:36.321Z"
-    },
-    {
-      "id": "8c523322-07af-4a0e-8b9d-6bce34834f7f",
-      "store": "mercadolivre",
-      "title": "TÊNIS CASUAL MASCULINO UNISSEX KAPPA",
-      "price": "76,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632789-MLB116693864997_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SeDdKA",
-      "coupon": "MELICY",
-      "couponInfo": "15% OFF",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T20:19:23.416Z"
-    },
-    {
-      "id": "fd9785cc-f260-4b9e-a113-408aac84e4e9",
-      "store": "mercadolivre",
-      "title": "SSD M.2 500GB WD Green SN350 2280",
-      "price": "538,00",
-      "oldPrice": "649,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Fk5ssX",
-      "coupon": "VALEHOJEMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T20:18:19.540Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

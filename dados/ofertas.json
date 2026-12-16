@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6a38581f-54da-4a28-a776-9b8e1372344c",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A36 5G 128GB",
+      "price": "1.279",
+      "oldPrice": "2.538",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SfAw2j",
+      "coupon": "SHJDMEL17",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T13:47:20.244Z"
+    },
+    {
+      "id": "fc21496b-df9d-408c-81e3-02d78614be11",
+      "store": "mercadolivre",
+      "title": "Meias Invisíveis Femininas 9 Pares",
+      "price": "48,00",
+      "oldPrice": "158,29",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_703797-MLB121917502967_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1znqdjT",
+      "coupon": "MELIGARANTE35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T13:39:21.579Z"
+    },
+    {
       "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
       "store": "mercadolivre",
       "title": "Smartwatch Aurafit G12 GPS 3ATM",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T13:57:58.230Z"
-    },
-    {
-      "id": "01bd6151-d4dd-4027-8c14-41dd12f3bab0",
-      "store": "mercadolivre",
-      "title": "KIT FIGURINHAS 12 ENVELOPES",
-      "price": "19,00",
-      "oldPrice": "84,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_903022-MLA109894312615_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2xazFRD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "figurinha",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T13:42:55.749Z"
-    },
-    {
-      "id": "6d34145d-b796-4878-8cbf-100a2b032f6f",
-      "store": "amazon",
-      "title": "Headset Gamer sem fio Havit Fuxi H7SE",
-      "price": "217,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/718dwZdBSoL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GD7PV6K2?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T13:42:53.431Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

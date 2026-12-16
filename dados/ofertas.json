@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bab7ff17-5f5d-4271-9852-9b553ac969d4",
+      "store": "mercadolivre",
+      "title": "adidas Feminino Camiseta Feminina Big Logo",
+      "price": "73,79",
+      "oldPrice": "149,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_793685-MLB81918222185_012025-P.jpg",
+      "affiliateUrl": "https://meli.la/2mrnJHK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T15:41:25.036Z"
+    },
+    {
+      "id": "1bca13b3-5794-4bb1-ac9f-f6f9da700125",
+      "store": "mercadolivre",
+      "title": "Tablet Lenovo Tab 10.1\" WiFi 5 64GB 4GB RAM",
+      "price": "974,00",
+      "oldPrice": "1.249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_684905-MLA106055190360_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2x7MQjp",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T15:33:53.362Z"
+    },
+    {
       "id": "ad0f4720-a2c1-40d0-8769-e652a2dc173c",
       "store": "mercadolivre",
       "title": "CALÇA LEGGING FEMININA TRIFIL",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T15:44:45.280Z"
-    },
-    {
-      "id": "fed24536-33ba-4423-a550-271b41348b6b",
-      "store": "amazon",
-      "title": "Carregador Original de iPhone Apple USB-C 20W",
-      "price": "129,00",
-      "oldPrice": "219,00",
-      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T15:44:41.602Z"
-    },
-    {
-      "id": "aaae0dc0-8b67-46b8-8b83-6913781e2123",
-      "store": "mercadolivre",
-      "title": "SHORT GKD SEM COSTURA FEMININO",
-      "price": "24,00",
-      "oldPrice": "40,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Sm6Cn6",
-      "coupon": "SUPERDESCONTO",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "short esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T15:29:32.245Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "52cc2751-f369-40d2-932b-1ab7a955b178",
+      "store": "mercadolivre",
+      "title": "Monitor Samsung ViewFinity S5 34\" UWQHD VA 100Hz 5ms",
+      "price": "1.254",
+      "oldPrice": "1.799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_819833-MLA93742154947_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/17hZBuJ",
+      "coupon": "SHJDMEL17",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T14:02:35.704Z"
+    },
+    {
+      "id": "d01fe4b6-0174-4898-8d65-7b39cb6c7ed6",
+      "store": "mercadolivre",
+      "title": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
+      "price": "56,99",
+      "oldPrice": "129,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vMFjja",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T13:54:37.879Z"
+    },
+    {
       "id": "6a38581f-54da-4a28-a776-9b8e1372344c",
       "store": "mercadolivre",
       "title": "Samsung Galaxy A36 5G 128GB",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T14:13:10.351Z"
-    },
-    {
-      "id": "a55098fc-de7b-4706-b111-2b69cfcee09c",
-      "store": "mercadolivre",
-      "title": "HAVAIANAS BRANCA FEMININA",
-      "price": "33,00",
-      "oldPrice": "64,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_988567-MLB72406048595_102023-P.jpg",
-      "affiliateUrl": "https://meli.la/2CctFa7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chinelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T13:58:01.873Z"
-    },
-    {
-      "id": "73ff97d3-3b59-4094-b935-6e32649e6fa0",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 5500 6-Core 3.6GHz",
-      "price": "575,00",
-      "oldPrice": "1.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1q9zP8d",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T13:57:58.230Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "328bb095-8b9b-4582-ba5a-eb83f212f71d",
+      "store": "mercadolivre",
+      "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
+      "price": "29,00",
+      "oldPrice": "55,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_838950-MLB115443770508_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2oTrgpS",
+      "coupon": "MELIPROMOJA",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "kit de roupa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T21:17:07.490Z"
+    },
+    {
+      "id": "0875a3a9-a680-406a-87f2-4bd4c59a084d",
+      "store": "mercadolivre",
+      "title": "Unidade de Disco Playstation 5 Slim",
+      "price": "469,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_668724-MLA100007892529_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gLNzBm",
+      "coupon": "BDMEL18",
+      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
+      "category": "unidade de disco",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T21:08:21.554Z"
+    },
+    {
       "id": "9ead7368-9a77-45c8-a739-d0f88abca73e",
       "store": "mercadolivre",
       "title": "VITAMINA C 1000MG 60 DOSES",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T21:35:40.210Z"
-    },
-    {
-      "id": "d3a67e6e-efe3-4e05-bd92-621513ac2641",
-      "store": "amazon",
-      "title": "Fone De Ouvido Gamer Headset Havit H2015D",
-      "price": "121,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/717+0lQ6QUL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B088TVHP1F?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T21:34:36.595Z"
-    },
-    {
-      "id": "9c3fa82f-56a1-41da-8636-cee91e0cd68f",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Lancer Preta Healer",
-      "price": "423,00",
-      "oldPrice": "1.100,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Zssqf2",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "cadeira para computador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T21:19:21.622Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

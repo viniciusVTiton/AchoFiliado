@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f2c7db04-4f45-4c79-8a1a-3cfc215f3fe4",
+      "store": "mercadolivre",
+      "title": "Garmin 165",
+      "price": "1.349,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_992994-MLA117805451899_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2o4Yq45",
+      "coupon": "SHJDMEL17",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "relógio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T13:08:49.840Z"
+    },
+    {
       "id": "c635bb62-78df-4be3-b540-7d790f1faa5f",
       "store": "mercadolivre",
       "title": "Smartwatch Amazfit BIP 6 GPS",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T13:27:38.823Z"
-    },
-    {
-      "id": "05188057-96d0-4c08-be2a-981a20e1fb5e",
-      "store": "shopee",
-      "title": "Notebook Gamer Lenovo LOQ IRX9 i5 RTX 3050 512GB",
-      "price": "4.470,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/115Fyg7qHU?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T13:12:20.152Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

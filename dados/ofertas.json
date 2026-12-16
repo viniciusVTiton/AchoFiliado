@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4e747c3e-5c86-42f6-8ce2-138c355b347b",
+      "store": "mercadolivre",
+      "title": "Controle PS5 Sony DualSense Midnight Black",
+      "price": "323,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ezv69V",
+      "coupon": "M26ELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T12:15:46.916Z"
+    },
+    {
+      "id": "fedb5fba-b356-4006-b25e-40e667704bc6",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Dynablast 6 SE Feminino",
+      "price": "569,90",
+      "oldPrice": "847,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_811693-MLB113622814532_072026-O-tenis-feminino-asics-dynablast-6-se-original-corrida.jpg",
+      "affiliateUrl": "https://meli.la/26jW9Rp",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T12:07:46.702Z"
+    },
+    {
       "id": "ce38bcaa-c1ae-4d58-a85a-d08e475809b2",
       "store": "amazon",
       "title": "Console Nintendo Switch (Bundle Super Mario Bros)",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T01:00:46.627Z"
-    },
-    {
-      "id": "acc316e1-63fe-451b-82f7-d8e11de8e6b0",
-      "store": "mercadolivre",
-      "title": "Meia Feminina Cano Médio 6 Pares",
-      "price": "56,00",
-      "oldPrice": "167,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_948142-MLB120431631310_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/16eEa4D",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T00:57:34.887Z"
-    },
-    {
-      "id": "e8ade12f-e1c4-4353-93f5-167c602a99a9",
-      "store": "amazon",
-      "title": "Console Nintendo Switch 2",
-      "price": "3.590",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/714-Fh3ngmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F3GWXLTS?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T00:45:46.170Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

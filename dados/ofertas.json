@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "309e37a6-8a9a-4971-be15-d8c365a49576",
+      "store": "mercadolivre",
+      "title": "KIT ITENS ESPORTIVOS 20 UNIDADES",
+      "price": "48,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_990345-MLA115532130447_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PgFYtJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de organização",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T15:56:38.815Z"
+    },
+    {
+      "id": "1dcd2758-5537-4d50-840c-43c47bbd9c68",
+      "store": "amazon",
+      "title": "ELG Suporte para Notebook 10 a 17 Polegadas Dobrável",
+      "price": "21,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61whWQ0WVzL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0B91C4WCG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa suporte lateral",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T15:49:06.970Z"
+    },
+    {
       "id": "bab7ff17-5f5d-4271-9852-9b553ac969d4",
       "store": "mercadolivre",
       "title": "adidas Feminino Camiseta Feminina Big Logo",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T16:00:01.813Z"
-    },
-    {
-      "id": "74111b1b-7a96-4fb6-a8b4-cf29245941e8",
-      "store": "mercadolivre",
-      "title": "Fone de ouvido sem fio Redragon H510-PRO preto",
-      "price": "272,00",
-      "oldPrice": "366,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685800-MLA95634757877_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1w6bqSW",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T15:59:43.696Z"
-    },
-    {
-      "id": "f2e1b936-9f66-41f8-a956-813cad557c59",
-      "store": "mercadolivre",
-      "title": "CAMISETA BÁSICA MASCULINA SLIM KOENIG",
-      "price": "24,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_797538-MLB98163310072_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1m2mi1i",
-      "coupon": "GARIMPEI",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T15:44:45.280Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

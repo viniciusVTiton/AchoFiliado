@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
+      "store": "mercadolivre",
+      "title": "Smartwatch Aurafit G12 GPS 3ATM",
+      "price": "209,00",
+      "oldPrice": "419,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BVT9YX",
+      "coupon": "MELIGARANTE35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "relógio gps",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T13:32:06.050Z"
+    },
+    {
+      "id": "146bf952-c3e3-4f10-a5e0-9fc88c74b980",
+      "store": "mercadolivre",
+      "title": "Conjunto Feminino Academia Short Saia Com Top Sustentação",
+      "price": "40,79",
+      "oldPrice": "129,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_927072-MLB113004026118_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/266kr71",
+      "coupon": "SUPERPROMO15",
+      "couponInfo": "15% OFF · limitado a R$500",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T13:24:08.075Z"
+    },
+    {
       "id": "09438015-3551-44ac-a265-eccc5beded28",
       "store": "mercadolivre",
       "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms",
@@ -2259,23 +2292,6 @@
       "addedAt": "2026-12-14T21:34:36.595Z"
     },
     {
-      "id": "bcf6eac3-5c3d-4978-bedb-3d035a5f58e5",
-      "store": "mercadolivre",
-      "title": "SMARTWATCH AURAFIT G12 GPS 3ATM",
-      "price": "228,00",
-      "oldPrice": "419,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-O-smartwatch-aurafit-g12-gps-resistencia-agua-3atm-preto.jpg",
-      "affiliateUrl": "https://meli.la/1BVT9YX",
-      "coupon": "ECONOMIZEI",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "relógio gps",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T21:20:21.467Z"
-    },
-    {
       "id": "9c3fa82f-56a1-41da-8636-cee91e0cd68f",
       "store": "mercadolivre",
       "title": "Cadeira Gamer Lancer Preta Healer",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T13:42:53.431Z"
-    },
-    {
-      "id": "4d875a97-5397-4fb8-8d41-27e6d8af4e2d",
-      "store": "mercadolivre",
-      "title": "Saco Protetor Lavagem 5 Unidades",
-      "price": "27,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_704725-MLA117878811736_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Km9CV3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "saco protetor",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T13:27:41.040Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

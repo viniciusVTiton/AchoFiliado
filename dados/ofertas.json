@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7bd84b35-5309-43f7-b3e7-783e18ba7ec3",
+      "store": "amazon",
+      "title": "Smart TV Toshiba QLED 50\" Polegadas 50V45SS",
+      "price": "1.842",
+      "oldPrice": "2.299",
+      "image": "https://m.media-amazon.com/images/I/81xWZT8E1pL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRDWF9C?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T23:40:53.412Z"
+    },
+    {
+      "id": "f6d76f28-966b-4c70-ab60-d5d4b64b5c49",
+      "store": "mercadolivre",
+      "title": "PERFUME MASCULINO 125ML",
+      "price": "516,00",
+      "oldPrice": "829,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932476-MLA117257878224_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1A8se24",
+      "coupon": "BOASFESTAS",
+      "couponInfo": "10% OFF · acima de R$10, limitado a R$300",
+      "category": "perfume masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T23:34:25.510Z"
+    },
+    {
       "id": "a9524035-fa4f-49be-976b-0afdab31a9a8",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Diretor Flink Healer",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T00:39:12.561Z"
-    },
-    {
-      "id": "542aff89-eef2-47aa-81ff-5a287b51fcd7",
-      "store": "mercadolivre",
-      "title": "CALÇA LEGGING FLARE FEMININA",
-      "price": "23,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VLSx15",
-      "coupon": "OPAECONOMIZEI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "calça legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T00:38:45.938Z"
-    },
-    {
-      "id": "108e276e-00d4-4a7f-b36c-c48c74535efb",
-      "store": "shopee",
-      "title": "Cadeira Gamer Profissional Ergonômica",
-      "price": "427,00",
-      "oldPrice": "695,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6fjdTDaUc9?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para computador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T00:23:57.731Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

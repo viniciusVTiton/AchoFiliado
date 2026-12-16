@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e985d7c2-67a4-4d61-84ad-7b2ba91eb9f6",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 60\" P60CRB 4K UHD LED Roku Dolby Audio Wi-Fi",
+      "price": "2.663",
+      "oldPrice": "4.999",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_816901-MLB118627270422_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2DdWS9J",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T18:05:44.271Z"
+    },
+    {
+      "id": "4a9e1fbc-0429-4a33-9bab-64880941242f",
+      "store": "mercadolivre",
+      "title": "POTES HERMÉTICOS VIDRO 370ML",
+      "price": "65,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_801828-MLA115739959462_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Anau8t",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pote hermético",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T17:58:42.903Z"
+    },
+    {
       "id": "1d915f7b-d336-4055-9fc5-3f0919817797",
       "store": "mercadolivre",
       "title": "Cadeira Ergonômica Genebra G500 Cinza",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T18:17:16.489Z"
-    },
-    {
-      "id": "06fade9a-562f-4471-b9f4-0915308b4390",
-      "store": "mercadolivre",
-      "title": "BALANÇA DIGITAL COZINHA 10KG INOX",
-      "price": "19,00",
-      "oldPrice": "54,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_934856-MLA115140922057_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1HMt9QT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T18:02:01.148Z"
-    },
-    {
-      "id": "64b33fef-bf58-4226-b48d-646d55fa76b3",
-      "store": "amazon",
-      "title": "Microfone JBL Quantum Stream Wireless",
-      "price": "340,00",
-      "oldPrice": "599,00",
-      "image": "https://m.media-amazon.com/images/I/61tXFKXjn8L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CVHGG6FG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "microfone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T18:01:14.306Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

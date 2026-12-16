@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "551ffd1b-a56e-4e3c-8198-3628643057d6",
+      "store": "mercadolivre",
+      "title": "Whey Protein Gourmet Growth Supplements Banana Toffee 800g",
+      "price": "144,90",
+      "oldPrice": "229,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_872215-MLA109632594414_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2xZ1oCL",
+      "coupon": "EQUILIBRIOML",
+      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T15:10:52.431Z"
+    },
+    {
+      "id": "ed7c0609-56b4-4b28-92fb-813401c57ab9",
+      "store": "mercadolivre",
+      "title": "Vídeo Porteiro Sem Fio HD com Áudio Bidirecional VLX",
+      "price": "176,00",
+      "oldPrice": "229,98",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826427-MLA113005179246_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/32h8UeN",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "porteiro residencial",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T15:03:22.474Z"
+    },
+    {
       "id": "33ef73da-664f-456f-af1f-b7d58de76ee5",
       "store": "mercadolivre",
       "title": "COPO FROST 887ML STANLEY",
@@ -3187,38 +3219,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T15:14:17.184Z"
-    },
-    {
-      "id": "cbbbf56d-2e59-454f-8996-dbb90329e954",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Curvo Samsung Odyssey 34\" G5 Preto",
-      "price": "1.499,00",
-      "oldPrice": "2.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_616237-MLB92317046029_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2CBDQjz",
-      "coupon": "VALEHOJEMELI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T15:14:13.838Z"
-    },
-    {
-      "id": "3e315ebd-472a-4904-9eff-18a060a6ca59",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Gel-Nimbus 27 Feminino",
-      "price": "726,53",
-      "oldPrice": "1.199,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928484-MLB93927841704_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Fi4nHg",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T14:59:00.498Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

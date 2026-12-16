@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4db60307-e93f-4758-8ee0-2ca22c2b5f38",
+      "store": "amazon",
+      "title": "Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico - Destro - Branco",
+      "price": "249",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61PVOQYcvmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B098JK6G5N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T17:20:09.899Z"
+    },
+    {
+      "id": "6cf4d1b1-4eb8-4a78-adab-2db200ad7bc7",
+      "store": "mercadolivre",
+      "title": "MEIA COMPRESSÃO CANO ALTO 3/4",
+      "price": "29,00",
+      "oldPrice": "43,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_745367-MLB119098634857_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Qwdg6q",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T17:12:58.331Z"
+    },
+    {
       "id": "028dcb0d-db87-4dd7-9762-43ba824f9eee",
       "store": "mercadolivre",
       "title": "Notebook Acer Aspire Go 15\" Intel Core i5 8GB 256GB SSD",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T17:30:45.554Z"
-    },
-    {
-      "id": "a3552009-f8d2-4a7d-8ec9-9c2c8ada1fe0",
-      "store": "mercadolivre",
-      "title": "Magnésio Treonato",
-      "price": "33,59",
-      "oldPrice": "91,77",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_944450-MLA113478417300_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Sb1Jzw",
-      "coupon": "OFERTAJA30",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T17:16:16.344Z"
-    },
-    {
-      "id": "0c1dd19e-735f-4e0d-8f14-dd915da8bba5",
-      "store": "amazon",
-      "title": "Luminária De Emergência 30 LEDS 2W Elgin",
-      "price": "10,90",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41ZC+b6x8ML._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B075X31K7K?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "luminária de emergência",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T17:15:43.559Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

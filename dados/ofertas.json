@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f1011422-29f4-4f01-9429-2b451b8ef591",
+      "store": "mercadolivre",
+      "title": "iPhone Air 256 GB - Dourado",
+      "price": "5.414",
+      "oldPrice": "10.499",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_776067-MLA96869935461_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2PpwTiX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T18:36:00.087Z"
+    },
+    {
+      "id": "452bc06d-4e8c-4566-ad39-7b15eb72051c",
+      "store": "mercadolivre",
+      "title": "Suplemento Proteico Carne 900g",
+      "price": "107,00",
+      "oldPrice": "239,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_979641-MLB86855856087_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2v7X4s9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T18:29:16.701Z"
+    },
+    {
       "id": "3e38d84c-a2cf-4f31-b404-e56b76130076",
       "store": "amazon",
       "title": "Carregador Portátil (Power Bank) I2GO Pocket 5000mAh USB-C",
@@ -3188,38 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T18:47:48.338Z"
-    },
-    {
-      "id": "868ea306-c082-49cf-9110-d8eff9a44798",
-      "store": "mercadolivre",
-      "title": "Torre de Som AIWA T2W-02 2300W",
-      "price": "1.424",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_890923-MLA99524543196_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2frUGFc",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "torre de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T18:46:47.158Z"
-    },
-    {
-      "id": "26128ee4-3b95-4828-8662-2803eefe1893",
-      "store": "mercadolivre",
-      "title": "PROTEÍNA WHEY 900G",
-      "price": "84,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_908090-MLB123467972053_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1uB75CR",
-      "coupon": "MELICY",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T18:32:31.649Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

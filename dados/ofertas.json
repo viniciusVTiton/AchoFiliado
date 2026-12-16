@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "55bcc28e-38c3-4b29-ab36-062486926613",
+      "store": "mercadolivre",
+      "title": "CAMISETA DRY-FIT MASCULINA 4UN",
+      "price": "69,00",
+      "oldPrice": "135,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/29RnrTj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T11:22:02.082Z"
+    },
+    {
+      "id": "2293fc07-e91c-4c90-8472-faa13a3ad501",
+      "store": "amazon",
+      "title": "Fones Bluetooth 5.3 com 42H de Bateria",
+      "price": "44,00",
+      "oldPrice": "69,00",
+      "image": "https://m.media-amazon.com/images/I/61Ufjojg0nL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DQP41H2M?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T11:15:13.465Z"
+    },
+    {
       "id": "4ef57105-9752-49c6-b77c-fa003d5f4543",
       "store": "amazon",
       "title": "Smart TV Hisense ULED Mini Led 65\" 4K - 65U6QV",
@@ -3188,38 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T00:00:02.628Z"
-    },
-    {
-      "id": "ece41e78-1f11-4900-acb7-05a7c6137162",
-      "store": "mercadolivre",
-      "title": "PERFUME ÁRABE MASCULINO 100ML",
-      "price": "179,00",
-      "oldPrice": "449,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_883855-MLA113719306613_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KDDcPs",
-      "coupon": "MELI21",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "perfume",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T23:56:32.653Z"
-    },
-    {
-      "id": "bb2f2b4a-f20f-4210-ab79-fd24e494db57",
-      "store": "amazon",
-      "title": "Tablet Samsung Galaxy Tab A11 + Galaxy Buds Core",
-      "price": "1.324",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51M71JHWbmL._AC_SL1080_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G1TVJWRR?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-13T23:44:59.224Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

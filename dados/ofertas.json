@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9ead7368-9a77-45c8-a739-d0f88abca73e",
+      "store": "mercadolivre",
+      "title": "VITAMINA C 1000MG 60 DOSES",
+      "price": "34,00",
+      "oldPrice": "85,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_854039-MLA114763419387_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1wtxFKm",
+      "coupon": "MELIGARANTE35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "vitamina c",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T21:01:49.709Z"
+    },
+    {
+      "id": "34e0be37-81d4-4241-a301-14c84c52aef8",
+      "store": "mercadolivre",
+      "title": "Bateria Wap Li-ion 1500mAh 12V Recarregável",
+      "price": "30,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_873269-MLA95675188058_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2eN8nSr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bateria",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T20:53:04.521Z"
+    },
+    {
       "id": "abb48fc9-4671-4a5b-a58e-7ca62bd830dd",
       "store": "mercadolivre",
       "title": "COLÁGENO TIPO 2 45MG 60 CÁPS",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T21:19:21.622Z"
-    },
-    {
-      "id": "2b54d018-1c84-474d-9b44-810cd3dcbd76",
-      "store": "mercadolivre",
-      "title": "MULTI VITAMÍNICO 90 CÁPS DUX",
-      "price": "61,00",
-      "oldPrice": "85,41",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647348-MLA122008455869_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/17a3GoH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "multivitamínico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T21:05:07.565Z"
-    },
-    {
-      "id": "1399763a-eb92-407c-b578-d6073f8da4d6",
-      "store": "mercadolivre",
-      "title": "Console PlayStation 5 Slim Digital - Bundle Astro Bot + Gran Turismo 7",
-      "price": "4.369,00",
-      "oldPrice": "4.599,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_789138-MLA92968175729_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/1vAuQbK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T21:04:06.083Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

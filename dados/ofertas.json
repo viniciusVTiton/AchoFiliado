@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6f34dcd6-d9b4-4fe4-a13c-0489eca84702",
+      "store": "amazon",
+      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa",
+      "price": "222,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVK166SV?tag=viniachados0a-20",
+      "coupon": "PRIME20FIRE",
+      "couponInfo": "20% OFF",
+      "category": "streaming",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T14:17:48.998Z"
+    },
+    {
+      "id": "3f311aeb-d6c0-45a7-993c-f83415517deb",
+      "store": "mercadolivre",
+      "title": "REGATA CROPPED FEMININO SEAMLESS",
+      "price": "69,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_636416-MLB113045777920_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FAG5qD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T14:09:52.082Z"
+    },
+    {
       "id": "52cc2751-f369-40d2-932b-1ab7a955b178",
       "store": "mercadolivre",
       "title": "Monitor Samsung ViewFinity S5 34\" UWQHD VA 100Hz 5ms",
@@ -464,22 +496,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T00:29:50.414Z"
-    },
-    {
-      "id": "6f34dcd6-d9b4-4fe4-a13c-0489eca84702",
-      "store": "amazon",
-      "title": "Amazon Fire TV Stick HD (modelo mais recente)",
-      "price": "242,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVK166SV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "streaming",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T00:16:36.889Z"
     },
     {
       "id": "404b3fe2-9a42-4baf-8901-be2e16e0f007",
@@ -3204,22 +3220,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T14:13:14.638Z"
-    },
-    {
-      "id": "ca457cae-fe8c-4d55-a41c-392ebac7ab74",
-      "store": "amazon",
-      "title": "Smart TV Ambilight 50\" 4K Philips 50PUG8100 2025",
-      "price": "2.188,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPBR8V26?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T14:13:10.351Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "57be40cb-f808-46be-9c89-de50f862e5ef",
+      "store": "mercadolivre",
+      "title": "ELETRÓLITOS EM PÓ 14X5G",
+      "price": "72,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_692790-MLB111361185732_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/23GuVGt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "eletrólito em pó",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T19:30:19.129Z"
+    },
+    {
+      "id": "13791f2b-06cf-4b5b-b26c-d01e2fdc1e4f",
+      "store": "mercadolivre",
+      "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
+      "price": "383,00",
+      "oldPrice": "600,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ieNGNm",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "placa-mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T19:21:50.262Z"
+    },
+    {
       "id": "d6f2e4a9-21de-497d-8e58-d0def4d3ccc0",
       "store": "mercadolivre",
       "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T19:47:50.364Z"
-    },
-    {
-      "id": "4b441407-b84b-47c8-934d-908aa6a36e11",
-      "store": "mercadolivre",
-      "title": "6 PARES MEIAS PUMA CANO MÉDIO ALTO ATOALHADA ACADEMIA SPORT M",
-      "price": "48,00",
-      "oldPrice": "170,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_720199-MLB116655968171_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2qrpMyo",
-      "coupon": "GARIMPEI",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "meia de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T19:33:34.692Z"
-    },
-    {
-      "id": "d557ac2d-c628-467e-b3c0-474eb97fc6ee",
-      "store": "mercadolivre",
-      "title": "Samsung Smart TV 50\" Mini LED 4K",
-      "price": "2.255,00",
-      "oldPrice": "3.627,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_633218-MLB122943426655_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2naH21K",
-      "coupon": "CORREAQUI",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-14T19:32:36.080Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

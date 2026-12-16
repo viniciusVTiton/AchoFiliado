@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "30b284f6-1058-444d-8b99-68037f84d533",
+      "store": "mercadolivre",
+      "title": "Sacos para lavar roupas e tênis reutilizável",
+      "price": "25,00",
+      "oldPrice": "47,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826349-MLA120315428949_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2rXg5k7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "saco protetor",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T21:32:24.552Z"
+    },
+    {
+      "id": "7e6eb721-8938-42d2-a674-7caa88aec5b4",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",
+      "price": "837,00",
+      "oldPrice": "2.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1nT8M65",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T21:23:34.421Z"
+    },
+    {
       "id": "328bb095-8b9b-4582-ba5a-eb83f212f71d",
       "store": "mercadolivre",
       "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-14T22:06:08.330Z"
-    },
-    {
-      "id": "6fde6ebe-b48d-4bca-9ee3-92082568af3b",
-      "store": "mercadolivre",
-      "title": "Tornozeleira Estabilizadora de Compressão",
-      "price": "34,99",
-      "oldPrice": "79,05",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_760290-MLB110590693660_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/17WdQM6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tornozeleira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T21:50:55.578Z"
-    },
-    {
-      "id": "cabbb061-4fb4-4bf2-8f14-5b77326492a6",
-      "store": "mercadolivre",
-      "title": "MASSAGEADOR PISTOLA ELÉTRICA 127V 220V",
-      "price": "29,00",
-      "oldPrice": "70,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_667457-MLB116813335261_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/16fVby2",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "massageador de pescoço",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T21:35:40.210Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

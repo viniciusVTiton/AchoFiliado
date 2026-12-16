@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d3400f36-3928-4b36-a60e-a6b0f5d0055d",
+      "store": "amazon",
+      "title": "Câmera de Segurança TP-Link Tapo C200 Wifi 1080P 360° Visão Noturna Alexa",
+      "price": "134",
+      "oldPrice": "199",
+      "image": "https://m.media-amazon.com/images/I/41WQe9NiU6L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07XLML2YS?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T01:10:38.709Z"
+    },
+    {
       "id": "05f000f7-9b1d-4839-b034-22419e1eb887",
       "store": "mercadolivre",
       "title": "Conjunto fitness feminino top e short",
@@ -3204,22 +3220,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-13T23:29:45.145Z"
-    },
-    {
-      "id": "2b60a39c-c04d-4985-9fde-1d9bb7f5c053",
-      "store": "mercadolivre",
-      "title": "BARBEADOR ELÉTRICO 35 MIN",
-      "price": "156,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828874-MLA96187210595_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1snrRdC",
-      "coupon": "MELI21",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "barbeador elétrico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-13T23:26:00.496Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "99473253-0667-47bf-9e81-ae93f3787483",
+      "store": "mercadolivre",
+      "title": "TERMOGÊNICO 200MG 60CAPS",
+      "price": "48,00",
+      "oldPrice": "110,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_672628-MLA99507477192_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1GU2WmM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-16T21:47:36.358Z"
+    },
+    {
+      "id": "23e02eb6-c81c-42ed-8d68-7d63f9e76eaf",
+      "store": "shopee",
+      "title": "Kit Upgrade Gamer AMD Ryzen 5 5500F B550M 8GB DDR4",
+      "price": "1.839,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8258z-mqm2di2wr1fyc1",
+      "affiliateUrl": "https://s.shopee.com.br/907bFwmtQp",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "kit de upgrade gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-16T21:38:49.697Z"
+    },
+    {
       "id": "30b284f6-1058-444d-8b99-68037f84d533",
       "store": "mercadolivre",
       "title": "Sacos para lavar roupas e tênis reutilizável",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-14T22:28:37.066Z"
-    },
-    {
-      "id": "6b4bce16-a825-4989-9a3d-457ba1810e09",
-      "store": "mercadolivre",
-      "title": "Bota de Compressão Pneumática Easezen",
-      "price": "533,00",
-      "oldPrice": "1.000,54",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_955197-MLA113373673578_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1dgfc2Y",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bota de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T22:21:23.910Z"
-    },
-    {
-      "id": "c7ee0714-0ec4-4d04-b738-6ffe36a2b8c5",
-      "store": "mercadolivre",
-      "title": "TAURINA 1000MG 60 CÁPSULAS",
-      "price": "27,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_858535-MLA113497815056_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/29s4Bhx",
-      "coupon": "POUPAAGORA35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "suplemento pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T22:06:08.330Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

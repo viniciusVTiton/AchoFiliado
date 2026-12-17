@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "459bac13-be95-4c05-b1ed-81c89d786d16",
+      "store": "mercadolivre",
+      "title": "Memória RAM DDR4 8GB 3200MHz Hiksemi Armor",
+      "price": "481,00",
+      "oldPrice": "548,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_808566-MLA99955542771_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Fkbf1A",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T01:57:58.160Z"
+    },
+    {
       "id": "69e38be9-53f9-40bc-895f-b4824216b60e",
       "store": "mercadolivre",
       "title": "Mini Localizador Rastreador Smart Tag GPS",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T12:17:18.152Z"
-    },
-    {
-      "id": "4b49c475-cb48-4d2e-b40c-0f3d50927f3c",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Gigabyte B550M Aorus Elite DDR4",
-      "price": "671,00",
-      "oldPrice": "2.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_802354-MLB116335652232_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/28YAqVn",
-      "coupon": "VALEPROMOS",
-      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T12:15:33.032Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

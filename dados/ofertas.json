@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
+      "store": "mercadolivre",
+      "title": "FONE OUVIDO SAMSUNG BUDS3",
+      "price": "540,00",
+      "oldPrice": "632,28",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_740476-MLB123894979493_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/17Rf2ba",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T15:41:29.740Z"
+    },
+    {
+      "id": "a7915fb3-385e-43b4-bd82-aa0ccd53c9c2",
+      "store": "mercadolivre",
+      "title": "Monitor LG FHD Gamer",
+      "price": "469,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2W4YbUR",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T15:34:11.407Z"
+    },
+    {
       "id": "4cf2d01b-b3ba-4ef5-9051-6defdbdc988f",
       "store": "mercadolivre",
       "title": "SUPLEMENTO EM PÓ 300G",
@@ -207,22 +240,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T13:54:40.266Z"
-    },
-    {
-      "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy Buds3 FE",
-      "price": "540,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_740476-MLB123894979493_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/17Rf2ba",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T13:47:41.222Z"
     },
     {
       "id": "c29231a6-c8b4-4887-b1c0-9596e3f14079",
@@ -3186,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T17:20:39.073Z"
-    },
-    {
-      "id": "26b8c595-2adc-4516-9e4c-da3259da86d2",
-      "store": "mercadolivre",
-      "title": "Balança Digital Bioimpedância Profissional Smart IMC Bluetooth Corporal",
-      "price": "25,19",
-      "oldPrice": "84,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919925-MLA121812155216_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1jjsXNv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T17:07:10.456Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

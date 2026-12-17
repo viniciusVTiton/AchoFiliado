@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "51c23241-2719-4cad-b1c2-9dea77e3450c",
+      "store": "mercadolivre",
+      "title": "Placa de Vídeo PowerColor RX 9060 XT Reaper 16GB GDDR6",
+      "price": "4.579",
+      "oldPrice": "6.758,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_945424-MLA86954553079_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2U6pVcm",
+      "coupon": "MNIFLI",
+      "couponInfo": "R$220 OFF, acima de R$1599",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T12:46:37.716Z"
+    },
+    {
+      "id": "8eb75a9e-440a-40c9-a695-1295462bded4",
+      "store": "mercadolivre",
+      "title": "Bermuda Esportiva Masculina",
+      "price": "28,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_934266-MLB120682952310_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2LSCvn4",
+      "coupon": "MEGADESCONTO",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "bermuda esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T12:38:23.053Z"
+    },
+    {
       "id": "e985d7c2-67a4-4d61-84ad-7b2ba91eb9f6",
       "store": "mercadolivre",
       "title": "Smart TV Philco 60\" 4K UHD LED Roku Dolby Audio Wi-Fi",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T14:17:35.095Z"
-    },
-    {
-      "id": "6eaa2c07-0619-4229-80f5-d12291625e23",
-      "store": "mercadolivre",
-      "title": "CALÇA JOGGER TACTEL MASCULINA",
-      "price": "33,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_677190-MLB117751376771_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1EHzCkL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça jogger",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T14:04:06.137Z"
-    },
-    {
-      "id": "4f7d0e7c-b90e-4c00-936b-2dffd0a9a366",
-      "store": "mercadolivre",
-      "title": "Carregador Portátil 20.000mAh Bahrein Power Bank",
-      "price": "65,00",
-      "oldPrice": "108,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_653528-MLA105019441520_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1X1HoG6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T14:02:19.701Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

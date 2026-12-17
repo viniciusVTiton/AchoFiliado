@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7391d6ef-25e4-4b13-b8e2-97f5bc2699c0",
+      "store": "mercadolivre",
+      "title": "Nintendo Switch Console OLED 64GB Super Mario Bros Wonder",
+      "price": "1.633",
+      "oldPrice": "2.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1gwXvMv",
+      "coupon": "MNIFLI",
+      "couponInfo": "R$220 OFF, acima de R$1599",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T13:01:53.133Z"
+    },
+    {
+      "id": "5f0ec92a-3f80-41ee-b6e7-458f262902f4",
+      "store": "mercadolivre",
+      "title": "SHAKER ACADEMIA 600ML",
+      "price": "19,00",
+      "oldPrice": "39,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1KaUVhG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "shaker",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T12:53:36.449Z"
+    },
+    {
       "id": "51c23241-2719-4cad-b1c2-9dea77e3450c",
       "store": "mercadolivre",
       "title": "Placa de Vídeo PowerColor RX 9060 XT Reaper 16GB GDDR6",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T14:32:53.360Z"
-    },
-    {
-      "id": "9b31a5ab-76b1-4b82-a4fd-adb17ee3f761",
-      "store": "mercadolivre",
-      "title": "KIT CABIDES ADULTO 50 UNIDADES",
-      "price": "29,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_878093-MLA117972500644_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PUNaDS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cabide",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T14:19:19.837Z"
-    },
-    {
-      "id": "7f1a100c-85fb-40ac-b56d-17644e087ce7",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 9600X",
-      "price": "1.299",
-      "oldPrice": "1.419",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_663745-MLA99988664359_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2hQxXuK",
-      "coupon": "VALEPROMOS",
-      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T14:17:35.095Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

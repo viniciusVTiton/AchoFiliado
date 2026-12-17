@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0d39a4f9-d5b8-4c32-aaa9-b136c0bf2111",
+      "store": "mercadolivre",
+      "title": "STRAP PAR ACADEMIA MUSCULAÇÃO BULLDOZER",
+      "price": "35,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_968612-MLA117436853989_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qyTLB8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "straps para academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T16:11:59.469Z"
+    },
+    {
+      "id": "10a31d5f-2d57-47e8-b4fd-c61d80479c83",
+      "store": "mercadolivre",
+      "title": "Controle Sem Fio Xbox 25 Anos Edição Especial Verde",
+      "price": "669,00",
+      "oldPrice": "999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_887130-MLA119479915223_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DjnJrx",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T16:04:43.758Z"
+    },
+    {
       "id": "082c2f65-3d09-4057-a148-d09c4ac1af9b",
       "store": "mercadolivre",
       "title": "Whey Protein Concentrado Dark Lab 900g",
@@ -1297,22 +1329,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T20:16:04.113Z"
-    },
-    {
-      "id": "10a31d5f-2d57-47e8-b4fd-c61d80479c83",
-      "store": "mercadolivre",
-      "title": "Controle sem fio Xbox - X25 Edição Especial de 25 anos",
-      "price": "669,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_708719-MLA119986897081_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DjnJrx",
-      "coupon": "BDMEL18",
-      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T20:07:33.443Z"
     },
     {
       "id": "60c70f75-5d0b-4610-ad97-e872028838c8",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T17:37:41.620Z"
-    },
-    {
-      "id": "af9e1b40-15c8-4932-b23a-44b50078ae06",
-      "store": "shopee",
-      "title": "Fonte Gamer Rise Mode Elektra 650W Bronze Full Modular PFC Ativo",
-      "price": "288,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6AnO19Wswn?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$ 30 OFF",
-      "category": "fonte atx",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T17:35:43.898Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

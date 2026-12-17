@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "53aa48fd-75a8-4e21-b47d-31b5c672576e",
+      "store": "mercadolivre",
+      "title": "Soundbar Samsung B-Series HW-B400F 2.0 Canais",
+      "price": "563,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_720947-MLB121910953412_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kAhVc4",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "soundbar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T00:41:57.025Z"
+    },
+    {
+      "id": "8b5bc4a1-a8bc-4646-add7-afb25f35491e",
+      "store": "mercadolivre",
+      "title": "TÊNIS MASCULINO RESERVA LOGAN",
+      "price": "174,00",
+      "oldPrice": "429,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_776005-MLB82738529011_022025-P.jpg",
+      "affiliateUrl": "https://meli.la/2EDjpgx",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T00:35:26.900Z"
+    },
+    {
       "id": "227ac770-d102-4bed-b3f6-2747c65fbf6d",
       "store": "amazon",
       "title": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T11:31:31.056Z"
-    },
-    {
-      "id": "18ac9ab6-cb52-46f8-9d59-b21ebfa9c7f7",
-      "store": "shopee",
-      "title": "Console Nintendo Switch Bundle Super Mario Bros",
-      "price": "1.480,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/9fNFmUJ0qE",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T11:30:16.534Z"
-    },
-    {
-      "id": "1e7e92dc-6ff8-4c49-a4b2-3482f90e5104",
-      "store": "amazon",
-      "title": "Smart TV Hisense Hi-QLED UHD 4K 75\" 75Q6QV",
-      "price": "3.704",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81bREGVqLPL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FL4N5RG6?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T11:15:12.129Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

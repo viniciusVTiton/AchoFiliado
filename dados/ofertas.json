@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1e11c2f9-9066-4a9b-9f0b-e03e4eed5a9c",
+      "store": "mercadolivre",
+      "title": "Esteira Elétrica Dobrável WCT Fitness",
+      "price": "1.399,99",
+      "oldPrice": "3.199,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_646342-MLA121215041277_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BVhC53",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "esteira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T22:04:09.262Z"
+    },
+    {
       "id": "4862480d-d34b-4f22-9bb4-89d13f547f43",
       "store": "mercadolivre",
       "title": "Mesa Gamer Industrial 150cm Estrutura Aço para PC",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T00:37:11.586Z"
-    },
-    {
-      "id": "a58333b3-6cd1-4ee1-b4d6-ef7058c94373",
-      "store": "mercadolivre",
-      "title": "Cookies & Cream 40g",
-      "price": "77,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_770804-MLA99412788182_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/19MGnFQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chocolate",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T00:29:50.414Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

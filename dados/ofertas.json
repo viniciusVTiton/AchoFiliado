@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a2815ff0-c855-4b4c-b782-d15890755bb8",
+      "store": "mercadolivre",
+      "title": "Suplemento em pó Dobro Hidra Eletrolitos Caixa com 10 sabor Frutas vermelhas x 70g",
+      "price": "51,30",
+      "oldPrice": "69,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_719691-MLA118797745105_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/129CGvA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T22:49:57.501Z"
+    },
+    {
+      "id": "8ebcb8c6-ee51-4950-8c06-1d5bdaf9bcbf",
+      "store": "mercadolivre",
+      "title": "Luminária LED RGB para Monitor",
+      "price": "66,00",
+      "oldPrice": "112,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rqnK7C",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "luminária de monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T22:41:11.796Z"
+    },
+    {
       "id": "6ad993d4-7bc1-48a5-a41d-7b435a7358de",
       "store": "mercadolivre",
       "title": "Gel GU Energy Caixa 24 Sachês Baunilha",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T11:22:02.082Z"
-    },
-    {
-      "id": "2293fc07-e91c-4c90-8472-faa13a3ad501",
-      "store": "amazon",
-      "title": "Fones Bluetooth 5.3 com 42H de Bateria",
-      "price": "44,00",
-      "oldPrice": "69,00",
-      "image": "https://m.media-amazon.com/images/I/61Ufjojg0nL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DQP41H2M?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T11:15:13.465Z"
-    },
-    {
-      "id": "4ef57105-9752-49c6-b77c-fa003d5f4543",
-      "store": "amazon",
-      "title": "Smart TV Hisense ULED Mini Led 65\" 4K - 65U6QV",
-      "price": "3.599",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81Iokhae1dL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FQWCGQMV?tag=viniachados0a-20",
-      "coupon": "15MARVEL",
-      "couponInfo": "15% OFF",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T11:00:12.938Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

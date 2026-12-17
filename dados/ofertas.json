@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "65b386b1-80ee-4e6d-8256-0fcd71a9e46c",
+      "store": "mercadolivre",
+      "title": "Calça Legging Feminina Cintura Alta",
+      "price": "30,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_761560-MLB114544300290_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2c7VK4Z",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T17:13:02.466Z"
+    },
+    {
+      "id": "3c066b08-c741-4545-b161-2adba0e811e6",
+      "store": "shopee",
+      "title": "Cadeira Escritório Ergonômica com Apoio Lombar e Cabeça Mesh",
+      "price": "360",
+      "oldPrice": "1.202",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/7AfyMiNiZR?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T17:05:45.381Z"
+    },
+    {
       "id": "f9ff88a4-ce0f-442b-a061-446db6d88dc8",
       "store": "shopee",
       "title": "Blusa Regata Colete com Ziper e Gola Alta Poliamida Pilates Corrida Treino",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T18:38:43.781Z"
-    },
-    {
-      "id": "1e1d1f51-31f7-4154-98ab-49e474c282fb",
-      "store": "amazon",
-      "title": "Tampas do console PlayStation 5 Slim - Midnight Black",
-      "price": "319",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41iAvPZ-3AL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CSF244P6?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "acessório para ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T18:36:41.456Z"
-    },
-    {
-      "id": "37c768e8-4e9e-4ea1-b172-b949246099d4",
-      "store": "mercadolivre",
-      "title": "CALÇA LEGGING COMPRESSÃO FEMININA",
-      "price": "101,00",
-      "oldPrice": "228,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_971787-MLB119735418090_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1xbxxrv",
-      "coupon": "Z2MELI",
-      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T18:23:30.814Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

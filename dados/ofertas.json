@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a51e411a-54c9-4eec-8562-708b9e72fdfe",
+      "store": "mercadolivre",
+      "title": "Fone QCY H3 ANC Bluetooth 5.4",
+      "price": "199,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_989110-MLA99554368722_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2hM2Mvn",
+      "coupon": "BKMELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T18:21:46.843Z"
+    },
+    {
+      "id": "b6f9072a-6205-4365-a73c-da85403364af",
+      "store": "mercadolivre",
+      "title": "CAMISETA MASCULINA LIGHT",
+      "price": "69,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_779849-MLB89746747076_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/2MZ2QaX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T18:14:05.915Z"
+    },
+    {
       "id": "2d3bb12c-e7ff-456e-ae7a-1dddd4a09e21",
       "store": "shopee",
       "title": "Memória RAM Kingston HyperX FURY DDR4 8GB 3200MHz 288pin",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T19:53:04.648Z"
-    },
-    {
-      "id": "f8bd971b-a410-4880-8b20-8024d0066ca5",
-      "store": "mercadolivre",
-      "title": "BOTA COMPRESSAO PNEUMATICA 6 MODOS",
-      "price": "924,00",
-      "oldPrice": "1.600,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_656025-MLA115174771933_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CzrcuZ",
-      "coupon": "EQUILIBRIOML",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "bota de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T19:39:46.224Z"
-    },
-    {
-      "id": "a6abec24-5b7b-4275-a763-d471671224ae",
-      "store": "mercadolivre",
-      "title": "Extensão Elétrica Filtro de Linha 6 Tomadas 4 USB Bivolt Cabo 1,5 Metros",
-      "price": "37,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_612533-MLA119359383681_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1fhraUu",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "extensão elétrica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T19:37:29.942Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b6276da9-02fe-4dd6-b1be-b4c2851a61f0",
+      "store": "amazon",
+      "title": "Echo Dot 5ª Geração",
+      "price": "389",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61evEYmxBZL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart speaker",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T19:53:18.159Z"
+    },
+    {
+      "id": "a10a6a77-41c4-44f7-9a7e-d9d7922b5398",
+      "store": "mercadolivre",
+      "title": "TOP FITNESS FEMININO GG",
+      "price": "37,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_840604-MLB117083478603_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2VREDpS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T19:46:07.869Z"
+    },
+    {
       "id": "0d25447d-ff11-482e-8b84-6e407205db3f",
       "store": "shopee",
       "title": "Mesa Elétrica Regulável 72-120cm",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T21:24:42.515Z"
-    },
-    {
-      "id": "b71e762f-70df-44e4-8f13-19a475a6a207",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO 300G ABACAXI",
-      "price": "98,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_945354-MLA113252646868_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2f6KTn7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pre treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T21:11:18.839Z"
-    },
-    {
-      "id": "aa8041ee-8997-4647-b456-a57ac1b41f41",
-      "store": "mercadolivre",
-      "title": "Playstation 4 Slim Sony +1 Jogo a sua escolha (recondicionado)",
-      "price": "1.989",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649885-MLB122287121893_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ds3Paf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T21:09:06.264Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

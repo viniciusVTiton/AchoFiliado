@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "69f91af2-3e8e-4b2d-a9e8-1f82f42ada09",
+      "store": "mercadolivre",
+      "title": "SMARTWATCH AMOLED SAMSUNG",
+      "price": "152,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/135LLT1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartband",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T11:52:34.461Z"
+    },
+    {
       "id": "92d301d2-451c-4c4e-af78-3f36593313a4",
       "store": "mercadolivre",
       "title": "Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43",
@@ -3186,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T13:31:51.688Z"
-    },
-    {
-      "id": "932680e9-d716-4f85-be7c-bdca587022ca",
-      "store": "mercadolivre",
-      "title": "Relógio Amazfit Active 2 GPS integrado",
-      "price": "680,79",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_912087-MLA93456881773_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/1bDGG5k",
-      "coupon": "VALEPROMOS",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "relógio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T13:18:19.260Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

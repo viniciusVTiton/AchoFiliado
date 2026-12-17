@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f9ff88a4-ce0f-442b-a061-446db6d88dc8",
+      "store": "shopee",
+      "title": "Blusa Regata Colete com Ziper e Gola Alta Poliamida Pilates Corrida Treino",
+      "price": "49,97",
+      "oldPrice": "138,81",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6fjhlFMEoR?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T16:57:46.233Z"
+    },
+    {
+      "id": "82613d73-0194-493f-bb6b-4e81d7553510",
+      "store": "shopee",
+      "title": "Monitor Gamer TCL 25\" QD-Mini LED 300Hz 1ms",
+      "price": "1.176,00",
+      "oldPrice": "2.090,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/9V3t7xEh6q?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 100 (4,8%) OFF",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T16:50:31.554Z"
+    },
+    {
       "id": "ece488ba-3248-4367-b155-44fa4f145c1a",
       "store": "mercadolivre",
       "title": "Cinta Cardíaca Xoss X2 Pro | XOSS | Bluetooth e ANT+",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T18:23:30.814Z"
-    },
-    {
-      "id": "d92bf915-8e1c-47b8-a87a-3334cb68515b",
-      "store": "mercadolivre",
-      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
-      "price": "183,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_862139-MLB110193148671_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1f4RPDS",
-      "coupon": "Z2MELI",
-      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T18:21:29.146Z"
-    },
-    {
-      "id": "244d3531-3b33-414f-9bce-e274338aa3e0",
-      "store": "mercadolivre",
-      "title": "CREATINA MONOHIDRATADA 1KG",
-      "price": "55,00",
-      "oldPrice": "169,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Lut4Vq",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T18:08:12.255Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

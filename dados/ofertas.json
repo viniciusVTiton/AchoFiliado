@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6a38581f-54da-4a28-a776-9b8e1372344c",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A36 5G 128GB",
+      "price": "1.265,00",
+      "oldPrice": "2.538,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SfAw2j",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T14:33:25.975Z"
+    },
+    {
       "id": "6286133e-79b5-414b-9fc7-f96d478c56ef",
       "store": "mercadolivre",
       "title": "CALÇA MASCULINA TACTEL JOGGER",
@@ -1873,22 +1889,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T13:54:37.879Z"
-    },
-    {
-      "id": "6a38581f-54da-4a28-a776-9b8e1372344c",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A36 5G 128GB",
-      "price": "1.279",
-      "oldPrice": "2.538",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2SfAw2j",
-      "coupon": "SHJDMEL17",
-      "couponInfo": "R$100 OFF, acima de R$999",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T13:47:20.244Z"
     },
     {
       "id": "fc21496b-df9d-408c-81e3-02d78614be11",

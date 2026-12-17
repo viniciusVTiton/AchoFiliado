@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8ab5aa47-eecc-4da3-bbef-3a1bcbe40488",
+      "store": "mercadolivre",
+      "title": "CREATINA EM PÓ 1KG",
+      "price": "68,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_688379-MLB118205018580_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2F2zrhP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T14:55:40.570Z"
+    },
+    {
       "id": "ce929753-841f-4b52-b932-7a62941269d3",
       "store": "amazon",
       "title": "Amazon Echo Dot (Geração mais recente) Smart speaker Desenvolvido para Alexa+",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T16:34:54.875Z"
-    },
-    {
-      "id": "23176ed0-f7fa-4e16-936f-c8a6393d72d1",
-      "store": "mercadolivre",
-      "title": "TOP SELENE FITNESS FEMININO SEM COSTURA",
-      "price": "29,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_645923-MLB108883766099_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1zPFMji",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T16:21:26.936Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

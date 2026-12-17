@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0c83cf66-697c-454b-b551-71d3b49d8c50",
+      "store": "mercadolivre",
+      "title": "Braço Articulado Suporte Monitor Gamer Pistão a Gás",
+      "price": "89,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2BU5ptM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T21:09:37.464Z"
+    },
+    {
+      "id": "410f46cb-a320-4678-992e-437924f97673",
+      "store": "mercadolivre",
+      "title": "Moletom Feminino Com Capuz",
+      "price": "199,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_859509-MLB114922719527_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Bf5FG3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "blusa de moletom",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T21:03:08.724Z"
+    },
+    {
       "id": "c4c8d6ad-10d0-4cc3-a880-9f370e43a715",
       "store": "mercadolivre",
       "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T22:58:11.650Z"
-    },
-    {
-      "id": "95352c81-1a09-41f4-8230-a74a560b0b4a",
-      "store": "mercadolivre",
-      "title": "Óculos de Sol HB Presto Graphene",
-      "price": "445,00",
-      "oldPrice": "720,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_985968-MLA99600354932_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1upwZX2",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos de sol",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T22:42:52.156Z"
-    },
-    {
-      "id": "1a8ed2f2-bf40-4699-9157-7ae9f3aabeb7",
-      "store": "mercadolivre",
-      "title": "KIT POTES 750ML PLÁSTICO",
-      "price": "31,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_770265-MLA117214172384_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PWLuMR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de organização",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T22:27:39.384Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

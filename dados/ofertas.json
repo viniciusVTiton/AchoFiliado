@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8cb10850-61b0-4a47-ada0-e03f7a2a9f19",
+      "store": "shopee",
+      "title": "Samsung Galaxy S24 Ultra 256GB (Qualidade Excelente)",
+      "price": "3.495,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-824hk-mfl97nxy1urwc1",
+      "affiliateUrl": "https://s.shopee.com.br/70MXCABCsM",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF OFF",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T02:28:30.357Z"
+    },
+    {
       "id": "86bacffc-688f-4485-9211-bf767de89f20",
       "store": "mercadolivre",
       "title": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T12:46:01.956Z"
-    },
-    {
-      "id": "a888e0b6-4f29-413e-bf80-d9f7dcaf283c",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Acer Nitro KG240Y 23.8\" FHD 240Hz IPS",
-      "price": "641,00",
-      "oldPrice": "1.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_767084-MLA116705734366_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2WrWq31",
-      "coupon": "VALEPROMOS",
-      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T12:30:46.542Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

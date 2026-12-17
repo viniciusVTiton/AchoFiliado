@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "76b72ec7-0860-4d8b-b30c-72fdac6bd44a",
+      "store": "mercadolivre",
+      "title": "Kit Mass Hipercalórico + Bcaa + Creatina + Glutamina + Copo",
+      "price": "81,69",
+      "oldPrice": "209,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_704852-MLB98084319167_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2LyxFVq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de suplementos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T15:10:57.287Z"
+    },
+    {
+      "id": "35bf9ca9-47bd-4a35-a37c-c32d2d91aa13",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 5700X OEM Sem Cooler",
+      "price": "1.149",
+      "oldPrice": "1.498,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1eH5eH3",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T15:03:43.472Z"
+    },
+    {
       "id": "8ab5aa47-eecc-4da3-bbef-3a1bcbe40488",
       "store": "mercadolivre",
       "title": "CREATINA EM PÓ 1KG",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T16:51:57.098Z"
-    },
-    {
-      "id": "558757ca-5c87-4e03-a65e-db736532edba",
-      "store": "mercadolivre",
-      "title": "MEIAS SAPATILHA INVISÍVEL 10 PARES",
-      "price": "58,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_638847-MLB115059720532_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1fw8Spm",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T16:36:42.507Z"
-    },
-    {
-      "id": "6fab21d9-aa9d-4840-9597-3f992aaeac87",
-      "store": "shopee",
-      "title": "Cadeira Escritório Ergonômica LARUNO Preta com Apoio Lombar e Encosto Mesh",
-      "price": "297",
-      "oldPrice": "1.214",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/3B9mNSufiZ?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para computador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T16:34:54.875Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

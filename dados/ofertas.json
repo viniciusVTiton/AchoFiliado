@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7722fe9f-bf98-4326-b535-86a51bde90c0",
+      "store": "mercadolivre",
+      "title": "SSD Kingston NV3 1TB M.2 2280 NVMe",
+      "price": "979,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/2KGVTtT",
+      "coupon": "MELIMAISTECH",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T00:57:10.981Z"
+    },
+    {
+      "id": "425a01cb-7cfe-48ed-a6c9-8ee2d6b7d2eb",
+      "store": "mercadolivre",
+      "title": "KIT HIDRATAÇÃO 250G 500ML",
+      "price": "80,00",
+      "oldPrice": "215,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_700036-MLA111791787705_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Kcriaf",
+      "coupon": "APROVEITA15",
+      "couponInfo": "15% OFF",
+      "category": "kit de cabelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T00:50:41.053Z"
+    },
+    {
       "id": "53aa48fd-75a8-4e21-b47d-31b5c672576e",
       "store": "mercadolivre",
       "title": "Soundbar Samsung B-Series HW-B400F 2.0 Canais",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T11:46:46.205Z"
-    },
-    {
-      "id": "1ecb1c15-23a7-44ea-a3a1-8cc62a31bc55",
-      "store": "amazon",
-      "title": "Apple iPhone 17 Pro 1TB - Laranja",
-      "price": "8.834,00",
-      "oldPrice": "14.499,00",
-      "image": "https://m.media-amazon.com/images/I/41uMcSPiYAL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FQHX64GT?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T11:45:28.140Z"
-    },
-    {
-      "id": "92e65dfb-1e04-4434-9757-6afe8e30d49e",
-      "store": "mercadolivre",
-      "title": "TÊNIS FEMININO ESPORTIVO VILI",
-      "price": "109,00",
-      "oldPrice": "166,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_603676-MLB106109346865_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1sv37xV",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T11:31:31.056Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

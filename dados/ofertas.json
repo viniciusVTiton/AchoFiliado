@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "69e38be9-53f9-40bc-895f-b4824216b60e",
+      "store": "mercadolivre",
+      "title": "Mini Localizador Rastreador Smart Tag GPS",
+      "price": "19,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_641171-MLA123922670255_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1jvD8jd",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "rastreador gps",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T01:42:42.648Z"
+    },
+    {
       "id": "3d10b4c3-878c-4e02-8e62-fbe8563a0e63",
       "store": "amazon",
       "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T12:15:33.032Z"
-    },
-    {
-      "id": "faaf6509-37fd-40b8-aa98-177a7badda6c",
-      "store": "mercadolivre",
-      "title": "Eletrólito Ocean Drop com Vitaminas 180 g sabor limão",
-      "price": "16,90",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_830077-MLA99954405399_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1uCSbhR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólito em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T12:02:00.739Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

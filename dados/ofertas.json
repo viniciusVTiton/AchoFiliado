@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy Buds3 FE",
+      "price": "540,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_740476-MLB123894979493_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/17Rf2ba",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T13:47:41.222Z"
+    },
+    {
+      "id": "c29231a6-c8b4-4887-b1c0-9596e3f14079",
+      "store": "mercadolivre",
+      "title": "KIT CUECAS BOX MASCULINA 4 UNIDADES",
+      "price": "76,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_631328-MLB123957712171_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/23k9DoA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cueca box",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T13:39:25.885Z"
+    },
+    {
       "id": "4746dd25-2194-4fc1-808b-7b9550e8353a",
       "store": "mercadolivre",
       "title": "Volante Gamer Logitech G920 Driving Force Xbox e PC Preto",
@@ -3012,22 +3044,6 @@
       "addedAt": "2026-12-15T16:51:57.098Z"
     },
     {
-      "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy Buds3 FE",
-      "price": "581,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_740476-MLB123894979493_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/17Rf2ba",
-      "coupon": "VEMAGORA",
-      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T16:50:12.935Z"
-    },
-    {
       "id": "558757ca-5c87-4e03-a65e-db736532edba",
       "store": "mercadolivre",
       "title": "MEIAS SAPATILHA INVISÍVEL 10 PARES",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T15:18:37.376Z"
-    },
-    {
-      "id": "e5223648-3419-4b79-818f-e2ccd621c86e",
-      "store": "mercadolivre",
-      "title": "TOP BASIC FEMININO NEW HORIZON",
-      "price": "44,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_862279-MLB109033193642_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yHVMYY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T15:05:07.854Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

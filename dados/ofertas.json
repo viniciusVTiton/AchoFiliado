@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "92d301d2-451c-4c4e-af78-3f36593313a4",
+      "store": "mercadolivre",
+      "title": "Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43",
+      "price": "30,20",
+      "oldPrice": "60,18",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/1U2QmtA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T11:37:20.637Z"
+    },
+    {
+      "id": "b23d9771-7f8b-4ed3-b69d-1d351f4055a2",
+      "store": "amazon",
+      "title": "Controle Sem Fio Dualsense Edge - Branco",
+      "price": "1.029,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61yuVkjC9wL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BMB8R1K6?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T11:30:32.063Z"
+    },
+    {
       "id": "3f3e8627-9e08-43f6-a29b-79d01c324cf1",
       "store": "mercadolivre",
       "title": "Boné Kiprun V2",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T13:18:19.260Z"
-    },
-    {
-      "id": "e399beec-43fc-4655-b6f6-0f31a47380b8",
-      "store": "mercadolivre",
-      "title": "Soundbar JBL Cinema 2.1 HDMI ARC Bluetooth 110W",
-      "price": "690,00",
-      "oldPrice": "1.262,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_656047-MLA102762309536_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2C4gcgB",
-      "coupon": "VEMAGORA",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "soundbar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T13:16:32.892Z"
-    },
-    {
-      "id": "7fc197bb-4bb9-487a-8cc4-8d87d422e9a9",
-      "store": "mercadolivre",
-      "title": "CAMISETAS RAGLAN UV DRY FIT",
-      "price": "32,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_939202-MLB117045321343_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/22X1CEW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T13:03:03.982Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

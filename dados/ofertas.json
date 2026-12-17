@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "505fde05-4953-4f71-9027-d2bf07715ddb",
+      "store": "mercadolivre",
+      "title": "Colágeno Tipo II Nutrify 60 Cápsulas",
+      "price": "78,90",
+      "oldPrice": "155,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_612761-MLA99497209022_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/15Y8z4T",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colágeno",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T23:50:58.007Z"
+    },
+    {
+      "id": "d744aa06-6b0b-4868-8a05-8e0a223c2f93",
+      "store": "amazon",
+      "title": "Controle HORI Split Pad Compact para Nintendo Switch",
+      "price": "269,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/610bg-kRRCL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BDSNH4N4?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T23:42:12.072Z"
+    },
+    {
       "id": "74fd5bf3-d556-40be-be6f-c7bc307ef9ff",
       "store": "mercadolivre",
       "title": "ÓCULOS SOL ESPELHADO UNISSEX",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T12:23:04.598Z"
-    },
-    {
-      "id": "4e747c3e-5c86-42f6-8ce2-138c355b347b",
-      "store": "mercadolivre",
-      "title": "Controle PS5 Sony DualSense Midnight Black",
-      "price": "323,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ezv69V",
-      "coupon": "M26ELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T12:15:46.916Z"
-    },
-    {
-      "id": "fedb5fba-b356-4006-b25e-40e667704bc6",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Dynablast 6 SE Feminino",
-      "price": "569,90",
-      "oldPrice": "847,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_811693-MLB113622814532_072026-O-tenis-feminino-asics-dynablast-6-se-original-corrida.jpg",
-      "affiliateUrl": "https://meli.la/26jW9Rp",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T12:07:46.702Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

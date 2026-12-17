@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3a4bd135-05b0-4b3f-a847-7af095651b54",
+      "store": "shopee",
+      "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB",
+      "price": "94,00",
+      "oldPrice": "161,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/70MYIm4NB0?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T19:07:33.848Z"
+    },
+    {
+      "id": "51d8c265-0688-4390-a685-362a2c0a75f3",
+      "store": "mercadolivre",
+      "title": "VITAMINA B12 METILCOBALAMINA 30 DOSES",
+      "price": "29,00",
+      "oldPrice": "71,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680174-MLA114764067791_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XYcLvV",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "vitamina b12",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T18:59:48.266Z"
+    },
+    {
       "id": "d7137ae3-822d-4c50-8350-2e470fddbfad",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Basike TWS Esportivo",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T20:38:47.012Z"
-    },
-    {
-      "id": "8d7e79a2-e2c4-4e3f-85ae-ef53dac9edfd",
-      "store": "shopee",
-      "title": "Kit 2 Blusas Femininas Dry Fit para Treino",
-      "price": "58,97",
-      "oldPrice": "117,94",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/60Ty0VeeAQ?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "blusa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T20:25:32.181Z"
-    },
-    {
-      "id": "2aab0ab6-8f7d-4a05-ac43-8ab55f68d392",
-      "store": "mercadolivre",
-      "title": "Fonte de Alimentação Gamemax GP750 750W Preto",
-      "price": "305",
-      "oldPrice": "539",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_745807-MLA99452288324_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/17MCewz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fonte atx",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T20:23:31.415Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

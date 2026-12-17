@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c4c8d6ad-10d0-4cc3-a880-9f370e43a715",
+      "store": "mercadolivre",
+      "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
+      "price": "1.487",
+      "oldPrice": "3.082",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1p4oYQh",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T20:54:21.824Z"
+    },
+    {
+      "id": "217a24cf-789e-4736-9405-432ad2cd24aa",
+      "store": "mercadolivre",
+      "title": "TÊNIS MASCULINO NEW BALANCE",
+      "price": "249,00",
+      "oldPrice": "599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_943506-MLB113459942739_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Ec65Xk",
+      "coupon": "BKMELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T20:47:54.767Z"
+    },
+    {
       "id": "6b4be01f-39a3-4dc9-889b-5d4aff7708dc",
       "store": "mercadolivre",
       "title": "Parafusadeira Furadeira a Bateria 3/8 12V Lítio Recarregável",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T22:27:39.384Z"
-    },
-    {
-      "id": "f39ce0d3-300b-4269-813c-07cbd1bff1fe",
-      "store": "mercadolivre",
-      "title": "Porta Medalhas Masculino Preto",
-      "price": "29,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_671000-MLB92044212549_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2DYLcNX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "porta medalhas",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T22:12:21.126Z"
-    },
-    {
-      "id": "36abc8f5-a597-4c23-a019-1ee55c6f68be",
-      "store": "amazon",
-      "title": "Cadeira Gamer Kalkan Astri Eclipse",
-      "price": "588,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51vTro4k3OL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0G6FJCDTK?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para computador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T22:10:19.308Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

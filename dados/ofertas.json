@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2ebcddc8-6f5b-4c49-8cb7-4d4f7fbae23c",
+      "store": "mercadolivre",
+      "title": "KIT MEIAS TÉRMICAS CANO ALTO",
+      "price": "19,00",
+      "oldPrice": "39,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_786476-MLB115071365395_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wYqzgP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T22:19:26.292Z"
+    },
+    {
+      "id": "687faab7-5910-443c-a4f3-338be6738404",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Industrial MDF 90cm",
+      "price": "119,00",
+      "oldPrice": "185,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_893493-MLB123830907055_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2u27gkd",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "escrivaninha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T22:10:40.827Z"
+    },
+    {
       "id": "1e11c2f9-9066-4a9b-9f0b-e03e4eed5a9c",
       "store": "mercadolivre",
       "title": "Esteira Elétrica Dobrável WCT Fitness",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T01:10:38.709Z"
-    },
-    {
-      "id": "05f000f7-9b1d-4839-b034-22419e1eb887",
-      "store": "mercadolivre",
-      "title": "Conjunto fitness feminino top e short",
-      "price": "46,00",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699054-MLB119471170945_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Yvjvx3",
-      "coupon": "ECONOMIAML25",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "kit de roupa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T00:44:57.357Z"
-    },
-    {
-      "id": "ac586426-0470-4f48-be38-8bde13abb834",
-      "store": "mercadolivre",
-      "title": "Luminária LED RGB para Monitor",
-      "price": "78,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1rqnK7C",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "luminária de monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T00:37:11.586Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

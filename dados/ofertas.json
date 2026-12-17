@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d7137ae3-822d-4c50-8350-2e470fddbfad",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Basike TWS Esportivo",
+      "price": "99,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_657648-MLA119321325791_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ba7nZv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T18:52:18.145Z"
+    },
+    {
+      "id": "204e77a1-516d-4f1d-98d3-25d7788260b4",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G",
+      "price": "78,00",
+      "oldPrice": "179,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_813467-MLA112393792119_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1bhb3GD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T18:44:33.908Z"
+    },
+    {
       "id": "88dca983-da7e-4485-afd6-0974f45af8d4",
       "store": "mercadolivre",
       "title": "Mercusys MC210 Câmera de Segurança Wifi 2K 3MP 360° TP-Link",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T20:23:31.415Z"
-    },
-    {
-      "id": "64e1740c-5aca-4c3f-ab9e-fae29d8b196a",
-      "store": "mercadolivre",
-      "title": "SHORT MASCULINO SPEEDO",
-      "price": "37,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_937359-MLB118694688350_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yE5zcj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T20:10:19.460Z"
-    },
-    {
-      "id": "83ec459c-6aab-4636-a438-9c84bd928d35",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Havit H2230D",
-      "price": "80,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_638002-MLA99508042592_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/15HAoaR",
-      "coupon": "MELIRH",
-      "couponInfo": "15% OFF",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T20:08:17.688Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

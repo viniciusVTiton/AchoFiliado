@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e985d7c2-67a4-4d61-84ad-7b2ba91eb9f6",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 60\" 4K UHD LED Roku Dolby Audio Wi-Fi",
+      "price": "2.501",
+      "oldPrice": "4.999",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_816901-MLB118627270422_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2DdWS9J",
+      "coupon": "MNIFLI",
+      "couponInfo": "R$220 OFF, acima de R$1599",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T12:31:20.741Z"
+    },
+    {
+      "id": "5f3b9da9-f476-4f2d-bf0c-59b1ca81a7aa",
+      "store": "mercadolivre",
+      "title": "APARADOR BARBEADOR ELÉTRICO 8 EM 1",
+      "price": "110,00",
+      "oldPrice": "257,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_993893-MLA123822942053_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2GUU3WZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barbeador elétrico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T12:23:06.304Z"
+    },
+    {
       "id": "028dcb0d-db87-4dd7-9762-43ba824f9eee",
       "store": "mercadolivre",
       "title": "Notebook Acer Aspire Go 15\" Intel Core i5 8GB 256GB SSD",
@@ -1104,22 +1136,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T18:13:58.409Z"
-    },
-    {
-      "id": "e985d7c2-67a4-4d61-84ad-7b2ba91eb9f6",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 60\" P60CRB 4K UHD LED Roku Dolby Audio Wi-Fi",
-      "price": "2.663",
-      "oldPrice": "4.999",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_816901-MLB118627270422_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2DdWS9J",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T18:05:44.271Z"
     },
     {
       "id": "4a9e1fbc-0429-4a33-9bab-64880941242f",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T14:02:19.701Z"
-    },
-    {
-      "id": "59c2e789-e897-4f96-9735-d28b507e9ba8",
-      "store": "mercadolivre",
-      "title": "KIT 6 PARES MEIAS CANO MÉDIO",
-      "price": "48,00",
-      "oldPrice": "140,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_948101-MLB112022668667_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XEuKgf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T13:48:50.453Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

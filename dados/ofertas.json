@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3c05dc77-30a9-486e-9adf-8182adbc610e",
+      "store": "mercadolivre",
+      "title": "JAQUETA CORTA VENTO IMPERMEÁVEL UNISSEX",
+      "price": "59,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729058-MLB120093055084_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FXgnyw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jaqueta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T23:20:28.772Z"
+    },
+    {
+      "id": "530c19ec-3e80-475f-b4c0-4ed0fedbc02a",
+      "store": "amazon",
+      "title": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
+      "price": "277,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/619T-Fp+EkL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CNKVYLF5?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T23:11:40.750Z"
+    },
+    {
       "id": "99a3c321-8159-453d-9187-b5d4a1f25f2d",
       "store": "mercadolivre",
       "title": "Legging Feminina Cós Alto 3 Unidades",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T11:52:31.259Z"
-    },
-    {
-      "id": "2d7694dc-d19d-4923-b11a-1dabb168b682",
-      "store": "shopee",
-      "title": "SSD Sata 2TB Western Digital WD",
-      "price": "1.334",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-81ztc-mk9ke1983qbmd7",
-      "affiliateUrl": "https://s.shopee.com.br/8fUkCZWXFl",
-      "coupon": "",
-      "couponInfo": "5% OFF",
-      "category": "unidade de disco",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T11:45:16.037Z"
-    },
-    {
-      "id": "cd4dc7ee-3b51-4797-96cc-1bc45c91b00b",
-      "store": "mercadolivre",
-      "title": "Tênis Mizuno Wave Inspire 6 Masculino",
-      "price": "197,77",
-      "oldPrice": "333,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_888011-MLB70155085208_062023-P.jpg",
-      "affiliateUrl": "https://meli.la/21jcAPv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T11:37:17.625Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

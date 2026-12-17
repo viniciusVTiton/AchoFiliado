@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "18055bfa-7fc0-4e4b-bea4-0036f3f123db",
+      "store": "mercadolivre",
+      "title": "Câmera Painel Frontal Interna E Ré, Wifi Carro 2.5k Taxi Hd",
+      "price": "73,00",
+      "oldPrice": "102,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_790366-MLA118384036842_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1wnrF7D",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera veicular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T00:11:25.867Z"
+    },
+    {
+      "id": "25dfcc63-8f3d-4bdb-b92b-c17d11c63bbd",
+      "store": "mercadolivre",
+      "title": "KIT RELÓGIO COLAR BRINCOS FEMININO 32MM",
+      "price": "144,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_954476-MLB120623384416_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1vSGhyk",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T00:04:57.587Z"
+    },
+    {
       "id": "0c9cf75f-e773-4c1a-9c7d-b0d773767568",
       "store": "amazon",
       "title": "Mouse sem fio Logitech MX Master 3S Bluetooth Edition",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T11:00:11.580Z"
-    },
-    {
-      "id": "1e208c43-8c33-43dc-848e-a19bde27584a",
-      "store": "amazon",
-      "title": "Headset Gamer JBL Quantum 100M2",
-      "price": "148,00",
-      "oldPrice": "219,00",
-      "image": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_SL1486_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0D6NLHV8N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T02:15:24.788Z"
-    },
-    {
-      "id": "53a89e95-e7b7-4a71-9ec7-fa6506d0c3ad",
-      "store": "shopee",
-      "title": "Mouse X11 Sem Fio Gamer Preto e Branco",
-      "price": "95,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6L6n6hY7uy?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T00:54:28.635Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

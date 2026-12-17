@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "eb9022a6-27fe-446f-a2f4-8c2f32d363e9",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil Turbo 45W 20000mAh",
+      "price": "151,00",
+      "oldPrice": "239,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997243-MLA115313348656_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2FKHpWV",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T01:12:27.961Z"
+    },
+    {
       "id": "7722fe9f-bf98-4326-b535-86a51bde90c0",
       "store": "mercadolivre",
       "title": "SSD Kingston NV3 1TB M.2 2280 NVMe",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T12:00:28.618Z"
-    },
-    {
-      "id": "9d00a90e-8759-42fa-87bb-a5ba79f3e738",
-      "store": "mercadolivre",
-      "title": "Tênis adidas Supernova Stride 2 Masculino",
-      "price": "453,95",
-      "oldPrice": "799,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728071-MLB115443362677_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/17j1nGw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T11:46:46.205Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

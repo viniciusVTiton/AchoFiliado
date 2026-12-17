@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2b8d96cb-d9d2-4484-8de5-5a863258bef9",
+      "store": "mercadolivre",
+      "title": "JAQUETA PUFFER IMPERMEÁVEL INVERNO",
+      "price": "61,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_988027-MLB112888122117_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1nHCk9b",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jaqueta puffer",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T16:27:16.223Z"
+    },
+    {
+      "id": "d96465e9-20c4-4646-9ef4-12924f6d283e",
+      "store": "mercadolivre",
+      "title": "Smartwatch Samsung Galaxy Watch 8 40mm",
+      "price": "937,00",
+      "oldPrice": "1.507,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1HHz9Z7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T16:19:59.401Z"
+    },
+    {
       "id": "0d39a4f9-d5b8-4c32-aaa9-b136c0bf2111",
       "store": "mercadolivre",
       "title": "STRAP PAR ACADEMIA MUSCULAÇÃO BULLDOZER",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T17:52:56.746Z"
-    },
-    {
-      "id": "8530e9f4-a426-43ef-9c21-9250ba6fa09f",
-      "store": "shopee",
-      "title": "Mouse Attack Shark X11 Tri-Mode",
-      "price": "170,00",
-      "oldPrice": "264,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/115HshmMhj?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T17:50:57.278Z"
-    },
-    {
-      "id": "cb9e2bb4-5438-4d49-857f-5303afd640fa",
-      "store": "mercadolivre",
-      "title": "CREATINA CÁPSULA 120UN",
-      "price": "32,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_781740-MLA100071017091_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ER8H7P",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T17:37:41.620Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

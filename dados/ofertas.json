@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2d3bb12c-e7ff-456e-ae7a-1dddd4a09e21",
+      "store": "shopee",
+      "title": "Memória RAM Kingston HyperX FURY DDR4 8GB 3200MHz 288pin",
+      "price": "446,00",
+      "oldPrice": "574,00",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/60U12kGH6P?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$30 OFF",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T18:06:32.665Z"
+    },
+    {
+      "id": "dfab4ff8-48d7-45b2-a975-4f73f76d0ef0",
+      "store": "mercadolivre",
+      "title": "CAMISETA FEMININA DRY FIT UV50",
+      "price": "36,00",
+      "oldPrice": "74,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_689707-MLB114545781500_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Btkybz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T17:58:48.912Z"
+    },
+    {
       "id": "98a3e5af-0eb0-4e1e-b97e-9182549c4668",
       "store": "mercadolivre",
       "title": "Carregador de Bateria 12V 300A CF5 Trafotron",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T19:37:29.942Z"
-    },
-    {
-      "id": "ce641a32-53fc-463d-9801-a7461369f084",
-      "store": "mercadolivre",
-      "title": "HEADSET BLUETOOTH 60H REPRODUÇÃO",
-      "price": "199,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_989110-MLA99554368722_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2hM2Mvn",
-      "coupon": "Z2MELI",
-      "couponInfo": "25% OFF",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T19:24:31.328Z"
-    },
-    {
-      "id": "d17087ff-aa95-4735-8a10-ef9196f18724",
-      "store": "amazon",
-      "title": "Apple iPhone 17e 256 GB Preto",
-      "price": "4.349,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41aApj0ACOL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTRWMZWZ?tag=viniachados0a-20",
-      "coupon": "150OFF",
-      "couponInfo": "R$ 150 OFF",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T19:22:14.345Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

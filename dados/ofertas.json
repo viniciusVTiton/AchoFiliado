@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "86bacffc-688f-4485-9211-bf767de89f20",
+      "store": "mercadolivre",
+      "title": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha",
+      "price": "529,00",
+      "oldPrice": "705,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/17mf5cJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T02:13:18.044Z"
+    },
+    {
       "id": "459bac13-be95-4c05-b1ed-81c89d786d16",
       "store": "mercadolivre",
       "title": "Memória RAM DDR4 8GB 3200MHz Hiksemi Armor",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T12:30:46.542Z"
-    },
-    {
-      "id": "7787751e-964d-436d-a97a-7d296a702a6b",
-      "store": "mercadolivre",
-      "title": "Óculos Esportivo UV400 Ciclismo",
-      "price": "79,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_625966-MLB121577793296_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DfJdwN",
-      "coupon": "FORTUNAVERAO20",
-      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T12:17:18.152Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

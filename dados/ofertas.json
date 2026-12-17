@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4862480d-d34b-4f22-9bb4-89d13f547f43",
+      "store": "mercadolivre",
+      "title": "Mesa Gamer Industrial 150cm Estrutura Aço para PC",
+      "price": "299",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TxwiLz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T21:55:25.365Z"
+    },
+    {
+      "id": "8e164e96-30cf-4ae0-9dea-05b473bba9f9",
+      "store": "mercadolivre",
+      "title": "TESTO ESSENCIAL - FÓRMULA EXCLUSIVA",
+      "price": "36,00",
+      "oldPrice": "91,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_949131-MLA114764498645_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wLc7du",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T21:48:54.277Z"
+    },
+    {
       "id": "8f3a25a6-b10f-4ae2-9257-60f9d6da0e4f",
       "store": "mercadolivre",
       "title": "Notebook ASUS ExpertBook P1 P1503CVABR-S70003W 512GB",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T00:29:50.414Z"
-    },
-    {
-      "id": "404b3fe2-9a42-4baf-8901-be2e16e0f007",
-      "store": "mercadolivre",
-      "title": "RELÓGIO MASCULINO MINIMALISTA COURO",
-      "price": "63,00",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_674091-MLB123915692167_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1q5tczc",
-      "coupon": "FORTUNAVERAO20",
-      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
-      "category": "relógio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T00:14:25.091Z"
-    },
-    {
-      "id": "8c9e1a88-20e4-4f92-9c7c-cef276085fa8",
-      "store": "mercadolivre",
-      "title": "TRANS-RESVERATROL 60 CAP",
-      "price": "107,00",
-      "oldPrice": "185,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_890767-MLA120069979321_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/12KMh4j",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento antienvelhecimento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T23:59:09.852Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

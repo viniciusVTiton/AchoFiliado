@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5e4b6132-b44c-42d2-abef-adf77d1b46ba",
+      "store": "amazon",
+      "title": "Pilha Alcalina AA com 4 Unidades Elgin",
+      "price": "4,00",
+      "oldPrice": "11,00",
+      "image": "https://m.media-amazon.com/images/I/71Eiy5YrOsL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0754KGXV2?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pilha alcalina",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T14:02:51.958Z"
+    },
+    {
+      "id": "7b819acb-666d-4e92-ad69-855046acce4b",
+      "store": "mercadolivre",
+      "title": "TÊNIS CAMINHADA ACADEMIA",
+      "price": "179,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2URJdkr",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "tênis de caminhada",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T13:54:40.266Z"
+    },
+    {
       "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
       "store": "mercadolivre",
       "title": "Samsung Galaxy Buds3 FE",
@@ -3170,39 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T15:33:53.195Z"
-    },
-    {
-      "id": "d4df74af-2211-41bc-8d8c-d132ce1bd104",
-      "store": "mercadolivre",
-      "title": "FONE USB-C APPLE",
-      "price": "157,00",
-      "oldPrice": "339,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/26XWWUX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T15:20:23.145Z"
-    },
-    {
-      "id": "3a15bf6a-32c5-42d8-a883-e0fc1ce936c6",
-      "store": "mercadolivre",
-      "title": "Filtro de Linha 6 Tomadas Extensão 1m",
-      "price": "18,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685971-MLA95634606208_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Rh8xdo",
-      "coupon": "OPAECONOMIZEI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "filtro de linha",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T15:18:37.376Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

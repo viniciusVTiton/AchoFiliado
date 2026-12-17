@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "082c2f65-3d09-4057-a148-d09c4ac1af9b",
+      "store": "mercadolivre",
+      "title": "Whey Protein Concentrado Dark Lab 900g",
+      "price": "139,90",
+      "oldPrice": "379,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_999255-MLA119411941774_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2WxSgMQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T15:56:42.522Z"
+    },
+    {
+      "id": "0bb6d44f-7329-434b-8de9-ba4f2bb4e231",
+      "store": "mercadolivre",
+      "title": "Smart TV LG 65\" PRO UHD 4K AI",
+      "price": "3.599,00",
+      "oldPrice": "6.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_695281-MLA115403895560_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kxgRVY",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T15:49:28.136Z"
+    },
+    {
       "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
       "store": "mercadolivre",
       "title": "FONE OUVIDO SAMSUNG BUDS3",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T17:35:43.898Z"
-    },
-    {
-      "id": "593404b2-b84e-4be0-84a3-88eb67bb7b3d",
-      "store": "mercadolivre",
-      "title": "CHINELO MASCULINO ANATÔMICO HAVAIANAS",
-      "price": "58,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_975790-MLB88008731382_072025-P.jpg",
-      "affiliateUrl": "https://meli.la/2dXBwNP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chinelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T17:22:27.881Z"
-    },
-    {
-      "id": "d36109b9-7f2a-47eb-bec5-89da2877ef97",
-      "store": "amazon",
-      "title": "Headset Gamer Logitech G335",
-      "price": "322,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71YEF3ZjzkL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B08KKBSDTY?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T17:20:39.073Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

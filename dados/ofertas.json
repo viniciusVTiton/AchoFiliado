@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "82aa6cd9-4796-420c-b697-34a612245fd5",
+      "store": "shopee",
+      "title": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms",
+      "price": "951,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-821fo-mgmdxg357zew17",
+      "affiliateUrl": "https://s.shopee.com.br/5VXjyXPnJL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T11:00:03.203Z"
+    },
+    {
       "id": "8cb10850-61b0-4a47-ada0-e03f7a2a9f19",
       "store": "shopee",
       "title": "Samsung Galaxy S24 Ultra 256GB (Qualidade Excelente)",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T12:47:47.238Z"
-    },
-    {
-      "id": "2d1d9556-29aa-4318-bed3-19f1fb0c90d7",
-      "store": "mercadolivre",
-      "title": "Amazon Alexa Show 5 3ª Geração",
-      "price": "589,00",
-      "oldPrice": "819,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_876529-MLA111154245448_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2FUUFyL",
-      "coupon": "MELI8R",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "assistente de voz",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T12:46:01.956Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

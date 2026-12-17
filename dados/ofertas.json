@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "99a3c321-8159-453d-9187-b5d4a1f25f2d",
+      "store": "mercadolivre",
+      "title": "Legging Feminina Cós Alto 3 Unidades",
+      "price": "41,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_883331-MLB83550069065_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/24xEfh6",
+      "coupon": "ECONOMIZE",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T23:05:13.691Z"
+    },
+    {
+      "id": "8688b9e3-037a-43ec-b26a-8143e8701688",
+      "store": "mercadolivre",
+      "title": "Smartphone Samsung Galaxy A37 5G 128GB",
+      "price": "1.185,00",
+      "oldPrice": "3.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882194-MLA109667569006_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1KPxhuA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T22:56:25.791Z"
+    },
+    {
       "id": "a2815ff0-c855-4b4c-b782-d15890755bb8",
       "store": "mercadolivre",
       "title": "Suplemento em pó Dobro Hidra Eletrolitos Caixa com 10 sabor Frutas vermelhas x 70g",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T11:37:17.625Z"
-    },
-    {
-      "id": "23450e04-2086-41fe-927f-3e1b28f5318a",
-      "store": "amazon",
-      "title": "Cadeira de Escritório Redragon Office Hela",
-      "price": "419,00",
-      "oldPrice": "499,00",
-      "image": "https://m.media-amazon.com/images/I/41mypw98hFL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJCFVZ3H?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para computador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T11:30:13.946Z"
-    },
-    {
-      "id": "55bcc28e-38c3-4b29-ab36-062486926613",
-      "store": "mercadolivre",
-      "title": "CAMISETA DRY-FIT MASCULINA 4UN",
-      "price": "69,00",
-      "oldPrice": "135,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/29RnrTj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T11:22:02.082Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

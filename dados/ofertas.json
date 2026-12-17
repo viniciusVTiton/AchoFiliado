@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "48bd7c3c-684f-44de-affa-8886c7d107dd",
+      "store": "amazon",
+      "title": "Lâmpada Inteligente Alta Potência 20W Elgin Color RGB",
+      "price": "38,00",
+      "oldPrice": "56,00",
+      "image": "https://m.media-amazon.com/images/I/61XJY8yEABL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0B59X7JQB?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "lâmpada inteligente",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T17:20:58.343Z"
+    },
+    {
       "id": "65b386b1-80ee-4e6d-8256-0fcd71a9e46c",
       "store": "mercadolivre",
       "title": "Calça Legging Feminina Cintura Alta",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T18:51:44.073Z"
-    },
-    {
-      "id": "0b359830-acb2-4118-a3a9-48b6427a24d4",
-      "store": "mercadolivre",
-      "title": "CAFEÍNA 200MG 60 CÁPS",
-      "price": "27,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_783498-MLA116626364726_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/11qdUM1",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "cafeína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T18:38:43.781Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4cf2d01b-b3ba-4ef5-9051-6defdbdc988f",
+      "store": "mercadolivre",
+      "title": "SUPLEMENTO EM PÓ 300G",
+      "price": "44,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_787078-MLA99594453032_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VNiW32",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T15:26:11.451Z"
+    },
+    {
+      "id": "a2216eb6-5c42-4277-a7d3-ba22c8928004",
+      "store": "mercadolivre",
+      "title": "Base de Carregamento para Dualsense - PS5",
+      "price": "145,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_705810-MLB120544116842_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fa9SYm",
+      "coupon": "MELI12",
+      "couponInfo": "12% OFF",
+      "category": "acessório para ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T15:18:58.972Z"
+    },
+    {
       "id": "76b72ec7-0860-4d8b-b30c-72fdac6bd44a",
       "store": "mercadolivre",
       "title": "Kit Mass Hipercalórico + Bcaa + Creatina + Glutamina + Copo",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T17:07:10.456Z"
-    },
-    {
-      "id": "e280a40e-56e6-46bc-8010-58e0b6bb71d4",
-      "store": "amazon",
-      "title": "Smart TV Toshiba MiniLED QLED 4K 65\" 65M450SS",
-      "price": "3.020,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81AIw4WcIIL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HD25LB1X?tag=viniachados0a-20",
-      "coupon": "15MARVEL",
-      "couponInfo": "15% OFF",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T17:05:26.962Z"
-    },
-    {
-      "id": "934c2080-eca2-49c4-ae01-f27e27eb64a1",
-      "store": "mercadolivre",
-      "title": "Whey Blend Protein Concent / Isolado 900g Soldiers Nutrition Sabor Baunilha",
-      "price": "69,90",
-      "oldPrice": "153,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_987027-MLA99941648085_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/11EcC17",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T16:51:57.098Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

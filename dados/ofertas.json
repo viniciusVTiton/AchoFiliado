@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "74fd5bf3-d556-40be-be6f-c7bc307ef9ff",
+      "store": "mercadolivre",
+      "title": "ÓCULOS SOL ESPELHADO UNISSEX",
+      "price": "38,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_768491-MLB116750214172_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2BMuR9w",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T23:35:43.895Z"
+    },
+    {
+      "id": "a1b86f7e-818f-4a60-b75f-845c22d968e3",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Speaker AIWA SP-03-BL 15W",
+      "price": "148,00",
+      "oldPrice": "290,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_977435-MLA121172903620_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Qacqsu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T23:26:56.704Z"
+    },
+    {
       "id": "3c05dc77-30a9-486e-9adf-8182adbc610e",
       "store": "mercadolivre",
       "title": "JAQUETA CORTA VENTO IMPERMEÁVEL UNISSEX",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T12:07:46.702Z"
-    },
-    {
-      "id": "ce38bcaa-c1ae-4d58-a85a-d08e475809b2",
-      "store": "amazon",
-      "title": "Console Nintendo Switch (Bundle Super Mario Bros)",
-      "price": "1.599",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "5% OFF",
-      "category": "console de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T12:00:31.617Z"
-    },
-    {
-      "id": "d01422c0-5338-4873-ba30-6095b00419ec",
-      "store": "mercadolivre",
-      "title": "PRÉ-TREINO TERMOGÊNICO 300G",
-      "price": "44,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_874204-MLA99607101834_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/29RDhJs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pre treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T11:52:31.259Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

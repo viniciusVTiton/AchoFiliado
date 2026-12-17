@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4746dd25-2194-4fc1-808b-7b9550e8353a",
+      "store": "mercadolivre",
+      "title": "Volante Gamer Logitech G920 Driving Force Xbox e PC Preto",
+      "price": "1.379",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29RQyzK",
+      "coupon": "MNIFLI",
+      "couponInfo": "R$220 OFF, acima de R$1599",
+      "category": "volante gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T13:32:23.950Z"
+    },
+    {
+      "id": "efe3b8b8-e19a-4f11-a5f9-305de299c5d7",
+      "store": "mercadolivre",
+      "title": "CONJUNTO ACADEMIA FEMININO TOP E SHORT",
+      "price": "49,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1cAj337",
+      "coupon": "QUEROOFF",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "kit de roupa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T13:24:09.630Z"
+    },
+    {
       "id": "ffec4ee0-0bab-4e69-9196-6aa8d0008679",
       "store": "mercadolivre",
       "title": "Samsung Galaxy A27 5G 128GB 6GB Azul",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T15:05:07.854Z"
-    },
-    {
-      "id": "f39fabe7-f019-4f81-9aaa-7f9c79d3703a",
-      "store": "mercadolivre",
-      "title": "Smartphone 5G 128GB 6GB",
-      "price": "1.279,00",
-      "oldPrice": "2.538,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_925275-MLA99995733515_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Ni5mQ8",
-      "coupon": "VALEPROMOS",
-      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
-      "category": "smartphone",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T14:49:50.749Z"
-    },
-    {
-      "id": "a9b08fe3-4e2c-4323-8627-8487f7be8899",
-      "store": "mercadolivre",
-      "title": "SSD Patriot 512GB M.2 NVMe PCIe Gen3x4 P300 2280",
-      "price": "632,00",
-      "oldPrice": "709,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_610560-MLA99465929804_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1C6mGQZ",
-      "coupon": "VALEPROMOS",
-      "couponInfo": "8% OFF · a partir de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T14:48:05.644Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

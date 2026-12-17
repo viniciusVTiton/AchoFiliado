@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8e7b5049-8d79-4941-ad7f-dcee653e7c51",
+      "store": "shopee",
+      "title": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe",
+      "price": "1.161",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/20xsPmF2Ny?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$90 OFF",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T20:08:37.908Z"
+    },
+    {
+      "id": "f55c820e-b7c8-4fa4-bc60-80084d310a6f",
+      "store": "mercadolivre",
+      "title": "MOCHILA ESPORTIVA UNISSEX",
+      "price": "64,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_787758-MLB77290183631_062024-P.jpg",
+      "affiliateUrl": "https://meli.la/24aEk5W",
+      "coupon": "",
+      "couponInfo": "25% OFF",
+      "category": "mochila esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T20:01:22.794Z"
+    },
+    {
       "id": "b6276da9-02fe-4dd6-b1be-b4c2851a61f0",
       "store": "amazon",
       "title": "Echo Dot 5ª Geração",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T21:39:51.956Z"
-    },
-    {
-      "id": "523af05d-b022-42d1-976d-aaaa2358bb68",
-      "store": "mercadolivre",
-      "title": "BASTÃO CORPORAL 20G UNISSEX",
-      "price": "39,00",
-      "oldPrice": "72,55",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_886139-MLA109231960004_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1T1riSB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bastão corporal",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T21:26:33.662Z"
-    },
-    {
-      "id": "3050ce0b-f9cf-49aa-a4f7-290c0fd27cf8",
-      "store": "mercadolivre",
-      "title": "Fone De Ouvido Bluetooth Sem Fio",
-      "price": "62,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_726599-MLA121974942703_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2fgSZzm",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T21:24:42.515Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3f3e8627-9e08-43f6-a29b-79d01c324cf1",
+      "store": "mercadolivre",
+      "title": "Boné Kiprun V2",
+      "price": "79,99",
+      "oldPrice": "145,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_956868-MLA108961528020_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wNtc7r",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T11:22:03.749Z"
+    },
+    {
+      "id": "58ad56c6-cd72-457c-900d-a81a848f2c3d",
+      "store": "shopee",
+      "title": "Ar Condicionado Split Inverter TCL Semp 12000 BTUs Frio",
+      "price": "1.612",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/AUwPwm6YcI?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ar condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T11:15:19.372Z"
+    },
+    {
       "id": "82aa6cd9-4796-420c-b697-34a612245fd5",
       "store": "shopee",
       "title": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms",
@@ -3170,39 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T13:03:03.982Z"
-    },
-    {
-      "id": "ebf055b9-7725-43bb-b59e-b65442303758",
-      "store": "mercadolivre",
-      "title": "Tablet Positivo Vision TAB 7 Octa-Core 3GB RAM 64GB Preto",
-      "price": "395,00",
-      "oldPrice": "699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_656533-MLA111594960631_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/26dFM6S",
-      "coupon": "MELI8R",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "tablet",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T13:01:17.299Z"
-    },
-    {
-      "id": "fa069cba-1fad-4d66-998d-e82c530ccbac",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Bluetooth 210W JBL",
-      "price": "2.096,00",
-      "oldPrice": "2.466,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_946596-MLA118535144431_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1KjJWYv",
-      "coupon": "MELI8R",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "caixa de som bluetooth",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T12:47:47.238Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

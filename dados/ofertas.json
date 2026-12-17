@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "60f6e300-fc24-4c8b-a815-37d7e21cc8c3",
+      "store": "amazon",
+      "title": "Amazon Echo Dot (Geração mais recente)",
+      "price": "519,00",
+      "oldPrice": "619,00",
+      "image": "https://m.media-amazon.com/images/I/71XCcrkp91L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GMKHS5VB?tag=viniachados0a-20",
+      "coupon": "30NOVODOT",
+      "couponInfo": "R$ 100 OFF",
+      "category": "alto-falante inteligente",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T20:23:50.480Z"
+    },
+    {
+      "id": "64582a4b-268b-4dac-94c8-82bad3d8c65e",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G",
+      "price": "78,00",
+      "oldPrice": "137,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_941144-MLB110521106303_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KJpyVH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T20:17:21.994Z"
+    },
+    {
       "id": "8e7b5049-8d79-4941-ad7f-dcee653e7c51",
       "store": "shopee",
       "title": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T21:55:05.331Z"
-    },
-    {
-      "id": "173be79e-10f2-4717-b4d3-5da5534c81b8",
-      "store": "mercadolivre",
-      "title": "BARRA PROTEINADA OVOMALTINE 12UND",
-      "price": "84,00",
-      "oldPrice": "154,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729089-MLA99448469320_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/13em4kY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barra de proteína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T21:41:50.202Z"
-    },
-    {
-      "id": "21d62cee-8359-44ae-90ff-eaaff6729f2a",
-      "store": "mercadolivre",
-      "title": "Mesa Gamer Madesa 9409 - Branco",
-      "price": "339,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_954019-MLB43250391927_082020-P.jpg",
-      "affiliateUrl": "https://meli.la/1o2pU68",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T21:39:51.956Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

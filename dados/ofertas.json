@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7a8f4a18-76cb-4876-9893-b1e607dfd9ca",
+      "store": "mercadolivre",
+      "title": "SAPATEIRA ORGANIZADORA 6 ANDARES",
+      "price": "115,00",
+      "oldPrice": "212,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_726678-MLB85638884735_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cej5Gh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de organização",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T14:09:56.965Z"
+    },
+    {
       "id": "5e4b6132-b44c-42d2-abef-adf77d1b46ba",
       "store": "amazon",
       "title": "Pilha Alcalina AA com 4 Unidades Elgin",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T15:35:40.114Z"
-    },
-    {
-      "id": "a86fd481-5760-4a13-99fb-654d663b9630",
-      "store": "mercadolivre",
-      "title": "Smart TV LG Pro 50'' 4K Ultra HD",
-      "price": "2.042,00",
-      "oldPrice": "3.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_976988-MLA121224480752_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/11rCypz",
-      "coupon": "VEMAGORA",
-      "couponInfo": "8% OFF · acima de R$199, limitado a R$100",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T15:33:53.195Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

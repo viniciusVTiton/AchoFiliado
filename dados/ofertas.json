@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6b4be01f-39a3-4dc9-889b-5d4aff7708dc",
+      "store": "mercadolivre",
+      "title": "Parafusadeira Furadeira a Bateria 3/8 12V Lítio Recarregável",
+      "price": "58,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981755-MLB101180850130_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Dc6cij",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "furadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T20:39:09.969Z"
+    },
+    {
+      "id": "dd304791-6377-42de-8226-ab10dcca9a94",
+      "store": "shopee",
+      "title": "Colete de Hidratação Ultraleve para Corrida",
+      "price": "69,99",
+      "oldPrice": "137,24",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/4VfDQ1LaAj?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colete de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T20:32:38.315Z"
+    },
+    {
       "id": "60f6e300-fc24-4c8b-a815-37d7e21cc8c3",
       "store": "amazon",
       "title": "Amazon Echo Dot (Geração mais recente)",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T22:10:19.308Z"
-    },
-    {
-      "id": "fbda008c-cb14-4688-a3dc-cc85cbe2edde",
-      "store": "mercadolivre",
-      "title": "TERMOGÊNICO 120 CAPS 210MG",
-      "price": "34,00",
-      "oldPrice": "70,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_775206-MLA99638334974_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1YqzYv3",
-      "coupon": "OPAECONOMIZEI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "termogênico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T21:57:04.396Z"
-    },
-    {
-      "id": "3de0d19d-6ed4-4d41-ad40-f9f6bcc23609",
-      "store": "amazon",
-      "title": "Apple EarPods USB-C",
-      "price": "146,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51oMc4XRaaL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DDCWX1NX?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T21:55:05.331Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

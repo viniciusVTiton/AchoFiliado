@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "98a3e5af-0eb0-4e1e-b97e-9182549c4668",
+      "store": "mercadolivre",
+      "title": "Carregador de Bateria 12V 300A CF5 Trafotron",
+      "price": "53,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_881027-MLB122050372718_122026-O-carregador-de-bateria-12v-ate-300amperes-cf5-sem-juros.jpg",
+      "affiliateUrl": "https://meli.la/1Mspe4o",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "carregador de bateria",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T17:51:23.133Z"
+    },
+    {
+      "id": "e737c614-4843-4c3f-ae2c-06746137ea70",
+      "store": "mercadolivre",
+      "title": "Barra Whey 40g Dulce de Leche",
+      "price": "64,00",
+      "oldPrice": "105,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_737508-MLB120461463108_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2nD3PBq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T17:43:32.135Z"
+    },
+    {
       "id": "8917c9ae-cc8c-460a-9863-4dc5d5d49481",
       "store": "amazon",
       "title": "Monitor LG UltraGear Smart OLED Curvo 34” QHD 2K 240Hz 0,03ms HDR400 34GX90SA",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T19:22:14.345Z"
-    },
-    {
-      "id": "f5d96f8d-853c-4cd0-9803-ae0129dcfc81",
-      "store": "mercadolivre",
-      "title": "Tênis Corrida Unissex Kappa",
-      "price": "110,00",
-      "oldPrice": "259,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_802382-MLB117165413363_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mL3bXS",
-      "coupon": "MELIRH",
-      "couponInfo": "15% OFF · acima de R$89, limitado a R$20",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T19:09:17.211Z"
-    },
-    {
-      "id": "e2338a4b-8a72-447b-bbbe-696408aa8a70",
-      "store": "shopee",
-      "title": "CH0COT0N3SH0",
-      "price": "60,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/8fUj6175lo",
-      "coupon": "CH0COT0N3SH0",
-      "couponInfo": "R$20 OFF, acima de R$60",
-      "category": "cupom shopee",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T19:06:59.496Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

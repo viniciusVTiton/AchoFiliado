@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "88dca983-da7e-4485-afd6-0974f45af8d4",
+      "store": "mercadolivre",
+      "title": "Mercusys MC210 Câmera de Segurança Wifi 2K 3MP 360° TP-Link",
+      "price": "93,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_949687-MLA107423093255_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ncbSYQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T18:37:02.302Z"
+    },
+    {
+      "id": "432fc9a4-c40f-4d53-afeb-10e61e10925e",
+      "store": "mercadolivre",
+      "title": "PROTETOR SOLAR FACIAL FPS60",
+      "price": "68,00",
+      "oldPrice": "98,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690342-MLA120266304738_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sLkMeF",
+      "coupon": "PROTETORSOLAR",
+      "couponInfo": "15% OFF · acima de R$79, limitado a R$20",
+      "category": "protetor solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T18:29:17.400Z"
+    },
+    {
       "id": "a51e411a-54c9-4eec-8562-708b9e72fdfe",
       "store": "mercadolivre",
       "title": "Fone QCY H3 ANC Bluetooth 5.4",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T20:08:17.688Z"
-    },
-    {
-      "id": "5c414637-3c14-444e-a39d-ecd4cf010285",
-      "store": "mercadolivre",
-      "title": "SUPLEMENTO PRÉ TREINO 300G",
-      "price": "87,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_819740-MLA99948347253_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2vZph8K",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T19:55:04.799Z"
-    },
-    {
-      "id": "27ff74bf-8f25-4818-8123-f672ff70b02f",
-      "store": "mercadolivre",
-      "title": "Power Bank Aurafit 20000mAh Preto 65W",
-      "price": "89,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1muxCrJ",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "power bank",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T19:53:04.648Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ece488ba-3248-4367-b155-44fa4f145c1a",
+      "store": "mercadolivre",
+      "title": "Cinta Cardíaca Xoss X2 Pro | XOSS | Bluetooth e ANT+",
+      "price": "199,99",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_783553-MLA121466930915_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1e8vD7Q",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cinta cardíaca",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T16:42:30.105Z"
+    },
+    {
+      "id": "4f545d70-8c69-4e25-8287-6626c7a9226b",
+      "store": "mercadolivre",
+      "title": "Smart TV Philco 58\" 4K UHD Roku",
+      "price": "2.367",
+      "oldPrice": "3.999",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_668507-MLA108744768802_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tAv536",
+      "coupon": "MELIAF",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T16:35:15.645Z"
+    },
+    {
       "id": "2b8d96cb-d9d2-4484-8de5-5a863258bef9",
       "store": "mercadolivre",
       "title": "JAQUETA PUFFER IMPERMEÁVEL INVERNO",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T18:08:12.255Z"
-    },
-    {
-      "id": "2e0fd13d-b8bc-47a0-a417-6a4086a865ae",
-      "store": "mercadolivre",
-      "title": "Kit com 4 Chaveiros Localizador Smart Tag",
-      "price": "59,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_608506-MLA115583983684_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2HJUkBc",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "rastreador bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T18:06:12.221Z"
-    },
-    {
-      "id": "58ae9d0c-2ab7-4299-9cc0-0638233370f5",
-      "store": "mercadolivre",
-      "title": "KIT PROTEÇÃO FACIAL 60ML",
-      "price": "82,00",
-      "oldPrice": "118,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_780688-MLA110475281681_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PY6vh1",
-      "coupon": "PROTETORSOLAR",
-      "couponInfo": "15% OFF · acima de R$79, limitado a R$20",
-      "category": "protetor solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T17:52:56.746Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

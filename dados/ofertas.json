@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "028dcb0d-db87-4dd7-9762-43ba824f9eee",
+      "store": "mercadolivre",
+      "title": "Notebook Acer Aspire Go 15\" Intel Core i5 8GB 256GB SSD",
+      "price": "2.779",
+      "oldPrice": "7.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742870-MLA117084431609_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2XTjVBz",
+      "coupon": "MNIFLI",
+      "couponInfo": "R$220 OFF, acima de R$1.599",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T12:16:05.369Z"
+    },
+    {
       "id": "29c68f6b-9337-4552-bcb9-b48fb0024c10",
       "store": "mercadolivre",
       "title": "Tênis Fila Racer Speedrocker Masculino",
@@ -1216,22 +1232,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T17:12:58.331Z"
-    },
-    {
-      "id": "028dcb0d-db87-4dd7-9762-43ba824f9eee",
-      "store": "mercadolivre",
-      "title": "Notebook Acer Aspire Go 15\" Intel Core i5 8GB 256GB SSD",
-      "price": "3.232",
-      "oldPrice": "6.099",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742870-MLA117084431609_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2XTjVBz",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T17:04:56.255Z"
     },
     {
       "id": "088ebc3f-3554-4ed3-88e1-1276af0e868a",

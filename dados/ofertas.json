@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ffec4ee0-0bab-4e69-9196-6aa8d0008679",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A27 5G 128GB 6GB Azul",
+      "price": "1.178,00",
+      "oldPrice": "2.399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1szLDWS",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T13:17:08.549Z"
+    },
+    {
+      "id": "df67cd7e-3ccb-4fb1-adcb-ee1daa73b391",
+      "store": "mercadolivre",
+      "title": "GARMIN 70",
+      "price": "1.368,00",
+      "oldPrice": "1.797,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_661447-MLA116863655352_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Deba1Y",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T13:08:52.020Z"
+    },
+    {
       "id": "7391d6ef-25e4-4b13-b8e2-97f5bc2699c0",
       "store": "mercadolivre",
       "title": "Nintendo Switch Console OLED 64GB Super Mario Bros Wonder",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T14:48:05.644Z"
-    },
-    {
-      "id": "e293476e-79d6-44e0-8ce9-b8909de8d301",
-      "store": "mercadolivre",
-      "title": "Conjunto Academia Feminino Compact Top E Short",
-      "price": "51,00",
-      "oldPrice": "149,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1cAj337",
-      "coupon": "QUEROOFF",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T14:34:37.342Z"
-    },
-    {
-      "id": "4bcb3f91-91ac-494e-bf96-2a4b22bd610f",
-      "store": "mercadolivre",
-      "title": "Caixa de Som JBL PartyBox Encore Essential 2",
-      "price": "1.026,00",
-      "oldPrice": "1.250,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_761749-MLB110311307674_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2LZQjjA",
-      "coupon": "MELI8R",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "caixa de som bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T14:32:53.360Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

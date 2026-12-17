@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0d25447d-ff11-482e-8b84-6e407205db3f",
+      "store": "shopee",
+      "title": "Mesa Elétrica Regulável 72-120cm",
+      "price": "453",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lv-moqfu9xzqepv1d",
+      "affiliateUrl": "https://s.shopee.com.br/907ciXsdtq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa elétrica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T19:38:06.494Z"
+    },
+    {
+      "id": "6780fc41-65da-4b99-9b3b-2b0dedb7342c",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO FITNESS ALÇAS LARGAS FEMININO",
+      "price": "64,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919011-MLB112817030094_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2be7f8M",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macaquinho fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T19:30:54.215Z"
+    },
+    {
       "id": "44324f47-c230-45d4-bf4b-cc81b133de3f",
       "store": "shopee",
       "title": "Película de Vidro para Nintendo Switch 2 + Grips de Analógico",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T21:09:06.264Z"
-    },
-    {
-      "id": "8eeba0c6-2e6e-4ba5-8e83-41c28af8e24b",
-      "store": "mercadolivre",
-      "title": "BONÉ CORRIDA ULTRA LEVE",
-      "price": "48,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_936527-MLB114272522416_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1g5WYyw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "boné esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T20:56:05.015Z"
-    },
-    {
-      "id": "8d853384-9cbc-49ab-aedd-da38e2a125ac",
-      "store": "amazon",
-      "title": "Caixa de Som Portátil JBL Flip 7 Bluetooth",
-      "price": "589",
-      "oldPrice": "829",
-      "image": "https://m.media-amazon.com/images/I/61-TXy6sRTL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0F7TCD2JQ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T20:54:00.563Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3d10b4c3-878c-4e02-8e62-fbe8563a0e63",
+      "store": "amazon",
+      "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
+      "price": "144,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_SL1486_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0D6NLHV8N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T01:27:40.314Z"
+    },
+    {
       "id": "eb9022a6-27fe-446f-a2f4-8c2f32d363e9",
       "store": "mercadolivre",
       "title": "Carregador Portátil Turbo 45W 20000mAh",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T12:02:00.739Z"
-    },
-    {
-      "id": "fe36ad77-fa04-4907-837e-ab5c11360fdf",
-      "store": "amazon",
-      "title": "Apple iPhone 15 128 GB",
-      "price": "3.499,00",
-      "oldPrice": "5.999,00",
-      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T12:00:28.618Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

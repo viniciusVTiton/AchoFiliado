@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6286133e-79b5-414b-9fc7-f96d478c56ef",
+      "store": "mercadolivre",
+      "title": "CALÇA MASCULINA TACTEL JOGGER",
+      "price": "29,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_893669-MLB121808012132_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tWTYga",
+      "coupon": "MIMOTOP",
+      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T14:25:11.278Z"
+    },
+    {
+      "id": "8ed0f607-944a-472d-bafb-7ad88e9882fc",
+      "store": "mercadolivre",
+      "title": "Lista de Games PS5 em Oferta (Mercado Livre)",
+      "price": "116",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_976679-MLA112539359500_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fRpxio",
+      "coupon": "MELI12",
+      "couponInfo": "10% OFF · acima de R$80, limitado a R$30",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T14:18:09.744Z"
+    },
+    {
       "id": "7a8f4a18-76cb-4876-9893-b1e607dfd9ca",
       "store": "mercadolivre",
       "title": "SAPATEIRA ORGANIZADORA 6 ANDARES",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-15T16:04:22.565Z"
-    },
-    {
-      "id": "6130ef42-a126-473b-81a4-bd61ce9298e8",
-      "store": "mercadolivre",
-      "title": "KIT BERMUDA CAMISETA DRY MASCULINO",
-      "price": "67,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_852153-MLB104911095090_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RjRfsa",
-      "coupon": "",
-      "couponInfo": "10% OFF",
-      "category": "kit de roupa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T15:50:54.215Z"
-    },
-    {
-      "id": "5c7cd49f-30cd-499f-b6a8-96ec8c801935",
-      "store": "mercadolivre",
-      "title": "BICICLETA ARO 29 21 VEL AÇO",
-      "price": "589,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_872071-MLB91746760832_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2WPNNPk",
-      "coupon": "MELI8R",
-      "couponInfo": "",
-      "category": "bicicleta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T15:35:40.114Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

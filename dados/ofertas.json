@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "29c68f6b-9337-4552-bcb9-b48fb0024c10",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Racer Speedrocker Masculino",
+      "price": "595,90",
+      "oldPrice": "849,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_985140-MLB116315241720_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1CiWY4Y",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T12:07:52.970Z"
+    },
+    {
+      "id": "48dac5a8-cd48-42af-8590-d70fca4cb805",
+      "store": "amazon",
+      "title": "Microfone Gamer JBL Quantum Stream",
+      "price": "378,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51XGw8M9gqL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09TFTSJ6Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "microfone gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T12:00:49.566Z"
+    },
+    {
       "id": "69f91af2-3e8e-4b2d-a9e8-1f82f42ada09",
       "store": "mercadolivre",
       "title": "SMARTWATCH AMOLED SAMSUNG",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T13:48:50.453Z"
-    },
-    {
-      "id": "29842c12-5153-4aeb-b7be-47d40cde7b4c",
-      "store": "mercadolivre",
-      "title": "ÔMEGA 3 120 CAPS",
-      "price": "58,00",
-      "oldPrice": "139,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_882777-MLA99444301404_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1pphwGh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T13:33:33.419Z"
-    },
-    {
-      "id": "d687859b-fecf-4134-b94d-1068ba1939b1",
-      "store": "mercadolivre",
-      "title": "Filtro De Linha Extensão Régua Elétrica Bivolt Usb Tipo C 127/220v",
-      "price": "29,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_983182-MLB121289954557_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1tZsQ66",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "filtro de linha",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-15T13:31:51.688Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

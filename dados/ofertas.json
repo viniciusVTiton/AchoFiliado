@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d136f9ac-8343-4ce3-aa29-4814d9151749",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 5500 3,6GHz",
+      "price": "585,00",
+      "oldPrice": "756,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_710712-MLB116614589502_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2RV9G3X",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T21:24:56.687Z"
+    },
+    {
+      "id": "1dcb944d-789c-4d75-b0dc-748379af566a",
+      "store": "mercadolivre",
+      "title": "GARRAFAS ÁGUA 2L ACADEMIA",
+      "price": "38,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_883694-MLA99598161702_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1FML8c4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "garrafa de água",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T21:18:22.800Z"
+    },
+    {
       "id": "0c83cf66-697c-454b-b551-71d3b49d8c50",
       "store": "mercadolivre",
       "title": "Braço Articulado Suporte Monitor Gamer Pistão a Gás",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T23:28:37.540Z"
-    },
-    {
-      "id": "488a718b-e916-428a-8888-3093c61ff859",
-      "store": "mercadolivre",
-      "title": "Mochila Esportiva Defender",
-      "price": "130,00",
-      "oldPrice": "349,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_787504-MLB110805706567_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2SqRfXa",
-      "coupon": "",
-      "couponInfo": "20% OFF",
-      "category": "mochila esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T23:13:23.597Z"
-    },
-    {
-      "id": "5a4f538c-ec15-4e4f-9ac5-df2ce92a91f2",
-      "store": "mercadolivre",
-      "title": "GEL NITRATO 30G UNISSEX",
-      "price": "93,00",
-      "oldPrice": "127,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_714662-MLA117192832312_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1QDLCcv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de nitrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T22:58:11.650Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

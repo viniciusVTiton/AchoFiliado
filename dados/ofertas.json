@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8f3a25a6-b10f-4ae2-9257-60f9d6da0e4f",
+      "store": "mercadolivre",
+      "title": "Notebook ASUS ExpertBook P1 P1503CVABR-S70003W 512GB",
+      "price": "4.999",
+      "oldPrice": "6.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_829453-MLA115141181976_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sn5361",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-17T21:40:09.984Z"
+    },
+    {
+      "id": "4d87d5e6-43b2-4f6d-a6b6-82fc72b20e38",
+      "store": "mercadolivre",
+      "title": "Kit 6 em 1 Liberação Miofascial",
+      "price": "93,99",
+      "oldPrice": "190,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_668354-MLB117368629852_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1YiDjvZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "rolo de liberação miofascial",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-17T21:33:39.770Z"
+    },
+    {
       "id": "d136f9ac-8343-4ce3-aa29-4814d9151749",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 5 5500 3,6GHz",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-15T23:59:09.852Z"
-    },
-    {
-      "id": "8ac14aa3-a7bc-45c7-a8f0-d53b41d7e23e",
-      "store": "mercadolivre",
-      "title": "DEO PARFUM FEMININO 75ML FLORATTA",
-      "price": "199,00",
-      "oldPrice": "391,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_956057-MLB118147559476_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/32nnVgu",
-      "coupon": "KITSDEPRESENTE",
-      "couponInfo": "15% OFF · acima de R$129, limitado a R$35",
-      "category": "perfume",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T23:43:54.635Z"
-    },
-    {
-      "id": "82f6ed34-26ce-4fbd-b766-1c54a3049267",
-      "store": "mercadolivre",
-      "title": "SHAMPOO + CONDICIONADOR + MÁSC 200G",
-      "price": "134,00",
-      "oldPrice": "363,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673144-MLA108702726957_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RaWNB7",
-      "coupon": "",
-      "couponInfo": "12% OFF",
-      "category": "kit de cabelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-15T23:28:37.540Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e9a49b50-007f-4e9d-8f58-1a88b5d96090",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Corre Trilha 3 Unissex",
+      "price": "431,92",
+      "oldPrice": "599,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_606324-MLB120480309957_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/16HHzc6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de trilha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T11:23:38.276Z"
+    },
+    {
       "id": "06a1c8c2-5041-46cc-8a81-0c2168fc0dd1",
       "store": "mercadolivre",
       "title": "Kit 2 Óculos Forsun Movement",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T14:09:52.082Z"
-    },
-    {
-      "id": "52cc2751-f369-40d2-932b-1ab7a955b178",
-      "store": "mercadolivre",
-      "title": "Monitor Samsung ViewFinity S5 34\" UWQHD VA 100Hz 5ms",
-      "price": "1.254",
-      "oldPrice": "1.799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_819833-MLA93742154947_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/17hZBuJ",
-      "coupon": "SHJDMEL17",
-      "couponInfo": "R$100 OFF, acima de R$999",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T14:02:35.704Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

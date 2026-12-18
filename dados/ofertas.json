@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5f56796a-ed34-4c4a-a0ef-51d17bca2fb5",
+      "store": "mercadolivre",
+      "title": "Câmera Externa Tudo Forte FHD Proteção IP66",
+      "price": "71,00",
+      "oldPrice": "107,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_941751-MLB121088819698_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CiYdzC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T11:56:53.959Z"
+    },
+    {
+      "id": "a6fee24f-0d25-4d67-9b5d-5057400d56b3",
+      "store": "shopee",
+      "title": "Calça Legging Esportiva Cintura Alta Com Bolso Empina Bumbum Zero Transparência Respirável",
+      "price": "49,98",
+      "oldPrice": "172,34",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/W95fgBcRt?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T11:50:08.009Z"
+    },
+    {
       "id": "76b3bfa3-9109-4770-82fa-9f4d7df5438c",
       "store": "amazon",
       "title": "Unidade de Disco Playstation 5 Slim",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T14:32:51.373Z"
-    },
-    {
-      "id": "6101b692-58ee-47d9-8edb-09053fd8e417",
-      "store": "mercadolivre",
-      "title": "Creatina Espartanos em pó Sem sabor x 1kg",
-      "price": "67,92",
-      "oldPrice": "197,55",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680182-MLA99461750902_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/14kuHYB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T14:25:05.970Z"
-    },
-    {
-      "id": "6f34dcd6-d9b4-4fe4-a13c-0489eca84702",
-      "store": "amazon",
-      "title": "Amazon Fire TV Stick HD (modelo mais recente), Controle Remoto por Voz com Alexa",
-      "price": "222,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVK166SV?tag=viniachados0a-20",
-      "coupon": "PRIME20FIRE",
-      "couponInfo": "20% OFF",
-      "category": "streaming",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T14:17:48.998Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

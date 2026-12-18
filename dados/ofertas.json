@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8e96d25a-0fc3-4143-ae9e-ecb83e576f9a",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO EXTRA FORTE UVA",
+      "price": "75,00",
+      "oldPrice": "151,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_891071-MLA99504872738_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/13Z74ho",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T12:05:22.978Z"
+    },
+    {
       "id": "5f56796a-ed34-4c4a-a0ef-51d17bca2fb5",
       "store": "mercadolivre",
       "title": "Câmera Externa Tudo Forte FHD Proteção IP66",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T14:40:23.158Z"
-    },
-    {
-      "id": "65441228-0ec4-40bd-8058-0e4140c4067e",
-      "store": "mercadolivre",
-      "title": "Mouse Gamer Sem Fio Delux M900pro Preto",
-      "price": "288,00",
-      "oldPrice": "490,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_758487-MLA102960410564_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1tpEXeS",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T14:32:51.373Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

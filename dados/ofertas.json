@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "af4f8b32-45f6-4992-a60d-40f0bc0639b0",
+      "store": "mercadolivre",
+      "title": "CAMISETA BÁSICA MASCULINA SLIM KOENIG",
+      "price": "24,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_797538-MLB98163310072_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1m2mi1i",
+      "coupon": "GARIMPEI",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T13:36:57.372Z"
+    },
+    {
+      "id": "0d07f5eb-0ca5-40be-9214-6b48e79e6120",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Asus TUF A620M-Plus AM5 DDR5",
+      "price": "529,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_862476-MLB110270291027_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Nf2MVB",
+      "coupon": "VWMELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T13:28:28.634Z"
+    },
+    {
       "id": "825b4f82-d088-41c0-aec4-e4ae2c56b09f",
       "store": "mercadolivre",
       "title": "Impressora 3D",
@@ -3186,38 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T15:56:38.815Z"
-    },
-    {
-      "id": "1dcd2758-5537-4d50-840c-43c47bbd9c68",
-      "store": "amazon",
-      "title": "ELG Suporte para Notebook 10 a 17 Polegadas Dobrável",
-      "price": "21,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61whWQ0WVzL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0B91C4WCG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa suporte lateral",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T15:49:06.970Z"
-    },
-    {
-      "id": "bab7ff17-5f5d-4271-9852-9b553ac969d4",
-      "store": "mercadolivre",
-      "title": "adidas Feminino Camiseta Feminina Big Logo",
-      "price": "73,79",
-      "oldPrice": "149,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_793685-MLB81918222185_012025-P.jpg",
-      "affiliateUrl": "https://meli.la/2mrnJHK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta feminina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T15:41:25.036Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

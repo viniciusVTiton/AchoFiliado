@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "76b3bfa3-9109-4770-82fa-9f4d7df5438c",
+      "store": "amazon",
+      "title": "Unidade de Disco Playstation 5 Slim",
+      "price": "579,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41Z3js9aNtL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CL5HJNLM?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "unidade de disco",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T11:36:05.160Z"
+    },
+    {
       "id": "e9a49b50-007f-4e9d-8f58-1a88b5d96090",
       "store": "mercadolivre",
       "title": "Tênis Olympikus Corre Trilha 3 Unissex",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T14:17:48.998Z"
-    },
-    {
-      "id": "3f311aeb-d6c0-45a7-993c-f83415517deb",
-      "store": "mercadolivre",
-      "title": "REGATA CROPPED FEMININO SEAMLESS",
-      "price": "69,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_636416-MLB113045777920_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FAG5qD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "regata feminina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T14:09:52.082Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

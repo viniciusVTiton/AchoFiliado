@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "06a1c8c2-5041-46cc-8a81-0c2168fc0dd1",
+      "store": "mercadolivre",
+      "title": "Kit 2 Óculos Forsun Movement",
+      "price": "140,11",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_711342-MLB121052527089_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rDQ9P6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T11:04:52.283Z"
+    },
+    {
+      "id": "20b19cb7-d836-4f27-8f85-99b8d03674b7",
+      "store": "amazon",
+      "title": "Smart TV 75\" 4K QLED Hisense 75Q6QVV",
+      "price": "3.704",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/619pYJK6YGL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T11:00:04.018Z"
+    },
+    {
       "id": "e6f8c98c-aca9-4f2e-8c59-362f5b8bd10e",
       "store": "mercadolivre",
       "title": "Mouse Sem Fio Havit MS966SE Preto",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T14:02:35.704Z"
-    },
-    {
-      "id": "d01fe4b6-0174-4898-8d65-7b39cb6c7ed6",
-      "store": "mercadolivre",
-      "title": "Kit 9 Pares Meias Kappa Sapatilha Soquete Invisível Original",
-      "price": "56,99",
-      "oldPrice": "129,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_636340-MLB115340439217_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2vMFjja",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T13:54:37.879Z"
-    },
-    {
-      "id": "fc21496b-df9d-408c-81e3-02d78614be11",
-      "store": "mercadolivre",
-      "title": "Meias Invisíveis Femininas 9 Pares",
-      "price": "48,00",
-      "oldPrice": "158,29",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_703797-MLB121917502967_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1znqdjT",
-      "coupon": "MELIGARANTE35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T13:39:21.579Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora de preço para impressão 3D · AchoFiliado</title>
+  <meta name="description" content="Calcule o custo de cada peça impressa em 3D e o lucro real na Shopee, Mercado Livre, TikTok Shop ou venda direta, com taxas e anúncios.">
+  <meta name="theme-color" content="#07090b">
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="wrap topo-in">
+      <a class="marca" href="/"><span class="selo">A</span> AchoFiliado <small>3D</small></a>
+      <nav aria-label="Gestão 3D">
+        <a href="./" aria-current="page">Calculadora</a>
+        <span class="breve">Estoque <small>em breve</small></span>
+        <span class="breve">Impressoras <small>em breve</small></span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="intro">
+      <h1>Calcule o preço <em>justo</em> de cada peça</h1>
+      <p>Preencha a impressão e o canal de venda. O resultado atualiza enquanto você digita.</p>
+    </div>
+
+    <div class="grade">
+      <form id="form" autocomplete="off" novalidate>
+        <details class="cartao" open>
+          <summary>Modelo</summary>
+          <div class="corpo">
+            <label class="campo">Nome da peça
+              <input name="nome" type="text" placeholder="Ex.: vaso geométrico">
+            </label>
+          </div>
+        </details>
+
+        <details class="cartao" open>
+          <summary>Impressão</summary>
+          <div class="corpo">
+            <label class="campo">Impressora
+              <select name="impressora"><option value="">Selecione sua impressora</option></select>
+            </label>
+            <div class="linha">
+              <label class="campo">Consumo (kWh por hora)
+                <input name="kwhHora" inputmode="decimal" placeholder="0,10">
+                <small>Média estimada. Com um medidor de tomada, use o valor real.</small>
+              </label>
+              <label class="campo">Energia (R$ por kWh)
+                <input name="precoKwh" inputmode="decimal" value="0,75">
+                <small>Está na sua conta de luz, com impostos.</small>
+              </label>
+            </div>
+            <div class="linha tres">
+              <label class="campo">Horas *<input name="horas" inputmode="numeric" placeholder="0"></label>
+              <label class="campo">Minutos<input name="minutos" inputmode="numeric" placeholder="0"></label>
+              <label class="campo">Peças por mesa<input name="pecas" inputmode="numeric" value="1"></label>
+            </div>
+            <label class="campo curto">Taxa de falha (%)<input name="falha" inputmode="decimal" value="2"></label>
+
+            <h3>Filamento</h3>
+            <p class="nota">Tempo e peso são da mesa inteira, como aparecem no fatiador. Mais de uma cor? Adicione um filamento para cada.</p>
+            <div id="filamentos"></div>
+            <button type="button" class="mais" data-add="filamento">+ Adicionar filamento</button>
+          </div>
+        </details>
+
+        <details class="cartao" open>
+          <summary>Precificação</summary>
+          <div class="corpo">
+            <fieldset class="opcoes">
+              <legend>Como prefere precificar?</legend>
+              <label><input type="radio" name="modo" value="preco" checked><span><b>Tenho um preço alvo</b>Vejo quanto sobra nesse preço</span></label>
+              <label><input type="radio" name="modo" value="margem"><span><b>Quero uma margem mínima</b>A calculadora acha o preço</span></label>
+            </fieldset>
+            <div class="linha">
+              <label class="campo" data-se="modo=preco">Preço que o cliente paga (R$) *<input name="preco" inputmode="decimal" placeholder="49,90"></label>
+              <label class="campo" data-se="modo=margem">Margem desejada (%) *<input name="margem" inputmode="decimal" value="40"></label>
+              <label class="campo">Imposto (%)<input name="imposto" inputmode="decimal" value="0"><small>Simples Nacional costuma ser 6% a 12%. O MEI paga valor fixo por mês: deixe 0.</small></label>
+            </div>
+            <label class="chave"><input type="checkbox" name="promo"><span>Anunciar com desconto</span></label>
+            <label class="campo curto" data-se="promo">Desconto da promoção (%)<input name="desconto" inputmode="decimal" placeholder="10"><small>O preço cheio sobe para que, com o desconto, o cliente pague o preço final.</small></label>
+          </div>
+        </details>
+
+        <details class="cartao" open>
+          <summary>Canal de venda</summary>
+          <div class="corpo">
+            <fieldset class="abas">
+              <legend class="oculto">Canal</legend>
+              <label><input type="radio" name="canal" value="shopee" checked><span>Shopee</span></label>
+              <label><input type="radio" name="canal" value="ml"><span>Mercado Livre</span></label>
+              <label><input type="radio" name="canal" value="tiktok"><span>TikTok Shop</span></label>
+              <label><input type="radio" name="canal" value="direta"><span>Venda direta</span></label>
+            </fieldset>
+
+            <div data-se="canal=shopee">
+              <fieldset class="opcoes">
+                <legend>Tipo de conta</legend>
+                <label><input type="radio" name="conta" value="cnpj" checked><span><b>CNPJ</b>Sem taxa adicional</span></label>
+                <label><input type="radio" name="conta" value="cpf"><span><b>CPF</b>+ R$ 3 por item após 450 pedidos em 90 dias</span></label>
+              </fieldset>
+              <label class="chave" data-se="conta=cpf"><input type="checkbox" name="mais450"><span>Já passei de 450 pedidos em 90 dias<small>Basta atingir uma vez: a cobrança continua depois.</small></span></label>
+
+              <div class="rolagem"><table>
+                <caption>Comissão por faixa de preço, desde 01/10/2026</caption>
+                <thead><tr><th>Preço do item</th><th>Comissão</th><th>Taxa fixa</th><th>Cupom de frete</th><th>Pix</th></tr></thead>
+                <tbody id="faixas"></tbody>
+              </table></div>
+              <p class="nota">O cupom de frete e o desconto no Pix são pagos pela Shopee e não mudam o que você recebe. Abaixo de R$ 9 (CNPJ), a taxa fixa é metade do preço. Abaixo de R$ 12 (CPF), ela diminui com o preço, e aqui o valor é estimado. <a href="https://seller.shopee.com.br/edu/article/26839" target="_blank" rel="noopener">Ver regra oficial</a></p>
+
+              <label class="campo">Campanha de destaque
+                <select name="campanha"><option value="0">Não participo</option><option value="2.5">Campanha padrão (+2,5%)</option><option value="3.5">Datas especiais (+3,5%)</option></select>
+              </label>
+              <label class="chave"><input type="checkbox" name="cupom"><span>Cupom de desconto da minha loja<small>Pago por você e descontado do lucro.</small></span></label>
+              <div class="linha" data-se="cupom">
+                <label class="campo">Tipo<select name="cupomTipo"><option value="pct">Porcentagem (%)</option><option value="fixo">Valor fixo (R$)</option></select></label>
+                <label class="campo">Valor do cupom<input name="cupomValor" inputmode="decimal" placeholder="5"></label>
+              </div>
+            </div>
+
+            <div data-se="canal=ml">
+              <fieldset class="opcoes">
+                <legend>Tipo de anúncio</legend>
+                <label><input type="radio" name="mlTipo" value="14" checked><span><b>Clássico</b>10% a 14%, conforme a categoria</span></label>
+                <label><input type="radio" name="mlTipo" value="19"><span><b>Premium</b>15% a 19%, com parcelamento sem juros</span></label>
+              </fieldset>
+              <div class="linha">
+                <label class="campo">Comissão (%)<input name="mlComissao" inputmode="decimal" value="14"><small>Começa no maior valor. Ajuste para a sua categoria.</small></label>
+                <label class="campo">Peso embalado (kg)<input name="mlPeso" inputmode="decimal" value="0,3"><small>Use o maior entre o peso real e o cúbico.</small></label>
+              </div>
+              <label class="campo curto">Custo de envio (R$, opcional)<input name="mlFrete" inputmode="decimal" placeholder="Automático"><small>Em branco, usa a tabela para reputação verde ou sem reputação.</small></label>
+              <p class="nota">O Mercado Livre desconta o envio da sua venda. <a href="https://www.mercadolivre.com.br/ajuda/40538" target="_blank" rel="noopener">Ver tabela oficial</a></p>
+            </div>
+
+            <div data-se="canal=tiktok">
+              <p class="nota">Abaixo de R$ 50: 10% + R$ 4. A partir de R$ 50: 6% + R$ 6. O programa de envio soma 6%, até R$ 50 por item.</p>
+              <label class="campo curto">Frete adicional (R$)<input name="ttFrete" inputmode="decimal" placeholder="0,00"></label>
+              <label class="chave"><input type="checkbox" name="ttNovo"><span>Sou vendedor novo<small>Sem comissão nos primeiros 60 dias.</small></span></label>
+            </div>
+
+            <div data-se="canal=direta">
+              <div class="linha">
+                <label class="campo">Forma de pagamento
+                  <select name="pagamento"><option value="0">Pix</option><option value="1,99">Débito</option><option value="2,99">Crédito</option></select>
+                </label>
+                <label class="campo">Taxa (%)<input name="taxa" inputmode="decimal" value="0"><small>Confira a taxa da sua maquininha.</small></label>
+              </div>
+              <fieldset class="opcoes">
+                <legend>Frete</legend>
+                <label><input type="radio" name="frete" value="cobrado" checked><span><b>Frete cobrado</b>O comprador paga o envio</span></label>
+                <label><input type="radio" name="frete" value="gratis"><span><b>Frete grátis</b>Você paga o envio</span></label>
+              </fieldset>
+              <label class="campo curto" data-se="frete=gratis">Custo do envio (R$)<input name="custoFrete" inputmode="decimal" placeholder="15,00"></label>
+              <label class="chave"><input type="checkbox" name="revenda"><span>Também vendo para lojas revenderem</span></label>
+              <div class="linha" data-se="revenda">
+                <label class="campo">Preço para a loja (R$)<input name="precoLoja" inputmode="decimal" placeholder="30,00"></label>
+                <label class="campo">Preço de venda da loja (R$)<input name="precoFinalLoja" inputmode="decimal" placeholder="60,00"></label>
+              </div>
+            </div>
+          </div>
+        </details>
+
+        <details class="cartao" open>
+          <summary>Custos extras</summary>
+          <div class="corpo">
+            <p class="nota">Valores por unidade vendida. Não são divididos pelas peças da mesa.</p>
+            <div class="rapidos" id="rapidos"></div>
+            <div id="extras"></div>
+            <button type="button" class="mais" data-add="extra">+ Adicionar item</button>
+          </div>
+        </details>
+
+        <details class="cartao" open>
+          <summary>Anúncios pagos</summary>
+          <div class="corpo">
+            <p class="nota">Vale para Shopee Ads, Mercado Ads e outros. O custo do anúncio por pedido sai do seu lucro.</p>
+            <fieldset class="opcoes tres">
+              <legend>O que você sabe do anúncio?</legend>
+              <label><input type="radio" name="adsModo" value="" checked><span><b>Não anuncio</b>Mostra só o ROAS mínimo</span></label>
+              <label><input type="radio" name="adsModo" value="roas"><span><b>ROAS</b>Serve para GMV Max</span></label>
+              <label><input type="radio" name="adsModo" value="cpc"><span><b>Custo por clique</b>CPC e taxa de conversão</span></label>
+            </fieldset>
+            <label class="campo curto" data-se="adsModo=roas">ROAS da campanha<input name="roas" inputmode="decimal" placeholder="8"><small>Vendas do anúncio ÷ gasto. Está no painel do Shopee Ads.</small></label>
+            <div class="linha" data-se="adsModo=cpc">
+              <label class="campo">Custo por clique (R$)<input name="cpc" inputmode="decimal" placeholder="0,40"></label>
+              <label class="campo">Conversão (%)<input name="conversao" inputmode="decimal" placeholder="3"><small>Pedidos a cada 100 cliques.</small></label>
+            </div>
+            <label class="campo curto" data-se="adsModo=roas|cpc">Pedidos que vêm de anúncio (%)<input name="parcela" inputmode="decimal" value="100"><small>O resto são vendas orgânicas, sem esse custo.</small></label>
+          </div>
+        </details>
+      </form>
+
+      <aside class="cartao resumo" aria-label="Resultado" id="resumo"></aside>
+    </div>
+  </main>
+
+  <footer><div class="wrap">Os dados ficam só neste navegador. As taxas mudam: confira no painel do canal antes de publicar o preço. · <a href="/privacidade.html">Privacidade</a></div></footer>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

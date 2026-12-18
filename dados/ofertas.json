@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0b191ab1-ee3d-4f51-afc8-d6b00b571436",
+      "store": "mercadolivre",
+      "title": "Balança Digital Bioimpedancia App Corporal Bluetooth 180kg Preto",
+      "price": "24,20",
+      "oldPrice": "49,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_872151-MLA114598322233_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1W3FwUA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T00:21:30.247Z"
+    },
+    {
+      "id": "c8511df7-6836-481b-8724-d6500f3ec7cf",
+      "store": "mercadolivre",
+      "title": "Câmera De Segurança Wifi 1080p Ptz 355° Ip66 Áudio Yoosee",
+      "price": "76,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729760-MLB115785350568_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Voy5C4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T00:12:48.380Z"
+    },
+    {
       "id": "1fbeb96e-650c-42b0-8621-d375f9e9efa3",
       "store": "mercadolivre",
       "title": "TÊNIS FEMININO CONFORTO ESTILO ALPHA",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T12:53:33.313Z"
-    },
-    {
-      "id": "cb489ba2-4e9a-4deb-b9be-d1de8b841fb9",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer AOC 21.5'' Full HD 120Hz 1ms 22B30HM23",
-      "price": "350,00",
-      "oldPrice": "629,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/26p2KAb",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T12:46:19.060Z"
-    },
-    {
-      "id": "cebc527a-d883-4aa3-9def-f88ea6031c00",
-      "store": "mercadolivre",
-      "title": "BLUSAS MOLETOM UNISSEX 3 PEÇAS",
-      "price": "139,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_736880-MLB110126387273_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/14fSFVY",
-      "coupon": "JMELIL18",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "blusa de moletom",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T12:38:20.502Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "825b4f82-d088-41c0-aec4-e4ae2c56b09f",
+      "store": "mercadolivre",
+      "title": "Impressora 3D",
+      "price": "1.292,00",
+      "oldPrice": "1.543,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919525-MLA110859447096_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2DFLaKZ",
+      "coupon": "TNMEL1",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "impressora 3d",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T13:21:41.374Z"
+    },
+    {
       "id": "f1011422-29f4-4f01-9429-2b451b8ef591",
       "store": "mercadolivre",
       "title": "iPhone Air 256GB",
@@ -3202,22 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T15:41:25.036Z"
-    },
-    {
-      "id": "1bca13b3-5794-4bb1-ac9f-f6f9da700125",
-      "store": "mercadolivre",
-      "title": "Tablet Lenovo Tab 10.1\" WiFi 5 64GB 4GB RAM",
-      "price": "974,00",
-      "oldPrice": "1.249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_684905-MLA106055190360_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2x7MQjp",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T15:33:53.362Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

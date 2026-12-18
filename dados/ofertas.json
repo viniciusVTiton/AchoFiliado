@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "341a7190-b8d9-47ad-95a1-a8e377d6067c",
+      "store": "mercadolivre",
+      "title": "Projetor 4K Wi-Fi HY320 Mini",
+      "price": "149,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_931844-MLB121578984214_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2v4Wdx1",
+      "coupon": "OPORTUNIDADE",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "projetor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T12:57:57.598Z"
+    },
+    {
+      "id": "d0b76290-ff03-4b70-b065-b8875ae5fccd",
+      "store": "mercadolivre",
+      "title": "TÊNIS FEMININO ROSA PRETO",
+      "price": "359,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662181-MLB105119155362_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QV9436",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T12:51:11.471Z"
+    },
+    {
       "id": "5ba5237d-d45a-4a4f-9e74-e0262466e57f",
       "store": "mercadolivre",
       "title": "Cadeira Ergonômica De Escritório Giratória Suporte Lombar",
@@ -3186,38 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T15:26:09.532Z"
-    },
-    {
-      "id": "55a2e9de-34f0-4c98-ab71-bac818d8d9a7",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Nitro Ergonômica Branco",
-      "price": "509,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_735771-MLA101424826453_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Bdhq4D",
-      "coupon": "M26ELI",
-      "couponInfo": "R$ 390,00 OFF",
-      "category": "cadeira para computador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T15:18:37.703Z"
-    },
-    {
-      "id": "551ffd1b-a56e-4e3c-8198-3628643057d6",
-      "store": "mercadolivre",
-      "title": "Whey Protein Gourmet Growth Supplements Banana Toffee 800g",
-      "price": "144,90",
-      "oldPrice": "229,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_872215-MLA109632594414_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2xZ1oCL",
-      "coupon": "EQUILIBRIOML",
-      "couponInfo": "10% OFF · acima de R$129, limitado a R$50",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T15:10:52.431Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

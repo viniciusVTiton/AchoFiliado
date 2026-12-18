@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f1011422-29f4-4f01-9429-2b451b8ef591",
+      "store": "mercadolivre",
+      "title": "iPhone Air 256GB",
+      "price": "5.224",
+      "oldPrice": "5.554,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_776067-MLA96869935461_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2PpwTiX",
+      "coupon": "DESCONTABF300",
+      "couponInfo": "R$300 OFF, acima de R$301",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T13:13:10.029Z"
+    },
+    {
+      "id": "f368f3d7-7c12-4cdf-bec3-17204ede2fcf",
+      "store": "mercadolivre",
+      "title": "SMARTWATCH AURAFIT G12 GPS 3ATM",
+      "price": "228,00",
+      "oldPrice": "419,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BVT9YX",
+      "coupon": "DESCONTOAQUI",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T13:06:32.332Z"
+    },
+    {
       "id": "341a7190-b8d9-47ad-95a1-a8e377d6067c",
       "store": "mercadolivre",
       "title": "Projetor 4K Wi-Fi HY320 Mini",
@@ -2851,22 +2883,6 @@
       "addedAt": "2026-12-16T18:44:30.844Z"
     },
     {
-      "id": "f1011422-29f4-4f01-9429-2b451b8ef591",
-      "store": "mercadolivre",
-      "title": "iPhone Air 256 GB - Dourado",
-      "price": "5.414",
-      "oldPrice": "10.499",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_776067-MLA96869935461_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2PpwTiX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T18:36:00.087Z"
-    },
-    {
       "id": "452bc06d-4e8c-4566-ad39-7b15eb72051c",
       "store": "mercadolivre",
       "title": "Suplemento Proteico Carne 900g",
@@ -3202,22 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T15:33:53.362Z"
-    },
-    {
-      "id": "ad0f4720-a2c1-40d0-8769-e652a2dc173c",
-      "store": "mercadolivre",
-      "title": "CALÇA LEGGING FEMININA TRIFIL",
-      "price": "75,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_981662-MLB120564782035_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1ysGcTH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T15:26:09.532Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

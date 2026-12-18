@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9d975f16-110f-4d96-8ffe-7e094bf29bbd",
+      "store": "shopee",
+      "title": "Kit 4 Pares Meias Esportivas Cano Médio",
+      "price": "74,90",
+      "oldPrice": "94,81",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/W94vR3sc0?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T00:36:44.757Z"
+    },
+    {
+      "id": "944322d5-1fbe-49ae-8999-dfe57eb7c80b",
+      "store": "amazon",
+      "title": "Xiaomi Poco X8 Pro 512GB",
+      "price": "3.144",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61k37vEr5aL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GN1TCVYX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T00:27:58.219Z"
+    },
+    {
       "id": "0b191ab1-ee3d-4f51-afc8-d6b00b571436",
       "store": "mercadolivre",
       "title": "Balança Digital Bioimpedancia App Corporal Bluetooth 180kg Preto",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T13:08:49.840Z"
-    },
-    {
-      "id": "c635bb62-78df-4be3-b540-7d790f1faa5f",
-      "store": "mercadolivre",
-      "title": "Smartwatch Amazfit BIP 6 GPS",
-      "price": "475,00",
-      "oldPrice": "549,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_779376-MLA99457419982_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2kCwhHo",
-      "coupon": "M26ELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T13:01:34.961Z"
-    },
-    {
-      "id": "e12412c3-78fe-4482-a54f-7ace34c72212",
-      "store": "mercadolivre",
-      "title": "ÔMEGA 3 ULTRA 120 CÁPS",
-      "price": "126,00",
-      "oldPrice": "239,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_748911-MLA121596460810_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2iiiQLR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T12:53:33.313Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

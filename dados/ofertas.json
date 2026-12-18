@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fd9eed18-9088-4f72-bd25-a09cac340dac",
+      "store": "mercadolivre",
+      "title": "CONJUNTO LEGGING CROP FEMININO SUPLEX",
+      "price": "69,00",
+      "oldPrice": "133,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_684787-MLB119251729134_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PvHheu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de roupa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T00:52:01.509Z"
+    },
+    {
+      "id": "71386e99-2c78-46f0-af6b-db64369a5620",
+      "store": "mercadolivre",
+      "title": "Microfone Hollyland Lark A1 Duo USB-C",
+      "price": "297",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_709327-MLA119213129056_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kiEiY7",
+      "coupon": "TECHMELIMAIS",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "microfone gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T00:46:00.313Z"
+    },
+    {
       "id": "9d975f16-110f-4d96-8ffe-7e094bf29bbd",
       "store": "shopee",
       "title": "Kit 4 Pares Meias Esportivas Cano Médio",
@@ -3171,38 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T13:24:08.075Z"
-    },
-    {
-      "id": "09438015-3551-44ac-a265-eccc5beded28",
-      "store": "mercadolivre",
-      "title": "Monitor Gigabyte 23.8\" FHD IPS 144Hz 1ms",
-      "price": "496,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_872401-MLA113528429319_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1mPyQY5",
-      "coupon": "M26ELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T13:16:49.961Z"
-    },
-    {
-      "id": "f2c7db04-4f45-4c79-8a1a-3cfc215f3fe4",
-      "store": "mercadolivre",
-      "title": "Garmin 165",
-      "price": "1.349,00",
-      "oldPrice": "1.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_992994-MLA117805451899_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2o4Yq45",
-      "coupon": "SHJDMEL17",
-      "couponInfo": "R$100 OFF, acima de R$999",
-      "category": "relógio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T13:08:49.840Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

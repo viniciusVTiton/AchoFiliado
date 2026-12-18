@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5ba5237d-d45a-4a4f-9e74-e0262466e57f",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonômica De Escritório Giratória Suporte Lombar",
+      "price": "395,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_860512-MLB117639923831_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2N6VNHM",
+      "coupon": "VWMELI",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T12:42:40.559Z"
+    },
+    {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",
       "store": "mercadolivre",
       "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
@@ -3202,22 +3218,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T15:10:52.431Z"
-    },
-    {
-      "id": "ed7c0609-56b4-4b28-92fb-813401c57ab9",
-      "store": "mercadolivre",
-      "title": "Vídeo Porteiro Sem Fio HD com Áudio Bidirecional VLX",
-      "price": "176,00",
-      "oldPrice": "229,98",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826427-MLA113005179246_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/32h8UeN",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "porteiro residencial",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T15:03:22.474Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

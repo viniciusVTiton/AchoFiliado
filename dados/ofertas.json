@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "565faa2c-b6c5-4a43-83b3-5e5b53e003b7",
+      "store": "amazon",
+      "title": "JBL Partybox Club 130 200W",
+      "price": "1.752,00",
+      "oldPrice": "2.260,00",
+      "image": "https://m.media-amazon.com/images/I/71PLfCUq10L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H8QHDDR7?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T01:01:13.340Z"
+    },
+    {
       "id": "fd9eed18-9088-4f72-bd25-a09cac340dac",
       "store": "mercadolivre",
       "title": "CONJUNTO LEGGING CROP FEMININO SUPLEX",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T13:32:06.050Z"
-    },
-    {
-      "id": "146bf952-c3e3-4f10-a5e0-9fc88c74b980",
-      "store": "mercadolivre",
-      "title": "Conjunto Feminino Academia Short Saia Com Top Sustentação",
-      "price": "40,79",
-      "oldPrice": "129,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_927072-MLB113004026118_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/266kr71",
-      "coupon": "SUPERPROMO15",
-      "couponInfo": "15% OFF · limitado a R$500",
-      "category": "conjunto fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T13:24:08.075Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

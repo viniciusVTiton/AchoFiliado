@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "572ca8d3-2410-4194-b207-79ce87722c4f",
+      "store": "mercadolivre",
+      "title": "MEIA CORRIDA POLIAMIDA 6 PARES MASCULINO",
+      "price": "59,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_951128-MLB111164720245_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2XzHM7a",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T13:52:16.775Z"
+    },
+    {
+      "id": "9fab3ae4-6dff-44c4-9c8b-6b349b7b4c53",
+      "store": "shopee",
+      "title": "Fone de Ouvido JBL Tune 730BT Bluetooth Over-Ear Sem Fio Até 76 Horas de Bateria",
+      "price": "237,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mqxo39jtr3lxa1",
+      "affiliateUrl": "https://s.shopee.com.br/6L6skCIlAL",
+      "coupon": "",
+      "couponInfo": "R$20 OFF",
+      "category": "fone de ouvido bluetooth",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T13:43:41.447Z"
+    },
+    {
       "id": "af4f8b32-45f6-4992-a60d-40f0bc0639b0",
       "store": "mercadolivre",
       "title": "CAMISETA BÁSICA MASCULINA SLIM KOENIG",
@@ -3186,38 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T16:19:11.617Z"
-    },
-    {
-      "id": "70d6a5dd-04dc-4ad1-b1a9-21c26cad5ff8",
-      "store": "amazon",
-      "title": "Marvel's Spider-Man 2 PS5",
-      "price": "133",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81RfcW3Ml-L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CHZ18WJW?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T16:04:07.398Z"
-    },
-    {
-      "id": "309e37a6-8a9a-4971-be15-d8c365a49576",
-      "store": "mercadolivre",
-      "title": "KIT ITENS ESPORTIVOS 20 UNIDADES",
-      "price": "48,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_990345-MLA115532130447_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PgFYtJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de organização",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T15:56:38.815Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8be2e8f1-9d69-4f6e-834e-afa6c00521ae",
+      "store": "mercadolivre",
+      "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
+      "price": "19,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_603499-MLB97257279119_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1uebkc3",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "kit de roupa fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-18T12:20:39.795Z"
+    },
+    {
+      "id": "5adf9efe-222e-4ad6-89d6-91b3cbd7bf0f",
+      "store": "shopee",
+      "title": "Grand Theft Auto GTA VI - PlayStation 5",
+      "price": "379,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/70MZR8SVCn?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 50 OFF",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-18T12:12:09.013Z"
+    },
+    {
       "id": "8e96d25a-0fc3-4143-ae9e-ecb83e576f9a",
       "store": "mercadolivre",
       "title": "PRÉ TREINO EXTRA FORTE UVA",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T14:55:37.559Z"
-    },
-    {
-      "id": "0d54192c-3c86-445e-89fb-2817a2d1c532",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Philco Extreme 350W Bluetooth 5.3 Luzes Led",
-      "price": "368,00",
-      "oldPrice": "618,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_746169-MLA111543090895_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/18dB32B",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "caixa de som bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T14:48:06.512Z"
-    },
-    {
-      "id": "11fef71d-fc07-4d67-a3a4-3b5b54d16a0d",
-      "store": "mercadolivre",
-      "title": "PALMILHA ORTOPÉDICA 4D",
-      "price": "19,00",
-      "oldPrice": "58,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_812570-MLB120373308447_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2q3CEVj",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "palmilha ortopédica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T14:40:23.158Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

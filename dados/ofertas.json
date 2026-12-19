@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9e987cc1-c4d1-4421-bb83-f1da768106e5",
+      "store": "mercadolivre",
+      "title": "Smart TV Rig Vizzion 50\" 4K",
+      "price": "1.949,00",
+      "oldPrice": "2.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_707891-MLA118580356652_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1zo14z4",
+      "coupon": "JSDNFIR",
+      "couponInfo": "R$100 OFF, a partir de R$999",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T21:50:24.751Z"
+    },
+    {
+      "id": "07f21c1c-e134-4ef6-a672-f3dd28688783",
+      "store": "mercadolivre",
+      "title": "Kit 2 Body Splash Masculino Zahad + Nuit Absolue Cítrico Amadeirado Especiado",
+      "price": "37,90",
+      "oldPrice": "79,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742801-MLA118694317242_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1wyEyLC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "perfume masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T21:40:39.532Z"
+    },
+    {
       "id": "16125d50-1405-4d23-931f-b8d13f0e214a",
       "store": "mercadolivre",
       "title": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T23:25:40.349Z"
-    },
-    {
-      "id": "43beb44c-6f56-4f52-bfe8-52d43e9aac49",
-      "store": "mercadolivre",
-      "title": "Relógio masculino minimalista",
-      "price": "63,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_937434-MLB123987607447_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1JBfiqz",
-      "coupon": "FORTUNAVERAO20",
-      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
-      "category": "relógio masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T23:19:09.402Z"
-    },
-    {
-      "id": "17d2ac0b-f27f-44e8-b16d-3706c7f5774c",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Kaidi KD-780 Bluetooth",
-      "price": "38,00",
-      "oldPrice": "49,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_827212-MLB104466894488_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1T5aCwo",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T23:10:25.411Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

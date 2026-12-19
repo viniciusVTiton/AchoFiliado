@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "16125d50-1405-4d23-931f-b8d13f0e214a",
+      "store": "mercadolivre",
+      "title": "Controle Joystick Sem Fio Sony Playstation 5 Midnight Black",
+      "price": "368,00",
+      "oldPrice": "479,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_759059-MLA99508283678_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ezv69V",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T21:35:08.026Z"
+    },
+    {
       "id": "f526230f-e478-46c0-baba-efd7fd80d2b4",
       "store": "mercadolivre",
       "title": "BICICLETA ERGOMÉTRICA 6KG",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T23:10:25.411Z"
-    },
-    {
-      "id": "c56681cc-74aa-446e-98b8-7c514273a7f1",
-      "store": "mercadolivre",
-      "title": "CHINELO UNISSEX BORRACHA KAPPA",
-      "price": "28,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_968330-MLB119863386042_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2BamB4J",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chinelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T23:03:53.897Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

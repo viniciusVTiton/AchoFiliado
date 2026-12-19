@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "381c77fc-c161-421b-9c99-40bdaa44bf0b",
+      "store": "mercadolivre",
+      "title": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Preto/Amarelo",
+      "price": "994,43",
+      "oldPrice": "2.290,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_874975-MLA103430021763_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CwXyuA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bicicleta spinning",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T19:08:03.069Z"
+    },
+    {
+      "id": "09579f83-e927-4bdf-8809-0bd10de3f000",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonômica Genebra B500",
+      "price": "476,00",
+      "oldPrice": "906,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764756-MLA96570589252_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cX5NbU",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T19:02:17.747Z"
+    },
+    {
       "id": "9fc884ad-0814-4d08-8931-e35fe87b5bd7",
       "store": "mercadolivre",
       "title": "GARMIN 255",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T20:46:33.172Z"
-    },
-    {
-      "id": "313ef06a-e4b2-4ceb-9703-9b2729980f10",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Philco Extreme",
-      "price": "104,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_953913-MLA110463647450_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1jhjFxX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T20:37:47.978Z"
-    },
-    {
-      "id": "e47e4ec2-40b1-44c6-8453-ec0f2426d743",
-      "store": "mercadolivre",
-      "title": "NAC 600MG 60 CÁPSULAS",
-      "price": "34,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690214-MLA113495617962_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CJDHpw",
-      "coupon": "GARANTIDO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "suplemento antioxidante",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T20:31:17.738Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

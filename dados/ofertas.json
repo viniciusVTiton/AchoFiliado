@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c5f93c59-a99d-4626-9fe0-1ed930dbeee5",
+      "store": "amazon",
+      "title": "Headset Gamer Sem Fio QCY Heroad VT200 7.1 Neodímio 53mm",
+      "price": "337,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51dvwvohNTL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTV7F533?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T16:24:10.860Z"
+    },
+    {
+      "id": "ca3ad15c-746f-42a0-b7f4-8c6fc6768182",
+      "store": "mercadolivre",
+      "title": "WHEY ISOLADO 900G MORANGO",
+      "price": "78,00",
+      "oldPrice": "179,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_723232-MLA99504844114_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ecBq8u",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T16:20:12.624Z"
+    },
+    {
       "id": "6df6735c-b03e-4ba0-8385-cf733b7f0b8a",
       "store": "mercadolivre",
       "title": "Monitor Gamer AOC 21.5\" Full HD 120Hz",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T17:43:29.394Z"
-    },
-    {
-      "id": "5f3aa9f9-09da-412c-a6a9-6c8a1eef5fa0",
-      "store": "shopee",
-      "title": "Cupons Shopee",
-      "price": "50,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/3LTEEnmyXT",
-      "coupon": "",
-      "couponInfo": "R$ 50 OFF",
-      "category": "cupom shopee",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T17:35:12.553Z"
-    },
-    {
-      "id": "58cb7f6f-ee65-48e4-9e94-db03aa6f381d",
-      "store": "mercadolivre",
-      "title": "CREATINA MONOHIDRATADA 300G",
-      "price": "25,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_854361-MLA99483758830_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/129zQGc",
-      "coupon": "VALEAGORA35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T17:28:12.176Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

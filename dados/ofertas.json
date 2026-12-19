@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "df1d8243-3fc4-4e56-9642-327db4032c49",
+      "store": "amazon",
+      "title": "Games PlayStation Hits - GOW 2018, God Of War III, Nioh, Medievil, Infamous Second Son, The Last Of Us, Bloodborne",
+      "price": "57",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81h0oxLQQPL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07YT1GLV9?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T22:51:23.321Z"
+    },
+    {
+      "id": "be7fc2ba-29f2-4033-b88b-08dab573ef05",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 300G FEMININO",
+      "price": "45,00",
+      "oldPrice": "74,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_931603-MLA99509471548_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2xfLaNh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T22:41:39.729Z"
+    },
+    {
       "id": "4c186ca1-6a82-4033-833b-2140476c3935",
       "store": "shopee",
       "title": "Suporte para controle e headset temáticos GTA VI",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T00:20:11.676Z"
-    },
-    {
-      "id": "18055bfa-7fc0-4e4b-bea4-0036f3f123db",
-      "store": "mercadolivre",
-      "title": "Câmera Painel Frontal Interna E Ré, Wifi Carro 2.5k Taxi Hd",
-      "price": "73,00",
-      "oldPrice": "102,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_790366-MLA118384036842_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1wnrF7D",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera veicular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T00:11:25.867Z"
-    },
-    {
-      "id": "25dfcc63-8f3d-4bdb-b92b-c17d11c63bbd",
-      "store": "mercadolivre",
-      "title": "KIT RELÓGIO COLAR BRINCOS FEMININO 32MM",
-      "price": "144,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_954476-MLB120623384416_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1vSGhyk",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T00:04:57.587Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

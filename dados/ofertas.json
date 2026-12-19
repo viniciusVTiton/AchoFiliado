@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c65a7651-1cc3-40b9-8c29-d1f3b13a7265",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Nitro Ergonômica Preto",
+      "price": "495,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_682821-MLA101424826295_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2fNtZnQ",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · a partir de R$199, limitado a R$100",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T23:47:30.572Z"
+    },
+    {
+      "id": "2369102b-652a-4852-b248-db2563abe2c7",
+      "store": "shopee",
+      "title": "Pochete Slim Impermeável para Corrida | porta celular",
+      "price": "14,99",
+      "oldPrice": "30,00",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-81zuf-mmvfwtfdlog81b",
+      "affiliateUrl": "https://s.shopee.com.br/2gDcdUEYOw?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T23:42:41.644Z"
+    },
+    {
       "id": "e616266a-859e-49f6-951d-dc063228253b",
       "store": "mercadolivre",
       "title": "Kit: Beta Alanina 500g + Creatina 500g",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T00:57:10.981Z"
-    },
-    {
-      "id": "425a01cb-7cfe-48ed-a6c9-8ee2d6b7d2eb",
-      "store": "mercadolivre",
-      "title": "KIT HIDRATAÇÃO 250G 500ML",
-      "price": "80,00",
-      "oldPrice": "215,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_700036-MLA111791787705_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Kcriaf",
-      "coupon": "APROVEITA15",
-      "couponInfo": "15% OFF",
-      "category": "kit de cabelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T00:50:41.053Z"
-    },
-    {
-      "id": "53aa48fd-75a8-4e21-b47d-31b5c672576e",
-      "store": "mercadolivre",
-      "title": "Soundbar Samsung B-Series HW-B400F 2.0 Canais",
-      "price": "563,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_720947-MLB121910953412_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1kAhVc4",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "soundbar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T00:41:57.025Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b28858fa-8eba-470b-aefa-c1432a8d6e2c",
+      "store": "mercadolivre",
+      "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
+      "price": "48,00",
+      "oldPrice": "177,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_911161-MLB110736497608_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XEuKgf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T20:09:07.909Z"
+    },
+    {
+      "id": "85b32233-f2d7-4aab-af1c-0c5ec91c18dc",
+      "store": "amazon",
+      "title": "Teclado Gamer Redragon Shiva 98 Membrana",
+      "price": "149,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71-o+PgQXnL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FKNL7Z2Y?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T20:03:19.019Z"
+    },
+    {
       "id": "d27cb0ed-3972-4297-8169-c5ae9ef9ce02",
       "store": "shopee",
       "title": "Cinto de Hidratação para Corrida",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T21:47:36.358Z"
-    },
-    {
-      "id": "23e02eb6-c81c-42ed-8d68-7d63f9e76eaf",
-      "store": "shopee",
-      "title": "Kit Upgrade Gamer AMD Ryzen 5 5500F B550M 8GB DDR4",
-      "price": "1.839,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258z-mqm2di2wr1fyc1",
-      "affiliateUrl": "https://s.shopee.com.br/907bFwmtQp",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF",
-      "category": "kit de upgrade gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T21:38:49.697Z"
-    },
-    {
-      "id": "30b284f6-1058-444d-8b99-68037f84d533",
-      "store": "mercadolivre",
-      "title": "Sacos para lavar roupas e tênis reutilizável",
-      "price": "25,00",
-      "oldPrice": "47,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_826349-MLA120315428949_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2rXg5k7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "saco protetor",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T21:32:24.552Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

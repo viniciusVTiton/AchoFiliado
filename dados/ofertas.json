@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ef2e5f29-ea62-4636-b0d9-b46511ff0083",
+      "store": "mercadolivre",
+      "title": "Mochila 20L Notebook 16 USB Impermeável",
+      "price": "44,00",
+      "oldPrice": "98,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981475-MLA112988961914_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wifJry",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T16:59:43.722Z"
+    },
+    {
+      "id": "f7c36aa3-885c-49e7-a75c-d7ed3c39aecd",
+      "store": "mercadolivre",
+      "title": "Tênis Feminino Gel-pulse 16 Asics Preto Liso 36 Br",
+      "price": "334,39",
+      "oldPrice": "699,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_717084-MLB111639655653_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2UvNo59",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T16:50:45.320Z"
+    },
+    {
       "id": "8b5a9777-4779-4f25-ad4a-1f83c3e33384",
       "store": "shopee",
       "title": "Placa-Mãe Gigabyte B550M Aorus Elite Rev. 1.3 AM4 Micro ATX DDR4 Preto",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T18:20:56.867Z"
-    },
-    {
-      "id": "161dfe65-84f9-4800-875a-bfdeb538ced7",
-      "store": "mercadolivre",
-      "title": "PROTETOR SOLAR BASTÃO FPS50 FEMININO",
-      "price": "74,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907986-MLA122485246747_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1NstkiN",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "protetor solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T18:13:58.409Z"
-    },
-    {
-      "id": "4a9e1fbc-0429-4a33-9bab-64880941242f",
-      "store": "mercadolivre",
-      "title": "POTES HERMÉTICOS VIDRO 370ML",
-      "price": "65,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_801828-MLA115739959462_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Anau8t",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pote hermético",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T17:58:42.903Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

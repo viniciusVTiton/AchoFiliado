@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ec398b95-d040-496d-9eff-758d2b50c34c",
+      "store": "mercadolivre",
+      "title": "Calça Legging Feminina Live! Neopren Shine Vermelho P",
+      "price": "137,00",
+      "oldPrice": "299,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_820280-MLB123079388777_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2J5f2by",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T20:39:37.612Z"
+    },
+    {
+      "id": "e3761454-c950-4268-837c-1c0b89b24ba2",
+      "store": "mercadolivre",
+      "title": "Tablet Positivo Vision TAB 11 com Capa + Caneta",
+      "price": "999,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_934173-MLA121903801881_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1vfGzjH",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T20:33:50.637Z"
+    },
+    {
       "id": "87b5864e-f58a-47a6-9ced-b117b229d65e",
       "store": "mercadolivre",
       "title": "Balança Smart 180kg Bluetooth IMC App Android Pacotinho Decor",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T22:18:06.036Z"
-    },
-    {
-      "id": "67fafaa1-6950-4e58-9c3f-5ac36f1f2d7b",
-      "store": "mercadolivre",
-      "title": "Starlink Mini X Internet Via Satélite Com Antena Mini e Roteador Wi-fi 6",
-      "price": "395,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_906463-MLA118742749100_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/239V6ke",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "kit de internet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T22:09:20.673Z"
-    },
-    {
-      "id": "3fec47aa-12da-4913-9952-4e801fd875a0",
-      "store": "mercadolivre",
-      "title": "PERFUME MASCULINO 200ML ACQUA DI GIÒ",
-      "price": "596,00",
-      "oldPrice": "1.099,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685506-MLA99749900880_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1zZEUEn",
-      "coupon": "BOASFESTAS",
-      "couponInfo": "10% OFF · acima de R$10, limitado a R$300",
-      "category": "perfume",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T22:02:50.744Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

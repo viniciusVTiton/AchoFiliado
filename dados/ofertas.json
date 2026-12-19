@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "62e5984c-96c8-4b61-8bc3-3be9418e4b11",
+      "store": "mercadolivre",
+      "title": "Estação de Energia Bluetti Premium 30 V2 600W",
+      "price": "2.199,00",
+      "oldPrice": "2.379,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_612637-MLA96525912753_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/31eS5MM",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "estação de energia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T17:30:16.012Z"
+    },
+    {
+      "id": "9b5f3b06-2ac3-435b-a89d-c8693d61793b",
+      "store": "mercadolivre",
+      "title": "Cetaphil Creme Hidratante Corporal para Pele Seca e Sensível 453g - Hidratação 48h",
+      "price": "67,04",
+      "oldPrice": "134,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_614856-MLA120686087680_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2b8R4Co",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creme hidratante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T17:21:14.606Z"
+    },
+    {
       "id": "e9c26371-daee-4e70-a8db-8d63b13c04c9",
       "store": "mercadolivre",
       "title": "Smart TV 43\" Philco LED Roku TV Dolby Audio",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T18:59:44.904Z"
-    },
-    {
-      "id": "23152513-b628-4436-a62d-65f131d2549b",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Ergonômica Mesh Nr17",
-      "price": "251,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_652742-MLB120367481597_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1kwqLU7",
-      "coupon": "JMLH18",
-      "couponInfo": "15% OFF · acima de R$299, limitado a R$80",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T18:51:18.044Z"
-    },
-    {
-      "id": "813e034d-45a0-4a3b-a33d-f6a20d87ee12",
-      "store": "mercadolivre",
-      "title": "LEGGING CÓS ALTO FEMININO",
-      "price": "52,00",
-      "oldPrice": "84,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_861485-MLB108325937552_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Te6Zsp",
-      "coupon": "MELIPROMOJA",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T18:44:30.844Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,70 @@
 {
   "items": [
     {
+      "id": "353281a1-bfc3-489f-9958-ee21d79f86d0",
+      "store": "mercadolivre",
+      "title": "Calça Tactel Jogger Com Elastano Active Wear Void Verão",
+      "price": "39,76",
+      "oldPrice": "64,14",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_701149-MLB118641007835_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2erD36w",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T15:49:42.871Z"
+    },
+    {
+      "id": "fe87ab52-9089-4013-85a9-3351c84878d7",
+      "store": "mercadolivre",
+      "title": "SSD M.2 NVMe 1TB 2280 Kingston Azul-escuro",
+      "price": "1.056",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896716-MLB90454018193_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1LLHfcU",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T15:48:12.762Z"
+    },
+    {
+      "id": "71a91eb4-6eed-4566-bc00-eb30decfc025",
+      "store": "mercadolivre",
+      "title": "Short 2 em 1 Feminino Cintura Alta | BASEATIVA | corrida",
+      "price": "114,10",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662830-MLB107199707788_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1C54FEN",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T15:33:58.258Z"
+    },
+    {
+      "id": "75f92c69-5272-4d55-8150-4fbb68008a44",
+      "store": "amazon",
+      "title": "Bundle Marvel's Spider-Man 2 + Miles Morales - PlayStation 5",
+      "price": "239,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71+KfvG4NtL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G1TS4K54?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T15:32:55.102Z"
+    },
+    {
       "id": "fe770bb5-e33d-4cca-9396-dbc6aa36ae41",
       "store": "mercadolivre",
       "title": "Tênis Masculino Duramo Rc2 adidas",
@@ -3153,70 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T17:12:58.331Z"
-    },
-    {
-      "id": "088ebc3f-3554-4ed3-88e1-1276af0e868a",
-      "store": "mercadolivre",
-      "title": "Óculos Esportivo Cacife para Corrida",
-      "price": "77,00",
-      "oldPrice": "149,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_721295-MLA106832239116_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SZRbq7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T16:57:42.183Z"
-    },
-    {
-      "id": "09fb3b64-26b6-4a37-8b80-f6bade5e627e",
-      "store": "mercadolivre",
-      "title": "Teclado Magnético Akko Monsgeek Fun60 Pro",
-      "price": "219,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2sigZJa",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "teclado gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T16:49:41.686Z"
-    },
-    {
-      "id": "835e7be2-6c06-45ac-8e90-0c5853b5afa6",
-      "store": "mercadolivre",
-      "title": "ESTEIRA DOBRAVEL 120KG INCLINAÇÃO ELÉTRICA",
-      "price": "581,00",
-      "oldPrice": "1.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_943575-MLA119563177944_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2A3cvFG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "esteira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T16:42:25.468Z"
-    },
-    {
-      "id": "08b22e65-999d-4cbd-b22d-78af4d7f3547",
-      "store": "amazon",
-      "title": "SanDisk SSD 500GB",
-      "price": "594",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51E1sKuKDrL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CN3PBS2Z?tag=viniachados0a-20",
-      "coupon": "20OFFAPP",
-      "couponInfo": "20% OFF",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T16:34:24.709Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

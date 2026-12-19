@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e616266a-859e-49f6-951d-dc063228253b",
+      "store": "mercadolivre",
+      "title": "Kit: Beta Alanina 500g + Creatina 500g",
+      "price": "99,90",
+      "oldPrice": "269,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_820533-MLA119182747836_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qXVtN9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de suplementos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T23:27:27.753Z"
+    },
+    {
       "id": "432fc9a4-c40f-4d53-afeb-10e61e10925e",
       "store": "mercadolivre",
       "title": "PROTETOR SOLAR FACIAL FPS60",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T00:41:57.025Z"
-    },
-    {
-      "id": "8b5bc4a1-a8bc-4646-add7-afb25f35491e",
-      "store": "mercadolivre",
-      "title": "TÊNIS MASCULINO RESERVA LOGAN",
-      "price": "174,00",
-      "oldPrice": "429,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_776005-MLB82738529011_022025-P.jpg",
-      "affiliateUrl": "https://meli.la/2EDjpgx",
-      "coupon": "",
-      "couponInfo": "10% OFF",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T00:35:26.900Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

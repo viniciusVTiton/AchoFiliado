@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d27cb0ed-3972-4297-8169-c5ae9ef9ce02",
+      "store": "shopee",
+      "title": "Cinto de Hidratação para Corrida",
+      "price": "39,90",
+      "oldPrice": "58,90",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcxvzfdlhc5bb",
+      "affiliateUrl": "https://s.shopee.com.br/7KzRwLTrNr?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colete de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T19:53:49.145Z"
+    },
+    {
+      "id": "0630cfde-29ed-4178-ac4f-90c7003accf9",
+      "store": "mercadolivre",
+      "title": "Smart TV PRO LG 50'' 4K Ultra HD AI 50UN85C",
+      "price": "2.069,00",
+      "oldPrice": "3.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_976988-MLA121224480752_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/11rCypz",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T19:48:05.599Z"
+    },
+    {
       "id": "63d4a9dd-0280-463e-bc25-8d021ae0e030",
       "store": "mercadolivre",
       "title": "Copo Térmico Stanley Everday Tumbler 473 mL Cinza",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T21:32:24.552Z"
-    },
-    {
-      "id": "7e6eb721-8938-42d2-a674-7caa88aec5b4",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 5700 4.6GHz 8 Núcleos 16 Threads AM4",
-      "price": "837,00",
-      "oldPrice": "2.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_796826-MLA99992353565_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1nT8M65",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T21:23:34.421Z"
-    },
-    {
-      "id": "328bb095-8b9b-4582-ba5a-eb83f212f71d",
-      "store": "mercadolivre",
-      "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
-      "price": "29,00",
-      "oldPrice": "55,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_838950-MLB115443770508_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2oTrgpS",
-      "coupon": "MELIPROMOJA",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "kit de roupa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T21:17:07.490Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

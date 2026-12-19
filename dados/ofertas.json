@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "63d4a9dd-0280-463e-bc25-8d021ae0e030",
+      "store": "mercadolivre",
+      "title": "Copo Térmico Stanley Everday Tumbler 473 mL Cinza",
+      "price": "99,89",
+      "oldPrice": "271,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_948412-MLA105263237175_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1xnVJ8f",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "copo térmico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T19:38:34.028Z"
+    },
+    {
+      "id": "d4a69400-87e1-4d91-8ca0-a1ae15442539",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
+      "price": "454,00",
+      "oldPrice": "712,86",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Hg1rp4",
+      "coupon": "MEL1POK",
+      "couponInfo": "R$40 OFF, a partir de R$399",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T19:32:51.955Z"
+    },
+    {
       "id": "efd43002-027d-4401-8fe8-eacd649557fe",
       "store": "mercadolivre",
       "title": "Gel Energético Dobro BT Caixa 10 | DOBRO | 75 mg de cafeína",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T21:17:07.490Z"
-    },
-    {
-      "id": "0875a3a9-a680-406a-87f2-4bd4c59a084d",
-      "store": "mercadolivre",
-      "title": "Unidade de Disco Playstation 5 Slim",
-      "price": "469,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_668724-MLA100007892529_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2gLNzBm",
-      "coupon": "BDMEL18",
-      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
-      "category": "unidade de disco",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T21:08:21.554Z"
-    },
-    {
-      "id": "9ead7368-9a77-45c8-a739-d0f88abca73e",
-      "store": "mercadolivre",
-      "title": "VITAMINA C 1000MG 60 DOSES",
-      "price": "34,00",
-      "oldPrice": "85,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_854039-MLA114763419387_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1wtxFKm",
-      "coupon": "MELIGARANTE35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "vitamina c",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T21:01:49.709Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

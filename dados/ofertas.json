@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0e6d07f0-e33f-4cc2-aac0-6b14ee87497e",
+      "store": "amazon",
+      "title": "Controle GameSir Kaleid Flux Hall Effect com fio para Xbox e PC",
+      "price": "227,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/716HiXal3LL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP7DK2M5?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T18:01:16.656Z"
+    },
+    {
+      "id": "ada5a9e5-7ec3-4004-bf6f-be54f4a11335",
+      "store": "mercadolivre",
+      "title": "Tênis Under Armour Charged Endless Unissex",
+      "price": "254,90",
+      "oldPrice": "419,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_740981-MLB119266706065_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Qs7KDt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T17:51:47.940Z"
+    },
+    {
       "id": "4b2669f9-3173-4e94-9a0e-c99b2b70a37b",
       "store": "mercadolivre",
       "title": "Suporte Confortável PowerA Joy Con para Controles de Nintendo Switch",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T19:30:19.129Z"
-    },
-    {
-      "id": "13791f2b-06cf-4b5b-b26c-d01e2fdc1e4f",
-      "store": "mercadolivre",
-      "title": "Placa-mãe Gigabyte Ultra Durable A520M K V2",
-      "price": "383,00",
-      "oldPrice": "600,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_642824-MLA99375931234_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ieNGNm",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "placa-mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T19:21:50.262Z"
-    },
-    {
-      "id": "d6f2e4a9-21de-497d-8e58-d0def4d3ccc0",
-      "store": "mercadolivre",
-      "title": "CAMISETAS ESPORTIVAS 3 UNIDADES MASCULINO",
-      "price": "89,00",
-      "oldPrice": "179,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875795-MLB120297125317_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RhHUEY",
-      "coupon": "MELIVO",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T19:15:02.344Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

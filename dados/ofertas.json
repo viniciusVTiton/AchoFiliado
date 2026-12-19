@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "87b5864e-f58a-47a6-9ced-b117b229d65e",
+      "store": "mercadolivre",
+      "title": "Balança Smart 180kg Bluetooth IMC App Android Pacotinho Decor",
+      "price": "24,90",
+      "oldPrice": "49,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_770142-MLA116843636296_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fgsU5e",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança inteligente",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T20:24:20.696Z"
+    },
+    {
+      "id": "1fe355a8-0b57-4de1-ba5b-9fb28ec54345",
+      "store": "shopee",
+      "title": "Monitor Gamer SuperFrame Vision 23.8\" FHD IPS 240Hz HDR FreeSync/G-Sync",
+      "price": "657,00",
+      "oldPrice": "1.897,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mc-mr7osc7iu58le1",
+      "affiliateUrl": "https://s.shopee.com.br/7VIsALvH9s?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 10 OFF",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T20:18:38.099Z"
+    },
+    {
       "id": "b28858fa-8eba-470b-aefa-c1432a8d6e2c",
       "store": "mercadolivre",
       "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T22:02:50.744Z"
-    },
-    {
-      "id": "3b716a05-fe32-4c5b-9cd1-e9f73429b4f1",
-      "store": "amazon",
-      "title": "Headset Gamer Sem Fio JBL Quantum 360",
-      "price": "372,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/619S-amD2VL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0D8QJRBV3?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T21:54:04.872Z"
-    },
-    {
-      "id": "99473253-0667-47bf-9e81-ae93f3787483",
-      "store": "mercadolivre",
-      "title": "TERMOGÊNICO 200MG 60CAPS",
-      "price": "48,00",
-      "oldPrice": "110,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_672628-MLA99507477192_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1GU2WmM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "termogênico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T21:47:36.358Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "326f4e35-d0d4-4faf-bd3b-da3070483c35",
+      "store": "mercadolivre",
+      "title": "Tênis Wilson Ace 3.0 Clay Court Preto/Verde-Metal 39",
+      "price": "149,89",
+      "oldPrice": "459,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_775245-MLB111394962052_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1zrVG1b",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T18:07:02.452Z"
+    },
+    {
       "id": "0e6d07f0-e33f-4cc2-aac0-6b14ee87497e",
       "store": "amazon",
       "title": "Controle GameSir Kaleid Flux Hall Effect com fio para Xbox e PC",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T19:37:03.504Z"
-    },
-    {
-      "id": "57be40cb-f808-46be-9c89-de50f862e5ef",
-      "store": "mercadolivre",
-      "title": "ELETRÓLITOS EM PÓ 14X5G",
-      "price": "72,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_692790-MLB111361185732_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/23GuVGt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "eletrólito em pó",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T19:30:19.129Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

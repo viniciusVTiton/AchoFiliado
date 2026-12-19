@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4c186ca1-6a82-4033-833b-2140476c3935",
+      "store": "shopee",
+      "title": "Suporte para controle e headset temáticos GTA VI",
+      "price": "22,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mvz1o9d1vlky6b",
+      "affiliateUrl": "https://s.shopee.com.br/1gL5N50gc2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T22:36:11.425Z"
+    },
+    {
+      "id": "5c1c508f-43a0-4312-8715-878d3ef83608",
+      "store": "mercadolivre",
+      "title": "Energy Gel Z2+ com Cafeína Caixa 10 | Z2 | 40 g de carboidrato",
+      "price": "126,09",
+      "oldPrice": "179,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_849686-MLA114539752386_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qJDJNr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T22:26:25.958Z"
+    },
+    {
       "id": "720c1a4b-1a02-4956-b364-d8337b2415bf",
       "store": "amazon",
       "title": "Gran Turismo 7 Edição Padrão",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T00:04:57.587Z"
-    },
-    {
-      "id": "0c9cf75f-e773-4c1a-9c7d-b0d773767568",
-      "store": "amazon",
-      "title": "Mouse sem fio Logitech MX Master 3S Bluetooth Edition",
-      "price": "419",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FNV6GP6K?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T23:56:08.766Z"
-    },
-    {
-      "id": "e6f182ff-5595-4168-b290-32a5d357f4c0",
-      "store": "mercadolivre",
-      "title": "Produto da oferta",
-      "price": "256,45",
-      "oldPrice": "399,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_613338-MLB118487743684_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2oYKfHP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T23:49:41.848Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

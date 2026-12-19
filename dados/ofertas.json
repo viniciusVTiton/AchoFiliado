@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9fc884ad-0814-4d08-8931-e35fe87b5bd7",
+      "store": "mercadolivre",
+      "title": "GARMIN 255",
+      "price": "1.840,00",
+      "oldPrice": "1.940,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_808648-MLA99474135378_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/24Eubpj",
+      "coupon": "JSDNFIR",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T18:52:50.462Z"
+    },
+    {
+      "id": "88e631c0-8a6a-4a39-a049-fa3cba9a8b28",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Redragon Zeus Pro",
+      "price": "265,00",
+      "oldPrice": "561,74",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932885-MLB114997449960_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wDxiPK",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T18:47:06.022Z"
+    },
+    {
       "id": "e2ab1f35-e8b0-43dd-9e6a-ef311f1135dd",
       "store": "mercadolivre",
       "title": "Conjunto Linho Feminino Camisa E Short Linha Premium",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T20:31:17.738Z"
-    },
-    {
-      "id": "7010dede-2398-434b-93f9-58e6090b601f",
-      "store": "amazon",
-      "title": "Apple iPhone 16 128GB Preto",
-      "price": "4.776,00",
-      "oldPrice": "9.299,00",
-      "image": "https://m.media-amazon.com/images/I/41uUYcqfLxL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFTJ6LX?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T20:22:45.673Z"
-    },
-    {
-      "id": "3a1153df-6b17-4720-a0d6-132c32dd03cf",
-      "store": "shopee",
-      "title": "Viseira Esportiva Franzida",
-      "price": "14,59",
-      "oldPrice": "30,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/8KruN2M6Fw?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "viseira esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T20:16:04.113Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

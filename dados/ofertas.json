@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "96b7dc15-b872-424d-a4d7-46b23b9ce01e",
+      "store": "mercadolivre",
+      "title": "Camiseta Dry Fit Poliamida Masculina Tecido Furadinho",
+      "price": "32,00",
+      "oldPrice": "69,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_956564-MLB109901505940_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/22DghVp",
+      "coupon": "CUPOMDOML25",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "camiseta dry fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T20:54:52.443Z"
+    },
+    {
+      "id": "907f2d48-7196-4c0f-b694-0f5bc49e6e55",
+      "store": "mercadolivre",
+      "title": "SSD M.2 500GB WD Green SN350 NVMe PCIe Gen 3.0 2400MB/s",
+      "price": "559,00",
+      "oldPrice": "669,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Fk5ssX",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T20:49:23.749Z"
+    },
+    {
       "id": "ec398b95-d040-496d-9eff-758d2b50c34c",
       "store": "mercadolivre",
       "title": "Calça Legging Feminina Live! Neopren Shine Vermelho P",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T22:33:21.740Z"
-    },
-    {
-      "id": "e2b437c8-6d09-4368-abe9-e5082941222a",
-      "store": "mercadolivre",
-      "title": "Pro Controller Nintendo Switch",
-      "price": "266,00",
-      "oldPrice": "323,75",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_901414-MLA99504976988_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2DUve8b",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T22:24:36.537Z"
-    },
-    {
-      "id": "ded6e2aa-bcfc-4cc2-aeac-89403af01018",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G",
-      "price": "125,00",
-      "oldPrice": "499,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_954013-MLA121123037479_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Rm4okU",
-      "coupon": "AGORAPROMO",
-      "couponInfo": "",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T22:18:06.036Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

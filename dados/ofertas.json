@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "432fc9a4-c40f-4d53-afeb-10e61e10925e",
+      "store": "mercadolivre",
+      "title": "PROTETOR SOLAR FACIAL FPS60",
+      "price": "64,00",
+      "oldPrice": "98,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690342-MLA120266304738_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sLkMeF",
+      "coupon": "PROTETORSOLAR",
+      "couponInfo": "15% OFF · acima de R$79, limitado a R$20",
+      "category": "protetor solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T23:12:10.673Z"
+    },
+    {
+      "id": "52907d0c-60c4-46f8-b092-8c6557813921",
+      "store": "shopee",
+      "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",
+      "price": "24,00",
+      "oldPrice": "41,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
+      "affiliateUrl": "https://s.shopee.com.br/5qAeMocqjj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mousepad gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T23:06:25.402Z"
+    },
+    {
       "id": "628468e4-1af4-478a-b86f-c844d306eee5",
       "store": "mercadolivre",
       "title": "MINERAL/VITAMINA BODYACTION NUTRI",
@@ -2145,22 +2177,6 @@
       "addedAt": "2026-12-17T18:37:02.302Z"
     },
     {
-      "id": "432fc9a4-c40f-4d53-afeb-10e61e10925e",
-      "store": "mercadolivre",
-      "title": "PROTETOR SOLAR FACIAL FPS60",
-      "price": "68,00",
-      "oldPrice": "98,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690342-MLA120266304738_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2sLkMeF",
-      "coupon": "PROTETORSOLAR",
-      "couponInfo": "15% OFF · acima de R$79, limitado a R$20",
-      "category": "protetor solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T18:29:17.400Z"
-    },
-    {
       "id": "a51e411a-54c9-4eec-8562-708b9e72fdfe",
       "store": "mercadolivre",
       "title": "Fone QCY H3 ANC Bluetooth 5.4",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T00:35:26.900Z"
-    },
-    {
-      "id": "227ac770-d102-4bed-b3f6-2747c65fbf6d",
-      "store": "amazon",
-      "title": "Gabinete Gamer Redragon Wideload Pro CA-604B-PRO",
-      "price": "346",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81ksnT7oAFL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRHN3M8D?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T00:26:39.790Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

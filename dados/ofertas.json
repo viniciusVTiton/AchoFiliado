@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6df6735c-b03e-4ba0-8385-cf733b7f0b8a",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer AOC 21.5\" Full HD 120Hz",
+      "price": "359,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728836-MLB92659416669_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1yK7PaW",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T16:08:58.474Z"
+    },
+    {
+      "id": "63484901-6d8b-4784-a293-cfcb1f018d8e",
+      "store": "mercadolivre",
+      "title": "Tênis adidas Adizero Drive RC Masculino",
+      "price": "594,99",
+      "oldPrice": "899,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_606390-MLB119773263645_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2oJBPvR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T16:04:58.372Z"
+    },
+    {
       "id": "353281a1-bfc3-489f-9958-ee21d79f86d0",
       "store": "mercadolivre",
       "title": "Calça Tactel Jogger Com Elastano Active Wear Void Verão",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T17:28:12.176Z"
-    },
-    {
-      "id": "4db60307-e93f-4758-8ee0-2ca22c2b5f38",
-      "store": "amazon",
-      "title": "Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico - Destro - Branco",
-      "price": "249",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61PVOQYcvmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B098JK6G5N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T17:20:09.899Z"
-    },
-    {
-      "id": "6cf4d1b1-4eb8-4a78-adab-2db200ad7bc7",
-      "store": "mercadolivre",
-      "title": "MEIA COMPRESSÃO CANO ALTO 3/4",
-      "price": "29,00",
-      "oldPrice": "43,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_745367-MLB119098634857_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Qwdg6q",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T17:12:58.331Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

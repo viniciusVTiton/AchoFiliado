@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "628468e4-1af4-478a-b86f-c844d306eee5",
+      "store": "mercadolivre",
+      "title": "MINERAL/VITAMINA BODYACTION NUTRI",
+      "price": "38,00",
+      "oldPrice": "91,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_818649-MLA122040051288_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2t1Nbr4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T22:56:55.113Z"
+    },
+    {
       "id": "df1d8243-3fc4-4e56-9642-327db4032c49",
       "store": "amazon",
       "title": "Games PlayStation Hits - GOW 2018, God Of War III, Nioh, Medievil, Infamous Second Son, The Last Of Us, Bloodborne",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T00:26:39.790Z"
-    },
-    {
-      "id": "f20e4fe0-496d-47e8-93ce-1c0627ac778c",
-      "store": "mercadolivre",
-      "title": "KIT PELE SENSÍVEL FPS60",
-      "price": "73,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_675028-MLB114531335704_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/27gzmpA",
-      "coupon": "APROVEITA15",
-      "couponInfo": "",
-      "category": "kit de cuidados com a pele",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T00:20:11.676Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

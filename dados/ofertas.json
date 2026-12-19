@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8f10f59b-28e9-4036-9fb6-a495977bb251",
+      "store": "mercadolivre",
+      "title": "GPS preciso para treino",
+      "price": "1.353,00",
+      "oldPrice": "1.597,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_661447-MLA116863655352_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/15RFGqu",
+      "coupon": "JSDNFIR",
+      "couponInfo": "R$100 OFF, acima de R$999",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T18:22:19.467Z"
+    },
+    {
+      "id": "1d8b5f4e-2685-4384-a894-e8af391c8bac",
+      "store": "amazon",
+      "title": "Case PowerA para Nintendo Switch 2 - Pikachu Storm",
+      "price": "147,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71+d6oGuGnL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR9TNMCT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "case de console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T18:16:32.544Z"
+    },
+    {
       "id": "326f4e35-d0d4-4faf-bd3b-da3070483c35",
       "store": "mercadolivre",
       "title": "Tênis Wilson Ace 3.0 Clay Court Preto/Verde-Metal 39",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-16T19:52:18.577Z"
-    },
-    {
-      "id": "3a42d504-75aa-47fd-96b5-e94b6e4c48fc",
-      "store": "mercadolivre",
-      "title": "TÊNIS UNISSEX ACADEMIA CAMINHADA",
-      "price": "97,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932856-MLB113427111477_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/11T75PF",
-      "coupon": "MELIVO",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "tênis esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T19:45:35.035Z"
-    },
-    {
-      "id": "db963f8a-356e-4ddb-9f5e-85f6f43ff08b",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido para Capacete Intercomunicador",
-      "price": "38,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_622276-MLA121203733431_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bBQWQv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido para capacete",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T19:37:03.504Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "720c1a4b-1a02-4956-b364-d8337b2415bf",
+      "store": "amazon",
+      "title": "Gran Turismo 7 Edição Padrão",
+      "price": "105",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61n-TpH+LFL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09HTF5CXT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T22:20:53.602Z"
+    },
+    {
+      "id": "72c6d447-32db-4af6-b429-7a48e4af0e2d",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO FEMININO CURTO ZIPER",
+      "price": "33,00",
+      "oldPrice": "48,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_605750-MLB118673844185_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1St2Z9H",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macacão feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T22:11:10.872Z"
+    },
+    {
       "id": "3d10b4c3-878c-4e02-8e62-fbe8563a0e63",
       "store": "amazon",
       "title": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T23:49:41.848Z"
-    },
-    {
-      "id": "7bd84b35-5309-43f7-b3e7-783e18ba7ec3",
-      "store": "amazon",
-      "title": "Smart TV Toshiba QLED 50\" Polegadas 50V45SS",
-      "price": "1.842",
-      "oldPrice": "2.299",
-      "image": "https://m.media-amazon.com/images/I/81xWZT8E1pL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HCRDWF9C?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T23:40:53.412Z"
-    },
-    {
-      "id": "f6d76f28-966b-4c70-ab60-d5d4b64b5c49",
-      "store": "mercadolivre",
-      "title": "PERFUME MASCULINO 125ML",
-      "price": "516,00",
-      "oldPrice": "829,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932476-MLA117257878224_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1A8se24",
-      "coupon": "BOASFESTAS",
-      "couponInfo": "10% OFF · acima de R$10, limitado a R$300",
-      "category": "perfume masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T23:34:25.510Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

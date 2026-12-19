@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3d10b4c3-878c-4e02-8e62-fbe8563a0e63",
+      "store": "amazon",
+      "title": "JBL Quantum 100M2 Fone de Ouvido Gamer com Fio e Microfone Removível Preto",
+      "price": "138,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_SL1486_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0D6NLHV8N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T22:05:38.296Z"
+    },
+    {
+      "id": "773cedb7-ffca-459c-b1a6-90e90ec26dfb",
+      "store": "mercadolivre",
+      "title": "RELÓGIO MASCULINO PRATA 6010",
+      "price": "78,00",
+      "oldPrice": "240,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_907844-MLB82669186517_022025-P.jpg",
+      "affiliateUrl": "https://meli.la/2viZCcA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T21:55:55.097Z"
+    },
+    {
       "id": "9e987cc1-c4d1-4421-bb83-f1da768106e5",
       "store": "mercadolivre",
       "title": "Smart TV Rig Vizzion 50\" 4K",
@@ -2979,22 +3011,6 @@
       "addedAt": "2026-12-17T01:42:42.648Z"
     },
     {
-      "id": "3d10b4c3-878c-4e02-8e62-fbe8563a0e63",
-      "store": "amazon",
-      "title": "Headset Gamer JBL Quantum 100M2 com Fio e Microfone Removível",
-      "price": "144,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61uBAfuJUfL._AC_SL1486_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0D6NLHV8N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T01:27:40.314Z"
-    },
-    {
       "id": "eb9022a6-27fe-446f-a2f4-8c2f32d363e9",
       "store": "mercadolivre",
       "title": "Carregador Portátil Turbo 45W 20000mAh",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T23:34:25.510Z"
-    },
-    {
-      "id": "a9524035-fa4f-49be-976b-0afdab31a9a8",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Diretor Flink Healer",
-      "price": "349,00",
-      "oldPrice": "489,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2T4dwad",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T23:25:40.349Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

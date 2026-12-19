@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e2ab1f35-e8b0-43dd-9e6a-ef311f1135dd",
+      "store": "mercadolivre",
+      "title": "Conjunto Linho Feminino Camisa E Short Linha Premium",
+      "price": "65,97",
+      "oldPrice": "156,78",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_752107-MLB123825118221_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1hLdBfx",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto de linho",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T18:37:33.557Z"
+    },
+    {
+      "id": "ad072bb7-1c8b-482f-835c-0f9fb9065942",
+      "store": "mercadolivre",
+      "title": "Power Bank Aurafit 20000mAh Preto 65W",
+      "price": "136,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1muxCrJ",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T18:31:48.230Z"
+    },
+    {
       "id": "8f10f59b-28e9-4036-9fb6-a495977bb251",
       "store": "mercadolivre",
       "title": "GPS preciso para treino",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T20:16:04.113Z"
-    },
-    {
-      "id": "60c70f75-5d0b-4610-ad97-e872028838c8",
-      "store": "mercadolivre",
-      "title": "PASTA AMENDOIM NATURAL 1KG",
-      "price": "29,00",
-      "oldPrice": "57,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_963210-MLB119118044941_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QtVjgW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta de amendoim",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T20:00:50.362Z"
-    },
-    {
-      "id": "0162ec0b-3bd4-480a-9d45-c2b55d1a776a",
-      "store": "mercadolivre",
-      "title": "Câmera De Segurança Dome 1mp 720p HD 25mts Lente 2.8mm Agl",
-      "price": "46,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_714318-MLA112534535094_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1B9yDQS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T19:52:18.577Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

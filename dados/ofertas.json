@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4b2669f9-3173-4e94-9a0e-c99b2b70a37b",
+      "store": "mercadolivre",
+      "title": "Suporte Confortável PowerA Joy Con para Controles de Nintendo Switch",
+      "price": "44,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608407-MLA115591840876_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1UvjMTS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte para controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T17:45:31.448Z"
+    },
+    {
+      "id": "d1bb8cfe-32fd-4d42-8feb-b4d03e16b477",
+      "store": "mercadolivre",
+      "title": "Camiseta Básica Masculina Algodão Lisa Malha Peruana Premium",
+      "price": "40,71",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896929-MLB114435489234_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/24WLvaA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T17:36:31.259Z"
+    },
+    {
       "id": "62e5984c-96c8-4b61-8bc3-3be9418e4b11",
       "store": "mercadolivre",
       "title": "Estação de Energia Bluetti Premium 30 V2 600W",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T19:15:02.344Z"
-    },
-    {
-      "id": "db026cbf-7772-462e-a714-10dd312d05e8",
-      "store": "mercadolivre",
-      "title": "Base de Carregamento para Dualsense - PS5",
-      "price": "156,00",
-      "oldPrice": "269,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_876385-MLA95733481138_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2C5ei3F",
-      "coupon": "BDMEL18",
-      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
-      "category": "acessório para ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T19:06:30.727Z"
-    },
-    {
-      "id": "98f8d7aa-1413-4a4d-8a9d-b6c53aeb8ac4",
-      "store": "mercadolivre",
-      "title": "GARRAFA TÉRMICA 500ML INFANTIL",
-      "price": "104,00",
-      "oldPrice": "245,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_708569-MLA99505010538_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ZtApJy",
-      "coupon": "MELIVO",
-      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
-      "category": "garrafa térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T18:59:44.904Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

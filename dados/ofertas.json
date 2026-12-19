@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f526230f-e478-46c0-baba-efd7fd80d2b4",
+      "store": "mercadolivre",
+      "title": "BICICLETA ERGOMÉTRICA 6KG",
+      "price": "463,00",
+      "oldPrice": "1.094,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_905509-MLA122492218395_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qEHCzk",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bicicleta ergométrica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T21:25:23.824Z"
+    },
+    {
+      "id": "0e140877-8a3f-4393-bad3-f8538b4b4618",
+      "store": "mercadolivre",
+      "title": "Cadeira Gamer Lancer Preta Healer",
+      "price": "467,00",
+      "oldPrice": "1.100,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Zssqf2",
+      "coupon": "MELIGARANTEHOJE",
+      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T21:19:51.822Z"
+    },
+    {
       "id": "ca1dfdee-72cb-4d30-b0bb-443170087ed4",
       "store": "mercadolivre",
       "title": "APARADOR PELOS 06",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T23:03:53.897Z"
-    },
-    {
-      "id": "0e2f48ef-2242-4295-a08c-45c3863427b8",
-      "store": "mercadolivre",
-      "title": "SSD M.2 1TB Sandisk Plus NVMe",
-      "price": "913,00",
-      "oldPrice": "1.183,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729633-MLA99465062840_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1dmyqqS",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "unidade de disco",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T22:55:08.584Z"
-    },
-    {
-      "id": "c4173cc8-e7f5-475f-8f0b-658a6b6b96dc",
-      "store": "mercadolivre",
-      "title": "Mochila de Hidratação Hurley 8L",
-      "price": "197,96",
-      "oldPrice": "599,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_967584-MLU74181384913_012024-P.jpg",
-      "affiliateUrl": "https://meli.la/2NHzn5u",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T22:48:37.150Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

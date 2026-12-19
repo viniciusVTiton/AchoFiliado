@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "efd43002-027d-4401-8fe8-eacd649557fe",
+      "store": "mercadolivre",
+      "title": "Gel Energético Dobro BT Caixa 10 | DOBRO | 75 mg de cafeína",
+      "price": "54,90",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653635-MLA117207873714_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2MoHphJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cafeína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T19:23:20.172Z"
+    },
+    {
+      "id": "47f8720a-1c28-49be-8497-603257a89791",
+      "store": "mercadolivre",
+      "title": "Central Multimídia Mp5 1 Din 7 Touch",
+      "price": "176,00",
+      "oldPrice": "288,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815912-MLB116170420581_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XKYyUN",
+      "coupon": "MELI63N",
+      "couponInfo": "R$20 OFF, a partir de R$119",
+      "category": "central multimídia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-19T19:17:36.516Z"
+    },
+    {
       "id": "381c77fc-c161-421b-9c99-40bdaa44bf0b",
       "store": "mercadolivre",
       "title": "Bicicleta Spinning Com Roda De Inércia De 13kg Wct Fitness Original Cor Preto Preto/Amarelo",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-16T21:01:49.709Z"
-    },
-    {
-      "id": "34e0be37-81d4-4241-a301-14c84c52aef8",
-      "store": "mercadolivre",
-      "title": "Bateria Wap Li-ion 1500mAh 12V Recarregável",
-      "price": "30,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_873269-MLA95675188058_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2eN8nSr",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bateria",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-16T20:53:04.521Z"
-    },
-    {
-      "id": "abb48fc9-4671-4a5b-a58e-7ca62bd830dd",
-      "store": "mercadolivre",
-      "title": "COLÁGENO TIPO 2 45MG 60 CÁPS",
-      "price": "27,00",
-      "oldPrice": "77,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932274-MLA113497076692_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1AfmDbE",
-      "coupon": "GARANTIDO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "colágeno",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-16T20:46:33.172Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

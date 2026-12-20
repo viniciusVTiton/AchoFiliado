@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d48908e5-367d-41de-9909-859b0a94df9b",
+      "store": "mercadolivre",
+      "title": "ÓCULOS SOL QUADRADO MASCULINO",
+      "price": "55,00",
+      "oldPrice": "113,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_953519-MLB112581406019_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1HX9M7U",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T21:39:24.498Z"
+    },
+    {
+      "id": "610fb8c0-1ad7-482e-92a0-e3a4bcf4bd74",
+      "store": "mercadolivre",
+      "title": "SSD M.2 NVMe 512GB Keepdata",
+      "price": "599",
+      "oldPrice": "678,60",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_985064-MLA108920329312_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SuSPKx",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T21:39:08.054Z"
+    },
+    {
       "id": "c10b6ed0-0b0b-494e-be63-45a798f43338",
       "store": "mercadolivre",
       "title": "Kit 3 Meias Lupo Esportiva Compressão",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T22:19:26.292Z"
-    },
-    {
-      "id": "687faab7-5910-443c-a4f3-338be6738404",
-      "store": "mercadolivre",
-      "title": "Escrivaninha Industrial MDF 90cm",
-      "price": "119,00",
-      "oldPrice": "185,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_893493-MLB123830907055_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2u27gkd",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "escrivaninha",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T22:10:40.827Z"
-    },
-    {
-      "id": "1e11c2f9-9066-4a9b-9f0b-e03e4eed5a9c",
-      "store": "mercadolivre",
-      "title": "Esteira Elétrica Dobrável WCT Fitness",
-      "price": "1.399,99",
-      "oldPrice": "3.199,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_646342-MLA121215041277_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BVhC53",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "esteira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T22:04:09.262Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8d306568-226f-4576-9935-509567965d5b",
+      "store": "mercadolivre",
+      "title": "Whey Concentrado Pro 1kg - Bodyaction Sabor Baunilha",
+      "price": "34,25",
+      "oldPrice": "99,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_664916-MLB120819116715_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1v42AFz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T17:05:02.739Z"
+    },
+    {
+      "id": "ee46d00a-6686-49fe-92f5-ff8cc73949d8",
+      "store": "amazon",
+      "title": "Apple iPhone 16 (128 GB)",
+      "price": "4.049,00",
+      "oldPrice": "6.799,00",
+      "image": "https://m.media-amazon.com/images/I/41uUYcqfLxL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJFTJ6LX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T17:04:44.189Z"
+    },
+    {
       "id": "841a6886-f368-4162-869e-d2d9b55578ce",
       "store": "mercadolivre",
       "title": "Carregador Fonte Apple iPhone iPad Turbo Original USB-C 20W",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T17:28:15.453Z"
-    },
-    {
-      "id": "48bd7c3c-684f-44de-affa-8886c7d107dd",
-      "store": "amazon",
-      "title": "Lâmpada Inteligente Alta Potência 20W Elgin Color RGB",
-      "price": "38,00",
-      "oldPrice": "56,00",
-      "image": "https://m.media-amazon.com/images/I/61XJY8yEABL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0B59X7JQB?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "lâmpada inteligente",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T17:20:58.343Z"
-    },
-    {
-      "id": "65b386b1-80ee-4e6d-8256-0fcd71a9e46c",
-      "store": "mercadolivre",
-      "title": "Calça Legging Feminina Cintura Alta",
-      "price": "30,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_761560-MLB114544300290_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2c7VK4Z",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T17:13:02.466Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

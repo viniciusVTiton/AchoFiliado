@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d21cbec6-ec72-470f-be10-979581b665cf",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Maxi Para Computador Com Porta E Nicho",
+      "price": "184,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_869568-MLA121576831694_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2DsPBYf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "escrivaninha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T13:31:22.838Z"
+    },
+    {
+      "id": "dfb63850-510c-4501-a415-a5be146d1765",
+      "store": "mercadolivre",
+      "title": "CHINELO BORRACHA ANTIDERRAPANTE 40",
+      "price": "62,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_696743-MLB115738698551_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1X8NeaD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T13:30:54.498Z"
+    },
+    {
       "id": "d3a3a439-6457-4ff4-b1e0-e53213926786",
       "store": "amazon",
       "title": "Console Nintendo Switch Bundle Super Mario Bros",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T14:09:56.965Z"
-    },
-    {
-      "id": "5e4b6132-b44c-42d2-abef-adf77d1b46ba",
-      "store": "amazon",
-      "title": "Pilha Alcalina AA com 4 Unidades Elgin",
-      "price": "4,00",
-      "oldPrice": "11,00",
-      "image": "https://m.media-amazon.com/images/I/71Eiy5YrOsL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0754KGXV2?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pilha alcalina",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T14:02:51.958Z"
-    },
-    {
-      "id": "7b819acb-666d-4e92-ad69-855046acce4b",
-      "store": "mercadolivre",
-      "title": "TÊNIS CAMINHADA ACADEMIA",
-      "price": "179,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_956668-MLB117086823009_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2URJdkr",
-      "coupon": "",
-      "couponInfo": "10% OFF",
-      "category": "tênis de caminhada",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T13:54:40.266Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2344b496-39f7-4a31-99b2-77a0be6f6751",
+      "store": "mercadolivre",
+      "title": "KIT SUPLEMENTOS TREINO",
+      "price": "134,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_757223-MLB113663680619_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2cmfCFw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de suplementos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T19:52:42.601Z"
+    },
+    {
+      "id": "01454556-863a-4889-a047-0b5b2ecdb684",
+      "store": "mercadolivre",
+      "title": "Stage Tour + Kramer Wireless Guitar Bundle Midia Fisica - PS5",
+      "price": "1.625",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_737388-MLB122888419555_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/11PWMcs",
+      "coupon": "AJMELI",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "jogo de ps5",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T19:52:37.608Z"
+    },
+    {
       "id": "493ebc1e-8006-418c-9c6a-4591834d3786",
       "store": "mercadolivre",
       "title": "Kit Magnésio Quelato Treonato e Dimalato 360 Cápsulas",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T20:23:50.480Z"
-    },
-    {
-      "id": "64582a4b-268b-4dac-94c8-82bad3d8c65e",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G",
-      "price": "78,00",
-      "oldPrice": "137,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_941144-MLB110521106303_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KJpyVH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T20:17:21.994Z"
-    },
-    {
-      "id": "8e7b5049-8d79-4941-ad7f-dcee653e7c51",
-      "store": "shopee",
-      "title": "SSD Kingston NV3 1TB M.2 2280 PCIe 4.0 NVMe",
-      "price": "1.161",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/20xsPmF2Ny?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$90 OFF",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T20:08:37.908Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

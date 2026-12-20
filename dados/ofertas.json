@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "86b8a2b5-8f26-491b-916c-507fcdb4f749",
+      "store": "mercadolivre",
+      "title": "KIT SHAMPOO COND 250ML MÁSC 200G",
+      "price": "117,00",
+      "oldPrice": "363,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_647027-MLA121669239495_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2AFDQSY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuidados com o cabelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T21:54:38.433Z"
+    },
+    {
+      "id": "a3c7bb20-5de7-4740-af9f-7ae6a0a7644e",
+      "store": "amazon",
+      "title": "Headset Gamer Sem Fio HyperX Cloud Jet",
+      "price": "314",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71mPsfrRWQL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXQ8X9GT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T21:54:21.867Z"
+    },
+    {
       "id": "d48908e5-367d-41de-9909-859b0a94df9b",
       "store": "mercadolivre",
       "title": "ÓCULOS SOL QUADRADO MASCULINO",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T22:34:40.373Z"
-    },
-    {
-      "id": "1e2c1103-38f2-433d-8cf1-ada22df72dc2",
-      "store": "mercadolivre",
-      "title": "Soundbar Gamer Caixa De Som Edifier MG250, Bluetooth 5.3 e USB, 5W RMS",
-      "price": "224,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_720712-MLA83227345127_032025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ww89em",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "soundbar",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T22:25:56.130Z"
-    },
-    {
-      "id": "2ebcddc8-6f5b-4c49-8cb7-4d4f7fbae23c",
-      "store": "mercadolivre",
-      "title": "KIT MEIAS TÉRMICAS CANO ALTO",
-      "price": "19,00",
-      "oldPrice": "39,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_786476-MLB115071365395_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wYqzgP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia térmica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T22:19:26.292Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

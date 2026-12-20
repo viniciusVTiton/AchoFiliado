@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e4d1f16c-fde5-4949-ae55-ab05f9e4e6e9",
+      "store": "mercadolivre",
+      "title": "CAMISETA FEMININA DAILY INSIDER",
+      "price": "77,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_750744-MLB86042481235_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/1HWVAN9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T20:07:55.024Z"
+    },
+    {
+      "id": "34a4d59c-1192-421a-b33f-9335b56002be",
+      "store": "mercadolivre",
+      "title": "Filtro de Linha iCLAMPER 5 Tomadas 127/220V 10A",
+      "price": "71,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_936114-MLA118084680490_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2xvUBKh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "filtro de linha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T20:07:50.369Z"
+    },
+    {
       "id": "2344b496-39f7-4a31-99b2-77a0be6f6751",
       "store": "mercadolivre",
       "title": "KIT SUPLEMENTOS TREINO",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T20:39:09.969Z"
-    },
-    {
-      "id": "dd304791-6377-42de-8226-ab10dcca9a94",
-      "store": "shopee",
-      "title": "Colete de Hidratação Ultraleve para Corrida",
-      "price": "69,99",
-      "oldPrice": "137,24",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/4VfDQ1LaAj?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colete de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T20:32:38.315Z"
-    },
-    {
-      "id": "60f6e300-fc24-4c8b-a815-37d7e21cc8c3",
-      "store": "amazon",
-      "title": "Amazon Echo Dot (Geração mais recente)",
-      "price": "519,00",
-      "oldPrice": "619,00",
-      "image": "https://m.media-amazon.com/images/I/71XCcrkp91L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GMKHS5VB?tag=viniachados0a-20",
-      "coupon": "30NOVODOT",
-      "couponInfo": "R$ 100 OFF",
-      "category": "alto-falante inteligente",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T20:23:50.480Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

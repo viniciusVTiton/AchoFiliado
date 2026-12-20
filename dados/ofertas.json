@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "605e7953-f11d-4352-9ea5-f31faf509325",
+      "store": "mercadolivre",
+      "title": "CALÇA JOGGER TACTEL ELASTANO",
+      "price": "60,00",
+      "oldPrice": "112,71",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ThatrH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça jogger",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T18:36:28.525Z"
+    },
+    {
+      "id": "d2803563-92a5-4075-88fc-ba2ad0a0fa3b",
+      "store": "mercadolivre",
+      "title": "Notebook Acer Aspire Go 15 i3 8GB 256GB",
+      "price": "2.899",
+      "oldPrice": "7.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_961013-MLA108328142667_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fGj3ga",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T18:36:18.050Z"
+    },
+    {
       "id": "b68c11d9-70fe-41e5-bb37-630af72f00f2",
       "store": "mercadolivre",
       "title": "CREATINA MONOHIDRATADA 300G",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T18:59:48.266Z"
-    },
-    {
-      "id": "d7137ae3-822d-4c50-8350-2e470fddbfad",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Basike TWS Esportivo",
-      "price": "99,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_657648-MLA119321325791_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ba7nZv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T18:52:18.145Z"
-    },
-    {
-      "id": "204e77a1-516d-4f1d-98d3-25d7788260b4",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN 900G",
-      "price": "78,00",
-      "oldPrice": "179,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_813467-MLA112393792119_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1bhb3GD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento proteico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T18:44:33.908Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

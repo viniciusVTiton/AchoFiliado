@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "31bf777e-dfa8-47ed-a8c5-9a450ebacc67",
+      "store": "mercadolivre",
+      "title": "Notebook ASUS Vivobook Go 15 Windows 11, Rose Pink",
+      "price": "1.739,00",
+      "oldPrice": "3.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662172-MLA111321258724_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/27dFezd",
+      "coupon": "MELIZV",
+      "couponInfo": "R$160 OFF, acima de R$999",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T22:16:09.012Z"
+    },
+    {
+      "id": "c70641c2-fae2-4cac-88a6-fc261b4616d2",
+      "store": "mercadolivre",
+      "title": "IPHONE AIR 512GB",
+      "price": "5.669,00",
+      "oldPrice": "11.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_880392-MLA95398509144_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1kd3tLh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T22:09:53.970Z"
+    },
+    {
       "id": "86b8a2b5-8f26-491b-916c-507fcdb4f749",
       "store": "mercadolivre",
       "title": "KIT SHAMPOO COND 250ML MÁSC 200G",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T22:49:57.501Z"
-    },
-    {
-      "id": "8ebcb8c6-ee51-4950-8c06-1d5bdaf9bcbf",
-      "store": "mercadolivre",
-      "title": "Luminária LED RGB para Monitor",
-      "price": "66,00",
-      "oldPrice": "112,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_840321-MLB106236049219_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1rqnK7C",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "luminária de monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T22:41:11.796Z"
-    },
-    {
-      "id": "6ad993d4-7bc1-48a5-a41d-7b435a7358de",
-      "store": "mercadolivre",
-      "title": "Gel GU Energy Caixa 24 Sachês Baunilha",
-      "price": "223,99",
-      "oldPrice": "409,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_754336-MLA100048537069_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2jZc8jB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de nitrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T22:34:40.373Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

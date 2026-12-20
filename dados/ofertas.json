@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0f55d956-4c3b-4bb6-a994-33a0c30ee7f6",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Sweet Studio Presidente Preta",
+      "price": "425,00",
+      "oldPrice": "980,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_641344-MLA114760089308_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2khgLNA",
+      "coupon": "MELI36",
+      "couponInfo": "R$ 36 OFF",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T15:18:13.002Z"
+    },
+    {
+      "id": "a3595761-a5b5-4458-a36d-d26250974b0f",
+      "store": "mercadolivre",
+      "title": "KIT BRAÉ STAGES NUTRITION",
+      "price": "118,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_984607-MLA99442195502_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ptjtin",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuidados com a pele",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T15:17:41.506Z"
+    },
+    {
       "id": "415faad0-c6d9-4d7e-945e-d96c8554f953",
       "store": "mercadolivre",
       "title": "Furadeira Parafusadeira Bateria Kit WAP BPF 12K3 BLACK",
@@ -3183,39 +3215,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T15:56:42.522Z"
-    },
-    {
-      "id": "0bb6d44f-7329-434b-8de9-ba4f2bb4e231",
-      "store": "mercadolivre",
-      "title": "Smart TV LG 65\" PRO UHD 4K AI",
-      "price": "3.599,00",
-      "oldPrice": "6.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_695281-MLA115403895560_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1kxgRVY",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T15:49:28.136Z"
-    },
-    {
-      "id": "412b88f4-bb7f-47d3-a4e5-d5784595be4e",
-      "store": "mercadolivre",
-      "title": "FONE OUVIDO SAMSUNG BUDS3",
-      "price": "540,00",
-      "oldPrice": "632,28",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_740476-MLB123894979493_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/17Rf2ba",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T15:41:29.740Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

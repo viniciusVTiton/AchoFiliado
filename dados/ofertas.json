@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7e056209-af97-4d8d-927f-b9d9445c5f73",
+      "store": "mercadolivre",
+      "title": "Relógio",
+      "price": "1.786,00",
+      "oldPrice": "2.049,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_762247-MLA124023900643_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2WKVRmv",
+      "coupon": "MELIZV",
+      "couponInfo": "R$160 OFF, acima de R$999",
+      "category": "relógio masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T22:55:41.881Z"
+    },
+    {
       "id": "5209d96d-519b-4dbc-a33b-d5edc61393b2",
       "store": "mercadolivre",
       "title": "Multimídia 7pol 2din MP5 Touch Screen Mirrorlink + Câmera Ré",
@@ -3200,22 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T23:26:56.704Z"
-    },
-    {
-      "id": "3c05dc77-30a9-486e-9adf-8182adbc610e",
-      "store": "mercadolivre",
-      "title": "JAQUETA CORTA VENTO IMPERMEÁVEL UNISSEX",
-      "price": "59,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729058-MLB120093055084_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FXgnyw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jaqueta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T23:20:28.772Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

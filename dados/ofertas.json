@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3667d224-02dd-4428-b45c-5eae86300179",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Ergonomica Arcanis Preta",
+      "price": "391,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_892750-MLA110183247129_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2aPorJc",
+      "coupon": "6LMELI",
+      "couponInfo": "15% OFF · acima de R$249, limitado a R$80",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T12:15:35.544Z"
+    },
+    {
+      "id": "366cf4d3-a481-4d67-98f8-d588a5c756d8",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Esportivo UV400 | SOL NA CARA | corrida",
+      "price": "67,89",
+      "oldPrice": "229,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_828282-MLB108376480387_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2jFMEAw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T12:14:36.910Z"
+    },
+    {
       "id": "dfdaaf58-9a93-4300-966b-475e5bb8e9b2",
       "store": "amazon",
       "title": "iPhone 16e 128 GB",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T12:46:37.716Z"
-    },
-    {
-      "id": "8eb75a9e-440a-40c9-a695-1295462bded4",
-      "store": "mercadolivre",
-      "title": "Bermuda Esportiva Masculina",
-      "price": "28,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_934266-MLB120682952310_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2LSCvn4",
-      "coupon": "MEGADESCONTO",
-      "couponInfo": "18% OFF · limitado a R$500",
-      "category": "bermuda esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T12:38:23.053Z"
-    },
-    {
-      "id": "e985d7c2-67a4-4d61-84ad-7b2ba91eb9f6",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 60\" 4K UHD LED Roku Dolby Audio Wi-Fi",
-      "price": "2.501",
-      "oldPrice": "4.999",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_816901-MLB118627270422_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2DdWS9J",
-      "coupon": "MNIFLI",
-      "couponInfo": "R$220 OFF, acima de R$1599",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T12:31:20.741Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

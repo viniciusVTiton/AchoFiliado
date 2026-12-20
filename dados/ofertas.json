@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c10b6ed0-0b0b-494e-be63-45a798f43338",
+      "store": "mercadolivre",
+      "title": "Kit 3 Meias Lupo Esportiva Compressão",
+      "price": "72,57",
+      "oldPrice": "96,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_754099-MLA111095213395_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/19ZixgM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T21:24:09.497Z"
+    },
+    {
+      "id": "8431ab96-c461-4095-ae28-f351ba54709a",
+      "store": "amazon",
+      "title": "Monitor Gamer Samsung Odyssey G5 27'' 165Hz QHD",
+      "price": "937,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61Jv+Gj6aBL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DWQK1Q8S?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T21:24:06.025Z"
+    },
+    {
       "id": "ae5da2a6-b139-4281-88b2-09c2d8847208",
       "store": "mercadolivre",
       "title": "BETA ALANINA 500G PURA",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T22:04:09.262Z"
-    },
-    {
-      "id": "8e164e96-30cf-4ae0-9dea-05b473bba9f9",
-      "store": "mercadolivre",
-      "title": "TESTO ESSENCIAL - FÓRMULA EXCLUSIVA",
-      "price": "36,00",
-      "oldPrice": "91,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_949131-MLA114764498645_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wLc7du",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "suplemento pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T21:48:54.277Z"
-    },
-    {
-      "id": "8f3a25a6-b10f-4ae2-9257-60f9d6da0e4f",
-      "store": "mercadolivre",
-      "title": "Notebook ASUS ExpertBook P1 P1503CVABR-S70003W 512GB",
-      "price": "4.999",
-      "oldPrice": "6.699,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_829453-MLA115141181976_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2sn5361",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T21:40:09.984Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

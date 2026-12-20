@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b68c11d9-70fe-41e5-bb37-630af72f00f2",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 300G",
+      "price": "42,00",
+      "oldPrice": "85,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_784165-MLA99573178034_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VeqNt1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T18:21:05.297Z"
+    },
+    {
+      "id": "63808814-7f1b-4323-acc6-8e79308502a9",
+      "store": "mercadolivre",
+      "title": "Monitor LG UltraGear OLED 27\" 240Hz QuadHD 2K 27GX704A-B",
+      "price": "3.299",
+      "oldPrice": "4.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_912218-MLA108662731317_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/18mh6pn",
+      "coupon": "AJMELI",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T18:21:01.993Z"
+    },
+    {
       "id": "c4185a5b-203a-4e5c-8edb-9081e6f2c9d7",
       "store": "mercadolivre",
       "title": "VISEIRA FEMININA ESPORTIVA 4F",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T18:44:33.908Z"
-    },
-    {
-      "id": "88dca983-da7e-4485-afd6-0974f45af8d4",
-      "store": "mercadolivre",
-      "title": "Mercusys MC210 Câmera de Segurança Wifi 2K 3MP 360° TP-Link",
-      "price": "93,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_949687-MLA107423093255_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ncbSYQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T18:37:02.302Z"
-    },
-    {
-      "id": "a51e411a-54c9-4eec-8562-708b9e72fdfe",
-      "store": "mercadolivre",
-      "title": "Fone QCY H3 ANC Bluetooth 5.4",
-      "price": "199,00",
-      "oldPrice": "599,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_989110-MLA99554368722_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2hM2Mvn",
-      "coupon": "BKMELI",
-      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T18:21:46.843Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

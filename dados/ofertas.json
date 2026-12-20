@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0e5abdd3-f361-4d35-ac27-36498d9b14b2",
+      "store": "mercadolivre",
+      "title": "Jaqueta Corta Vento Masculina com Capuz",
+      "price": "54,96",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_808867-MLB117020194914_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2XmFKAs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jaqueta corta vento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T20:53:42.932Z"
+    },
+    {
+      "id": "456cfad6-a08c-4dbc-ac85-b49168edb4b9",
+      "store": "shopee",
+      "title": "Bundle Nintendo Switch 2 + Mario Kart World",
+      "price": "3.863",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820m3-mw8vt5wxv6kgc0",
+      "affiliateUrl": "https://s.shopee.com.br/4fyiQRP5yz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T20:53:38.210Z"
+    },
+    {
       "id": "81ca6db1-1f69-4a2a-9788-47a03772762c",
       "store": "mercadolivre",
       "title": "Colete Mochila de Hidratação para Corrida",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T21:24:56.687Z"
-    },
-    {
-      "id": "1dcb944d-789c-4d75-b0dc-748379af566a",
-      "store": "mercadolivre",
-      "title": "GARRAFAS ÁGUA 2L ACADEMIA",
-      "price": "38,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_883694-MLA99598161702_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1FML8c4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "garrafa de água",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T21:18:22.800Z"
-    },
-    {
-      "id": "0c83cf66-697c-454b-b551-71d3b49d8c50",
-      "store": "mercadolivre",
-      "title": "Braço Articulado Suporte Monitor Gamer Pistão a Gás",
-      "price": "89,00",
-      "oldPrice": "139,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_967508-MLA115291492479_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2BU5ptM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte de monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T21:09:37.464Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

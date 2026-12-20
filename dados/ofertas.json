@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "28929860-e06d-4ed4-aaff-bc81ab6d6253",
+      "store": "mercadolivre",
+      "title": "Creatina Turbo Hardcore Monohidratada 300g Black Skull Sabor Laranja",
+      "price": "24,46",
+      "oldPrice": "37,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_868629-MLA118807755264_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ki4PDo",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T00:58:59.069Z"
+    },
+    {
       "id": "cbb7a92c-5825-4625-bb53-62fcec442830",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN ISOLADO 1.8KG",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T11:00:03.203Z"
-    },
-    {
-      "id": "8cb10850-61b0-4a47-ada0-e03f7a2a9f19",
-      "store": "shopee",
-      "title": "Samsung Galaxy S24 Ultra 256GB (Qualidade Excelente)",
-      "price": "3.495,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-824hk-mfl97nxy1urwc1",
-      "affiliateUrl": "https://s.shopee.com.br/70MXCABCsM",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF OFF",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T02:28:30.357Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e10de806-dded-4e96-b43c-e4d6e9ccb591",
+      "store": "mercadolivre",
+      "title": "CAMISETA V-NECK BRANCA FEMININA",
+      "price": "129,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_712611-MLB91202621909_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/192WFgf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T23:42:01.413Z"
+    },
+    {
       "id": "4a5126d8-df87-43f3-a8b1-5d3e9f4df35f",
       "store": "mercadolivre",
       "title": "PASTA AMENDOIM INTEGRAL 1KG",
@@ -3200,22 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T23:57:27.682Z"
-    },
-    {
-      "id": "505fde05-4953-4f71-9027-d2bf07715ddb",
-      "store": "mercadolivre",
-      "title": "Colágeno Tipo II Nutrify 60 Cápsulas",
-      "price": "78,90",
-      "oldPrice": "155,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_612761-MLA99497209022_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/15Y8z4T",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colágeno",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T23:50:58.007Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

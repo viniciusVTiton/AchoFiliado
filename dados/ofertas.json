@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0b6fc343-b11c-43f9-b8d8-933b7cb27db5",
+      "store": "mercadolivre",
+      "title": "SHAKER ACADEMIA 600ML",
+      "price": "19,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1KaUVhG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "shaker",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T17:50:33.011Z"
+    },
+    {
+      "id": "1f62e121-bbe7-49ee-8d57-c942e371dc15",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil (Power Bank) I2GO 10000mAh",
+      "price": "69,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qjRc3c",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T17:50:31.055Z"
+    },
+    {
       "id": "7c27303a-9834-4b3e-84db-3559c13fceb2",
       "store": "mercadolivre",
       "title": "MOCHILA UNISSEX IMPERMEÁVEL 42L",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T18:06:32.665Z"
-    },
-    {
-      "id": "dfab4ff8-48d7-45b2-a975-4f73f76d0ef0",
-      "store": "mercadolivre",
-      "title": "CAMISETA FEMININA DRY FIT UV50",
-      "price": "36,00",
-      "oldPrice": "74,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_689707-MLB114545781500_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Btkybz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta feminina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T17:58:48.912Z"
-    },
-    {
-      "id": "98a3e5af-0eb0-4e1e-b97e-9182549c4668",
-      "store": "mercadolivre",
-      "title": "Carregador de Bateria 12V 300A CF5 Trafotron",
-      "price": "53,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_881027-MLB122050372718_122026-O-carregador-de-bateria-12v-ate-300amperes-cf5-sem-juros.jpg",
-      "affiliateUrl": "https://meli.la/1Mspe4o",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "carregador de bateria",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T17:51:23.133Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

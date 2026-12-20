@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4fc73436-18b5-4cef-80ab-f0ee2ac8bceb",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 5 5500 6-Core 3.6GHz",
+      "price": "562,00",
+      "oldPrice": "1.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1q9zP8d",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T14:17:11.347Z"
+    },
+    {
+      "id": "576d52ac-c581-4ec5-839f-825e35f50b93",
+      "store": "mercadolivre",
+      "title": "CUECAS REEBOK MASCULINO 10 UNIDADES",
+      "price": "78,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1vnQ2NK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cueca box",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T14:16:42.273Z"
+    },
+    {
       "id": "d21609c7-aa95-4517-85dc-1684ea3df272",
       "store": "mercadolivre",
       "title": "Câmera Lâmpada de Segurança WiFi com Visão Noturna Full HD",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T14:55:40.570Z"
-    },
-    {
-      "id": "ce929753-841f-4b52-b932-7a62941269d3",
-      "store": "amazon",
-      "title": "Amazon Echo Dot (Geração mais recente) Smart speaker Desenvolvido para Alexa+",
-      "price": "549,00",
-      "oldPrice": "819,00",
-      "image": "https://m.media-amazon.com/images/I/71++9IxGn3L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GMKBR3QH?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som inteligente",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T14:48:38.457Z"
-    },
-    {
-      "id": "73d0d9c8-4d15-4c9c-90d9-b6d62398549d",
-      "store": "mercadolivre",
-      "title": "KIT 4 SHORTS 2 EM 1 MASCULINO",
-      "price": "68,00",
-      "oldPrice": "142,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_672744-MLB115355430726_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/33JBfWK",
-      "coupon": "CUPOMDEHOJE",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "short de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T14:40:26.555Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "151d7dc0-ff1e-496a-bfbe-d985a3ec7af3",
+      "store": "mercadolivre",
+      "title": "CASACO PROTEÇÃO SOLAR 50",
+      "price": "32,00",
+      "oldPrice": "62,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_735024-MLB121143871123_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Ys4vin",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "casaco de proteção solar",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T19:06:53.266Z"
+    },
+    {
+      "id": "3baff9bc-ffa8-4f09-9df1-3c4451958b05",
+      "store": "mercadolivre",
+      "title": "Mochila God Talent Notebook 40l",
+      "price": "37,00",
+      "oldPrice": "60,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_607057-MLB105263866913_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1e3NPks",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T19:06:49.885Z"
+    },
+    {
       "id": "aed4c1b7-3376-4b98-8dd4-3719ce2df4fd",
       "store": "mercadolivre",
       "title": "Tênis adidas Boost Run Corrida",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T19:38:06.494Z"
-    },
-    {
-      "id": "6780fc41-65da-4b99-9b3b-2b0dedb7342c",
-      "store": "mercadolivre",
-      "title": "MACAQUINHO FITNESS ALÇAS LARGAS FEMININO",
-      "price": "64,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919011-MLB112817030094_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2be7f8M",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "macaquinho fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T19:30:54.215Z"
-    },
-    {
-      "id": "44324f47-c230-45d4-bf4b-cc81b133de3f",
-      "store": "shopee",
-      "title": "Película de Vidro para Nintendo Switch 2 + Grips de Analógico",
-      "price": "15,99",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-81zu2-mmum49y9jpc56c",
-      "affiliateUrl": "https://s.shopee.com.br/4B2MwcAtwi",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "película de vidro",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T19:22:48.840Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

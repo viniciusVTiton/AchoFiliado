@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f770e9fb-6818-4f03-a5b6-1e147089e339",
+      "store": "amazon",
+      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
+      "price": "180",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51M7d9MEIBL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GJSWSMFN?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T16:19:11.711Z"
+    },
+    {
+      "id": "3080b08b-765c-4f69-977b-bdacbe693e07",
+      "store": "mercadolivre",
+      "title": "EAU DE TOILETTE MASCULINO 100ML",
+      "price": "445,00",
+      "oldPrice": "689,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_701089-MLA80335254291_102024-P.jpg",
+      "affiliateUrl": "https://meli.la/2Eq3ADe",
+      "coupon": "MELIIO",
+      "couponInfo": "15% OFF · acima de R$200, limitado a R$80",
+      "category": "perfume masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T16:18:44.034Z"
+    },
+    {
       "id": "4862480d-d34b-4f22-9bb4-89d13f547f43",
       "store": "mercadolivre",
       "title": "Mesa Gamer Industrial 150cm Preto",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T16:42:30.105Z"
-    },
-    {
-      "id": "4f545d70-8c69-4e25-8287-6626c7a9226b",
-      "store": "mercadolivre",
-      "title": "Smart TV Philco 58\" 4K UHD Roku",
-      "price": "2.367",
-      "oldPrice": "3.999",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_668507-MLA108744768802_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1tAv536",
-      "coupon": "MELIAF",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T16:35:15.645Z"
-    },
-    {
-      "id": "2b8d96cb-d9d2-4484-8de5-5a863258bef9",
-      "store": "mercadolivre",
-      "title": "JAQUETA PUFFER IMPERMEÁVEL INVERNO",
-      "price": "61,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_988027-MLB112888122117_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1nHCk9b",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jaqueta puffer",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T16:27:16.223Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

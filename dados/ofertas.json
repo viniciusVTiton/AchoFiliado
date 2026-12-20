@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "09e3eb88-a390-4a12-a450-20d55b7627e9",
+      "store": "amazon",
+      "title": "Resident Evil Village: Gold Edition PS5",
+      "price": "109",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61UmOMpv7SL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BLVY24Z3?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T12:46:04.915Z"
+    },
+    {
+      "id": "dee152b6-1e0c-4e3c-a477-13f7fc855121",
+      "store": "mercadolivre",
+      "title": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
+      "price": "77,33",
+      "oldPrice": "179,84",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_960337-MLA111724818522_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2YHzMGj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T12:45:06.601Z"
+    },
+    {
       "id": "542e3c17-6a55-4b5c-9495-84d202627fb9",
       "store": "shopee",
       "title": "Memória Kingston Fury 16GB DDR4 3200MHz",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T13:17:08.549Z"
-    },
-    {
-      "id": "df67cd7e-3ccb-4fb1-adcb-ee1daa73b391",
-      "store": "mercadolivre",
-      "title": "GARMIN 70",
-      "price": "1.368,00",
-      "oldPrice": "1.797,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_661447-MLA116863655352_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Deba1Y",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "relógio esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T13:08:52.020Z"
-    },
-    {
-      "id": "7391d6ef-25e4-4b13-b8e2-97f5bc2699c0",
-      "store": "mercadolivre",
-      "title": "Nintendo Switch Console OLED 64GB Super Mario Bros Wonder",
-      "price": "1.633",
-      "oldPrice": "2.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928841-MLA93525033946_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1gwXvMv",
-      "coupon": "MNIFLI",
-      "couponInfo": "R$220 OFF, acima de R$1599",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T13:01:53.133Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0ef38252-a44b-4d00-9a4b-d125d77f5e14",
+      "store": "mercadolivre",
+      "title": "Webcam Full HD 1080p",
+      "price": "33,00",
+      "oldPrice": "35,24",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_900916-MLA121722214134_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CLE1k4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "webcam",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T15:33:26.944Z"
+    },
+    {
+      "id": "6e09991d-a306-4210-a0d8-181965d24a6d",
+      "store": "mercadolivre",
+      "title": "RELÓGIO MASCULINO AÇO 8145",
+      "price": "58,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_669104-MLB97496791783_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1k4Ri2V",
+      "coupon": "ECONOMIZEI",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "relógio masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T15:32:59.767Z"
+    },
+    {
       "id": "0f55d956-4c3b-4bb6-a994-33a0c30ee7f6",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Sweet Studio Presidente Preta",
@@ -3183,38 +3215,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T16:11:59.469Z"
-    },
-    {
-      "id": "10a31d5f-2d57-47e8-b4fd-c61d80479c83",
-      "store": "mercadolivre",
-      "title": "Controle Sem Fio Xbox 25 Anos Edição Especial Verde",
-      "price": "669,00",
-      "oldPrice": "999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_887130-MLA119479915223_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DjnJrx",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T16:04:43.758Z"
-    },
-    {
-      "id": "082c2f65-3d09-4057-a148-d09c4ac1af9b",
-      "store": "mercadolivre",
-      "title": "Whey Protein Concentrado Dark Lab 900g",
-      "price": "139,90",
-      "oldPrice": "379,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_999255-MLA119411941774_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2WxSgMQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento proteico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T15:56:42.522Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

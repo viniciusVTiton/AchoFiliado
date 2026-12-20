@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4a21ac28-a545-412b-9b40-78e05de6ef33",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A27 128GB 6GB",
+      "price": "1.125,00",
+      "oldPrice": "2.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1szLDWS",
+      "coupon": "MELIZV",
+      "couponInfo": "R$160 OFF, acima de R$999",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T22:31:24.664Z"
+    },
+    {
+      "id": "7d035efb-c2ae-4c20-93fd-aa318e975b6c",
+      "store": "mercadolivre",
+      "title": "Garmin 55",
+      "price": "879,00",
+      "oldPrice": "1.229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_857296-MLA99493092344_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2UTvhzm",
+      "coupon": "MELIZV",
+      "couponInfo": "R$160 OFF, acima de R$999",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T22:25:11.276Z"
+    },
+    {
       "id": "31bf777e-dfa8-47ed-a8c5-9a450ebacc67",
       "store": "mercadolivre",
       "title": "Notebook ASUS Vivobook Go 15 Windows 11, Rose Pink",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T23:05:13.691Z"
-    },
-    {
-      "id": "8688b9e3-037a-43ec-b26a-8143e8701688",
-      "store": "mercadolivre",
-      "title": "Smartphone Samsung Galaxy A37 5G 128GB",
-      "price": "1.185,00",
-      "oldPrice": "3.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_882194-MLA109667569006_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1KPxhuA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T22:56:25.791Z"
-    },
-    {
-      "id": "a2815ff0-c855-4b4c-b782-d15890755bb8",
-      "store": "mercadolivre",
-      "title": "Suplemento em pó Dobro Hidra Eletrolitos Caixa com 10 sabor Frutas vermelhas x 70g",
-      "price": "51,30",
-      "oldPrice": "69,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_719691-MLA118797745105_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/129CGvA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T22:49:57.501Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

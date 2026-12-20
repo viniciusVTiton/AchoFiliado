@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "46d72641-6108-4dc5-9624-27c17ea80991",
+      "store": "mercadolivre",
+      "title": "Monitor Samsung Odyssey G5 32\" Curvo 165Hz",
+      "price": "1.120,00",
+      "oldPrice": "2.395,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_820202-MLB92847644609_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/18FBqd7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T13:01:08.449Z"
+    },
+    {
+      "id": "c5c463eb-6844-49ef-a9d3-a752a89a1e52",
+      "store": "mercadolivre",
+      "title": "Suplemento em pó Darkness Pré Treino Évora sabor Bloody Berry x 300g",
+      "price": "74,01",
+      "oldPrice": "149,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997641-MLA99524622768_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1hf8mhv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T13:00:22.276Z"
+    },
+    {
       "id": "09e3eb88-a390-4a12-a450-20d55b7627e9",
       "store": "amazon",
       "title": "Resident Evil Village: Gold Edition PS5",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T13:32:23.950Z"
-    },
-    {
-      "id": "efe3b8b8-e19a-4f11-a5f9-305de299c5d7",
-      "store": "mercadolivre",
-      "title": "CONJUNTO ACADEMIA FEMININO TOP E SHORT",
-      "price": "49,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_699252-MLB104697307394_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1cAj337",
-      "coupon": "QUEROOFF",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "kit de roupa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T13:24:09.630Z"
-    },
-    {
-      "id": "ffec4ee0-0bab-4e69-9196-6aa8d0008679",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A27 5G 128GB 6GB Azul",
-      "price": "1.178,00",
-      "oldPrice": "2.399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1szLDWS",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T13:17:08.549Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

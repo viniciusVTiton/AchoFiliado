@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c4185a5b-203a-4e5c-8edb-9081e6f2c9d7",
+      "store": "mercadolivre",
+      "title": "VISEIRA FEMININA ESPORTIVA 4F",
+      "price": "21,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_817154-MLA95837317007_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2HANKLt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "viseira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T18:05:50.730Z"
+    },
+    {
+      "id": "964f4865-5429-486e-a322-6a84b9d6b8ce",
+      "store": "mercadolivre",
+      "title": "Controle Dualsense Ed. Limitada Wolverine",
+      "price": "465",
+      "oldPrice": "599,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_724499-MLA118153311134_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TV8twc",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T18:05:49.009Z"
+    },
+    {
       "id": "0b6fc343-b11c-43f9-b8d8-933b7cb27db5",
       "store": "mercadolivre",
       "title": "SHAKER ACADEMIA 600ML",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T18:21:46.843Z"
-    },
-    {
-      "id": "b6f9072a-6205-4365-a73c-da85403364af",
-      "store": "mercadolivre",
-      "title": "CAMISETA MASCULINA LIGHT",
-      "price": "69,00",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_779849-MLB89746747076_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/2MZ2QaX",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T18:14:05.915Z"
-    },
-    {
-      "id": "2d3bb12c-e7ff-456e-ae7a-1dddd4a09e21",
-      "store": "shopee",
-      "title": "Memória RAM Kingston HyperX FURY DDR4 8GB 3200MHz 288pin",
-      "price": "446,00",
-      "oldPrice": "574,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/60U12kGH6P?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$30 OFF",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T18:06:32.665Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

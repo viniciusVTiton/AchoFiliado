@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "35d3fcb8-1eab-415b-b88b-086077cd3723",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Presidente Ergonômica",
+      "price": "299,00",
+      "oldPrice": "1.299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_714902-MLB112366035812_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1sD9cCg",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira para escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T11:30:20.820Z"
+    },
+    {
+      "id": "c96de55e-a59b-4a83-bd84-3c4d42607528",
+      "store": "mercadolivre",
+      "title": "PRÉ-TREINO TERMOGÊNICO 300G MELANCIA",
+      "price": "44,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_874204-MLA99607101834_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/29RDhJs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T11:28:49.184Z"
+    },
+    {
       "id": "60f32b02-29f4-4dc9-8840-9d0f40d39ee8",
       "store": "amazon",
       "title": "Apple iPhone 15 128 GB",
@@ -3184,39 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T12:00:49.566Z"
-    },
-    {
-      "id": "69f91af2-3e8e-4b2d-a9e8-1f82f42ada09",
-      "store": "mercadolivre",
-      "title": "SMARTWATCH AMOLED SAMSUNG",
-      "price": "152,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997127-MLA122479724985_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/135LLT1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartband",
-      "groups": [
-        "Tecnologia",
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T11:52:34.461Z"
-    },
-    {
-      "id": "92d301d2-451c-4c4e-af78-3f36593313a4",
-      "store": "mercadolivre",
-      "title": "Kit 6 Pares Meias Wilson Cano Médio Masculino Adulto 38-43",
-      "price": "30,20",
-      "oldPrice": "60,18",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_846695-MLB83338551319_032025-P.jpg",
-      "affiliateUrl": "https://meli.la/1U2QmtA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T11:37:20.637Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

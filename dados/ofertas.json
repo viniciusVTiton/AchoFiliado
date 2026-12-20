@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5209d96d-519b-4dbc-a33b-d5edc61393b2",
+      "store": "mercadolivre",
+      "title": "Multimídia 7pol 2din MP5 Touch Screen Mirrorlink + Câmera Ré",
+      "price": "183,00",
+      "oldPrice": "358,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601473-MLB121082436512_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/12Y2Afp",
+      "coupon": "MELIZN",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "multimídia automotiva",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T22:46:42.209Z"
+    },
+    {
+      "id": "3b552aed-f101-4e44-931f-b0a34f521694",
+      "store": "mercadolivre",
+      "title": "Mochila de Hidratação Hurley 8L",
+      "price": "172,00",
+      "oldPrice": "599,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_967584-MLU74181384913_012024-P.jpg",
+      "affiliateUrl": "https://meli.la/2NHzn5u",
+      "coupon": "MELIZN",
+      "couponInfo": "R$20 OFF, acima de R$119",
+      "category": "colete de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T22:40:25.397Z"
+    },
+    {
       "id": "4a21ac28-a545-412b-9b40-78e05de6ef33",
       "store": "mercadolivre",
       "title": "Samsung Galaxy A27 128GB 6GB",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T23:20:28.772Z"
-    },
-    {
-      "id": "530c19ec-3e80-475f-b4c0-4ed0fedbc02a",
-      "store": "amazon",
-      "title": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
-      "price": "277,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/619T-Fp+EkL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CNKVYLF5?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T23:11:40.750Z"
-    },
-    {
-      "id": "99a3c321-8159-453d-9187-b5d4a1f25f2d",
-      "store": "mercadolivre",
-      "title": "Legging Feminina Cós Alto 3 Unidades",
-      "price": "41,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_883331-MLB83550069065_042025-P.jpg",
-      "affiliateUrl": "https://meli.la/24xEfh6",
-      "coupon": "ECONOMIZE",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T23:05:13.691Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

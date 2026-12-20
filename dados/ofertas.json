@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7c27303a-9834-4b3e-84db-3559c13fceb2",
+      "store": "mercadolivre",
+      "title": "MOCHILA UNISSEX IMPERMEÁVEL 42L",
+      "price": "65,00",
+      "oldPrice": "216,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SkEr2x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T17:35:30.663Z"
+    },
+    {
+      "id": "6624f1b6-ebef-455a-8cb9-44fbfea9543e",
+      "store": "amazon",
+      "title": "Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico - Destro - Branco",
+      "price": "249,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61PVOQYcvmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B098JK6G5N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T17:35:15.279Z"
+    },
+    {
       "id": "bae78929-54e4-439d-9181-4523db49528e",
       "store": "mercadolivre",
       "title": "Kit 4 Camisetas e 4 Shorts Dry Fit Masculino | 8 PEÇAS | treino",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T17:51:23.133Z"
-    },
-    {
-      "id": "e737c614-4843-4c3f-ae2c-06746137ea70",
-      "store": "mercadolivre",
-      "title": "Barra Whey 40g Dulce de Leche",
-      "price": "64,00",
-      "oldPrice": "105,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_737508-MLB120461463108_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2nD3PBq",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento proteico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T17:43:32.135Z"
-    },
-    {
-      "id": "8917c9ae-cc8c-460a-9863-4dc5d5d49481",
-      "store": "amazon",
-      "title": "Monitor LG UltraGear Smart OLED Curvo 34” QHD 2K 240Hz 0,03ms HDR400 34GX90SA",
-      "price": "5.629",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61HPHNmk9GL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GVVY2YYK?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T17:36:00.359Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

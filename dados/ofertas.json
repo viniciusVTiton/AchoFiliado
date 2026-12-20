@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8a5284ef-b19d-4fe0-a443-2d1597fda5f5",
+      "store": "amazon",
+      "title": "Headset sem fio PlayStation PULSE Elite",
+      "price": "749,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61n09I4s-YL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CXK8LVM7?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido para capacete",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T16:34:13.651Z"
+    },
+    {
+      "id": "429ba11a-e570-4c84-b518-e5de0c2feeac",
+      "store": "mercadolivre",
+      "title": "COLÁGENO HIDROLISADO 4X VERISOL",
+      "price": "258,00",
+      "oldPrice": "522,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_916544-MLA111617450156_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Ck2QEa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colágeno",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T16:34:02.180Z"
+    },
+    {
       "id": "f770e9fb-6818-4f03-a5b6-1e147089e339",
       "store": "amazon",
       "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T16:57:46.233Z"
-    },
-    {
-      "id": "82613d73-0194-493f-bb6b-4e81d7553510",
-      "store": "shopee",
-      "title": "Monitor Gamer TCL 25\" QD-Mini LED 300Hz 1ms",
-      "price": "1.176,00",
-      "oldPrice": "2.090,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/9V3t7xEh6q?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$ 100 (4,8%) OFF",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T16:50:31.554Z"
-    },
-    {
-      "id": "ece488ba-3248-4367-b155-44fa4f145c1a",
-      "store": "mercadolivre",
-      "title": "Cinta Cardíaca Xoss X2 Pro | XOSS | Bluetooth e ANT+",
-      "price": "199,99",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_783553-MLA121466930915_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1e8vD7Q",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cinta cardíaca",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T16:42:30.105Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

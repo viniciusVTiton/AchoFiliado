@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4862480d-d34b-4f22-9bb4-89d13f547f43",
+      "store": "mercadolivre",
+      "title": "Mesa Gamer Industrial 150cm Preto",
+      "price": "270",
+      "oldPrice": "299,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TxwiLz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T16:03:59.418Z"
+    },
+    {
+      "id": "c533802c-ddab-46e1-8f95-db60f67233d5",
+      "store": "mercadolivre",
+      "title": "ÓCULOS ESPORTIVO CICLISMO UV400",
+      "price": "79,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_625966-MLB121577793296_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1DfJdwN",
+      "coupon": "FORTUNAVERAO20",
+      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T16:03:29.341Z"
+    },
+    {
       "id": "f368f3d7-7c12-4cdf-bec3-17204ede2fcf",
       "store": "mercadolivre",
       "title": "Smartwatch Aurafit G12 Preto",
@@ -2514,22 +2546,6 @@
       "addedAt": "2026-12-17T22:04:09.262Z"
     },
     {
-      "id": "4862480d-d34b-4f22-9bb4-89d13f547f43",
-      "store": "mercadolivre",
-      "title": "Mesa Gamer Industrial 150cm Estrutura Aço para PC",
-      "price": "299",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1TxwiLz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T21:55:25.365Z"
-    },
-    {
       "id": "8e164e96-30cf-4ae0-9dea-05b473bba9f9",
       "store": "mercadolivre",
       "title": "TESTO ESSENCIAL - FÓRMULA EXCLUSIVA",
@@ -3200,22 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T16:27:16.223Z"
-    },
-    {
-      "id": "d96465e9-20c4-4646-9ef4-12924f6d283e",
-      "store": "mercadolivre",
-      "title": "Smartwatch Samsung Galaxy Watch 8 40mm",
-      "price": "937,00",
-      "oldPrice": "1.507,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_948561-MLA99497292352_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1HHz9Z7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T16:19:59.401Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

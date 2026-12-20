@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "493ebc1e-8006-418c-9c6a-4591834d3786",
+      "store": "mercadolivre",
+      "title": "Kit Magnésio Quelato Treonato e Dimalato 360 Cápsulas",
+      "price": "78,00",
+      "oldPrice": "200,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_926871-MLB92248900836_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2zpUmmm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de magnésio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T19:37:26.591Z"
+    },
+    {
+      "id": "919fb30f-972a-4d59-b632-b3f6e3701362",
+      "store": "mercadolivre",
+      "title": "Monitor LG Ultrawide Curvo 144Hz 2K WQHD",
+      "price": "1.659",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_722306-MLB121741268805_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1k2AaRZ",
+      "coupon": "AJMELI",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T19:37:22.791Z"
+    },
+    {
       "id": "c0056ff8-a04d-4a2c-9e60-16e4962eea78",
       "store": "mercadolivre",
       "title": "VITAMINA B12 100G 120UN",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T20:08:37.908Z"
-    },
-    {
-      "id": "f55c820e-b7c8-4fa4-bc60-80084d310a6f",
-      "store": "mercadolivre",
-      "title": "MOCHILA ESPORTIVA UNISSEX",
-      "price": "64,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_787758-MLB77290183631_062024-P.jpg",
-      "affiliateUrl": "https://meli.la/24aEk5W",
-      "coupon": "",
-      "couponInfo": "25% OFF",
-      "category": "mochila esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T20:01:22.794Z"
-    },
-    {
-      "id": "b6276da9-02fe-4dd6-b1be-b4c2851a61f0",
-      "store": "amazon",
-      "title": "Echo Dot 5ª Geração",
-      "price": "389",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61evEYmxBZL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09B8VGCR8?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart speaker",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T19:53:18.159Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

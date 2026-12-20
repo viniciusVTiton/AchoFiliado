@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "86115603-0e12-4619-a0fe-19c03e391722",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED",
+      "price": "305",
+      "oldPrice": "449,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639844-MLA108660253190_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2exiaov",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T14:47:42.277Z"
+    },
+    {
+      "id": "dfc3f6db-5da4-403e-a646-9ba7ac6bc060",
+      "store": "mercadolivre",
+      "title": "Bermuda Modeladora Trifil",
+      "price": "39,99",
+      "oldPrice": "78,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632170-MLB88023879334_072025-P.jpg",
+      "affiliateUrl": "https://meli.la/2PtgVtf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda modeladora",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T14:47:11.966Z"
+    },
+    {
       "id": "75cc9df4-ebf5-4fe8-829d-8e848c89b0d8",
       "store": "amazon",
       "title": "Kit Limpa-Telas Flash Limp, 120ml",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T15:26:11.451Z"
-    },
-    {
-      "id": "a2216eb6-5c42-4277-a7d3-ba22c8928004",
-      "store": "mercadolivre",
-      "title": "Base de Carregamento para Dualsense - PS5",
-      "price": "145,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_705810-MLB120544116842_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1fa9SYm",
-      "coupon": "MELI12",
-      "couponInfo": "12% OFF",
-      "category": "acessório para ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T15:18:58.972Z"
-    },
-    {
-      "id": "76b72ec7-0860-4d8b-b30c-72fdac6bd44a",
-      "store": "mercadolivre",
-      "title": "Kit Mass Hipercalórico + Bcaa + Creatina + Glutamina + Copo",
-      "price": "81,69",
-      "oldPrice": "209,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_704852-MLB98084319167_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2LyxFVq",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de suplementos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T15:10:57.287Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

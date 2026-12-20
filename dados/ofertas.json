@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "dfdaaf58-9a93-4300-966b-475e5bb8e9b2",
+      "store": "amazon",
+      "title": "iPhone 16e 128 GB",
+      "price": "3.035",
+      "oldPrice": "5.799",
+      "image": "https://m.media-amazon.com/images/I/41Zguc9CziL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXR6MKR8?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T12:00:33.503Z"
+    },
+    {
+      "id": "b2c634b4-51c2-4a37-b26e-95d85e3fb8bd",
+      "store": "mercadolivre",
+      "title": "Tênis Fila KR7 Pro Speed Tech Feminino",
+      "price": "299,00",
+      "oldPrice": "698,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_767731-MLA115877011522_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/31wS9kG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T11:59:21.685Z"
+    },
+    {
       "id": "f397b2d5-e19a-48be-98a5-7487fef91cad",
       "store": "amazon",
       "title": "Controle com fio HyperX Clutch Gladiate - Xbox e PC",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T12:31:20.741Z"
-    },
-    {
-      "id": "5f3b9da9-f476-4f2d-bf0c-59b1ca81a7aa",
-      "store": "mercadolivre",
-      "title": "APARADOR BARBEADOR ELÉTRICO 8 EM 1",
-      "price": "110,00",
-      "oldPrice": "257,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_993893-MLA123822942053_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2GUU3WZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barbeador elétrico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T12:23:06.304Z"
-    },
-    {
-      "id": "028dcb0d-db87-4dd7-9762-43ba824f9eee",
-      "store": "mercadolivre",
-      "title": "Notebook Acer Aspire Go 15\" Intel Core i5 8GB 256GB SSD",
-      "price": "2.779",
-      "oldPrice": "7.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742870-MLA117084431609_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2XTjVBz",
-      "coupon": "MNIFLI",
-      "couponInfo": "R$220 OFF, acima de R$1.599",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T12:16:05.369Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

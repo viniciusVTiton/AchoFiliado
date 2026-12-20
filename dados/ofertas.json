@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "562dc6c3-7666-44b3-adf0-8e8676a5aba1",
+      "store": "shopee",
+      "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB Recarregável",
+      "price": "170,00",
+      "oldPrice": "294,00",
+      "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lv8hooc3w80k54",
+      "affiliateUrl": "https://s.shopee.com.br/AAJdaqm56i?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T00:05:42.294Z"
+    },
+    {
+      "id": "0ca3b5f3-87a6-4aaf-939c-85bf6d144ad6",
+      "store": "mercadolivre",
+      "title": "JAQUETA MASCULINA IMPERMEÁVEL PUFFER",
+      "price": "34,00",
+      "oldPrice": "140,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_619022-MLB114367579395_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2PW6dBP",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jaqueta puffer",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-19T23:57:58.736Z"
+    },
+    {
       "id": "c65a7651-1cc3-40b9-8c29-d1f3b13a7265",
       "store": "mercadolivre",
       "title": "Cadeira Gamer Nitro Ergonômica Preto",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T01:42:42.648Z"
-    },
-    {
-      "id": "eb9022a6-27fe-446f-a2f4-8c2f32d363e9",
-      "store": "mercadolivre",
-      "title": "Carregador Portátil Turbo 45W 20000mAh",
-      "price": "151,00",
-      "oldPrice": "239,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_997243-MLA115313348656_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2FKHpWV",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador portátil",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T01:12:27.961Z"
-    },
-    {
-      "id": "7722fe9f-bf98-4326-b535-86a51bde90c0",
-      "store": "mercadolivre",
-      "title": "SSD Kingston NV3 1TB M.2 2280 NVMe",
-      "price": "979,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_930129-MLU78451929490_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2KGVTtT",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T00:57:10.981Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

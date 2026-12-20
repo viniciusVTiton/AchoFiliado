@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "841a6886-f368-4162-869e-d2d9b55578ce",
+      "store": "mercadolivre",
+      "title": "Carregador Fonte Apple iPhone iPad Turbo Original USB-C 20W",
+      "price": "75,00",
+      "oldPrice": "247,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_999423-MLB116618944515_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qrc7AK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T16:49:30.763Z"
+    },
+    {
+      "id": "17570917-0417-4eb0-8fdc-d594a9617c86",
+      "store": "mercadolivre",
+      "title": "BICICLETA ERGOMÉTRICA 8KG",
+      "price": "477,00",
+      "oldPrice": "1.149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601546-MLA114016263588_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vPbu4w",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bicicleta ergométrica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T16:49:15.818Z"
+    },
+    {
       "id": "8a5284ef-b19d-4fe0-a443-2d1597fda5f5",
       "store": "amazon",
       "title": "Headset sem fio PlayStation PULSE Elite",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T17:13:02.466Z"
-    },
-    {
-      "id": "3c066b08-c741-4545-b161-2adba0e811e6",
-      "store": "shopee",
-      "title": "Cadeira Escritório Ergonômica com Apoio Lombar e Cabeça Mesh",
-      "price": "360",
-      "oldPrice": "1.202",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/7AfyMiNiZR?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T17:05:45.381Z"
-    },
-    {
-      "id": "f9ff88a4-ce0f-442b-a061-446db6d88dc8",
-      "store": "shopee",
-      "title": "Blusa Regata Colete com Ziper e Gola Alta Poliamida Pilates Corrida Treino",
-      "price": "49,97",
-      "oldPrice": "138,81",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6fjhlFMEoR?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T16:57:46.233Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

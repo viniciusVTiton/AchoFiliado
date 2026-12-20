@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f397b2d5-e19a-48be-98a5-7487fef91cad",
+      "store": "amazon",
+      "title": "Controle com fio HyperX Clutch Gladiate - Xbox e PC",
+      "price": "277",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71fe27WuCmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BWSRLXXC?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T11:45:33.115Z"
+    },
+    {
+      "id": "d5867304-3e46-486a-9b3d-856ae90d7406",
+      "store": "mercadolivre",
+      "title": "CONJUNTO FITNESS LEGGING FEMININO ZERO TRANSP",
+      "price": "84,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_960614-MLB124138445647_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2pDnpxw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T11:44:06.345Z"
+    },
+    {
       "id": "35d3fcb8-1eab-415b-b88b-086077cd3723",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Presidente Ergonômica",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T12:16:05.369Z"
-    },
-    {
-      "id": "29c68f6b-9337-4552-bcb9-b48fb0024c10",
-      "store": "mercadolivre",
-      "title": "Tênis Fila Racer Speedrocker Masculino",
-      "price": "595,90",
-      "oldPrice": "849,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_985140-MLB116315241720_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1CiWY4Y",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T12:07:52.970Z"
-    },
-    {
-      "id": "48dac5a8-cd48-42af-8590-d70fca4cb805",
-      "store": "amazon",
-      "title": "Microfone Gamer JBL Quantum Stream",
-      "price": "378,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51XGw8M9gqL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09TFTSJ6Q?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "microfone gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T12:00:49.566Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d678c75a-2bcc-490d-a0d5-669a6831a71c",
+      "store": "mercadolivre",
+      "title": "Mouse Acer Sem Fio Amr100 Compacto",
+      "price": "29,00",
+      "oldPrice": "80,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_628128-MLA95671230060_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1yEJcxz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T02:46:48.369Z"
+    },
+    {
       "id": "28929860-e06d-4ed4-aaff-bc81ab6d6253",
       "store": "mercadolivre",
       "title": "Creatina Turbo Hardcore Monohidratada 300g Black Skull Sabor Laranja",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T11:15:19.372Z"
-    },
-    {
-      "id": "82aa6cd9-4796-420c-b697-34a612245fd5",
-      "store": "shopee",
-      "title": "Monitor Gamer Curvo AOC AGON QUAD 32\" 180Hz 0,5ms",
-      "price": "951,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-821fo-mgmdxg357zew17",
-      "affiliateUrl": "https://s.shopee.com.br/5VXjyXPnJL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T11:00:03.203Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

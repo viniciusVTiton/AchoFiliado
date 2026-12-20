@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "cbb7a92c-5825-4625-bb53-62fcec442830",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN ISOLADO 1.8KG",
+      "price": "155,00",
+      "oldPrice": "332,32",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_616848-MLA99999748475_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2NhQ8jJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T00:43:43.743Z"
+    },
+    {
       "id": "c85b3b21-927e-48af-a890-089b7ec16fa6",
       "store": "mercadolivre",
       "title": "MOLETOM MASCULINO ADIDAS",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T02:28:30.357Z"
-    },
-    {
-      "id": "86bacffc-688f-4485-9211-bf767de89f20",
-      "store": "mercadolivre",
-      "title": "Cadeira De Escritório Ergonômica G500 Suporte Lombar Cabeça Cinza Malha",
-      "price": "529,00",
-      "oldPrice": "705,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/17mf5cJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T02:13:18.044Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

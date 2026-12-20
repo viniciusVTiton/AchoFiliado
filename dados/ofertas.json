@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "81ca6db1-1f69-4a2a-9788-47a03772762c",
+      "store": "mercadolivre",
+      "title": "Colete Mochila de Hidratação para Corrida",
+      "price": "54,97",
+      "oldPrice": "74,89",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601226-MLB110954629377_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2kfQy9B",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colete de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T20:38:25.309Z"
+    },
+    {
+      "id": "1a79148a-07cb-4d5f-b821-d4eb275fed5c",
+      "store": "amazon",
+      "title": "Basike Caixa de Som Estéreo Sem Fio, Boombox 200W, Bluetooth, Azul",
+      "price": "515,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71yN6rbW4KL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H6FV1YLF?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "5% OFF",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T20:38:19.640Z"
+    },
+    {
       "id": "a980992c-625e-44bd-96cf-6de9888d03de",
       "store": "mercadolivre",
       "title": "Macaquinho Fitness Poliamida Feminino",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T21:09:37.464Z"
-    },
-    {
-      "id": "410f46cb-a320-4678-992e-437924f97673",
-      "store": "mercadolivre",
-      "title": "Moletom Feminino Com Capuz",
-      "price": "199,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_859509-MLB114922719527_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Bf5FG3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "blusa de moletom",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T21:03:08.724Z"
-    },
-    {
-      "id": "c4c8d6ad-10d0-4cc3-a880-9f370e43a715",
-      "store": "mercadolivre",
-      "title": "Placa De Vídeo MSI RTX 3050 LP OC NVIDIA Geforce 6GB GDDR6",
-      "price": "1.487",
-      "oldPrice": "3.082",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_935641-MLA99453190476_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1p4oYQh",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T20:54:21.824Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

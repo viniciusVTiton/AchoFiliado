@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d21609c7-aa95-4517-85dc-1684ea3df272",
+      "store": "mercadolivre",
+      "title": "Câmera Lâmpada de Segurança WiFi com Visão Noturna Full HD",
+      "price": "47,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_769585-MLA120234166321_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2gtkiys",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T14:01:53.979Z"
+    },
+    {
+      "id": "a87481dc-60af-4388-b347-06014d48e1e7",
+      "store": "mercadolivre",
+      "title": "Short Academia Feminino Poliamida Selene Zero Transparência",
+      "price": "44,90",
+      "oldPrice": "119,37",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_739146-MLB115248687762_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dVTLf1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T14:01:25.497Z"
+    },
+    {
       "id": "6f04822d-a6f6-4a99-85db-a08a5e653832",
       "store": "mercadolivre",
       "title": "Adaptador Wi-Fi Davely USB 3.0 Dual Band 2.4/5",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T14:40:26.555Z"
-    },
-    {
-      "id": "6a38581f-54da-4a28-a776-9b8e1372344c",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A36 5G 128GB",
-      "price": "1.265,00",
-      "oldPrice": "2.538,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_944288-MLA116511342948_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2SfAw2j",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T14:33:25.975Z"
-    },
-    {
-      "id": "6286133e-79b5-414b-9fc7-f96d478c56ef",
-      "store": "mercadolivre",
-      "title": "CALÇA MASCULINA TACTEL JOGGER",
-      "price": "29,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_893669-MLB121808012132_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1tWTYga",
-      "coupon": "MIMOTOP",
-      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
-      "category": "calça jogger",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T14:25:11.278Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

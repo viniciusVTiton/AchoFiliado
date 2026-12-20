@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4a5126d8-df87-43f3-a8b1-5d3e9f4df35f",
+      "store": "mercadolivre",
+      "title": "PASTA AMENDOIM INTEGRAL 1KG",
+      "price": "42,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680480-MLB111907088077_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ixgfqq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T23:26:12.972Z"
+    },
+    {
       "id": "30bdbb58-f1db-458a-86b6-a821cd51e50c",
       "store": "mercadolivre",
       "title": "SHORT FEMININO 2 EM 1 COMPRESSÃO",
@@ -3200,22 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T23:50:58.007Z"
-    },
-    {
-      "id": "d744aa06-6b0b-4868-8a05-8e0a223c2f93",
-      "store": "amazon",
-      "title": "Controle HORI Split Pad Compact para Nintendo Switch",
-      "price": "269,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/610bg-kRRCL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BDSNH4N4?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T23:42:12.072Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "75cc9df4-ebf5-4fe8-829d-8e848c89b0d8",
+      "store": "amazon",
+      "title": "Kit Limpa-Telas Flash Limp, 120ml",
+      "price": "19,90",
+      "oldPrice": "31,00",
+      "image": "https://m.media-amazon.com/images/I/5108VsQf5uL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GHPKZ1CF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de limpeza",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T14:32:24.747Z"
+    },
+    {
+      "id": "56af5783-30b8-4b95-9d28-caa5e267d55a",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Sonicblast Masculino",
+      "price": "783,99",
+      "oldPrice": "1.399,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_743035-MLB92700573128_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cq8JkF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T14:31:56.302Z"
+    },
+    {
       "id": "4fc73436-18b5-4cef-80ab-f0ee2ac8bceb",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 5 5500 6-Core 3.6GHz",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T15:10:57.287Z"
-    },
-    {
-      "id": "35bf9ca9-47bd-4a35-a37c-c32d2d91aa13",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 5700X OEM Sem Cooler",
-      "price": "1.149",
-      "oldPrice": "1.498,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_860376-MLA114197427868_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1eH5eH3",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T15:03:43.472Z"
-    },
-    {
-      "id": "8ab5aa47-eecc-4da3-bbef-3a1bcbe40488",
-      "store": "mercadolivre",
-      "title": "CREATINA EM PÓ 1KG",
-      "price": "68,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_688379-MLB118205018580_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2F2zrhP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T14:55:40.570Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

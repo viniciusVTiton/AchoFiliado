@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c85b3b21-927e-48af-a890-089b7ec16fa6",
+      "store": "mercadolivre",
+      "title": "MOLETOM MASCULINO ADIDAS",
+      "price": "162,00",
+      "oldPrice": "299,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_836230-MLB110354168690_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZqJB99",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "blusa de moletom",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T00:28:31.009Z"
+    },
+    {
       "id": "85811ad0-fcbb-456d-bd92-08c4545f5df2",
       "store": "mercadolivre",
       "title": "Suplemento Colágeno Pó 30g",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T02:13:18.044Z"
-    },
-    {
-      "id": "459bac13-be95-4c05-b1ed-81c89d786d16",
-      "store": "mercadolivre",
-      "title": "Memória RAM DDR4 8GB 3200MHz Hiksemi Armor",
-      "price": "481,00",
-      "oldPrice": "548,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_808566-MLA99955542771_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Fkbf1A",
-      "coupon": "MELIMAISTECH",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T01:57:58.160Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

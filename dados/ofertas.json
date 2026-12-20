@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "9b0e8a8f-3ed1-4569-83db-3c789640c8f2",
+      "store": "mercadolivre",
+      "title": "Caixa de Som Philco Amplificada 650W Ex Bass",
+      "price": "517,00",
+      "oldPrice": "899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_977921-MLA96972461760_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1h86rs7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T11:00:03.562Z"
+    },
+    {
       "id": "d678c75a-2bcc-490d-a0d5-669a6831a71c",
       "store": "mercadolivre",
       "title": "Mouse Acer Sem Fio Amr100 Compacto",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T11:22:03.749Z"
-    },
-    {
-      "id": "58ad56c6-cd72-457c-900d-a81a848f2c3d",
-      "store": "shopee",
-      "title": "Ar Condicionado Split Inverter TCL Semp 12000 BTUs Frio",
-      "price": "1.612",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/AUwPwm6YcI?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ar condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T11:15:19.372Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

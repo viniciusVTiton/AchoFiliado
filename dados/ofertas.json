@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bae78929-54e4-439d-9181-4523db49528e",
+      "store": "mercadolivre",
+      "title": "Kit 4 Camisetas e 4 Shorts Dry Fit Masculino | 8 PEÇAS | treino",
+      "price": "125,00",
+      "oldPrice": "310,38",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_765923-MLB110376576985_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2esaEA1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T17:20:18.289Z"
+    },
+    {
+      "id": "3a4bd135-05b0-4b3f-a847-7af095651b54",
+      "store": "shopee",
+      "title": "Mouse X11 Sem Fio Gamer Preto e Branco",
+      "price": "95,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259u-mqtj6tb9z37z08",
+      "affiliateUrl": "https://s.shopee.com.br/70MYIm4NB0?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T17:20:00.414Z"
+    },
+    {
       "id": "8d306568-226f-4576-9935-509567965d5b",
       "store": "mercadolivre",
       "title": "Whey Concentrado Pro 1kg - Bodyaction Sabor Baunilha",
@@ -3010,22 +3042,6 @@
       "addedAt": "2026-12-17T19:15:05.804Z"
     },
     {
-      "id": "3a4bd135-05b0-4b3f-a847-7af095651b54",
-      "store": "shopee",
-      "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB",
-      "price": "94,00",
-      "oldPrice": "161,00",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/70MYIm4NB0?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T19:07:33.848Z"
-    },
-    {
       "id": "51d8c265-0688-4390-a685-362a2c0a75f3",
       "store": "mercadolivre",
       "title": "VITAMINA B12 METILCOBALAMINA 30 DOSES",
@@ -3200,22 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T17:36:00.359Z"
-    },
-    {
-      "id": "c830132b-20e0-482d-a5c6-82729b858e09",
-      "store": "mercadolivre",
-      "title": "BALANÇA INTELIGENTE 180KG BLUETOOTH",
-      "price": "24,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_941738-MLA106814881195_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KkhX27",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança inteligente",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T17:28:15.453Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

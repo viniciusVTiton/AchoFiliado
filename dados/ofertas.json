@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "542e3c17-6a55-4b5c-9495-84d202627fb9",
+      "store": "shopee",
+      "title": "Memória Kingston Fury 16GB DDR4 3200MHz",
+      "price": "786",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mqpyfmxmyz2b69",
+      "affiliateUrl": "https://s.shopee.com.br/2VuDHvwKWH?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$15 OFF",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T12:30:52.918Z"
+    },
+    {
+      "id": "58db8a18-d434-48b8-9fa9-6b7a48954f98",
+      "store": "mercadolivre",
+      "title": "KIT 3X KIMERA THERMO 60G",
+      "price": "149,00",
+      "oldPrice": "263,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_834722-MLB121246159352_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1NFguND",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T12:29:52.428Z"
+    },
+    {
       "id": "3667d224-02dd-4428-b45c-5eae86300179",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Ergonomica Arcanis Preta",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T13:01:53.133Z"
-    },
-    {
-      "id": "5f0ec92a-3f80-41ee-b6e7-458f262902f4",
-      "store": "mercadolivre",
-      "title": "SHAKER ACADEMIA 600ML",
-      "price": "19,00",
-      "oldPrice": "39,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1KaUVhG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "shaker",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T12:53:36.449Z"
-    },
-    {
-      "id": "51c23241-2719-4cad-b1c2-9dea77e3450c",
-      "store": "mercadolivre",
-      "title": "Placa de Vídeo PowerColor RX 9060 XT Reaper 16GB GDDR6",
-      "price": "4.579",
-      "oldPrice": "6.758,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_945424-MLA86954553079_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/2U6pVcm",
-      "coupon": "MNIFLI",
-      "couponInfo": "R$220 OFF, acima de R$1599",
-      "category": "placa de vídeo",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T12:46:37.716Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

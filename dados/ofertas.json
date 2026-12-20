@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "f368f3d7-7c12-4cdf-bec3-17204ede2fcf",
+      "store": "mercadolivre",
+      "title": "Smartwatch Aurafit G12 Preto",
+      "price": "220",
+      "oldPrice": "419",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BVT9YX",
+      "coupon": "MAISOFERTAS30",
+      "couponInfo": "R$40 OFF",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T15:48:45.479Z"
+    },
+    {
+      "id": "4913c353-4d28-434d-b56e-77d34eded169",
+      "store": "mercadolivre",
+      "title": "L-GLUTAMINA 300G",
+      "price": "43,00",
+      "oldPrice": "84,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_848427-MLB119502517184_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/15r45eZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de glutamina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T15:48:13.908Z"
+    },
+    {
       "id": "0ef38252-a44b-4d00-9a4b-d125d77f5e14",
       "store": "mercadolivre",
       "title": "Webcam Full HD 1080p",
@@ -1857,22 +1890,6 @@
       "addedAt": "2026-12-18T13:13:10.029Z"
     },
     {
-      "id": "f368f3d7-7c12-4cdf-bec3-17204ede2fcf",
-      "store": "mercadolivre",
-      "title": "SMARTWATCH AURAFIT G12 GPS 3ATM",
-      "price": "228,00",
-      "oldPrice": "419,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BVT9YX",
-      "coupon": "DESCONTOAQUI",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "smartwatch",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T13:06:32.332Z"
-    },
-    {
       "id": "341a7190-b8d9-47ad-95a1-a8e377d6067c",
       "store": "mercadolivre",
       "title": "Projetor 4K Wi-Fi HY320 Mini",
@@ -3199,22 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T16:19:59.401Z"
-    },
-    {
-      "id": "0d39a4f9-d5b8-4c32-aaa9-b136c0bf2111",
-      "store": "mercadolivre",
-      "title": "STRAP PAR ACADEMIA MUSCULAÇÃO BULLDOZER",
-      "price": "35,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_968612-MLA117436853989_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qyTLB8",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "straps para academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T16:11:59.469Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

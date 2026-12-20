@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d3a3a439-6457-4ff4-b1e0-e53213926786",
+      "store": "amazon",
+      "title": "Console Nintendo Switch Bundle Super Mario Bros",
+      "price": "1.599",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T13:16:20.817Z"
+    },
+    {
+      "id": "b862176f-30d2-407b-8fb0-99a44a110e9e",
+      "store": "mercadolivre",
+      "title": "CREATINA EM PÓ 600G",
+      "price": "44,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_777661-MLA119851321069_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/13PwqzD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T13:15:39.742Z"
+    },
+    {
       "id": "46d72641-6108-4dc5-9624-27c17ea80991",
       "store": "mercadolivre",
       "title": "Monitor Samsung Odyssey G5 32\" Curvo 165Hz",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T13:54:40.266Z"
-    },
-    {
-      "id": "c29231a6-c8b4-4887-b1c0-9596e3f14079",
-      "store": "mercadolivre",
-      "title": "KIT CUECAS BOX MASCULINA 4 UNIDADES",
-      "price": "76,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_631328-MLB123957712171_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/23k9DoA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cueca box",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T13:39:25.885Z"
-    },
-    {
-      "id": "4746dd25-2194-4fc1-808b-7b9550e8353a",
-      "store": "mercadolivre",
-      "title": "Volante Gamer Logitech G920 Driving Force Xbox e PC Preto",
-      "price": "1.379",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_686690-MLA99522251226_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/29RQyzK",
-      "coupon": "MNIFLI",
-      "couponInfo": "R$220 OFF, acima de R$1599",
-      "category": "volante gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T13:32:23.950Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

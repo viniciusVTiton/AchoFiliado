@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "aed4c1b7-3376-4b98-8dd4-3719ce2df4fd",
+      "store": "mercadolivre",
+      "title": "Tênis adidas Boost Run Corrida",
+      "price": "299,00",
+      "oldPrice": "599,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_750169-MLB118141721890_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/21NJFa9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T18:51:36.088Z"
+    },
+    {
+      "id": "af65c33c-92d2-4016-a51c-b8319ed9c360",
+      "store": "mercadolivre",
+      "title": "Nintendo Switch 2 + EA Sports FC 27 Preto",
+      "price": "3.799",
+      "oldPrice": "4.086,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_891780-MLA118776556471_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CqwmUS",
+      "coupon": "AJMELI",
+      "couponInfo": "R$200 OFF, acima de R$1.599",
+      "category": "jogo de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T18:51:32.937Z"
+    },
+    {
       "id": "605e7953-f11d-4352-9ea5-f31faf509325",
       "store": "mercadolivre",
       "title": "CALÇA JOGGER TACTEL ELASTANO",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T19:22:48.840Z"
-    },
-    {
-      "id": "7faf71a8-36bc-44f5-ae9d-e48915affed5",
-      "store": "mercadolivre",
-      "title": "CINTO PORTA NÚMERO PRETO",
-      "price": "16,00",
-      "oldPrice": "31,67",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_668514-MLB101090636021_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1cq9gEc",
-      "coupon": "MELHORDOMELI",
-      "couponInfo": "15% OFF · limitado a R$500",
-      "category": "cinto porta número",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T19:15:05.804Z"
-    },
-    {
-      "id": "51d8c265-0688-4390-a685-362a2c0a75f3",
-      "store": "mercadolivre",
-      "title": "VITAMINA B12 METILCOBALAMINA 30 DOSES",
-      "price": "29,00",
-      "oldPrice": "71,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680174-MLA114764067791_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XYcLvV",
-      "coupon": "TOPACHADO",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "vitamina b12",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T18:59:48.266Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

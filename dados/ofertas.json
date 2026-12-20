@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "415faad0-c6d9-4d7e-945e-d96c8554f953",
+      "store": "mercadolivre",
+      "title": "Furadeira Parafusadeira Bateria Kit WAP BPF 12K3 BLACK",
+      "price": "116,00",
+      "oldPrice": "272,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_645093-MLA99955987563_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VznMat",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "furadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T15:02:56.559Z"
+    },
+    {
+      "id": "c28cf2de-f7ae-4a50-852a-47f00ec66374",
+      "store": "mercadolivre",
+      "title": "Eletrólitos Ocean Drop 180g",
+      "price": "63,90",
+      "oldPrice": "99,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_994728-MLB114541451974_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Ud7wxp",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T15:02:29.126Z"
+    },
+    {
       "id": "86115603-0e12-4619-a0fe-19c03e391722",
       "store": "mercadolivre",
       "title": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T15:41:29.740Z"
-    },
-    {
-      "id": "a7915fb3-385e-43b4-bd82-aa0ccd53c9c2",
-      "store": "mercadolivre",
-      "title": "Monitor LG FHD Gamer",
-      "price": "469,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_750767-MLA120880534596_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2W4YbUR",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T15:34:11.407Z"
-    },
-    {
-      "id": "4cf2d01b-b3ba-4ef5-9051-6defdbdc988f",
-      "store": "mercadolivre",
-      "title": "SUPLEMENTO EM PÓ 300G",
-      "price": "44,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_787078-MLA99594453032_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VNiW32",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T15:26:11.451Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

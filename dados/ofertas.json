@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "60f32b02-29f4-4dc9-8840-9d0f40d39ee8",
+      "store": "amazon",
+      "title": "Apple iPhone 15 128 GB",
+      "price": "3.498,00",
+      "oldPrice": "5.999,00",
+      "image": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CR795?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T11:15:17.130Z"
+    },
+    {
+      "id": "c4915af9-7f61-400c-af77-b106dcbaf75d",
+      "store": "mercadolivre",
+      "title": "CAMISETA DRY-FIT MASCULINA 4 UNIDADES",
+      "price": "69,00",
+      "oldPrice": "135,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/29RnrTj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta dry fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T11:13:34.959Z"
+    },
+    {
       "id": "9b0e8a8f-3ed1-4569-83db-3c789640c8f2",
       "store": "mercadolivre",
       "title": "Caixa de Som Philco Amplificada 650W Ex Bass",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-17T11:37:20.637Z"
-    },
-    {
-      "id": "b23d9771-7f8b-4ed3-b69d-1d351f4055a2",
-      "store": "amazon",
-      "title": "Controle Sem Fio Dualsense Edge - Branco",
-      "price": "1.029,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61yuVkjC9wL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BMB8R1K6?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T11:30:32.063Z"
-    },
-    {
-      "id": "3f3e8627-9e08-43f6-a29b-79d01c324cf1",
-      "store": "mercadolivre",
-      "title": "Boné Kiprun V2",
-      "price": "79,99",
-      "oldPrice": "145,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_956868-MLA108961528020_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wNtc7r",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "boné esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T11:22:03.749Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

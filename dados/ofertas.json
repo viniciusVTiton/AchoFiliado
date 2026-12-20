@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ae5da2a6-b139-4281-88b2-09c2d8847208",
+      "store": "mercadolivre",
+      "title": "BETA ALANINA 500G PURA",
+      "price": "49,00",
+      "oldPrice": "128,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_867993-MLA99549896108_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2BgTrJU",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T21:08:53.922Z"
+    },
+    {
+      "id": "6d825b5f-1207-4d46-bdd6-7449358a0b4b",
+      "store": "amazon",
+      "title": "Pro Controller Nintendo Switch",
+      "price": "312,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/512CT4PqePL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B08M141D9N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-20T21:08:51.915Z"
+    },
+    {
       "id": "0e5abdd3-f361-4d35-ac27-36498d9b14b2",
       "store": "mercadolivre",
       "title": "Jaqueta Corta Vento Masculina com Capuz",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-17T21:40:09.984Z"
-    },
-    {
-      "id": "4d87d5e6-43b2-4f6d-a6b6-82fc72b20e38",
-      "store": "mercadolivre",
-      "title": "Kit 6 em 1 Liberação Miofascial",
-      "price": "93,99",
-      "oldPrice": "190,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_668354-MLB117368629852_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1YiDjvZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "rolo de liberação miofascial",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-17T21:33:39.770Z"
-    },
-    {
-      "id": "d136f9ac-8343-4ce3-aa29-4814d9151749",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 5500 3,6GHz",
-      "price": "585,00",
-      "oldPrice": "756,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_710712-MLB116614589502_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2RV9G3X",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T21:24:56.687Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

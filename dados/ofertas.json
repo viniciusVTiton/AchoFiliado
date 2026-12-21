@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7a79fefd-e490-455b-93e8-2aa1ce84332c",
+      "store": "mercadolivre",
+      "title": "Creatine Protein Bar 12 Un 45g Dark Lab Sabor Frutas vermelhas",
+      "price": "78,92",
+      "oldPrice": "179,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_995393-MLA100021829499_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2WS9bb3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra de proteína",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T19:20:22.371Z"
+    },
+    {
+      "id": "42d7a8e3-08e4-4cbd-817c-3499b895dd9f",
+      "store": "mercadolivre",
+      "title": "Mesa Para Setup Gamer 150cm Industrial Escritório Pés Aço Preto",
+      "price": "242,00",
+      "oldPrice": "289,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_605050-MLA114688410424_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JaSvKY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T19:19:53.680Z"
+    },
+    {
       "id": "3d05c999-a2f0-4fb0-b4bb-80dfb4a9bbd6",
       "store": "mercadolivre",
       "title": "CHINELO MASCULINO HAVAIANAS",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T19:32:51.955Z"
-    },
-    {
-      "id": "efd43002-027d-4401-8fe8-eacd649557fe",
-      "store": "mercadolivre",
-      "title": "Gel Energético Dobro BT Caixa 10 | DOBRO | 75 mg de cafeína",
-      "price": "54,90",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_653635-MLA117207873714_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2MoHphJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cafeína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T19:23:20.172Z"
-    },
-    {
-      "id": "47f8720a-1c28-49be-8497-603257a89791",
-      "store": "mercadolivre",
-      "title": "Central Multimídia Mp5 1 Din 7 Touch",
-      "price": "176,00",
-      "oldPrice": "288,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_815912-MLB116170420581_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XKYyUN",
-      "coupon": "MELI63N",
-      "couponInfo": "R$20 OFF, a partir de R$119",
-      "category": "central multimídia",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T19:17:36.516Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

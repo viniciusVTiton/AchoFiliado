@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a65ecc83-bc15-4900-ae82-1c8a71e14fb7",
+      "store": "mercadolivre",
+      "title": "Notebook Acer Aspire 5 Intel Core i5 12ª 8GB RAM 256GB SSD Tela 15.6\"",
+      "price": "2.856,00",
+      "oldPrice": "5.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901548-MLA99506681240_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VsNmMa",
+      "coupon": "MELI3E",
+      "couponInfo": "R$40 OFF, acima de R$399.",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T12:31:21.082Z"
+    },
+    {
+      "id": "31bc1127-daff-4629-b2f1-05e56cbfe1da",
+      "store": "mercadolivre",
+      "title": "Tênis Asics Superblast 2 Masculino",
+      "price": "909,00",
+      "oldPrice": "1.799,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_873589-MLB120070584613_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/16ogqkZ",
+      "coupon": "MELI3E",
+      "couponInfo": "R$40 OFF, acima de R$399.",
+      "category": "tênis masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T12:28:22.678Z"
+    },
+    {
       "id": "aa6d32fb-bb16-4c7d-84c2-ac955ffc0a7f",
       "store": "mercadolivre",
       "title": "Amazfit BIP 6 GPS",
@@ -3168,38 +3200,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T12:35:53.822Z"
-    },
-    {
-      "id": "2342d792-dbd2-4c49-9008-028d6eb41f7f",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Samsung Odyssey G5 27\" QHD 165Hz 1ms",
-      "price": "868",
-      "oldPrice": "1.499",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_929601-MLA99994006017_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1N41WJB",
-      "coupon": "VWMELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T12:27:23.457Z"
-    },
-    {
-      "id": "8be2e8f1-9d69-4f6e-834e-afa6c00521ae",
-      "store": "mercadolivre",
-      "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
-      "price": "19,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_603499-MLB97257279119_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1uebkc3",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "kit de roupa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T12:20:39.795Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

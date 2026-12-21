@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3e0e7441-fb54-4d76-9fb9-e4d29410bd5e",
+      "store": "mercadolivre",
+      "title": "Carregador de Bateria 12V 6A Bivolt com Display LCD",
+      "price": "37,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980959-MLA120942714015_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2pnCaLm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador de bateria",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T13:01:52.254Z"
+    },
+    {
+      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
+      "store": "mercadolivre",
+      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
+      "price": "22,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2nSHqFU",
+      "coupon": "HORADOCUPOM",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T12:58:53.722Z"
+    },
+    {
       "id": "1a28951d-aa98-420c-81d7-a52e3953042a",
       "store": "shopee",
       "title": "Teclado Magnético Gamer Win 68HE Rapid Trigger Switch Hall Effect",
@@ -3170,38 +3202,6 @@
       "addedAt": "2026-12-18T13:13:10.029Z"
     },
     {
-      "id": "341a7190-b8d9-47ad-95a1-a8e377d6067c",
-      "store": "mercadolivre",
-      "title": "Projetor 4K Wi-Fi HY320 Mini",
-      "price": "149,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_931844-MLB121578984214_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2v4Wdx1",
-      "coupon": "OPORTUNIDADE",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "projetor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T12:57:57.598Z"
-    },
-    {
-      "id": "d0b76290-ff03-4b70-b065-b8875ae5fccd",
-      "store": "mercadolivre",
-      "title": "TÊNIS FEMININO ROSA PRETO",
-      "price": "359,00",
-      "oldPrice": "799,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662181-MLB105119155362_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QV9436",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T12:51:11.471Z"
-    },
-    {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",
       "store": "mercadolivre",
       "title": "Whey Protein Concentrado 1kg Morango Dark Lab",
@@ -3216,22 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T12:35:53.822Z"
-    },
-    {
-      "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
-      "store": "mercadolivre",
-      "title": "Calça Legging Fitness Zero Transparência Cintura Alta Koenig",
-      "price": "19,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_694011-MLB95881582766_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2nSHqFU",
-      "coupon": "HORADOCUPOM",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-14T19:18:21.151Z"
     },
     {
       "id": "3566eaa4-7140-4f89-b097-532184620d4c",

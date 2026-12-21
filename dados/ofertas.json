@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3d521f93-e2f6-4d3e-9567-e4e9fc88981a",
+      "store": "mercadolivre",
+      "title": "KIT MEIAS INVISÍVEIS ALGODÃO 10 PARES",
+      "price": "51,00",
+      "oldPrice": "121,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789952-MLB83499685094_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ABBn8v",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-20T23:57:13.767Z"
+    },
+    {
       "id": "e10de806-dded-4e96-b43c-e4d6e9ccb591",
       "store": "mercadolivre",
       "title": "CAMISETA V-NECK BRANCA FEMININA",
@@ -3200,22 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T00:06:15.136Z"
-    },
-    {
-      "id": "800f6d31-f664-4d4b-b1ab-99b9cf21643f",
-      "store": "mercadolivre",
-      "title": "Notebook Lenovo Slim3 Ryzen 7 7735HS 8GB 256GB SSD 15.3\"",
-      "price": "3.349",
-      "oldPrice": "4.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_967344-MLA98386191356_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2mbA8bM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-17T23:57:27.682Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

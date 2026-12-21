@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ec307169-a031-45c4-aa6f-cb5be50338f3",
+      "store": "amazon",
+      "title": "Amazon Fire TV Stick (modelo mais recente)",
+      "price": "249",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVK166SV?tag=viniachados0a-20",
+      "coupon": "PRIME20FIRE",
+      "couponInfo": "",
+      "category": "fire tv stick",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T16:50:12.864Z"
+    },
+    {
+      "id": "0e22a0cc-61ec-4477-8142-a2573f70309e",
+      "store": "mercadolivre",
+      "title": "Isotônico Hydrafour Fourlab 700g | Água de Coco | Hidratação",
+      "price": "65,29",
+      "oldPrice": "100,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_647500-MLA100016417275_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Y4yQJJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T16:47:46.282Z"
+    },
+    {
       "id": "44c5d438-91e5-4f6c-97e6-cbe7ece45ab1",
       "store": "mercadolivre",
       "title": "Placa Mãe Gigabyte B550M Aorus Elite AM4 Micro ATX DDR4",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T18:16:32.544Z"
-    },
-    {
-      "id": "326f4e35-d0d4-4faf-bd3b-da3070483c35",
-      "store": "mercadolivre",
-      "title": "Tênis Wilson Ace 3.0 Clay Court Preto/Verde-Metal 39",
-      "price": "149,89",
-      "oldPrice": "459,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_775245-MLB111394962052_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1zrVG1b",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T18:07:02.452Z"
-    },
-    {
-      "id": "0e6d07f0-e33f-4cc2-aac0-6b14ee87497e",
-      "store": "amazon",
-      "title": "Controle GameSir Kaleid Flux Hall Effect com fio para Xbox e PC",
-      "price": "227,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/716HiXal3LL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP7DK2M5?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T18:01:16.656Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f4e76fef-a764-479d-ba3f-9a0f0aa6793a",
+      "store": "amazon",
+      "title": "Caixa de Som Bluetooth 3 Angle Sound I2GO",
+      "price": "109,00",
+      "oldPrice": "199,00",
+      "image": "https://m.media-amazon.com/images/I/71lvkyEvmxL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CKJZLPT9?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T11:30:33.784Z"
+    },
+    {
+      "id": "f533a1fd-aa40-4a3b-9acd-0f8aa14b1cd7",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Corre Vento 3 Feminino",
+      "price": "399,88",
+      "oldPrice": "644,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_620673-MLB118811723002_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2a7ng5V",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T11:26:05.488Z"
+    },
+    {
       "id": "91233077-a042-4904-9b0d-d6426eb99004",
       "store": "mercadolivre",
       "title": "Mesa de Apoio Redonda de Canto",
@@ -3152,22 +3184,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-18T11:36:05.160Z"
-    },
-    {
-      "id": "e9a49b50-007f-4e9d-8f58-1a88b5d96090",
-      "store": "mercadolivre",
-      "title": "Tênis Olympikus Corre Trilha 3 Unissex",
-      "price": "431,92",
-      "oldPrice": "599,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_606324-MLB120480309957_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/16HHzc6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de trilha",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T11:23:38.276Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "44c5d438-91e5-4f6c-97e6-cbe7ece45ab1",
+      "store": "mercadolivre",
+      "title": "Placa Mãe Gigabyte B550M Aorus Elite AM4 Micro ATX DDR4",
+      "price": "737,00",
+      "oldPrice": "942,37",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_654425-MLB123051175103_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2LL8vQZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T16:35:01.709Z"
+    },
+    {
+      "id": "ebf683a2-74d3-444f-a9ea-4ff681970cb0",
+      "store": "mercadolivre",
+      "title": "TÊNIS ACADEMIA CONFORTÁVEL 40",
+      "price": "78,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_779763-MLB119575908667_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NZwxqs",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T16:32:30.524Z"
+    },
+    {
       "id": "09c760f2-a1d3-4ad1-902a-9859952c3646",
       "store": "mercadolivre",
       "title": "Fone de Ouvido para Capacete Intercomunicador",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T18:01:16.656Z"
-    },
-    {
-      "id": "ada5a9e5-7ec3-4004-bf6f-be54f4a11335",
-      "store": "mercadolivre",
-      "title": "Tênis Under Armour Charged Endless Unissex",
-      "price": "254,90",
-      "oldPrice": "419,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_740981-MLB119266706065_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Qs7KDt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T17:51:47.940Z"
-    },
-    {
-      "id": "4b2669f9-3173-4e94-9a0e-c99b2b70a37b",
-      "store": "mercadolivre",
-      "title": "Suporte Confortável PowerA Joy Con para Controles de Nintendo Switch",
-      "price": "44,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_608407-MLA115591840876_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1UvjMTS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T17:45:31.448Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

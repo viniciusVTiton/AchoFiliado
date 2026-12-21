@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d0ccec39-8cae-4935-b1c3-801b62a51b37",
+      "store": "mercadolivre",
+      "title": "Kit 2 Câmeras Segurança 360º Jortan WiFi IP HD Visão Noturna",
+      "price": "84,00",
+      "oldPrice": "183,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_868267-MLA88857944965_072025-P.jpg",
+      "affiliateUrl": "https://meli.la/1UfiTeA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera de segurança",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T13:47:24.762Z"
+    },
+    {
+      "id": "6ec91634-68ca-4be0-b334-4104610fbea1",
+      "store": "mercadolivre",
+      "title": "MIXER ELÉTRICO PORTÁTIL 2 EM 1 3 VELOCIDADES",
+      "price": "18,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_613701-MLA122315380124_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2gnmcaH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mixer",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T13:44:38.725Z"
+    },
+    {
       "id": "0de9a306-b931-4c7f-973e-ac9b3b030591",
       "store": "mercadolivre",
       "title": "Monitor LG UltraGear 24\" FHD 144Hz 1ms",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T13:52:16.775Z"
-    },
-    {
-      "id": "9fab3ae4-6dff-44c4-9c8b-6b349b7b4c53",
-      "store": "shopee",
-      "title": "Fone de Ouvido JBL Tune 730BT Bluetooth Over-Ear Sem Fio Até 76 Horas de Bateria",
-      "price": "237,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mg-mqxo39jtr3lxa1",
-      "affiliateUrl": "https://s.shopee.com.br/6L6skCIlAL",
-      "coupon": "",
-      "couponInfo": "R$20 OFF",
-      "category": "fone de ouvido bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T13:43:41.447Z"
-    },
-    {
-      "id": "af4f8b32-45f6-4992-a60d-40f0bc0639b0",
-      "store": "mercadolivre",
-      "title": "CAMISETA BÁSICA MASCULINA SLIM KOENIG",
-      "price": "24,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_797538-MLB98163310072_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1m2mi1i",
-      "coupon": "GARIMPEI",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T13:36:57.372Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "91233077-a042-4904-9b0d-d6426eb99004",
+      "store": "mercadolivre",
+      "title": "Mesa de Apoio Redonda de Canto",
+      "price": "62,00",
+      "oldPrice": "167,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_946223-MLA106187473628_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/1VA9che",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T11:15:19.374Z"
+    },
+    {
       "id": "27f503bb-4d98-46ce-b0e4-288961c2060a",
       "store": "mercadolivre",
       "title": "Gel de Carboidrato Fourlab Energy Laranja 10 Sachês",

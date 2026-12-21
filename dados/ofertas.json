@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1066b8ab-83c2-472f-ad13-3e40527f80ae",
+      "store": "mercadolivre",
+      "title": "PRÉ-TREINO 300G MAX TITANIUM",
+      "price": "69,00",
+      "oldPrice": "120,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_861346-MLA110793378406_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ERmEWj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T21:08:40.923Z"
+    },
+    {
+      "id": "0060b01c-db1a-4cf0-826d-2ad23dd86e3d",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Flink Healer com Encosto de Cabeça",
+      "price": "285,00",
+      "oldPrice": "489,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2T4dwad",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T21:07:42.147Z"
+    },
+    {
       "id": "eb188fb3-167f-4a1f-9557-70ebc61b5d93",
       "store": "mercadolivre",
       "title": "MULTIVITAMÍNICO 60 CÁPS",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T21:19:51.822Z"
-    },
-    {
-      "id": "ca1dfdee-72cb-4d30-b0bb-443170087ed4",
-      "store": "mercadolivre",
-      "title": "APARADOR PELOS 06",
-      "price": "90,00",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_828128-MLA119650276072_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1C3HWuz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "aparador de pelos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T21:10:06.788Z"
-    },
-    {
-      "id": "aa58d1cd-e65a-47c7-8cd4-32612003391b",
-      "store": "amazon",
-      "title": "Controle Gamer GameSir X4 Aileron para Smartphone",
-      "price": "295,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51gQ8luGHzL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CY1ZTS76?tag=viniachados0a-20",
-      "coupon": "PRIMEELETRO",
-      "couponInfo": "",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T21:04:36.167Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

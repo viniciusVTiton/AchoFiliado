@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e12478d5-15b6-4ebb-a757-1017bf5faae6",
+      "store": "mercadolivre",
+      "title": "CAMISA LINHO MASCULINA MANGA CURTA",
+      "price": "54,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_612077-MLB85019648079_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/1hqH6MA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camisa de linho",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T00:58:45.890Z"
+    },
+    {
       "id": "6222fd05-11fa-4828-9bd2-116f0c9a7a56",
       "store": "mercadolivre",
       "title": "KIT CLAREADOR FACIAL 4 ITENS",
@@ -3152,38 +3168,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-18T01:01:13.340Z"
-    },
-    {
-      "id": "fd9eed18-9088-4f72-bd25-a09cac340dac",
-      "store": "mercadolivre",
-      "title": "CONJUNTO LEGGING CROP FEMININO SUPLEX",
-      "price": "69,00",
-      "oldPrice": "133,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_684787-MLB119251729134_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PvHheu",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de roupa fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T00:52:01.509Z"
-    },
-    {
-      "id": "71386e99-2c78-46f0-af6b-db64369a5620",
-      "store": "mercadolivre",
-      "title": "Microfone Hollyland Lark A1 Duo USB-C",
-      "price": "297",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_709327-MLA119213129056_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1kiEiY7",
-      "coupon": "TECHMELIMAIS",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "microfone gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T00:46:00.313Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

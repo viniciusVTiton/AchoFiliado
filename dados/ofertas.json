@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0de9a306-b931-4c7f-973e-ac9b3b030591",
+      "store": "mercadolivre",
+      "title": "Monitor LG UltraGear 24\" FHD 144Hz 1ms",
+      "price": "609,00",
+      "oldPrice": "749,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1V1PQqG",
+      "coupon": "MELI3E",
+      "couponInfo": "R$40 OFF, acima de R$399",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T13:32:10.945Z"
+    },
+    {
+      "id": "dfdeafcc-342b-40c3-9310-36ae19b83283",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 1KG",
+      "price": "59,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Lut4Vq",
+      "coupon": "PEGUEIJA",
+      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T13:29:22.946Z"
+    },
+    {
       "id": "e9c9b8e9-0e8f-4e6f-b88c-e48a4a525b17",
       "store": "amazon",
       "title": "Unidade de Disco Playstation 5 Slim",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T13:36:57.372Z"
-    },
-    {
-      "id": "0d07f5eb-0ca5-40be-9214-6b48e79e6120",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Asus TUF A620M-Plus AM5 DDR5",
-      "price": "529,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_862476-MLB110270291027_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Nf2MVB",
-      "coupon": "VWMELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T13:28:28.634Z"
-    },
-    {
-      "id": "825b4f82-d088-41c0-aec4-e4ae2c56b09f",
-      "store": "mercadolivre",
-      "title": "Impressora 3D",
-      "price": "1.292,00",
-      "oldPrice": "1.543,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_919525-MLA110859447096_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2DFLaKZ",
-      "coupon": "TNMEL1",
-      "couponInfo": "R$100 OFF, acima de R$999",
-      "category": "impressora 3d",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T13:21:41.374Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e74bf8e9-1ff4-4eee-b08b-951fa795e0d5",
+      "store": "mercadolivre",
+      "title": "Fone JBL Wave Buds 2",
+      "price": "279,00",
+      "oldPrice": "450,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_705864-MLA99523953334_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/31U6GTK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T01:16:59.977Z"
+    },
+    {
       "id": "e12478d5-15b6-4ebb-a757-1017bf5faae6",
       "store": "mercadolivre",
       "title": "CAMISA LINHO MASCULINA MANGA CURTA",
@@ -3136,38 +3152,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-18T11:00:04.018Z"
-    },
-    {
-      "id": "e6f8c98c-aca9-4f2e-8c59-362f5b8bd10e",
-      "store": "mercadolivre",
-      "title": "Mouse Sem Fio Havit MS966SE Preto",
-      "price": "169",
-      "oldPrice": "171,11",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_977867-MLA95162581028_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1stRRMD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T01:16:15.899Z"
-    },
-    {
-      "id": "565faa2c-b6c5-4a43-83b3-5e5b53e003b7",
-      "store": "amazon",
-      "title": "JBL Partybox Club 130 200W",
-      "price": "1.752,00",
-      "oldPrice": "2.260,00",
-      "image": "https://m.media-amazon.com/images/I/71PLfCUq10L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0H8QHDDR7?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som bluetooth",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T01:01:13.340Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

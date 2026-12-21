@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "eb188fb3-167f-4a1f-9557-70ebc61b5d93",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO 60 CÁPS",
+      "price": "26,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_732271-MLB107471121156_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2f5NpWL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de vitamina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T20:53:26.790Z"
+    },
+    {
+      "id": "197a0bfc-1d09-4111-bab2-b19026a6aaa7",
+      "store": "amazon",
+      "title": "PlayStation 5 edição Wolverine",
+      "price": "4.949,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
+      "coupon": "15MARVEL",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T20:52:24.875Z"
+    },
+    {
       "id": "61688626-a507-4ce5-8222-3f5959cd1280",
       "store": "mercadolivre",
       "title": "REGATA FITNESS FEMININA 3VS",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T21:04:36.167Z"
-    },
-    {
-      "id": "96b7dc15-b872-424d-a4d7-46b23b9ce01e",
-      "store": "mercadolivre",
-      "title": "Camiseta Dry Fit Poliamida Masculina Tecido Furadinho",
-      "price": "32,00",
-      "oldPrice": "69,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_956564-MLB109901505940_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/22DghVp",
-      "coupon": "CUPOMDOML25",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "camiseta dry fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T20:54:52.443Z"
-    },
-    {
-      "id": "907f2d48-7196-4c0f-b694-0f5bc49e6e55",
-      "store": "mercadolivre",
-      "title": "SSD M.2 500GB WD Green SN350 NVMe PCIe Gen 3.0 2400MB/s",
-      "price": "559,00",
-      "oldPrice": "669,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662404-MLA99993222787_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1Fk5ssX",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T20:49:23.749Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

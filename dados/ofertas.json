@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "cf41a359-f65b-498d-9251-4b4cdd665dc6",
+      "store": "mercadolivre",
+      "title": "BONÉ CORRIDA ULTRA LEVE",
+      "price": "48,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_936527-MLB114272522416_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1g5WYyw",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T17:33:32.895Z"
+    },
+    {
       "id": "455984c3-1497-4dd1-b228-94a19afc320a",
       "store": "amazon",
       "title": "Smart TV 75\" 4K QLED Hisense 75Q6QVV",
@@ -3200,22 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-19T18:52:50.462Z"
-    },
-    {
-      "id": "88e631c0-8a6a-4a39-a049-fa3cba9a8b28",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Redragon Zeus Pro",
-      "price": "265,00",
-      "oldPrice": "561,74",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_932885-MLB114997449960_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wDxiPK",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "headset gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T18:47:06.022Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

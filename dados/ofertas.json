@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b74f8769-0009-4d45-9e55-8eb01dab79fc",
+      "store": "amazon",
+      "title": "Carregador Apple Tomada Adaptador de Corrente USB-C 20W",
+      "price": "129",
+      "oldPrice": "219",
+      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador de bateria",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T14:02:38.813Z"
+    },
+    {
+      "id": "e5b5a4a4-4407-4850-872c-ae7384c3a81f",
+      "store": "mercadolivre",
+      "title": "CAMISETAS RAGLAN UV DRY FIT",
+      "price": "32,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939202-MLB117045321343_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/22X1CEW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta dry fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T13:59:58.364Z"
+    },
+    {
       "id": "d0ccec39-8cae-4935-b1c3-801b62a51b37",
       "store": "mercadolivre",
       "title": "Kit 2 Câmeras Segurança 360º Jortan WiFi IP HD Visão Noturna",
@@ -3184,38 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T14:07:28.505Z"
-    },
-    {
-      "id": "e5691082-86a9-4ab0-9187-f227ff219dc0",
-      "store": "shopee",
-      "title": "Caixa de Som Boombox Philco Extreme 300W",
-      "price": "781,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-muw81lssfcaqfa",
-      "affiliateUrl": "https://s.shopee.com.br/4VfEZsPsfz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T13:58:56.756Z"
-    },
-    {
-      "id": "572ca8d3-2410-4194-b207-79ce87722c4f",
-      "store": "mercadolivre",
-      "title": "MEIA CORRIDA POLIAMIDA 6 PARES MASCULINO",
-      "price": "59,00",
-      "oldPrice": "129,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_951128-MLB111164720245_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2XzHM7a",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T13:52:16.775Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

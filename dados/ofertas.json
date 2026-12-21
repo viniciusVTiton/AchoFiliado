@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6222fd05-11fa-4828-9bd2-116f0c9a7a56",
+      "store": "mercadolivre",
+      "title": "KIT CLAREADOR FACIAL 4 ITENS",
+      "price": "91,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_741625-MLB120430321270_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/24rFykM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuidados com a pele",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T00:43:32.335Z"
+    },
+    {
       "id": "45475a5c-545e-43c6-96b6-1e1d6cc28c50",
       "store": "mercadolivre",
       "title": "CREATINA EM PÓ 1KG",
@@ -3168,38 +3184,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-18T00:46:00.313Z"
-    },
-    {
-      "id": "9d975f16-110f-4d96-8ffe-7e094bf29bbd",
-      "store": "shopee",
-      "title": "Kit 4 Pares Meias Esportivas Cano Médio",
-      "price": "74,90",
-      "oldPrice": "94,81",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/W94vR3sc0?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T00:36:44.757Z"
-    },
-    {
-      "id": "944322d5-1fbe-49ae-8999-dfe57eb7c80b",
-      "store": "amazon",
-      "title": "Xiaomi Poco X8 Pro 512GB",
-      "price": "3.144",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61k37vEr5aL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GN1TCVYX?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T00:27:58.219Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

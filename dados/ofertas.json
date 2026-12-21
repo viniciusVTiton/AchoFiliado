@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1420e23f-574c-442d-9b12-654610754744",
+      "store": "mercadolivre",
+      "title": "BALANÇA BIOIMPEDÂNCIA 180KG BLUETOOTH",
+      "price": "23,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_941738-MLA106814881195_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KkhX27",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança de bioimpedância",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T19:50:53.645Z"
+    },
+    {
+      "id": "96234010-2e46-4f65-88d6-9355a2caac15",
+      "store": "mercadolivre",
+      "title": "Fone Headset Gamer Com Fio JBL Quantum 100M2 - Preto",
+      "price": "137,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690747-MLA108304068537_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BQABZ4",
+      "coupon": "HSMELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T19:50:24.744Z"
+    },
+    {
       "id": "0e7d8cf8-9b79-423e-8fc4-2ed7fb87d730",
       "store": "mercadolivre",
       "title": "TOP FEMININO ALTA SUSTENTAÇÃO SEM COSTURA",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T20:03:19.019Z"
-    },
-    {
-      "id": "d27cb0ed-3972-4297-8169-c5ae9ef9ce02",
-      "store": "shopee",
-      "title": "Cinto de Hidratação para Corrida",
-      "price": "39,90",
-      "oldPrice": "58,90",
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfcxvzfdlhc5bb",
-      "affiliateUrl": "https://s.shopee.com.br/7KzRwLTrNr?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colete de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T19:53:49.145Z"
-    },
-    {
-      "id": "0630cfde-29ed-4178-ac4f-90c7003accf9",
-      "store": "mercadolivre",
-      "title": "Smart TV PRO LG 50'' 4K Ultra HD AI 50UN85C",
-      "price": "2.069,00",
-      "oldPrice": "3.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_976988-MLA121224480752_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/11rCypz",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T19:48:05.599Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

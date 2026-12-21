@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "45475a5c-545e-43c6-96b6-1e1d6cc28c50",
+      "store": "mercadolivre",
+      "title": "CREATINA EM PÓ 1KG",
+      "price": "67,00",
+      "oldPrice": "197,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_680182-MLA99461750902_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/14kuHYB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T00:27:44.841Z"
+    },
+    {
       "id": "fa96a377-8cd2-4f34-bc7c-4d255fb3f110",
       "store": "mercadolivre",
       "title": "Legging de Compressão com Bolso Feminina",
@@ -3184,38 +3200,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-18T00:27:58.219Z"
-    },
-    {
-      "id": "0b191ab1-ee3d-4f51-afc8-d6b00b571436",
-      "store": "mercadolivre",
-      "title": "Balança Digital Bioimpedancia App Corporal Bluetooth 180kg Preto",
-      "price": "24,20",
-      "oldPrice": "49,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_872151-MLA114598322233_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1W3FwUA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T00:21:30.247Z"
-    },
-    {
-      "id": "c8511df7-6836-481b-8724-d6500f3ec7cf",
-      "store": "mercadolivre",
-      "title": "Câmera De Segurança Wifi 1080p Ptz 355° Ip66 Áudio Yoosee",
-      "price": "76,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_729760-MLB115785350568_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Voy5C4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T00:12:48.380Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

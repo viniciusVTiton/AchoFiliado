@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0e7d8cf8-9b79-423e-8fc4-2ed7fb87d730",
+      "store": "mercadolivre",
+      "title": "TOP FEMININO ALTA SUSTENTAÇÃO SEM COSTURA",
+      "price": "28,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_881375-MLB112332805547_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZH1rSd",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T19:35:40.361Z"
+    },
+    {
+      "id": "7a94fadd-e38c-4e9f-a137-52c5c2f1b77f",
+      "store": "shopee",
+      "title": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 150kg",
+      "price": "373",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpo1tapgmpxca",
+      "affiliateUrl": "https://s.shopee.com.br/6AnXihNAD6?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T19:35:07.911Z"
+    },
+    {
       "id": "7a79fefd-e490-455b-93e8-2aa1ce84332c",
       "store": "mercadolivre",
       "title": "Creatine Protein Bar 12 Un 45g Dark Lab Sabor Frutas vermelhas",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T19:48:05.599Z"
-    },
-    {
-      "id": "63d4a9dd-0280-463e-bc25-8d021ae0e030",
-      "store": "mercadolivre",
-      "title": "Copo Térmico Stanley Everday Tumbler 473 mL Cinza",
-      "price": "99,89",
-      "oldPrice": "271,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_948412-MLA105263237175_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1xnVJ8f",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "copo térmico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T19:38:34.028Z"
-    },
-    {
-      "id": "d4a69400-87e1-4d91-8ca0-a1ae15442539",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Samsung Essential S3, 24\" FHD, 120 Hz, HDMI, Preto",
-      "price": "454,00",
-      "oldPrice": "712,86",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_652104-MLA96195278152_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Hg1rp4",
-      "coupon": "MEL1POK",
-      "couponInfo": "R$40 OFF, a partir de R$399",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T19:32:51.955Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

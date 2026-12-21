@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4b45d31c-86a2-4e49-ba38-4b5fc02d91ed",
+      "store": "shopee",
+      "title": "Volante Logitech G920 Driving Force para Xbox e PC",
+      "price": "1.379",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259j-muc73xxgjn5v5f",
+      "affiliateUrl": "https://s.shopee.com.br/2VuEpjPvl7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "volante gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T11:45:51.747Z"
+    },
+    {
+      "id": "c3e57ed1-f333-429f-993b-bd39a88f5188",
+      "store": "mercadolivre",
+      "title": "CALÇA MASCULINA SLIM FITNESS ELASTANO",
+      "price": "46,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_962895-MLB122372099006_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2b5rq55",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T11:42:36.594Z"
+    },
+    {
       "id": "f4e76fef-a764-479d-ba3f-9a0f0aa6793a",
       "store": "amazon",
       "title": "Caixa de Som Bluetooth 3 Angle Sound I2GO",
@@ -3168,22 +3200,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T11:50:08.009Z"
-    },
-    {
-      "id": "76b3bfa3-9109-4770-82fa-9f4d7df5438c",
-      "store": "amazon",
-      "title": "Unidade de Disco Playstation 5 Slim",
-      "price": "579,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41Z3js9aNtL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CL5HJNLM?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "unidade de disco",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T11:36:05.160Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

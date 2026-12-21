@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c2de9f40-c10a-44cf-a853-d97b5be7d0a5",
+      "store": "amazon",
+      "title": "Webcam Full HD 60 FPS Intelbras",
+      "price": "189,00",
+      "oldPrice": "339,00",
+      "image": "https://m.media-amazon.com/images/I/61F+GF0eAVL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DZXW5XJ3?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "webcam",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T15:34:10.317Z"
+    },
+    {
+      "id": "d4e4d659-768f-43ba-8fc1-bddff9147bdc",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 450G",
+      "price": "89,00",
+      "oldPrice": "169,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_938255-MLB110070671466_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1EjKaXA",
+      "coupon": "HSMELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T15:31:28.872Z"
+    },
+    {
       "id": "4d6180bd-3f94-41ca-bf06-e5644dd3a2a0",
       "store": "mercadolivre",
       "title": "Controle Gamepad GameSir X5 Lite USB-C Android iPhone 15/16 Mobile Hall Effect",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T16:59:43.722Z"
-    },
-    {
-      "id": "f7c36aa3-885c-49e7-a75c-d7ed3c39aecd",
-      "store": "mercadolivre",
-      "title": "Tênis Feminino Gel-pulse 16 Asics Preto Liso 36 Br",
-      "price": "334,39",
-      "oldPrice": "699,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_717084-MLB111639655653_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2UvNo59",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T16:50:45.320Z"
-    },
-    {
-      "id": "8b5a9777-4779-4f25-ad4a-1f83c3e33384",
-      "store": "shopee",
-      "title": "Placa-Mãe Gigabyte B550M Aorus Elite Rev. 1.3 AM4 Micro ATX DDR4 Preto",
-      "price": "641,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8258h-mu98g6blacqsee",
-      "affiliateUrl": "https://s.shopee.com.br/115OBhVdAs?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$80 OFF",
-      "category": "placa-mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T16:44:27.531Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

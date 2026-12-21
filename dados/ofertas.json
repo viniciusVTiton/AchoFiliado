@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "aa6d32fb-bb16-4c7d-84c2-ac955ffc0a7f",
+      "store": "mercadolivre",
+      "title": "Amazfit BIP 6 GPS",
+      "price": "475,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_779376-MLA99457419982_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2kCwhHo",
+      "coupon": "MELI3E",
+      "couponInfo": "R$40 OFF, acima de R$399.",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T12:16:06.848Z"
+    },
+    {
+      "id": "7af6bdf9-f28b-4432-8969-dd6d9b400e75",
+      "store": "mercadolivre",
+      "title": "POTES HERMÉTICOS VIDRO 370ML",
+      "price": "65,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_801828-MLA115739959462_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Anau8t",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "potes herméticos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T12:13:05.819Z"
+    },
+    {
       "id": "72937d7c-56bd-460f-8f16-fe9c94ddbd8c",
       "store": "amazon",
       "title": "Headset Gamer Sem Fio Redragon Zeus Pro Preto H510-PRO",
@@ -3168,38 +3200,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T12:20:39.795Z"
-    },
-    {
-      "id": "5adf9efe-222e-4ad6-89d6-91b3cbd7bf0f",
-      "store": "shopee",
-      "title": "Grand Theft Auto GTA VI - PlayStation 5",
-      "price": "379,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/70MZR8SVCn?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$ 50 OFF",
-      "category": "jogo de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T12:12:09.013Z"
-    },
-    {
-      "id": "8e96d25a-0fc3-4143-ae9e-ecb83e576f9a",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO EXTRA FORTE UVA",
-      "price": "75,00",
-      "oldPrice": "151,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_891071-MLA99504872738_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/13Z74ho",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T12:05:22.978Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

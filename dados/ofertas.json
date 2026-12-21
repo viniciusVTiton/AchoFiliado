@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d0fb7e85-92ec-45aa-acd5-d9b558ec0472",
+      "store": "mercadolivre",
+      "title": "TOP FEMININO FITNESS 48-50",
+      "price": "31,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_793936-MLB109533946406_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2TaQ89X",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T22:55:31.238Z"
+    },
+    {
+      "id": "2bab354d-8a55-4ea4-9b3b-4a97b7e604f1",
+      "store": "mercadolivre",
+      "title": "Filtro de Linha 6 Tomadas Extensão 1m",
+      "price": "21,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685971-MLA95634606208_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Rh8xdo",
+      "coupon": "MEGADESCONTO",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "filtro de linha",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T22:53:58.882Z"
+    },
+    {
       "id": "e29b12ea-d91e-4c1b-a777-d78472cac99a",
       "store": "mercadolivre",
       "title": "CARREGADOR TURBO USB-C 168W",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-19T22:56:55.113Z"
-    },
-    {
-      "id": "df1d8243-3fc4-4e56-9642-327db4032c49",
-      "store": "amazon",
-      "title": "Games PlayStation Hits - GOW 2018, God Of War III, Nioh, Medievil, Infamous Second Son, The Last Of Us, Bloodborne",
-      "price": "57",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/81h0oxLQQPL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07YT1GLV9?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T22:51:23.321Z"
-    },
-    {
-      "id": "be7fc2ba-29f2-4033-b88b-08dab573ef05",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO 300G FEMININO",
-      "price": "45,00",
-      "oldPrice": "74,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_931603-MLA99509471548_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2xfLaNh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T22:41:39.729Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

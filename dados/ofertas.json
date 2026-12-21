@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1a28951d-aa98-420c-81d7-a52e3953042a",
+      "store": "shopee",
+      "title": "Teclado Magnético Gamer Win 68HE Rapid Trigger Switch Hall Effect",
+      "price": "209,00",
+      "oldPrice": "309,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mr1ds283xipy77",
+      "affiliateUrl": "https://s.shopee.com.br/907idqoorh?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T12:46:37.601Z"
+    },
+    {
+      "id": "85834d75-bb74-42fc-8703-1499490942d9",
+      "store": "mercadolivre",
+      "title": "SHORT SAIA FEMININO CINTURA ALTA",
+      "price": "29,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1iji92u",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short saia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T12:43:38.071Z"
+    },
+    {
       "id": "a65ecc83-bc15-4900-ae82-1c8a71e14fb7",
       "store": "mercadolivre",
       "title": "Notebook Acer Aspire 5 Intel Core i5 12ª 8GB RAM 256GB SSD Tela 15.6\"",
@@ -3168,22 +3200,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T12:51:11.471Z"
-    },
-    {
-      "id": "5ba5237d-d45a-4a4f-9e74-e0262466e57f",
-      "store": "mercadolivre",
-      "title": "Cadeira Ergonômica De Escritório Giratória Suporte Lombar",
-      "price": "395,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_860512-MLB117639923831_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2N6VNHM",
-      "coupon": "VWMELI",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T12:42:40.559Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

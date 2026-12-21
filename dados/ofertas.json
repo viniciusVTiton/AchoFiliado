@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ec226297-b611-43d1-a89b-a20fb082f886",
+      "store": "mercadolivre",
+      "title": "CALÇÃO ESPORTIVO MASCULINO UMBRO",
+      "price": "56,00",
+      "oldPrice": "66,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981950-MLB95616488454_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2egH32C",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T22:25:01.066Z"
+    },
+    {
+      "id": "821fe0b7-e36d-4760-85bc-b88a71917c19",
+      "store": "shopee",
+      "title": "Fone De Ouvido Sem Fio Baseus BP1 NC ANC 41 Horas de Música Bluetooth 6.0 Portátil IP55 Resistente a Suor e Poeira",
+      "price": "152,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lg-mojptloze51hc7",
+      "affiliateUrl": "https://s.shopee.com.br/115RklUS8d",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T22:23:29.706Z"
+    },
+    {
       "id": "a104acd1-5ca1-4915-96d0-78e506263159",
       "store": "mercadolivre",
       "title": "Kit Esportivo Feminino 3 em 1 | VISEIRA + ÓCULOS + POCHETE | corrida",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T22:36:11.425Z"
-    },
-    {
-      "id": "5c1c508f-43a0-4312-8715-878d3ef83608",
-      "store": "mercadolivre",
-      "title": "Energy Gel Z2+ com Cafeína Caixa 10 | Z2 | 40 g de carboidrato",
-      "price": "126,09",
-      "oldPrice": "179,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_849686-MLA114539752386_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qJDJNr",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de energia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T22:26:25.958Z"
-    },
-    {
-      "id": "720c1a4b-1a02-4956-b364-d8337b2415bf",
-      "store": "amazon",
-      "title": "Gran Turismo 7 Edição Padrão",
-      "price": "105",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61n-TpH+LFL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B09HTF5CXT?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T22:20:53.602Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

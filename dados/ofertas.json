@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "27f503bb-4d98-46ce-b0e4-288961c2060a",
+      "store": "mercadolivre",
+      "title": "Gel de Carboidrato Fourlab Energy Laranja 10 Sachês",
+      "price": "44,71",
+      "oldPrice": "64,81",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_925847-MLA93867086021_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Nxyq1g",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de carboidrato",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T11:05:18.522Z"
+    },
+    {
+      "id": "abd72b93-3c9c-4d08-8bd6-159a3ad9b06b",
+      "store": "mercadolivre",
+      "title": "Régua Rack 19 Filtro de Linha 10A 12 Tomadas Extensão Max Amper",
+      "price": "49,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_975508-MLA99583731628_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2MFCc7g",
+      "coupon": "PROMOFLASH15",
+      "couponInfo": "15% OFF · limitado a R$500",
+      "category": "régua de energia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T11:00:03.362Z"
+    },
+    {
       "id": "e74bf8e9-1ff4-4eee-b08b-951fa795e0d5",
       "store": "mercadolivre",
       "title": "Fone JBL Wave Buds 2",
@@ -3120,38 +3152,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-18T11:23:38.276Z"
-    },
-    {
-      "id": "06a1c8c2-5041-46cc-8a81-0c2168fc0dd1",
-      "store": "mercadolivre",
-      "title": "Kit 2 Óculos Forsun Movement",
-      "price": "140,11",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_711342-MLB121052527089_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1rDQ9P6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T11:04:52.283Z"
-    },
-    {
-      "id": "20b19cb7-d836-4f27-8f85-99b8d03674b7",
-      "store": "amazon",
-      "title": "Smart TV 75\" 4K QLED Hisense 75Q6QVV",
-      "price": "3.704",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/619pYJK6YGL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-18T11:00:04.018Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2e57a590-e529-4880-bc86-de6b9300c26d",
+      "store": "mercadolivre",
+      "title": "PASTA AMENDOIM NATURAL 1KG",
+      "price": "29,00",
+      "oldPrice": "57,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963210-MLB119118044941_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QtVjgW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T21:23:57.614Z"
+    },
+    {
+      "id": "81439ca4-f309-4ad6-934d-d77d46343797",
+      "store": "amazon",
+      "title": "Placa Mãe Asus B650M-AYW WIFI AM5 DDR5 HDMI M.2 USB 3.2",
+      "price": "616,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61u5lIxRE0L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPGC6DGF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T21:22:54.500Z"
+    },
+    {
       "id": "1066b8ab-83c2-472f-ad13-3e40527f80ae",
       "store": "mercadolivre",
       "title": "PRÉ-TREINO 300G MAX TITANIUM",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T21:35:08.026Z"
-    },
-    {
-      "id": "f526230f-e478-46c0-baba-efd7fd80d2b4",
-      "store": "mercadolivre",
-      "title": "BICICLETA ERGOMÉTRICA 6KG",
-      "price": "463,00",
-      "oldPrice": "1.094,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_905509-MLA122492218395_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2qEHCzk",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bicicleta ergométrica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T21:25:23.824Z"
-    },
-    {
-      "id": "0e140877-8a3f-4393-bad3-f8538b4b4618",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Lancer Preta Healer",
-      "price": "467,00",
-      "oldPrice": "1.100,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_986648-MLA105118436464_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Zssqf2",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "cadeira gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T21:19:51.822Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

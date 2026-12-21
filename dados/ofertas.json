@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5ad7f56e-78a6-431b-931d-8f4649a9a3b1",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING LEG FLARE FEMININA",
+      "price": "26,00",
+      "oldPrice": "59,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/2VLSx15",
+      "coupon": "VOLTAAQUI",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "calça feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T15:00:58.843Z"
+    },
+    {
       "id": "3bd734f5-3e24-41d8-8a09-469c74c478d2",
       "store": "amazon",
       "title": "Mouse sem fio Logitech M170 com Design Ambidestro",
@@ -3200,22 +3216,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-19T16:20:12.624Z"
-    },
-    {
-      "id": "6df6735c-b03e-4ba0-8385-cf733b7f0b8a",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer AOC 21.5\" Full HD 120Hz",
-      "price": "359,00",
-      "oldPrice": "499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728836-MLB92659416669_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/1yK7PaW",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "monitor gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T16:08:58.474Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "455984c3-1497-4dd1-b228-94a19afc320a",
+      "store": "amazon",
+      "title": "Smart TV 75\" 4K QLED Hisense 75Q6QVV",
+      "price": "3.704",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/619pYJK6YGL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T17:20:30.249Z"
+    },
+    {
+      "id": "be411bd3-63c5-4051-bacf-cb1d4f31f8c1",
+      "store": "mercadolivre",
+      "title": "CONJUNTO FEMININO ACADEMIA TOP SHORT",
+      "price": "73,00",
+      "oldPrice": "130,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_964226-MLB113050028355_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eXRfdY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T17:18:17.696Z"
+    },
+    {
       "id": "f2f2b125-a809-4fbf-947d-2420ae82deaf",
       "store": "mercadolivre",
       "title": "Controle Gamer GameSir Pocket Taco Vertical para Android",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T18:47:06.022Z"
-    },
-    {
-      "id": "e2ab1f35-e8b0-43dd-9e6a-ef311f1135dd",
-      "store": "mercadolivre",
-      "title": "Conjunto Linho Feminino Camisa E Short Linha Premium",
-      "price": "65,97",
-      "oldPrice": "156,78",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_752107-MLB123825118221_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1hLdBfx",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "conjunto de linho",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T18:37:33.557Z"
-    },
-    {
-      "id": "ad072bb7-1c8b-482f-835c-0f9fb9065942",
-      "store": "mercadolivre",
-      "title": "Power Bank Aurafit 20000mAh Preto 65W",
-      "price": "136,00",
-      "oldPrice": "299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1muxCrJ",
-      "coupon": "SUPERPROMO35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "carregador portátil",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T18:31:48.230Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

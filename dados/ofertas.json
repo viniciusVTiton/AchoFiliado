@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f21ddaa3-b928-4cba-a43e-13399da6eae3",
+      "store": "mercadolivre",
+      "title": "Cadeira Ergonômica G500 Cinza Malha",
+      "price": "529,00",
+      "oldPrice": "705,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728771-MLB93061557616_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/17mf5cJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T15:49:13.862Z"
+    },
+    {
+      "id": "d1eacb82-1283-4336-9622-3285590efdbe",
+      "store": "mercadolivre",
+      "title": "Cafeína Termogênica 200mg",
+      "price": "39,00",
+      "oldPrice": "64,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_769651-MLA99596985544_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/13Df7X5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T15:46:44.392Z"
+    },
+    {
       "id": "c2de9f40-c10a-44cf-a853-d97b5be7d0a5",
       "store": "amazon",
       "title": "Webcam Full HD 60 FPS Intelbras",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T17:14:59.175Z"
-    },
-    {
-      "id": "b51264e2-80be-4093-a13c-12a1b4492471",
-      "store": "mercadolivre",
-      "title": "Bicicleta Ergométrica Bike Spinning 6kg Sensação Inércia Fitness Preto E Vermelho Sevenfit Para Cardio",
-      "price": "449,99",
-      "oldPrice": "1.094,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_900031-MLA122490601711_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1x8sADp",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bicicleta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T17:05:58.940Z"
-    },
-    {
-      "id": "ef2e5f29-ea62-4636-b0d9-b46511ff0083",
-      "store": "mercadolivre",
-      "title": "Mochila 20L Notebook 16 USB Impermeável",
-      "price": "44,00",
-      "oldPrice": "98,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_981475-MLA112988961914_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wifJry",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T16:59:43.722Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

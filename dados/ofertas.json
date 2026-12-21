@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a1467cb9-9c4e-4557-8315-58bf6a1ad42b",
+      "store": "mercadolivre",
+      "title": "TÊNIS FILA MASCULINO 42",
+      "price": "199,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_620134-MLB123885541295_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/23gPvG6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T20:06:11.456Z"
+    },
+    {
+      "id": "9dac7181-b4ee-48c5-98b5-87bd2ebc59d4",
+      "store": "mercadolivre",
+      "title": "Mochila Notebook Viagem Multifuncional",
+      "price": "39,00",
+      "oldPrice": "125,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_878068-MLB119181956047_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/16K5iYQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T20:05:42.184Z"
+    },
+    {
       "id": "1420e23f-574c-442d-9b12-654610754744",
       "store": "mercadolivre",
       "title": "BALANÇA BIOIMPEDÂNCIA 180KG BLUETOOTH",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T20:18:38.099Z"
-    },
-    {
-      "id": "b28858fa-8eba-470b-aefa-c1432a8d6e2c",
-      "store": "mercadolivre",
-      "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
-      "price": "48,00",
-      "oldPrice": "177,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_911161-MLB110736497608_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/1XEuKgf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T20:09:07.909Z"
-    },
-    {
-      "id": "85b32233-f2d7-4aab-af1c-0c5ec91c18dc",
-      "store": "amazon",
-      "title": "Teclado Gamer Redragon Shiva 98 Membrana",
-      "price": "149,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71-o+PgQXnL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FKNL7Z2Y?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "teclado gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T20:03:19.019Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

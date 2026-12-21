@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "e29b12ea-d91e-4c1b-a777-d78472cac99a",
+      "store": "mercadolivre",
+      "title": "CARREGADOR TURBO USB-C 168W",
+      "price": "33,00",
+      "oldPrice": "103,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_871783-MLB121464573533_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qLR1iK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador de bateria",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T22:40:16.179Z"
+    },
+    {
       "id": "ec226297-b611-43d1-a89b-a20fb082f886",
       "store": "mercadolivre",
       "title": "CALÇÃO ESPORTIVO MASCULINO UMBRO",
@@ -3200,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-19T22:41:39.729Z"
-    },
-    {
-      "id": "4c186ca1-6a82-4033-833b-2140476c3935",
-      "store": "shopee",
-      "title": "Suporte para controle e headset temáticos GTA VI",
-      "price": "22,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mvz1o9d1vlky6b",
-      "affiliateUrl": "https://s.shopee.com.br/1gL5N50gc2",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte para controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T22:36:11.425Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

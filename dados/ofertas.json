@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1791a839-1cce-4ebd-856a-42767fb9dd40",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO UVA 100G",
+      "price": "75,00",
+      "oldPrice": "151,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_891071-MLA99504872738_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/13Z74ho",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T21:54:27.253Z"
+    },
+    {
+      "id": "49deae96-aaf3-4489-a91e-8384b6bb690f",
+      "store": "mercadolivre",
+      "title": "Galaxy A17 256GB + Galaxy Buds Core",
+      "price": "1.298",
+      "oldPrice": "2.855,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1imdQdM",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T21:53:13.806Z"
+    },
+    {
       "id": "3c79d894-7260-4fb9-817d-41e8bd58f9c4",
       "store": "mercadolivre",
       "title": "BALANÇA DIGITAL 10KG",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T22:05:38.296Z"
-    },
-    {
-      "id": "773cedb7-ffca-459c-b1a6-90e90ec26dfb",
-      "store": "mercadolivre",
-      "title": "RELÓGIO MASCULINO PRATA 6010",
-      "price": "78,00",
-      "oldPrice": "240,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907844-MLB82669186517_022025-P.jpg",
-      "affiliateUrl": "https://meli.la/2viZCcA",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T21:55:55.097Z"
-    },
-    {
-      "id": "9e987cc1-c4d1-4421-bb83-f1da768106e5",
-      "store": "mercadolivre",
-      "title": "Smart TV Rig Vizzion 50\" 4K",
-      "price": "1.949,00",
-      "oldPrice": "2.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_707891-MLA118580356652_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1zo14z4",
-      "coupon": "JSDNFIR",
-      "couponInfo": "R$100 OFF, a partir de R$999",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T21:50:24.751Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

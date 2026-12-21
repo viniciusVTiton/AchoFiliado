@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fa96a377-8cd2-4f34-bc7c-4d255fb3f110",
+      "store": "mercadolivre",
+      "title": "Legging de Compressão com Bolso Feminina",
+      "price": "133,00",
+      "oldPrice": "209,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773899-MLB84464850420_052025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Kz2dK9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "legging",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T00:12:29.980Z"
+    },
+    {
       "id": "3d521f93-e2f6-4d3e-9567-e4e9fc88981a",
       "store": "mercadolivre",
       "title": "KIT MEIAS INVISÍVEIS ALGODÃO 10 PARES",
@@ -3200,22 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-18T00:12:48.380Z"
-    },
-    {
-      "id": "1fbeb96e-650c-42b0-8621-d375f9e9efa3",
-      "store": "mercadolivre",
-      "title": "TÊNIS FEMININO CONFORTO ESTILO ALPHA",
-      "price": "48,00",
-      "oldPrice": "98,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_667690-MLB111197939351_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2gy2FQD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-18T00:06:15.136Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

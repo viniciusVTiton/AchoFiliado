@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4d6180bd-3f94-41ca-bf06-e5644dd3a2a0",
+      "store": "mercadolivre",
+      "title": "Controle Gamepad GameSir X5 Lite USB-C Android iPhone 15/16 Mobile Hall Effect",
+      "price": "134,00",
+      "oldPrice": "158,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_877627-MLA99998011217_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1477JcC",
+      "coupon": "HSMELI",
+      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
+      "category": "controle gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T15:18:57.965Z"
+    },
+    {
+      "id": "57ffe76a-9b00-4adf-b135-cdd23f40dc7e",
+      "store": "mercadolivre",
+      "title": "SANDÁLIA SLIDE UNISSEX CONFORTÁVEL",
+      "price": "36,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_723564-MLB108418452636_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FmBrhE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sandália",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T15:16:13.073Z"
+    },
+    {
       "id": "7d76849e-9a71-4d8b-b3c5-bf64a2b5dfca",
       "store": "shopee",
       "title": "C4PRIC0RN10",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T16:44:27.531Z"
-    },
-    {
-      "id": "1695a7c9-1ea6-4b39-aa41-a01439a62ed7",
-      "store": "mercadolivre",
-      "title": "Bota de Compressão Pneumática para Pernas | PERNA PESADA | recuperação",
-      "price": "824,32",
-      "oldPrice": "1.792,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_802028-MLB113339949134_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1WDYjf9",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bota de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T16:35:29.573Z"
-    },
-    {
-      "id": "c5f93c59-a99d-4626-9fe0-1ed930dbeee5",
-      "store": "amazon",
-      "title": "Headset Gamer Sem Fio QCY Heroad VT200 7.1 Neodímio 53mm",
-      "price": "337,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51dvwvohNTL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTV7F533?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T16:24:10.860Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

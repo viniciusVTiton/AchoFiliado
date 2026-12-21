@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9049b850-1297-4aac-8f27-b4f0f7326166",
+      "store": "mercadolivre",
+      "title": "PORTA MEDALHAS MASCULINO PRETO",
+      "price": "29,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_671000-MLB92044212549_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2DYLcNX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "porta medalhas",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T23:10:46.757Z"
+    },
+    {
+      "id": "b6c4d32f-ff20-4f06-9a98-abedc4ac917f",
+      "store": "shopee",
+      "title": "Cadeira de Escritório Ergonômica Laruno Preta com Apoio Lombar e Encosto Mesh",
+      "price": "314,00",
+      "oldPrice": "1.192,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mb-mu2h1gj0zy83f4",
+      "affiliateUrl": "https://s.shopee.com.br/115RnuLb7z?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 15 OFF",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T23:09:15.023Z"
+    },
+    {
       "id": "d0fb7e85-92ec-45aa-acd5-d9b558ec0472",
       "store": "mercadolivre",
       "title": "TOP FEMININO FITNESS 48-50",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-19T23:12:10.673Z"
-    },
-    {
-      "id": "52907d0c-60c4-46f8-b092-8c6557813921",
-      "store": "shopee",
-      "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",
-      "price": "24,00",
-      "oldPrice": "41,00",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
-      "affiliateUrl": "https://s.shopee.com.br/5qAeMocqjj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mousepad gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T23:06:25.402Z"
-    },
-    {
-      "id": "628468e4-1af4-478a-b86f-c844d306eee5",
-      "store": "mercadolivre",
-      "title": "MINERAL/VITAMINA BODYACTION NUTRI",
-      "price": "38,00",
-      "oldPrice": "91,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_818649-MLA122040051288_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2t1Nbr4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T22:56:55.113Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

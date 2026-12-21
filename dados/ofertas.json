@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7d76849e-9a71-4d8b-b3c5-bf64a2b5dfca",
+      "store": "shopee",
+      "title": "C4PRIC0RN10",
+      "price": "40,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6VQNofZcQP",
+      "coupon": "C4PRIC0RN10",
+      "couponInfo": "R$10 OFF, acima de R$40",
+      "category": "cupom",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T15:03:41.401Z"
+    },
+    {
       "id": "5ad7f56e-78a6-431b-931d-8f4649a9a3b1",
       "store": "mercadolivre",
       "title": "CALÇA LEGGING LEG FLARE FEMININA",
@@ -3200,22 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T16:24:10.860Z"
-    },
-    {
-      "id": "ca3ad15c-746f-42a0-b7f4-8c6fc6768182",
-      "store": "mercadolivre",
-      "title": "WHEY ISOLADO 900G MORANGO",
-      "price": "78,00",
-      "oldPrice": "179,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_723232-MLA99504844114_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ecBq8u",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T16:20:12.624Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

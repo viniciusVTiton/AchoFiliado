@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "61688626-a507-4ce5-8222-3f5959cd1280",
+      "store": "mercadolivre",
+      "title": "REGATA FITNESS FEMININA 3VS",
+      "price": "29,00",
+      "oldPrice": "61,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_805846-MLB97220184713_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1xAKJrz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T20:38:12.197Z"
+    },
+    {
+      "id": "d2fc0d2f-feb7-4f2e-a9c4-54a923c5edfa",
+      "store": "mercadolivre",
+      "title": "iPhone 17 Pro 512GB Azul-profundo",
+      "price": "8.169,00",
+      "oldPrice": "12.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_907159-MLA95356239699_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1SNW467",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-21T20:36:39.723Z"
+    },
+    {
       "id": "3d9598dc-5bf2-48ef-a6f2-ddc2bea56a04",
       "store": "shopee",
       "title": "Macaquinho Poliamida Fitness e Casual Versátil",
@@ -3184,38 +3216,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-19T20:49:23.749Z"
-    },
-    {
-      "id": "ec398b95-d040-496d-9eff-758d2b50c34c",
-      "store": "mercadolivre",
-      "title": "Calça Legging Feminina Live! Neopren Shine Vermelho P",
-      "price": "137,00",
-      "oldPrice": "299,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_820280-MLB123079388777_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2J5f2by",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "legging",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T20:39:37.612Z"
-    },
-    {
-      "id": "e3761454-c950-4268-837c-1c0b89b24ba2",
-      "store": "mercadolivre",
-      "title": "Tablet Positivo Vision TAB 11 com Capa + Caneta",
-      "price": "999,00",
-      "oldPrice": "1.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_934173-MLA121903801881_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1vfGzjH",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · acima de R$199, limitado a R$100",
-      "category": "tablet",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T20:33:50.637Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "93056596-9cf1-4dc0-9077-a53d8dc75596",
+      "store": "mercadolivre",
+      "title": "HIDRA ELETRÓLITOS 7G",
+      "price": "39,00",
+      "oldPrice": "59,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_962919-MLA118799036779_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JRUCrA",
+      "coupon": "MELIPROMOJA",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "suplemento de eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-21T23:56:32.518Z"
+    },
+    {
       "id": "fb75732b-fbb5-4ac0-85bf-fbb8b596b708",
       "store": "mercadolivre",
       "title": "V-COFFEE ENERGY BOOST 220G VITAFOR",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-19T23:57:58.736Z"
-    },
-    {
-      "id": "c65a7651-1cc3-40b9-8c29-d1f3b13a7265",
-      "store": "mercadolivre",
-      "title": "Cadeira Gamer Nitro Ergonômica Preto",
-      "price": "495,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_682821-MLA101424826295_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2fNtZnQ",
-      "coupon": "MELIGARANTEHOJE",
-      "couponInfo": "10% OFF · a partir de R$199, limitado a R$100",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-19T23:47:30.572Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

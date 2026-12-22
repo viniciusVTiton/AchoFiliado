@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "27ae86c2-797b-4981-8fd6-abd8af6280e8",
+      "store": "mercadolivre",
+      "title": "Sensor Cardíaco Polar H10 com Cinta",
+      "price": "721,56",
+      "oldPrice": "848,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_618920-MLB121233541790_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fSXhsL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sensor cardíaco",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T15:04:59.443Z"
+    },
+    {
+      "id": "10c9aea9-bcc6-4e1f-b246-1e001e056239",
+      "store": "mercadolivre",
+      "title": "Controle Sem Fio Xbox Series Edição Gears Of Wars E-day",
+      "price": "629,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_924936-MLB116060095320_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/17ff9Ud",
+      "coupon": "MELI5L",
+      "couponInfo": "5% OFF · 5% (R$ 31,45) OFF",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T15:03:49.627Z"
+    },
+    {
       "id": "499ca760-725a-416a-84ba-b849bef75745",
       "store": "amazon",
       "title": "Controle sem fio PlayStation 5 DualSense Edição Limitada Black: Ghost of Yōtei",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T14:31:56.302Z"
-    },
-    {
-      "id": "4fc73436-18b5-4cef-80ab-f0ee2ac8bceb",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 5 5500 6-Core 3.6GHz",
-      "price": "562,00",
-      "oldPrice": "1.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928100-MLB112697840744_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1q9zP8d",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T14:17:11.347Z"
-    },
-    {
-      "id": "576d52ac-c581-4ec5-839f-825e35f50b93",
-      "store": "mercadolivre",
-      "title": "CUECAS REEBOK MASCULINO 10 UNIDADES",
-      "price": "78,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_963480-MLB93923021880_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1vnQ2NK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cueca box",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T14:16:42.273Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

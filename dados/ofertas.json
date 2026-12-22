@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2a55a1bc-6c08-44e8-9221-0a78e83dc2f8",
+      "store": "mercadolivre",
+      "title": "ESTEIRA DOBRÁVEL 120KG ELÉTRICA",
+      "price": "488,00",
+      "oldPrice": "1.199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_943575-MLA119563177944_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2A3cvFG",
+      "coupon": "41MELI",
+      "couponInfo": "10% OFF · acima de R$299, limitado a R$80",
+      "category": "esteira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T15:55:49.226Z"
+    },
+    {
+      "id": "c78f61e5-f702-42db-99cc-35120776d31c",
+      "store": "mercadolivre",
+      "title": "Hoverboard Skate Elétrico 6.5 LED",
+      "price": "539,00",
+      "oldPrice": "996,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815457-MLB119117431820_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ozNNUM",
+      "coupon": "41MELI",
+      "couponInfo": "10% OFF · acima de R$299, limitado a R$80",
+      "category": "skate elétrico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T15:49:32.651Z"
+    },
+    {
       "id": "93e4d6d5-e6e0-4988-81e7-04f82c7b84ae",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN 900G + CREATINA 300G",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T15:17:41.506Z"
-    },
-    {
-      "id": "415faad0-c6d9-4d7e-945e-d96c8554f953",
-      "store": "mercadolivre",
-      "title": "Furadeira Parafusadeira Bateria Kit WAP BPF 12K3 BLACK",
-      "price": "116,00",
-      "oldPrice": "272,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_645093-MLA99955987563_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VznMat",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "furadeira",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T15:02:56.559Z"
-    },
-    {
-      "id": "c28cf2de-f7ae-4a50-852a-47f00ec66374",
-      "store": "mercadolivre",
-      "title": "Eletrólitos Ocean Drop 180g",
-      "price": "63,90",
-      "oldPrice": "99,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_994728-MLB114541451974_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ud7wxp",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T15:02:29.126Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

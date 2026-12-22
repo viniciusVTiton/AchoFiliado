@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "59dae529-5c52-49a7-9abb-2b80bbde2e6a",
+      "store": "mercadolivre",
+      "title": "Colete de Hidratação Toprun com 2 Squeezes",
+      "price": "270,30",
+      "oldPrice": "318,30",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_786504-MLB109228683354_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1HQfo4t",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colete de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T14:24:01.524Z"
+    },
+    {
+      "id": "19935f67-1782-4904-8f26-f173a78cb54c",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Gamer com Suporte para CPU",
+      "price": "179,00",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_648590-MLA111957128605_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eLs3g7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T14:18:02.156Z"
+    },
+    {
       "id": "c452754d-4fe5-4479-8a9d-bf56d6077cbb",
       "store": "mercadolivre",
       "title": "Tênis Asics Novablast 6 Feminino",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T14:01:25.497Z"
-    },
-    {
-      "id": "6f04822d-a6f6-4a99-85db-a08a5e653832",
-      "store": "mercadolivre",
-      "title": "Adaptador Wi-Fi Davely USB 3.0 Dual Band 2.4/5",
-      "price": "31,00",
-      "oldPrice": "77,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_763340-MLA118570892493_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/212EEmF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "adaptador wi-fi",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T13:46:39.464Z"
-    },
-    {
-      "id": "3aa80bd9-90bd-4765-8ce4-d935d3bf07c7",
-      "store": "mercadolivre",
-      "title": "Conjunto Academia Canelado Poliamida Feminino Fitness Shorts",
-      "price": "39,90",
-      "oldPrice": "69,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_621516-MLB109320591002_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/19fSecF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "conjunto de academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T13:46:10.116Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

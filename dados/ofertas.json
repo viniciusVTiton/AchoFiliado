@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "26c8ee29-d7ef-4e93-a297-74e8fe1b8776",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Basike Bluetooth 5.3",
+      "price": "66,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Xtmj7n",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T14:33:16.858Z"
+    },
+    {
       "id": "59dae529-5c52-49a7-9abb-2b80bbde2e6a",
       "store": "mercadolivre",
       "title": "Colete de Hidratação Toprun com 2 Squeezes",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T14:01:53.979Z"
-    },
-    {
-      "id": "a87481dc-60af-4388-b347-06014d48e1e7",
-      "store": "mercadolivre",
-      "title": "Short Academia Feminino Poliamida Selene Zero Transparência",
-      "price": "44,90",
-      "oldPrice": "119,37",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_739146-MLB115248687762_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1dVTLf1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short de compressão",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T14:01:25.497Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

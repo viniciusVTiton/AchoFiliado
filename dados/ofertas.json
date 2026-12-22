@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "00ee3ad7-dd24-4379-8b1d-0ef22ae1cbb1",
+      "store": "mercadolivre",
+      "title": "ELETRÓLITOS EM PÓ 12 STICKS",
+      "price": "59,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_899959-MLB112993638198_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2FCrdfC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de eletrólitos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T23:33:53.341Z"
+    },
+    {
       "id": "4bd9fe80-4116-448d-bbc6-1491da02500d",
       "store": "mercadolivre",
       "title": "CAMISETA TÉRMICA FEMININA MANGA LONGA",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T21:08:53.922Z"
-    },
-    {
-      "id": "6d825b5f-1207-4d46-bdd6-7449358a0b4b",
-      "store": "amazon",
-      "title": "Pro Controller Nintendo Switch",
-      "price": "312,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/512CT4PqePL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B08M141D9N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T21:08:51.915Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

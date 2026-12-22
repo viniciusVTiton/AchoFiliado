@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "716e1aaa-e039-4c35-a75d-e9a6afb8b4c1",
+      "store": "mercadolivre",
+      "title": "Monitor AOC B30 21.5\" Full HD 120Hz Preto",
+      "price": "366",
+      "oldPrice": "499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789104-MLA109558252012_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/26p2KAb",
+      "coupon": "MELI5L",
+      "couponInfo": "R$40 OFF",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T13:47:30.290Z"
+    },
+    {
+      "id": "45bf810b-55d1-4e92-a6d0-18526509cf00",
+      "store": "mercadolivre",
+      "title": "Tênis adidas Questar 3 Masculino",
+      "price": "405,99",
+      "oldPrice": "599,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_960972-MLA110551030929_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2tfMjor",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T13:45:29.034Z"
+    },
+    {
       "id": "9ee5b8e0-ead2-40ad-a827-3b0a26fbcd77",
       "store": "shopee",
       "title": "Cadeira Ergonômica Mesh Respirável C310",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T13:30:54.498Z"
-    },
-    {
-      "id": "d3a3a439-6457-4ff4-b1e0-e53213926786",
-      "store": "amazon",
-      "title": "Console Nintendo Switch Bundle Super Mario Bros",
-      "price": "1.599",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T13:16:20.817Z"
-    },
-    {
-      "id": "b862176f-30d2-407b-8fb0-99a44a110e9e",
-      "store": "mercadolivre",
-      "title": "CREATINA EM PÓ 600G",
-      "price": "44,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_777661-MLA119851321069_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/13PwqzD",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T13:15:39.742Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

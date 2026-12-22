@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "767fdc20-ca9f-4f04-b2be-4cbab60e369c",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório TGT Heron TGT-HR Gamer Preta Couro Sintético",
+      "price": "594,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_891841-MLA95669871418_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2MxQXE3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T23:53:33.138Z"
+    },
+    {
+      "id": "9cfa4481-5b64-4bad-93eb-37f881b2fa83",
+      "store": "mercadolivre",
+      "title": "TÊNIS CORRIDA ACADEMIA BEGE 42",
+      "price": "182,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_865787-MLB116623176772_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2vGLfNg",
+      "coupon": "LVMELI",
+      "couponInfo": "10% OFF · acima de R$89, limitado a R$40",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T23:49:06.124Z"
+    },
+    {
       "id": "00ee3ad7-dd24-4379-8b1d-0ef22ae1cbb1",
       "store": "mercadolivre",
       "title": "ELETRÓLITOS EM PÓ 12 STICKS",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T21:24:09.497Z"
-    },
-    {
-      "id": "8431ab96-c461-4095-ae28-f351ba54709a",
-      "store": "amazon",
-      "title": "Monitor Gamer Samsung Odyssey G5 27'' 165Hz QHD",
-      "price": "937,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61Jv+Gj6aBL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DWQK1Q8S?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T21:24:06.025Z"
-    },
-    {
-      "id": "ae5da2a6-b139-4281-88b2-09c2d8847208",
-      "store": "mercadolivre",
-      "title": "BETA ALANINA 500G PURA",
-      "price": "49,00",
-      "oldPrice": "128,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_867993-MLA99549896108_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2BgTrJU",
-      "coupon": "PAGUEMENOS",
-      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
-      "category": "suplemento pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T21:08:53.922Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

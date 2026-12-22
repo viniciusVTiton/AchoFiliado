@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5d7be974-9c95-4528-ba69-6c110ba056ce",
+      "store": "mercadolivre",
+      "title": "Tablet Infantil Educativo Antiqueda Tela 7 Polegadas",
+      "price": "355,00",
+      "oldPrice": "479,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_635656-MLA112993875608_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1pKBWtu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tablet infantil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T22:02:14.359Z"
+    },
+    {
+      "id": "3368e58f-cd2a-4198-ba03-6d1093d643a5",
+      "store": "mercadolivre",
+      "title": "MEIA ESPORTIVA POLIAMIDA 34-38",
+      "price": "29,00",
+      "oldPrice": "89,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_600388-MLB122127008871_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JiUWhZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T22:02:02.714Z"
+    },
+    {
       "id": "4cb26880-fc5b-44df-b928-581d257c715c",
       "store": "amazon",
       "title": "Suporte TV Fixo Universal 10\" a 71\" Polegadas",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T20:07:55.024Z"
-    },
-    {
-      "id": "34a4d59c-1192-421a-b33f-9335b56002be",
-      "store": "mercadolivre",
-      "title": "Filtro de Linha iCLAMPER 5 Tomadas 127/220V 10A",
-      "price": "71,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_936114-MLA118084680490_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2xvUBKh",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "filtro de linha",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T20:07:50.369Z"
-    },
-    {
-      "id": "2344b496-39f7-4a31-99b2-77a0be6f6751",
-      "store": "mercadolivre",
-      "title": "KIT SUPLEMENTOS TREINO",
-      "price": "134,00",
-      "oldPrice": "229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_757223-MLB113663680619_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2cmfCFw",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de suplementos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T19:52:42.601Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

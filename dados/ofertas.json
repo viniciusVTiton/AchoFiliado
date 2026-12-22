@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "dd395366-d986-4872-99f9-c65d959230c4",
+      "store": "shopee",
+      "title": "Console Nintendo Switch 2 – Modelo Nacional",
+      "price": "3.609,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820la-mqm71s2ir9q819",
+      "affiliateUrl": "https://s.shopee.com.br/3B9xDqwtKz",
+      "coupon": "",
+      "couponInfo": "R$ 90 (economia de R$ 90) OFF",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T11:45:54.547Z"
+    },
+    {
       "id": "c87c659d-62d5-4ce1-8a28-3fc68bbd3b8a",
       "store": "shopee",
       "title": "Controle para Xbox sem Fio - Velocity Green",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T11:44:06.345Z"
-    },
-    {
-      "id": "35d3fcb8-1eab-415b-b88b-086077cd3723",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Presidente Ergonômica",
-      "price": "299,00",
-      "oldPrice": "1.299,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_714902-MLB112366035812_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/1sD9cCg",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T11:30:20.820Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

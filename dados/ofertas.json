@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7af5a54e-541b-450a-b592-03250291d9f3",
+      "store": "mercadolivre",
+      "title": "BERMUDA MASCULINA TACTEL ELASTANO",
+      "price": "77,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_820138-MLB112270336505_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1QicVw1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T19:44:41.480Z"
+    },
+    {
+      "id": "31db16ae-2ccc-4ff6-ac43-c93b9e92e08d",
+      "store": "shopee",
+      "title": "Cadeira de Escritório Ergonômica YESOP com Apoio Lombar e Pernas Zero Gravity Preto",
+      "price": "781,00",
+      "oldPrice": "1.998,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mp1myzowcef76f",
+      "affiliateUrl": "https://s.shopee.com.br/6fjpv2hUvb?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 50 OFF",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T19:42:55.508Z"
+    },
+    {
       "id": "29aed758-0255-4c77-a9d0-c0456d24cbb3",
       "store": "mercadolivre",
       "title": "CAFÉ 380G CAFFEINE ARMY",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T18:05:50.730Z"
-    },
-    {
-      "id": "964f4865-5429-486e-a322-6a84b9d6b8ce",
-      "store": "mercadolivre",
-      "title": "Controle Dualsense Ed. Limitada Wolverine",
-      "price": "465",
-      "oldPrice": "599,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_724499-MLA118153311134_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1TV8twc",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T18:05:49.009Z"
-    },
-    {
-      "id": "0b6fc343-b11c-43f9-b8d8-933b7cb27db5",
-      "store": "mercadolivre",
-      "title": "SHAKER ACADEMIA 600ML",
-      "price": "19,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1KaUVhG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "shaker",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T17:50:33.011Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

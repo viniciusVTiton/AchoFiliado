@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "2ac61afb-87b2-4834-8c43-316323601257",
+      "store": "mercadolivre",
+      "title": "Colete de Hidratação Refletivo Unissex",
+      "price": "47,99",
+      "oldPrice": "65,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_886088-MLB120012843562_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2LMPqm9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "colete de hidratação",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T00:11:49.532Z"
+    },
+    {
       "id": "93056596-9cf1-4dc0-9077-a53d8dc75596",
       "store": "mercadolivre",
       "title": "HIDRA ELETRÓLITOS 7G",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T00:05:42.294Z"
-    },
-    {
-      "id": "0ca3b5f3-87a6-4aaf-939c-85bf6d144ad6",
-      "store": "mercadolivre",
-      "title": "JAQUETA MASCULINA IMPERMEÁVEL PUFFER",
-      "price": "34,00",
-      "oldPrice": "140,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_619022-MLB114367579395_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PW6dBP",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jaqueta puffer",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-19T23:57:58.736Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "5eb86ddd-eed0-4e9f-a323-81c33684dfd9",
+      "store": "mercadolivre",
+      "title": "FONE DE OUVIDO TIPO CLIP BLUETOOTH 6.0",
+      "price": "66,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_717585-MLA120933847231_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2zsNcSy",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T16:26:18.878Z"
+    },
+    {
       "id": "f21b0e2d-21fb-46cd-ac74-5e6305ddaaa3",
       "store": "mercadolivre",
       "title": "TOP FEMININO FITNESS COM BOJO",
@@ -3201,22 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T15:33:26.944Z"
-    },
-    {
-      "id": "6e09991d-a306-4210-a0d8-181965d24a6d",
-      "store": "mercadolivre",
-      "title": "RELÓGIO MASCULINO AÇO 8145",
-      "price": "58,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_669104-MLB97496791783_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1k4Ri2V",
-      "coupon": "ECONOMIZEI",
-      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
-      "category": "relógio masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T15:32:59.767Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

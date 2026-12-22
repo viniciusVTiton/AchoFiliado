@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4cb26880-fc5b-44df-b928-581d257c715c",
+      "store": "amazon",
+      "title": "Suporte TV Fixo Universal 10\" a 71\" Polegadas",
+      "price": "8,00",
+      "oldPrice": "17,00",
+      "image": "https://m.media-amazon.com/images/I/61jsvn-kyjL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07X43HTB5?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T21:46:58.671Z"
+    },
+    {
+      "id": "bd28c7d4-c9ff-4470-b052-d007713f076e",
+      "store": "mercadolivre",
+      "title": "COLÁGENO TIPO 2 45MG",
+      "price": "31,00",
+      "oldPrice": "77,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_932274-MLA113497076692_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1AfmDbE",
+      "coupon": "GARANTIDO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento de colágeno",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T21:46:44.079Z"
+    },
+    {
       "id": "525641bf-7003-468c-8214-86acc83ff575",
       "store": "mercadolivre",
       "title": "Teclado Magnético Akko Fun60 Pro 8000Hz Branco Layout US",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T19:52:42.601Z"
-    },
-    {
-      "id": "01454556-863a-4889-a047-0b5b2ecdb684",
-      "store": "mercadolivre",
-      "title": "Stage Tour + Kramer Wireless Guitar Bundle Midia Fisica - PS5",
-      "price": "1.625",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_737388-MLB122888419555_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/11PWMcs",
-      "coupon": "AJMELI",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "jogo de ps5",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T19:52:37.608Z"
-    },
-    {
-      "id": "493ebc1e-8006-418c-9c6a-4591834d3786",
-      "store": "mercadolivre",
-      "title": "Kit Magnésio Quelato Treonato e Dimalato 360 Cápsulas",
-      "price": "78,00",
-      "oldPrice": "200,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_926871-MLB92248900836_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2zpUmmm",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de magnésio",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T19:37:26.591Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f21b0e2d-21fb-46cd-ac74-5e6305ddaaa3",
+      "store": "mercadolivre",
+      "title": "TOP FEMININO FITNESS COM BOJO",
+      "price": "26,23",
+      "oldPrice": "78,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_793936-MLB109533946406_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1B5X3yp",
+      "coupon": "MEGADESCONTO",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "top fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T16:11:04.898Z"
+    },
+    {
+      "id": "fb6b7ddb-515a-49ab-be9d-885a709469b0",
+      "store": "amazon",
+      "title": "Mouse Gamer Sem Fio Logitech G305 LIGHTSPEED",
+      "price": "163",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51DYDLykzoL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09HZF2NDR?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T16:04:47.995Z"
+    },
+    {
       "id": "2a55a1bc-6c08-44e8-9221-0a78e83dc2f8",
       "store": "mercadolivre",
       "title": "ESTEIRA DOBRÁVEL 120KG ELÉTRICA",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T15:32:59.767Z"
-    },
-    {
-      "id": "0f55d956-4c3b-4bb6-a994-33a0c30ee7f6",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Sweet Studio Presidente Preta",
-      "price": "425,00",
-      "oldPrice": "980,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_641344-MLA114760089308_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2khgLNA",
-      "coupon": "MELI36",
-      "couponInfo": "R$ 36 OFF",
-      "category": "cadeira para escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T15:18:13.002Z"
-    },
-    {
-      "id": "a3595761-a5b5-4458-a36d-d26250974b0f",
-      "store": "mercadolivre",
-      "title": "KIT BRAÉ STAGES NUTRITION",
-      "price": "118,00",
-      "oldPrice": "189,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_984607-MLA99442195502_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2ptjtin",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de cuidados com a pele",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T15:17:41.506Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

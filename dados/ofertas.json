@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "98b28379-881f-44c2-ad09-8b99f0310a4f",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO FITNESS FEMININO CURTO COM BOLSO",
+      "price": "47,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_766340-MLB119166800546_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ANqW53",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "macacão feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T23:03:04.480Z"
+    },
+    {
+      "id": "09a1d6f0-f574-4917-9896-e701ab506b2d",
+      "store": "mercadolivre",
+      "title": "Rastreador Gps Com Plataforma Em Tempo Real",
+      "price": "70,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_909036-MLB124034303957_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2YNFwfK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "rastreador gps",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T23:01:32.700Z"
+    },
+    {
       "id": "97b43db0-a5b0-482d-92b1-99cad7d56622",
       "store": "mercadolivre",
       "title": "GARRAFA ÁGUA SILICONE 500ML",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T20:53:42.932Z"
-    },
-    {
-      "id": "456cfad6-a08c-4dbc-ac85-b49168edb4b9",
-      "store": "shopee",
-      "title": "Bundle Nintendo Switch 2 + Mario Kart World",
-      "price": "3.863",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134201-820m3-mw8vt5wxv6kgc0",
-      "affiliateUrl": "https://s.shopee.com.br/4fyiQRP5yz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T20:53:38.210Z"
-    },
-    {
-      "id": "81ca6db1-1f69-4a2a-9788-47a03772762c",
-      "store": "mercadolivre",
-      "title": "Colete Mochila de Hidratação para Corrida",
-      "price": "54,97",
-      "oldPrice": "74,89",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_601226-MLB110954629377_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2kfQy9B",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colete de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T20:38:25.309Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

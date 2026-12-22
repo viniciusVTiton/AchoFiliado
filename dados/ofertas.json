@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "73156fa3-282f-4956-893c-cb4dad84d2eb",
+      "store": "amazon",
+      "title": "Coleção NIOH",
+      "price": "103",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81mzJEK4pWL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B08SSC2GHR?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T13:17:10.110Z"
+    },
+    {
+      "id": "a95505ea-40cc-46b2-aa73-59462ba14c14",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Swift 6 Feminino",
+      "price": "265,99",
+      "oldPrice": "399,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_775360-MLB115997437264_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JnfU4b",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T13:10:43.958Z"
+    },
+    {
       "id": "2b18bff9-5c42-4a82-8187-a10abd646530",
       "store": "amazon",
       "title": "Caixa de Som Basike 80W",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T13:00:22.276Z"
-    },
-    {
-      "id": "09e3eb88-a390-4a12-a450-20d55b7627e9",
-      "store": "amazon",
-      "title": "Resident Evil Village: Gold Edition PS5",
-      "price": "109",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61UmOMpv7SL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0BLVY24Z3?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jogo de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T12:46:04.915Z"
-    },
-    {
-      "id": "dee152b6-1e0c-4e3c-a477-13f7fc855121",
-      "store": "mercadolivre",
-      "title": "Proteína Max Titanium Whey Pro Concentrado Em Pó Sabor Baunilha X 1kg",
-      "price": "77,33",
-      "oldPrice": "179,84",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_960337-MLA111724818522_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2YHzMGj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "whey protein",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T12:45:06.601Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b4243f64-0f4e-4b7c-9289-9477e6e3d253",
+      "store": "mercadolivre",
+      "title": "PALMILHA GEL ANATOMICA CONFORTÁVEL",
+      "price": "16,00",
+      "oldPrice": "26,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_688971-MLB90551657526_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1WMagmr",
+      "coupon": "ESQUENTA",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "palmilha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T21:00:59.409Z"
+    },
+    {
+      "id": "9c177c87-babe-451b-883f-9e845a798b91",
+      "store": "amazon",
+      "title": "Teclado Mecânico Gamer HyperX Alloy MKW100",
+      "price": "196,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/616Da9V3aqL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09TLD6CND?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado mecânico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T20:58:12.380Z"
+    },
+    {
       "id": "c80aab33-9077-4147-8901-8a5b1dbb77cb",
       "store": "mercadolivre",
       "title": "CREATINA MONOHIDRATADA 300G",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T19:06:53.266Z"
-    },
-    {
-      "id": "3baff9bc-ffa8-4f09-9df1-3c4451958b05",
-      "store": "mercadolivre",
-      "title": "Mochila God Talent Notebook 40l",
-      "price": "37,00",
-      "oldPrice": "60,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_607057-MLB105263866913_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1e3NPks",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T19:06:49.885Z"
-    },
-    {
-      "id": "aed4c1b7-3376-4b98-8dd4-3719ce2df4fd",
-      "store": "mercadolivre",
-      "title": "Tênis adidas Boost Run Corrida",
-      "price": "299,00",
-      "oldPrice": "599,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_750169-MLB118141721890_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/21NJFa9",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T18:51:36.088Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

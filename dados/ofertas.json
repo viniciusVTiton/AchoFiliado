@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4bd9fe80-4116-448d-bbc6-1491da02500d",
+      "store": "mercadolivre",
+      "title": "CAMISETA TÉRMICA FEMININA MANGA LONGA",
+      "price": "98,00",
+      "oldPrice": "198,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608560-MLB111589142161_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1FujSoA",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "camiseta térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T23:18:20.250Z"
+    },
+    {
       "id": "98b28379-881f-44c2-ad09-8b99f0310a4f",
       "store": "mercadolivre",
       "title": "MACAQUINHO FITNESS FEMININO CURTO COM BOLSO",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T21:08:51.915Z"
-    },
-    {
-      "id": "0e5abdd3-f361-4d35-ac27-36498d9b14b2",
-      "store": "mercadolivre",
-      "title": "Jaqueta Corta Vento Masculina com Capuz",
-      "price": "54,96",
-      "oldPrice": "78,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_808867-MLB117020194914_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2XmFKAs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "jaqueta corta vento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T20:53:42.932Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

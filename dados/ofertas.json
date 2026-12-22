@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8be2afa0-fd29-4944-b0bb-309d652bddab",
+      "store": "mercadolivre",
+      "title": "SAPATEIRA ORGANIZADOR 9 PRATELEIRAS TNT",
+      "price": "55,00",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_730250-MLA120797211503_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fkVTS6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sapateira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T16:56:50.522Z"
+    },
+    {
+      "id": "11acb04f-3228-4f82-9ac7-2f6282b55553",
+      "store": "amazon",
+      "title": "Controle PlayStation DualSense Midnight Black + Cabo USB para PC",
+      "price": "399",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61cUsm-9AfL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GL96NJL5?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T16:50:34.411Z"
+    },
+    {
       "id": "5ec7f31b-9655-49d6-98cf-471866ab4524",
       "store": "mercadolivre",
       "title": "KIT CUECAS BOXER MASCULINA 10UN",
@@ -3185,39 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T16:03:59.418Z"
-    },
-    {
-      "id": "c533802c-ddab-46e1-8f95-db60f67233d5",
-      "store": "mercadolivre",
-      "title": "ÓCULOS ESPORTIVO CICLISMO UV400",
-      "price": "79,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_625966-MLB121577793296_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1DfJdwN",
-      "coupon": "FORTUNAVERAO20",
-      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T16:03:29.341Z"
-    },
-    {
-      "id": "f368f3d7-7c12-4cdf-bec3-17204ede2fcf",
-      "store": "mercadolivre",
-      "title": "Smartwatch Aurafit G12 Preto",
-      "price": "220",
-      "oldPrice": "419",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_634437-MLB114100775731_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BVT9YX",
-      "coupon": "MAISOFERTAS30",
-      "couponInfo": "R$40 OFF",
-      "category": "smartwatch",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T15:48:45.479Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

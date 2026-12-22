@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c80aab33-9077-4147-8901-8a5b1dbb77cb",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 300G",
+      "price": "25,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_854361-MLA99483758830_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/129zQGc",
+      "coupon": "VALEAGORA35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T20:45:44.168Z"
+    },
+    {
+      "id": "29ca0c28-87ad-46ce-93fd-bb9c0031adab",
+      "store": "mercadolivre",
+      "title": "Adaptador Carplay Sem Fio 2 em 1",
+      "price": "59,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_776764-MLB83366056562_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Yss2gi",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "adaptador carplay",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T20:42:58.499Z"
+    },
+    {
       "id": "8a4a147e-d49d-4132-adab-99421bf4fd46",
       "store": "mercadolivre",
       "title": "ÓCULOS ESPORTIVO UV400 UNISSEX",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T18:51:36.088Z"
-    },
-    {
-      "id": "af65c33c-92d2-4016-a51c-b8319ed9c360",
-      "store": "mercadolivre",
-      "title": "Nintendo Switch 2 + EA Sports FC 27 Preto",
-      "price": "3.799",
-      "oldPrice": "4.086,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_891780-MLA118776556471_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CqwmUS",
-      "coupon": "AJMELI",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "jogo de videogame",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T18:51:32.937Z"
-    },
-    {
-      "id": "605e7953-f11d-4352-9ea5-f31faf509325",
-      "store": "mercadolivre",
-      "title": "CALÇA JOGGER TACTEL ELASTANO",
-      "price": "60,00",
-      "oldPrice": "112,71",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1ThatrH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "calça jogger",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T18:36:28.525Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

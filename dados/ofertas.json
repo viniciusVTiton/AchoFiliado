@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "499ca760-725a-416a-84ba-b849bef75745",
+      "store": "amazon",
+      "title": "Controle sem fio PlayStation 5 DualSense Edição Limitada Black: Ghost of Yōtei",
+      "price": "489,00",
+      "oldPrice": "599,00",
+      "image": "https://m.media-amazon.com/images/I/71-EyqzJmNL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G154TXGX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T14:48:30.695Z"
+    },
+    {
       "id": "26c8ee29-d7ef-4e93-a297-74e8fe1b8776",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Basike Bluetooth 5.3",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T14:16:42.273Z"
-    },
-    {
-      "id": "d21609c7-aa95-4517-85dc-1684ea3df272",
-      "store": "mercadolivre",
-      "title": "Câmera Lâmpada de Segurança WiFi com Visão Noturna Full HD",
-      "price": "47,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_769585-MLA120234166321_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2gtkiys",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera de segurança",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T14:01:53.979Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

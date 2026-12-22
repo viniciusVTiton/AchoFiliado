@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "46e8dac2-329a-4fa0-b354-6720b66dfbef",
+      "store": "shopee",
+      "title": "Cadarço Elástico com Fecho",
+      "price": "17,99",
+      "oldPrice": "25,99",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mui8ix1ck0le6f",
+      "affiliateUrl": "https://s.shopee.com.br/7Ag5EaEUEF?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadarço elástico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T00:27:03.540Z"
+    },
+    {
+      "id": "120f5984-d039-4dd5-89dd-4bad904c027f",
+      "store": "amazon",
+      "title": "Basike Power Bank 65W, Carregador Portátil Universal 20000mAh",
+      "price": "191",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61YyyyDwhXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G92MZ5F5?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T00:26:15.469Z"
+    },
+    {
       "id": "2ac61afb-87b2-4834-8c43-316323601257",
       "store": "mercadolivre",
       "title": "Colete de Hidratação Refletivo Unissex",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T00:28:31.009Z"
-    },
-    {
-      "id": "85811ad0-fcbb-456d-bd92-08c4545f5df2",
-      "store": "mercadolivre",
-      "title": "Suplemento Colágeno Pó 30g",
-      "price": "152,00",
-      "oldPrice": "284,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_928672-MLA120773498708_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1QiQLnS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colágeno",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T00:13:14.174Z"
-    },
-    {
-      "id": "562dc6c3-7666-44b3-adf0-8e8676a5aba1",
-      "store": "shopee",
-      "title": "Mouse Gamer Sem Fio Attack Shark X11 22000DPI RGB Recarregável",
-      "price": "170,00",
-      "oldPrice": "294,00",
-      "image": "https://cf.shopee.com.br/file/cn-11134207-7r98o-lv8hooc3w80k54",
-      "affiliateUrl": "https://s.shopee.com.br/AAJdaqm56i?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T00:05:42.294Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

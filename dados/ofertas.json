@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "93e4d6d5-e6e0-4988-81e7-04f82c7b84ae",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G + CREATINA 300G",
+      "price": "78,90",
+      "oldPrice": "155,70",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_773451-MLB119779051093_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2atptAB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T15:40:34.715Z"
+    },
+    {
+      "id": "2a881fb4-6157-4558-8cde-fc9b7b98c280",
+      "store": "amazon",
+      "title": "Smart TV Samsung Crystal UHD 50\" 4K - BE50HX-H",
+      "price": "2.299,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51FaeB52UlL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HPL61NSQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T15:34:17.085Z"
+    },
+    {
       "id": "f237c87c-13b4-4b5e-b302-7ffa18bbc34a",
       "store": "mercadolivre",
       "title": "Tênis Olympikus Corre Trilha 3 Unissex",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T15:02:29.126Z"
-    },
-    {
-      "id": "86115603-0e12-4619-a0fe-19c03e391722",
-      "store": "mercadolivre",
-      "title": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED",
-      "price": "305",
-      "oldPrice": "449,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_639844-MLA108660253190_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2exiaov",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T14:47:42.277Z"
-    },
-    {
-      "id": "dfc3f6db-5da4-403e-a646-9ba7ac6bc060",
-      "store": "mercadolivre",
-      "title": "Bermuda Modeladora Trifil",
-      "price": "39,99",
-      "oldPrice": "78,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_632170-MLB88023879334_072025-P.jpg",
-      "affiliateUrl": "https://meli.la/2PtgVtf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda modeladora",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T14:47:11.966Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

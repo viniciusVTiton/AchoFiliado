@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "cd6edfc1-44cb-44da-b475-205c7449ec55",
+      "store": "mercadolivre",
+      "title": "TERMOGÊNICO 210MG 120CAPS",
+      "price": "40,00",
+      "oldPrice": "70,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_775206-MLA99638334974_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1YqzYv3",
+      "coupon": "PAGUEMENOS",
+      "couponInfo": "18% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento termogênico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T18:58:53.656Z"
+    },
+    {
       "id": "f3fd1004-40df-4018-9a66-9cf83e7fe602",
       "store": "mercadolivre",
       "title": "TÊNIS UNISSEX CORRIDA KAPPA",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T17:35:15.279Z"
-    },
-    {
-      "id": "bae78929-54e4-439d-9181-4523db49528e",
-      "store": "mercadolivre",
-      "title": "Kit 4 Camisetas e 4 Shorts Dry Fit Masculino | 8 PEÇAS | treino",
-      "price": "125,00",
-      "oldPrice": "310,38",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_765923-MLB110376576985_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2esaEA1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "conjunto de academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T17:20:18.289Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

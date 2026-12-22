@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e888d807-9c68-48fd-bf36-6e3889ee903d",
+      "store": "amazon",
+      "title": "Smart TV Neo Vizzion 65'' UHD 4K Google TV",
+      "price": "2.649,00",
+      "oldPrice": "3.599,00",
+      "image": "https://m.media-amazon.com/images/I/61tDpYxiFnL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HK5XGDS2?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T01:44:47.951Z"
+    },
+    {
       "id": "ccd0f1e0-374b-47c1-ba6c-aed64930969a",
       "store": "shopee",
       "title": "Monitor Gamer AOC AGON G50 24\" IPS 144Hz 0,5ms G-SYNC HDR10",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T11:13:34.959Z"
-    },
-    {
-      "id": "9b0e8a8f-3ed1-4569-83db-3c789640c8f2",
-      "store": "mercadolivre",
-      "title": "Caixa de Som Philco Amplificada 650W Ex Bass",
-      "price": "517,00",
-      "oldPrice": "899,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_977921-MLA96972461760_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1h86rs7",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T11:00:03.562Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

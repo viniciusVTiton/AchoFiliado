@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7b2c7e02-ed14-4236-a50a-650e30432ee3",
+      "store": "shopee",
+      "title": "Smart TV 43\" Philco Full HD Roku TV",
+      "price": "1.207,00",
+      "oldPrice": "1.899,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l6-mqby38vkei9sa2",
+      "affiliateUrl": "https://s.shopee.com.br/1qeZbJ6DmC",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T11:15:23.554Z"
+    },
+    {
       "id": "e97eacac-191a-4244-bdda-2f10e8b72969",
       "store": "shopee",
       "title": "Placa de Vídeo Asus GeForce RTX 5060 Ti Dual OC, 8GB",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T11:28:49.184Z"
-    },
-    {
-      "id": "60f32b02-29f4-4dc9-8840-9d0f40d39ee8",
-      "store": "amazon",
-      "title": "Apple iPhone 15 128 GB",
-      "price": "3.498,00",
-      "oldPrice": "5.999,00",
-      "image": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CR795?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T11:15:17.130Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

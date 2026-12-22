@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0dc5e2ab-2d16-4f2a-a175-490e0627504c",
+      "store": "amazon",
+      "title": "Smart TV TCL 55\" QLED 4K P8LS 2026",
+      "price": "2.699",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/918oKJXHGML._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HGBZH7DM?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T01:01:31.577Z"
+    },
+    {
+      "id": "06a9b648-44b0-4b9e-86f9-edbc01ea2112",
+      "store": "mercadolivre",
+      "title": "CREATINA PURE 300G",
+      "price": "39,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_830138-MLA116668021755_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/27UjDrQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T00:57:34.610Z"
+    },
+    {
       "id": "b1b359b4-dfb8-4634-9251-869e9f26959e",
       "store": "mercadolivre",
       "title": "CREATINA CÁPSULA 120UN",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T02:46:48.369Z"
-    },
-    {
-      "id": "28929860-e06d-4ed4-aaff-bc81ab6d6253",
-      "store": "mercadolivre",
-      "title": "Creatina Turbo Hardcore Monohidratada 300g Black Skull Sabor Laranja",
-      "price": "24,46",
-      "oldPrice": "37,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_868629-MLA118807755264_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Ki4PDo",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T00:58:59.069Z"
-    },
-    {
-      "id": "cbb7a92c-5825-4625-bb53-62fcec442830",
-      "store": "mercadolivre",
-      "title": "WHEY PROTEIN ISOLADO 1.8KG",
-      "price": "155,00",
-      "oldPrice": "332,32",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_616848-MLA99999748475_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2NhQ8jJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento proteico",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T00:43:43.743Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

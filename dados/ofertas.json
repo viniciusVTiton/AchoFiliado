@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "8a4a147e-d49d-4132-adab-99421bf4fd46",
+      "store": "mercadolivre",
+      "title": "ÓCULOS ESPORTIVO UV400 UNISSEX",
+      "price": "63,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_721295-MLA106832239116_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SZRbq7",
+      "coupon": "FORTUNAVERAO20",
+      "couponInfo": "20% OFF · acima de R$30, limitado a R$1.000",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T20:30:26.534Z"
+    },
+    {
+      "id": "49deae96-aaf3-4489-a91e-8384b6bb690f",
+      "store": "mercadolivre",
+      "title": "Galaxy A17 256GB + Galaxy Buds Core",
+      "price": "1.168,00",
+      "oldPrice": "2.499,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1imdQdM",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T20:27:42.858Z"
+    },
+    {
       "id": "79658131-ccaf-44a8-8249-9fb0b2480b4a",
       "store": "mercadolivre",
       "title": "VITAMINA D3+K2 60 CÁPSULAS",
@@ -1281,22 +1313,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T21:54:27.253Z"
-    },
-    {
-      "id": "49deae96-aaf3-4489-a91e-8384b6bb690f",
-      "store": "mercadolivre",
-      "title": "Galaxy A17 256GB + Galaxy Buds Core",
-      "price": "1.298",
-      "oldPrice": "2.855,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1imdQdM",
-      "coupon": "",
-      "couponInfo": "R$ 100 OFF",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T21:53:13.806Z"
     },
     {
       "id": "3c79d894-7260-4fb9-817d-41e8bd58f9c4",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T18:36:28.525Z"
-    },
-    {
-      "id": "d2803563-92a5-4075-88fc-ba2ad0a0fa3b",
-      "store": "mercadolivre",
-      "title": "Notebook Acer Aspire Go 15 i3 8GB 256GB",
-      "price": "2.899",
-      "oldPrice": "7.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_961013-MLA108328142667_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2fGj3ga",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T18:36:18.050Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

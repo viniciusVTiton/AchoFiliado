@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fddfcf96-a961-460f-bd0e-6aaaad3330fd",
+      "store": "mercadolivre",
+      "title": "KIT TOPS ALCINHA FEMININO",
+      "price": "40,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_988963-MLB115248654963_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dKttXA",
+      "coupon": "MELIOFF18",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "kit de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T17:57:54.227Z"
+    },
+    {
       "id": "1b20adaf-ebd6-4027-a73e-4c7acf203d71",
       "store": "mercadolivre",
       "title": "HIPERCALÓRICO CHOCOLATE 3KG",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T16:34:13.651Z"
-    },
-    {
-      "id": "429ba11a-e570-4c84-b518-e5de0c2feeac",
-      "store": "mercadolivre",
-      "title": "COLÁGENO HIDROLISADO 4X VERISOL",
-      "price": "258,00",
-      "oldPrice": "522,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_916544-MLA111617450156_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Ck2QEa",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "colágeno",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T16:34:02.180Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

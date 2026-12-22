@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5ec7f31b-9655-49d6-98cf-471866ab4524",
+      "store": "mercadolivre",
+      "title": "KIT CUECAS BOXER MASCULINA 10UN",
+      "price": "69,00",
+      "oldPrice": "138,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882952-MLB106804965837_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2auKjuW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuecas",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T16:41:36.993Z"
+    },
+    {
+      "id": "0afda2de-d082-4923-93fe-6317e0a5a427",
+      "store": "shopee",
+      "title": "Pro Controller Nintendo Switch",
+      "price": "259,00",
+      "oldPrice": "",
+      "image": "",
+      "affiliateUrl": "https://s.shopee.com.br/6q3FuSvm66",
+      "coupon": "",
+      "couponInfo": "15% OFF",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T16:35:22.701Z"
+    },
+    {
       "id": "5eb86ddd-eed0-4e9f-a323-81c33684dfd9",
       "store": "mercadolivre",
       "title": "FONE DE OUVIDO TIPO CLIP BLUETOOTH 6.0",
@@ -3186,38 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T15:48:45.479Z"
-    },
-    {
-      "id": "4913c353-4d28-434d-b56e-77d34eded169",
-      "store": "mercadolivre",
-      "title": "L-GLUTAMINA 300G",
-      "price": "43,00",
-      "oldPrice": "84,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_848427-MLB119502517184_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/15r45eZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de glutamina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T15:48:13.908Z"
-    },
-    {
-      "id": "0ef38252-a44b-4d00-9a4b-d125d77f5e14",
-      "store": "mercadolivre",
-      "title": "Webcam Full HD 1080p",
-      "price": "33,00",
-      "oldPrice": "35,24",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_900916-MLA121722214134_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CLE1k4",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "webcam",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T15:33:26.944Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "54270e97-2d91-4638-aea9-62e476d28235",
+      "store": "mercadolivre",
+      "title": "Creme Anti Atrito 60g",
+      "price": "26,00",
+      "oldPrice": "42,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_897995-MLA113933195206_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JqGCD8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creme hidratante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T21:16:13.295Z"
+    },
+    {
+      "id": "0f43734c-d74d-4441-80d4-df70e8fe6e39",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Portátil 15.6\" FHD IPS",
+      "price": "358",
+      "oldPrice": "699",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1u8cBfJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T21:13:44.276Z"
+    },
+    {
       "id": "b4243f64-0f4e-4b7c-9289-9477e6e3d253",
       "store": "mercadolivre",
       "title": "PALMILHA GEL ANATOMICA CONFORTÁVEL",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T19:22:06.704Z"
-    },
-    {
-      "id": "9f134cdb-628f-4845-87e8-8855e37742d3",
-      "store": "amazon",
-      "title": "Adaptador do PS VR2 para PC",
-      "price": "288",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41hlh15n+eL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DR2723CD?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "adaptador wi-fi",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T19:22:03.575Z"
-    },
-    {
-      "id": "151d7dc0-ff1e-496a-bfbe-d985a3ec7af3",
-      "store": "mercadolivre",
-      "title": "CASACO PROTEÇÃO SOLAR 50",
-      "price": "32,00",
-      "oldPrice": "62,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_735024-MLB121143871123_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Ys4vin",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "casaco de proteção solar",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T19:06:53.266Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

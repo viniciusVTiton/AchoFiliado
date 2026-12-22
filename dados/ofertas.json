@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "79658131-ccaf-44a8-8249-9fb0b2480b4a",
+      "store": "mercadolivre",
+      "title": "VITAMINA D3+K2 60 CÁPSULAS",
+      "price": "31,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_796500-MLA124323825027_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Z6NfK8",
+      "coupon": "MELIGARANTE35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento de vitamina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T20:15:11.196Z"
+    },
+    {
+      "id": "abfc6d21-1864-444f-9aa5-d1b052cf627c",
+      "store": "amazon",
+      "title": "Teclado Gamer HyperX Alloy Core RGB ABNT2",
+      "price": "141",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61XRKm0vZaL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07TV9B7Z3?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T20:12:39.348Z"
+    },
+    {
       "id": "0e0ec015-df82-4320-8143-b042a3fefc40",
       "store": "mercadolivre",
       "title": "KIT 10 POTES 750ML PLÁSTICO",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T18:36:18.050Z"
-    },
-    {
-      "id": "b68c11d9-70fe-41e5-bb37-630af72f00f2",
-      "store": "mercadolivre",
-      "title": "CREATINA MONOHIDRATADA 300G",
-      "price": "42,00",
-      "oldPrice": "85,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_784165-MLA99573178034_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VeqNt1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T18:21:05.297Z"
-    },
-    {
-      "id": "63808814-7f1b-4323-acc6-8e79308502a9",
-      "store": "mercadolivre",
-      "title": "Monitor LG UltraGear OLED 27\" 240Hz QuadHD 2K 27GX704A-B",
-      "price": "3.299",
-      "oldPrice": "4.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_912218-MLA108662731317_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/18mh6pn",
-      "coupon": "AJMELI",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T18:21:01.993Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

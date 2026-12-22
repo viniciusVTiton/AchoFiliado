@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "29aed758-0255-4c77-a9d0-c0456d24cbb3",
+      "store": "mercadolivre",
+      "title": "CAFÉ 380G CAFFEINE ARMY",
+      "price": "159,00",
+      "oldPrice": "226,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_834394-MLB119663043932_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2YkHDTz",
+      "coupon": "MIMOTOP",
+      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
+      "category": "café",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T19:29:28.154Z"
+    },
+    {
+      "id": "40ab3e66-5eae-4321-983d-7ce5dc9de6e9",
+      "store": "amazon",
+      "title": "Carregador Magnético 3 em 1 Sem Fio 15W",
+      "price": "56,00",
+      "oldPrice": "99,00",
+      "image": "https://m.media-amazon.com/images/I/61hX8ZfYKXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HM797Q8D?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador de bateria",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T19:27:37.901Z"
+    },
+    {
       "id": "08364a18-b408-4b41-9459-7fa12a220630",
       "store": "mercadolivre",
       "title": "TOP FEMININO ALTA SUSTENTAÇÃO",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T17:50:33.011Z"
-    },
-    {
-      "id": "1f62e121-bbe7-49ee-8d57-c942e371dc15",
-      "store": "mercadolivre",
-      "title": "Carregador Portátil (Power Bank) I2GO 10000mAh",
-      "price": "69,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qjRc3c",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador portátil",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T17:50:31.055Z"
-    },
-    {
-      "id": "7c27303a-9834-4b3e-84db-3559c13fceb2",
-      "store": "mercadolivre",
-      "title": "MOCHILA UNISSEX IMPERMEÁVEL 42L",
-      "price": "65,00",
-      "oldPrice": "216,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_764106-MLB122149406355_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SkEr2x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T17:35:30.663Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

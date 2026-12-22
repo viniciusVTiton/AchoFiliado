@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "525641bf-7003-468c-8214-86acc83ff575",
+      "store": "mercadolivre",
+      "title": "Teclado Magnético Akko Fun60 Pro 8000Hz Branco Layout US",
+      "price": "212,00",
+      "oldPrice": "379,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_844139-MLA96418198732_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1YMRiL9",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado mecânico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T21:31:43.551Z"
+    },
+    {
+      "id": "91e594da-a404-4fd7-88b4-fcadc54f89fe",
+      "store": "mercadolivre",
+      "title": "CALÇA JOGGER FEMININA TACTEL",
+      "price": "38,00",
+      "oldPrice": "88,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_604622-MLB123645537029_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/23qYrxE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T21:31:31.610Z"
+    },
+    {
       "id": "54270e97-2d91-4638-aea9-62e476d28235",
       "store": "mercadolivre",
       "title": "Creme Anti Atrito 60g",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T19:37:26.591Z"
-    },
-    {
-      "id": "919fb30f-972a-4d59-b632-b3f6e3701362",
-      "store": "mercadolivre",
-      "title": "Monitor LG Ultrawide Curvo 144Hz 2K WQHD",
-      "price": "1.659",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_722306-MLB121741268805_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1k2AaRZ",
-      "coupon": "AJMELI",
-      "couponInfo": "R$200 OFF, acima de R$1.599",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T19:37:22.791Z"
-    },
-    {
-      "id": "c0056ff8-a04d-4a2c-9e60-16e4962eea78",
-      "store": "mercadolivre",
-      "title": "VITAMINA B12 100G 120UN",
-      "price": "29,00",
-      "oldPrice": "39,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_843068-MLA106388657212_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/23aKALH",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de vitamina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T19:22:06.704Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b1b359b4-dfb8-4634-9251-869e9f26959e",
+      "store": "mercadolivre",
+      "title": "CREATINA CÁPSULA 120UN",
+      "price": "32,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_781740-MLA100071017091_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ER8H7P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T00:42:19.134Z"
+    },
+    {
       "id": "46e8dac2-329a-4fa0-b354-6720b66dfbef",
       "store": "shopee",
       "title": "Cadarço Elástico com Fecho",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T00:43:43.743Z"
-    },
-    {
-      "id": "c85b3b21-927e-48af-a890-089b7ec16fa6",
-      "store": "mercadolivre",
-      "title": "MOLETOM MASCULINO ADIDAS",
-      "price": "162,00",
-      "oldPrice": "299,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_836230-MLB110354168690_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ZqJB99",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "blusa de moletom",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T00:28:31.009Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f237c87c-13b4-4b5e-b302-7ffa18bbc34a",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Corre Trilha 3 Unissex",
+      "price": "419,99",
+      "oldPrice": "599,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_629769-MLB116197090421_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ADiJuS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de trilha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T15:25:18.526Z"
+    },
+    {
+      "id": "585fbe4c-4fe2-4f35-be7a-766ac0b4e1f9",
+      "store": "amazon",
+      "title": "Console Sony PlayStation 5 Edição Slim Digital Bundle Astro Bot + Gran Turismo",
+      "price": "4.299,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71WCygaQDAL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T15:19:01.615Z"
+    },
+    {
       "id": "27ae86c2-797b-4981-8fd6-abd8af6280e8",
       "store": "mercadolivre",
       "title": "Sensor Cardíaco Polar H10 com Cinta",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T14:47:11.966Z"
-    },
-    {
-      "id": "75cc9df4-ebf5-4fe8-829d-8e848c89b0d8",
-      "store": "amazon",
-      "title": "Kit Limpa-Telas Flash Limp, 120ml",
-      "price": "19,90",
-      "oldPrice": "31,00",
-      "image": "https://m.media-amazon.com/images/I/5108VsQf5uL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GHPKZ1CF?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de limpeza",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T14:32:24.747Z"
-    },
-    {
-      "id": "56af5783-30b8-4b95-9d28-caa5e267d55a",
-      "store": "mercadolivre",
-      "title": "Tênis Asics Sonicblast Masculino",
-      "price": "783,99",
-      "oldPrice": "1.399,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_743035-MLB92700573128_092025-P.jpg",
-      "affiliateUrl": "https://meli.la/2cq8JkF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T14:31:56.302Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

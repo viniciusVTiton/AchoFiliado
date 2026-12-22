@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2b28108a-5a6f-47d4-9107-7bae9214a735",
+      "store": "mercadolivre",
+      "title": "Parafusadeira Furadeira 12V Sem Fio",
+      "price": "59,00",
+      "oldPrice": "149,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_890835-MLA118391945759_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ENpgK8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "furadeira",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-22T18:20:38.099Z"
+    },
+    {
+      "id": "0570ed7c-2537-4925-b956-9fd7c98d6d47",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 900G MAX TITANIUM",
+      "price": "78,00",
+      "oldPrice": "139,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_813467-MLA112393792119_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1bhb3GD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T18:13:07.281Z"
+    },
+    {
       "id": "83f0c00f-0489-447c-9416-2472f0a014cc",
       "store": "mercadolivre",
       "title": "Caixa De Som Edifier Soundbar Gamer, Bluetooth 5.3 e USB, Potência de 5W RMS MG250",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T17:04:44.189Z"
-    },
-    {
-      "id": "841a6886-f368-4162-869e-d2d9b55578ce",
-      "store": "mercadolivre",
-      "title": "Carregador Fonte Apple iPhone iPad Turbo Original USB-C 20W",
-      "price": "75,00",
-      "oldPrice": "247,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_999423-MLB116618944515_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1qrc7AK",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T16:49:30.763Z"
-    },
-    {
-      "id": "17570917-0417-4eb0-8fdc-d594a9617c86",
-      "store": "mercadolivre",
-      "title": "BICICLETA ERGOMÉTRICA 8KG",
-      "price": "477,00",
-      "oldPrice": "1.149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_601546-MLA114016263588_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2vPbu4w",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bicicleta ergométrica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T16:49:15.818Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

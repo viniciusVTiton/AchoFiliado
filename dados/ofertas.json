@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "69916f9e-34f0-49c2-9e96-6341938df262",
+      "store": "mercadolivre",
+      "title": "TÊNIS SNEAKER MASCULINO SANDRINI",
+      "price": "67,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_602859-MLB108178015973_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SFJLjn",
+      "coupon": "COMPRAS",
+      "couponInfo": "15% OFF · limitado a R$500",
+      "category": "tênis masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T22:32:33.687Z"
+    },
+    {
       "id": "b7d2a9e0-7055-4307-ae80-69f6f4dc6e01",
       "store": "amazon",
       "title": "Samsung Galaxy Buds Core com Cancelamento de Ruído",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T20:38:19.640Z"
-    },
-    {
-      "id": "a980992c-625e-44bd-96cf-6de9888d03de",
-      "store": "mercadolivre",
-      "title": "Macaquinho Fitness Poliamida Feminino",
-      "price": "56,00",
-      "oldPrice": "73,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_859192-MLB114593308042_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2c5zb7q",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "macacão feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T20:23:10.054Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1b20adaf-ebd6-4027-a73e-4c7acf203d71",
+      "store": "mercadolivre",
+      "title": "HIPERCALÓRICO CHOCOLATE 3KG",
+      "price": "94,00",
+      "oldPrice": "176,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_896791-MLA99513913400_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2BdGPtr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "hipercalórico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T17:42:36.243Z"
+    },
+    {
       "id": "48117ca7-c8d0-4bc4-acf6-7380dc66bc2b",
       "store": "mercadolivre",
       "title": "KIT MEIAS ALGODÃO 6 PARES FEMININO",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T16:34:02.180Z"
-    },
-    {
-      "id": "f770e9fb-6818-4f03-a5b6-1e147089e339",
-      "store": "amazon",
-      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
-      "price": "180",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51M7d9MEIBL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GJSWSMFN?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T16:19:11.711Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

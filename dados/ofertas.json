@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "97b43db0-a5b0-482d-92b1-99cad7d56622",
+      "store": "mercadolivre",
+      "title": "GARRAFA ÁGUA SILICONE 500ML",
+      "price": "26,00",
+      "oldPrice": "39,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_851878-MLB104015434361_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qKLEkB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "garrafa de água",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-22T22:47:47.515Z"
+    },
+    {
       "id": "69916f9e-34f0-49c2-9e96-6341938df262",
       "store": "mercadolivre",
       "title": "TÊNIS SNEAKER MASCULINO SANDRINI",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T20:38:25.309Z"
-    },
-    {
-      "id": "1a79148a-07cb-4d5f-b821-d4eb275fed5c",
-      "store": "amazon",
-      "title": "Basike Caixa de Som Estéreo Sem Fio, Boombox 200W, Bluetooth, Azul",
-      "price": "515,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71yN6rbW4KL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0H6FV1YLF?tag=viniachados0a-20",
-      "coupon": "PRIMEELETRO",
-      "couponInfo": "5% OFF",
-      "category": "caixa de som",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T20:38:19.640Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

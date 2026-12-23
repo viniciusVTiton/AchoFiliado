@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b2fad162-5f43-4ff7-9fc2-32510bb123c2",
+      "store": "mercadolivre",
+      "title": "TOP FITNESS ALÇA FINA FEMININO",
+      "price": "29,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_706520-MLB108105871390_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1eBrMhT",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T17:30:04.361Z"
+    },
+    {
+      "id": "7c5ca6e9-ff93-4371-8e13-efea239a1e88",
+      "store": "shopee",
+      "title": "Película de Vidro para Nintendo Switch 2 + Grips de Analógico",
+      "price": "15,99",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-81zu2-mmum49y9jpc56c",
+      "affiliateUrl": "https://s.shopee.com.br/2LasCm8ppb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "películas e acessórios para co",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T17:29:01.558Z"
+    },
+    {
       "id": "ce597fb4-21cb-432f-b10d-c33b348082a4",
       "store": "mercadolivre",
       "title": "KIT 12 PARES MEIAS ALGODÃO CANO ALTO",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T15:16:13.073Z"
-    },
-    {
-      "id": "7d76849e-9a71-4d8b-b3c5-bf64a2b5dfca",
-      "store": "shopee",
-      "title": "C4PRIC0RN10",
-      "price": "40,00",
-      "oldPrice": "",
-      "image": "",
-      "affiliateUrl": "https://s.shopee.com.br/6VQNofZcQP",
-      "coupon": "C4PRIC0RN10",
-      "couponInfo": "R$10 OFF, acima de R$40",
-      "category": "cupom",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T15:03:41.401Z"
-    },
-    {
-      "id": "5ad7f56e-78a6-431b-931d-8f4649a9a3b1",
-      "store": "mercadolivre",
-      "title": "CALÇA LEGGING LEG FLARE FEMININA",
-      "price": "26,00",
-      "oldPrice": "59,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_658388-MLB90869609638_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/2VLSx15",
-      "coupon": "VOLTAAQUI",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "calça feminina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T15:00:58.843Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

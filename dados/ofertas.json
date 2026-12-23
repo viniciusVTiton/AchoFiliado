@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "86adb1a2-cda8-474d-b22f-bd3f7f1417ee",
+      "store": "amazon",
+      "title": "Bundle Nintendo Switch 2 + Nintendo Switch Sports Resort",
+      "price": "3.599",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/611mGqPYHAL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H4T7T268?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T11:30:37.908Z"
+    },
+    {
       "id": "e7a381d2-a29c-471d-abda-7a3920287ecb",
       "store": "mercadolivre",
       "title": "Conjunto Shorts com Bolsos e Top Feminino | ALTA SUSTENTAÇÃO | corrida",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T23:10:57.596Z"
-    },
-    {
-      "id": "8451b8f4-f125-4358-b8d4-28048e714a7f",
-      "store": "mercadolivre",
-      "title": "Parafusadeira/Furadeira 2 Baterias 12V Bivolt Lithium",
-      "price": "109,00",
-      "oldPrice": "399,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673901-MLB93588642268_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/32qGsPG",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "furadeira",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T23:08:57.839Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

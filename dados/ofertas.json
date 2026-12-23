@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "362c548c-db7a-44ed-8bf7-67886cb61b62",
+      "store": "mercadolivre",
+      "title": "WHEY PROTEIN 1KG COOKIES",
+      "price": "75,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_731611-MLA104867288743_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2B3QKsK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T19:01:35.585Z"
+    },
+    {
+      "id": "f21b81b5-bb0d-47d4-b79f-962585d04e07",
+      "store": "amazon",
+      "title": "Notebook Positivo Vision i15M Intel Core i3 8GB, 256GB SSD",
+      "price": "2.890,00",
+      "oldPrice": "3.799,00",
+      "image": "https://m.media-amazon.com/images/I/71ebDRUUchL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G3M9JTYX?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T19:00:17.474Z"
+    },
+    {
       "id": "0e80a93d-c96e-49a3-bef3-b2f3c1ae88f4",
       "store": "mercadolivre",
       "title": "RELÓGIO ESPORTIVO 1.39 POLEGADAS IP68",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T16:35:01.709Z"
-    },
-    {
-      "id": "ebf683a2-74d3-444f-a9ea-4ff681970cb0",
-      "store": "mercadolivre",
-      "title": "TÊNIS ACADEMIA CONFORTÁVEL 40",
-      "price": "78,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_779763-MLB119575908667_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2NZwxqs",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T16:32:30.524Z"
-    },
-    {
-      "id": "09c760f2-a1d3-4ad1-902a-9859952c3646",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido para Capacete Intercomunicador",
-      "price": "38,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_622276-MLA121203733431_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2bBQWQv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T16:19:45.140Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

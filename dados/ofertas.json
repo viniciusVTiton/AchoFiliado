@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f0fbb51a-d189-4a52-a4af-c1e03ae9df04",
+      "store": "mercadolivre",
+      "title": "MASSAGEADOR PESCOÇO OMBRO 3D RECARREGÁVEL",
+      "price": "64,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_971960-MLB109230680484_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ecT4ov",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "massageador",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T15:58:31.572Z"
+    },
+    {
+      "id": "70a5ffcf-a967-4392-8df4-a1786e4decda",
+      "store": "amazon",
+      "title": "Mouse Gamer Griffin LED RGB Redragon",
+      "price": "77,00",
+      "oldPrice": "129,00",
+      "image": "https://m.media-amazon.com/images/I/519GEp93g3L._AC_SL1024_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07GTTRBLV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T15:58:27.157Z"
+    },
+    {
       "id": "b4d468dd-1955-40c0-83a3-50af626ae898",
       "store": "mercadolivre",
       "title": "CREATINA MONOHIDRATADA 500G",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T13:44:38.725Z"
-    },
-    {
-      "id": "0de9a306-b931-4c7f-973e-ac9b3b030591",
-      "store": "mercadolivre",
-      "title": "Monitor LG UltraGear 24\" FHD 144Hz 1ms",
-      "price": "609,00",
-      "oldPrice": "749,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_685909-MLA101438581463_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1V1PQqG",
-      "coupon": "MELI3E",
-      "couponInfo": "R$40 OFF, acima de R$399",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T13:32:10.945Z"
-    },
-    {
-      "id": "dfdeafcc-342b-40c3-9310-36ae19b83283",
-      "store": "mercadolivre",
-      "title": "CREATINA MONOHIDRATADA 1KG",
-      "price": "59,00",
-      "oldPrice": "169,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_603981-MLA115262802698_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Lut4Vq",
-      "coupon": "PEGUEIJA",
-      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T13:29:22.946Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

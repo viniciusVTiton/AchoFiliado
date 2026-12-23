@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a334a21f-11fc-4369-9bc9-81443f8dcd5c",
+      "store": "shopee",
+      "title": "Pegboard Painel Organizador em MDF 59x34cm",
+      "price": "38,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lr-msu9pkm8bsas8a",
+      "affiliateUrl": "https://s.shopee.com.br/2VuHMBs7MJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "painel organizador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T01:44:06.256Z"
+    },
+    {
       "id": "3531a2fc-b309-4d47-a9cf-4adb76f620bc",
       "store": "amazon",
       "title": "Apple iPhone 17 Pro Max (256 GB)",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T22:25:11.276Z"
-    },
-    {
-      "id": "31bf777e-dfa8-47ed-a8c5-9a450ebacc67",
-      "store": "mercadolivre",
-      "title": "Notebook ASUS Vivobook Go 15 Windows 11, Rose Pink",
-      "price": "1.739,00",
-      "oldPrice": "3.199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_662172-MLA111321258724_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/27dFezd",
-      "coupon": "MELIZV",
-      "couponInfo": "R$160 OFF, acima de R$999",
-      "category": "notebook",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T22:16:09.012Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

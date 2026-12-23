@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e254276f-4bcd-4c87-9764-c96e02f938e0",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 360G GREEN APPLE",
+      "price": "59,99",
+      "oldPrice": "121,70",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973840-MLA123032107255_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZAn64b",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T16:44:18.176Z"
+    },
+    {
+      "id": "682c0f74-e83b-4595-859c-8c1735d79828",
+      "store": "amazon",
+      "title": "Ar-Condicionado Split Hi Wall Inverter Gree G-Side 9.000 BTU/h Quente e Frio 220v",
+      "price": "1.933,00",
+      "oldPrice": "2.542,00",
+      "image": "https://m.media-amazon.com/images/I/51bQltgoEAL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B081DJW1HF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ar-condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T16:43:43.652Z"
+    },
+    {
       "id": "59075ea7-5074-4fe9-affb-7b62895b7d31",
       "store": "mercadolivre",
       "title": "KIT 12 MEIAS ESPORTIVAS CANO MÉDIO",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T14:30:25.940Z"
-    },
-    {
-      "id": "b1f4d617-55bf-4462-9701-bf1c6d6a5f8a",
-      "store": "shopee",
-      "title": "Mousepad Gamer Grande 90x40 Branco Preto Speed Titorion",
-      "price": "48,00",
-      "oldPrice": "99,00",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820l7-mvc83e6s9q0y42",
-      "affiliateUrl": "https://s.shopee.com.br/60U7AbjtaP?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mousepad gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T14:17:54.395Z"
-    },
-    {
-      "id": "5b87d2e6-250b-45bb-aac6-b0fb6e2091c0",
-      "store": "mercadolivre",
-      "title": "PALMILHA ORTOPÉDICA 4D CONFORTO",
-      "price": "19,00",
-      "oldPrice": "58,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_812570-MLB120373308447_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2q3CEVj",
-      "coupon": "MELISUPERCLUB",
-      "couponInfo": "20% OFF · limitado a R$500",
-      "category": "palmilha ortopédica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T14:15:11.332Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

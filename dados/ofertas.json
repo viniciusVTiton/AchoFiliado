@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3577cea5-a488-4215-950b-504af19676db",
+      "store": "mercadolivre",
+      "title": "GARMIN VIVOACTIVE 5 COM DESCONTO",
+      "price": "1.431,00",
+      "oldPrice": "1.597,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_687182-MLU78455921594_082024-P.jpg",
+      "affiliateUrl": "https://meli.la/1woRWCP",
+      "coupon": "OXMELI",
+      "couponInfo": "R$40 OFF",
+      "category": "smartwatch",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T16:59:30.640Z"
+    },
+    {
+      "id": "1259cdf0-648d-4f55-a2ad-9e75a3d5ac01",
+      "store": "mercadolivre",
+      "title": "Apple EarPods Fone de Ouvido USB-C",
+      "price": "155,00",
+      "oldPrice": "339,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919673-MLA95657512364_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/26XWWUX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T16:58:45.617Z"
+    },
+    {
       "id": "e254276f-4bcd-4c87-9764-c96e02f938e0",
       "store": "mercadolivre",
       "title": "PRÉ TREINO 360G GREEN APPLE",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T14:45:42.781Z"
-    },
-    {
-      "id": "44d051a1-f570-4d5f-98a4-c11f1dfb9876",
-      "store": "shopee",
-      "title": "Gabinete Gamer Mancer CV100 Mid-Tower Lateral Vidro Preto",
-      "price": "245,00",
-      "oldPrice": "497,00",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7repp-m1r1lg5lwshr2c",
-      "affiliateUrl": "https://s.shopee.com.br/7KzUm6aDfM?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$15 OFF",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T14:33:10.494Z"
-    },
-    {
-      "id": "480e5c7d-4888-42c0-91c6-9436405eab72",
-      "store": "mercadolivre",
-      "title": "KIT CABIDES ADULTO 50 UNIDADES PLÁSTICO",
-      "price": "27,00",
-      "oldPrice": "109,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_878093-MLA117972500644_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2PUNaDS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de organização",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T14:30:25.940Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

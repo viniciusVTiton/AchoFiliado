@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a07e5f8c-9b9f-4e04-8093-38a8a0044d4f",
+      "store": "mercadolivre",
+      "title": "TÊNIS FEMININO ROSA PRETO",
+      "price": "359,00",
+      "oldPrice": "799,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_662181-MLB105119155362_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QV9436",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T00:20:07.287Z"
+    },
+    {
       "id": "774debe2-ab2b-4e05-99f9-b98c2fc4e633",
       "store": "mercadolivre",
       "title": "COQUETELEIRA PRO 800ML",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T21:39:24.498Z"
-    },
-    {
-      "id": "610fb8c0-1ad7-482e-92a0-e3a4bcf4bd74",
-      "store": "mercadolivre",
-      "title": "SSD M.2 NVMe 512GB Keepdata",
-      "price": "599",
-      "oldPrice": "678,60",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_985064-MLA108920329312_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SuSPKx",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T21:39:08.054Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

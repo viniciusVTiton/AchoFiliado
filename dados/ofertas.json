@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4ffaa237-550e-4f6c-8692-c1f77959593e",
+      "store": "mercadolivre",
+      "title": "N-Acetil L-Cisteína 60 Cápsulas",
+      "price": "47,00",
+      "oldPrice": "64,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_611878-MLA109597772632_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tqGq7b",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento antioxidante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T00:50:36.144Z"
+    },
+    {
       "id": "861e1181-59ef-4617-b3a6-267a876597eb",
       "store": "amazon",
       "title": "Geonav Power Bank, Carregador Portátil Universal por Indução 10.000mAh",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T22:09:53.970Z"
-    },
-    {
-      "id": "86b8a2b5-8f26-491b-916c-507fcdb4f749",
-      "store": "mercadolivre",
-      "title": "KIT SHAMPOO COND 250ML MÁSC 200G",
-      "price": "117,00",
-      "oldPrice": "363,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647027-MLA121669239495_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2AFDQSY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de cuidados com o cabelo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T21:54:38.433Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

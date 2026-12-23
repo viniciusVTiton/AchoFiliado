@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0e80a93d-c96e-49a3-bef3-b2f3c1ae88f4",
+      "store": "mercadolivre",
+      "title": "RELÓGIO ESPORTIVO 1.39 POLEGADAS IP68",
+      "price": "179,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_940970-MLB113647199773_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/17B7pwv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T18:46:23.043Z"
+    },
+    {
+      "id": "05fe5bfa-1003-45b3-94c5-9f8a3d264270",
+      "store": "shopee",
+      "title": "Galaxy S24 Ultra 256GB",
+      "price": "3.468",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-824hk-mfl97nxy1urwc1",
+      "affiliateUrl": "https://s.shopee.com.br/5qAkSQet4R",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T18:45:05.751Z"
+    },
+    {
       "id": "e254276f-4bcd-4c87-9764-c96e02f938e0",
       "store": "mercadolivre",
       "title": "PRÉ TREINO 360G GREEN APPLE",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T16:19:45.140Z"
-    },
-    {
-      "id": "dd9beaeb-9a43-4ca9-805e-2b384104df8d",
-      "store": "mercadolivre",
-      "title": "MASSAGEADOR ELÉTRICO CORPORAL VERDE",
-      "price": "66,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_936186-MLB118966445541_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2N8DhRv",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "massageador",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T16:17:15.125Z"
-    },
-    {
-      "id": "99e3c3ad-bad2-47fe-86fd-09c7ce25f444",
-      "store": "shopee",
-      "title": "Water Cooler TGT Spartel V2 240mm Rainbow Preto",
-      "price": "169,00",
-      "oldPrice": "296,00",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-7rdvx-mcb4z6wjzrnlfb",
-      "affiliateUrl": "https://s.shopee.com.br/1LiHjLh7yi?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$ 15 (≈ 8,9% de desconto, economia de R$ 15,00) OFF",
-      "category": "water cooler",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T16:04:28.425Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "43fe8a1c-1a2f-4e65-b306-09e6daaee625",
+      "store": "mercadolivre",
+      "title": "Positivo Vision Tab 10 com Capa Teclado 4GB RAM 128GB",
+      "price": "970,00",
+      "oldPrice": "1.475,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_748310-MLA119940540003_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XGyBEM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tablet",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T11:00:08.757Z"
+    },
+    {
       "id": "13da427c-a8d9-4de6-8130-ca523a6c2a06",
       "store": "mercadolivre",
       "title": "Extensão Elétrica Filtro de Linha 6 Tomadas 1 Universal 4 USB",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T22:46:42.209Z"
-    },
-    {
-      "id": "3b552aed-f101-4e44-931f-b0a34f521694",
-      "store": "mercadolivre",
-      "title": "Mochila de Hidratação Hurley 8L",
-      "price": "172,00",
-      "oldPrice": "599,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_967584-MLU74181384913_012024-P.jpg",
-      "affiliateUrl": "https://meli.la/2NHzn5u",
-      "coupon": "MELIZN",
-      "couponInfo": "R$20 OFF, acima de R$119",
-      "category": "colete de hidratação",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T22:40:25.397Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

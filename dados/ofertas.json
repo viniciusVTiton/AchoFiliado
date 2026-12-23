@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b97e1858-4dbb-4a37-9974-2f75d0bdce03",
+      "store": "mercadolivre",
+      "title": "Cadeira De Escritório Estofada Ergonômica Lombar E Cervical Preto Mash",
+      "price": "369,00",
+      "oldPrice": "698,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_768277-MLB113264057964_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2dWLGQF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T01:59:23.426Z"
+    },
+    {
       "id": "a334a21f-11fc-4369-9bc9-81443f8dcd5c",
       "store": "shopee",
       "title": "Pegboard Painel Organizador em MDF 59x34cm",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T22:31:24.664Z"
-    },
-    {
-      "id": "7d035efb-c2ae-4c20-93fd-aa318e975b6c",
-      "store": "mercadolivre",
-      "title": "Garmin 55",
-      "price": "879,00",
-      "oldPrice": "1.229,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_857296-MLA99493092344_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2UTvhzm",
-      "coupon": "MELIZV",
-      "couponInfo": "R$160 OFF, acima de R$999",
-      "category": "relógio esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T22:25:11.276Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

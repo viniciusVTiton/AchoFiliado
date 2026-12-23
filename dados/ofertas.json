@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "6e4bd179-621e-4934-aa30-5dfe95fdaa0e",
+      "store": "mercadolivre",
+      "title": "FONE OPEN EAR BLUETOOTH 6.0",
+      "price": "78,00",
+      "oldPrice": "219,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_636817-MLA120927839007_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2hkG7jp",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T15:12:43.922Z"
+    },
+    {
       "id": "f7f68bc3-af0c-424e-b023-fd8e343c4184",
       "store": "mercadolivre",
       "title": "TÊNIS CASUAL MASCULINO UNISSEX",
@@ -3201,22 +3218,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T12:46:37.601Z"
-    },
-    {
-      "id": "85834d75-bb74-42fc-8703-1499490942d9",
-      "store": "mercadolivre",
-      "title": "SHORT SAIA FEMININO CINTURA ALTA",
-      "price": "29,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1iji92u",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "short saia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T12:43:38.071Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

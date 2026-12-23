@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "774debe2-ab2b-4e05-99f9-b98c2fc4e633",
+      "store": "mercadolivre",
+      "title": "COQUETELEIRA PRO 800ML",
+      "price": "25,00",
+      "oldPrice": "29,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_972835-MLA107582148083_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/27xuCwE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "coqueteleira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T00:04:56.159Z"
+    },
+    {
       "id": "767fdc20-ca9f-4f04-b2be-4cbab60e369c",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório TGT Heron TGT-HR Gamer Preta Couro Sintético",
@@ -3201,22 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-20T21:39:08.054Z"
-    },
-    {
-      "id": "c10b6ed0-0b0b-494e-be63-45a798f43338",
-      "store": "mercadolivre",
-      "title": "Kit 3 Meias Lupo Esportiva Compressão",
-      "price": "72,57",
-      "oldPrice": "96,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_754099-MLA111095213395_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/19ZixgM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia esportiva",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T21:24:09.497Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

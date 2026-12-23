@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ff159e30-9114-4430-946a-2035f3b5d256",
+      "store": "mercadolivre",
+      "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
+      "price": "48,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_948101-MLB112022668667_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XEuKgf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T12:54:01.945Z"
+    },
+    {
+      "id": "c840b6bf-5bdb-4eac-b261-06f9bb5e3c7a",
+      "store": "shopee",
+      "title": "Stage Tour + Kramer Wireless Guitar Bundle Midia Fisica",
+      "price": "1.655",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ll-mw7jz6h7opvl52",
+      "affiliateUrl": "https://s.shopee.com.br/8fUvRMzKq0",
+      "coupon": "",
+      "couponInfo": "R$ 100 de desconto (aprox. 6%) OFF",
+      "category": "kit de guitarra",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T12:51:44.004Z"
+    },
+    {
       "id": "3943bfcb-cc88-467b-9d41-b0c110ee3733",
       "store": "mercadolivre",
       "title": "CAMISETAS ESPORTIVAS BÁSICAS 3 UNIDADES",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T11:15:19.374Z"
-    },
-    {
-      "id": "27f503bb-4d98-46ce-b0e4-288961c2060a",
-      "store": "mercadolivre",
-      "title": "Gel de Carboidrato Fourlab Energy Laranja 10 Sachês",
-      "price": "44,71",
-      "oldPrice": "64,81",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_925847-MLA93867086021_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Nxyq1g",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gel de carboidrato",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T11:05:18.522Z"
-    },
-    {
-      "id": "abd72b93-3c9c-4d08-8bd6-159a3ad9b06b",
-      "store": "mercadolivre",
-      "title": "Régua Rack 19 Filtro de Linha 10A 12 Tomadas Extensão Max Amper",
-      "price": "49,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_975508-MLA99583731628_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2MFCc7g",
-      "coupon": "PROMOFLASH15",
-      "couponInfo": "15% OFF · limitado a R$500",
-      "category": "régua de energia",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T11:00:03.362Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

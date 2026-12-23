@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ad056f6f-e7a3-4c6c-a65d-980123e625b6",
+      "store": "mercadolivre",
+      "title": "MEIA 3/4 PUMA COMPRESSÃO",
+      "price": "28,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_875009-MLB115436398592_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Mva1U7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia de compressão",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T13:09:16.502Z"
+    },
+    {
+      "id": "12dd323e-806c-497a-aa9b-f526adf6e6e4",
+      "store": "shopee",
+      "title": "Console Nintendo Switch 2 Novo Nacional",
+      "price": "3.477",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8261q-mmaj4ug6cttw27",
+      "affiliateUrl": "https://s.shopee.com.br/70MhTM1u4N",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T13:06:59.487Z"
+    },
+    {
       "id": "ff159e30-9114-4430-946a-2035f3b5d256",
       "store": "mercadolivre",
       "title": "MEIAS LUPO CANO MÉDIO 6 PARES",
@@ -3185,38 +3217,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T11:30:33.784Z"
-    },
-    {
-      "id": "f533a1fd-aa40-4a3b-9acd-0f8aa14b1cd7",
-      "store": "mercadolivre",
-      "title": "Tênis Olympikus Corre Vento 3 Feminino",
-      "price": "399,88",
-      "oldPrice": "644,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_620673-MLB118811723002_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2a7ng5V",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T11:26:05.488Z"
-    },
-    {
-      "id": "91233077-a042-4904-9b0d-d6426eb99004",
-      "store": "mercadolivre",
-      "title": "Mesa de Apoio Redonda de Canto",
-      "price": "62,00",
-      "oldPrice": "167,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_946223-MLA106187473628_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/1VA9che",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de apoio",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T11:15:19.374Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

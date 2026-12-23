@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "cb7ad6c9-5462-452b-9af8-dbed537e742e",
+      "store": "mercadolivre",
+      "title": "CREATINA PÓ 500G",
+      "price": "37,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_734286-MLA115263082370_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1tDwM18",
+      "coupon": "DESCONTOSML",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T12:23:26.365Z"
+    },
+    {
+      "id": "961feefc-4c60-4cd8-be0e-6e7cbb30d127",
+      "store": "shopee",
+      "title": "Memória Kingston Fury 16GB DDR4 3200MHz",
+      "price": "637",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820ln-mqpyfmxmyz2b69",
+      "affiliateUrl": "https://s.shopee.com.br/2VuDHvwKWH?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T12:21:11.810Z"
+    },
+    {
       "id": "3073cafc-d60c-444b-ad3a-62843f1b594a",
       "store": "mercadolivre",
       "title": "BALANÇA BIOIMPEDÂNCIA BLUETOOTH ALTA CAPACIDADE",
@@ -3185,38 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T00:58:45.890Z"
-    },
-    {
-      "id": "6222fd05-11fa-4828-9bd2-116f0c9a7a56",
-      "store": "mercadolivre",
-      "title": "KIT CLAREADOR FACIAL 4 ITENS",
-      "price": "91,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_741625-MLB120430321270_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/24rFykM",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "kit de cuidados com a pele",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T00:43:32.335Z"
-    },
-    {
-      "id": "45475a5c-545e-43c6-96b6-1e1d6cc28c50",
-      "store": "mercadolivre",
-      "title": "CREATINA EM PÓ 1KG",
-      "price": "67,00",
-      "oldPrice": "197,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_680182-MLA99461750902_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/14kuHYB",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T00:27:44.841Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

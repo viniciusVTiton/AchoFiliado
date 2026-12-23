@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e2b69e4d-46ea-4e9f-ba1c-4bbf84017f1a",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Corre 5 Unissex | OLYMPIKUS | edição Vanderlei",
+      "price": "499,99",
+      "oldPrice": "599,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_629087-MLB124059783663_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1X1Vb1P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T11:52:56.837Z"
+    },
+    {
       "id": "6f423185-a8df-4446-9a49-c56780b57c98",
       "store": "shopee",
       "title": "Escrivaninha Dynamica 180x60x75cm",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T23:57:13.767Z"
-    },
-    {
-      "id": "e10de806-dded-4e96-b43c-e4d6e9ccb591",
-      "store": "mercadolivre",
-      "title": "CAMISETA V-NECK BRANCA FEMININA",
-      "price": "129,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_712611-MLB91202621909_082025-P.jpg",
-      "affiliateUrl": "https://meli.la/192WFgf",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-20T23:42:01.413Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

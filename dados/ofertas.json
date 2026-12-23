@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e254276f-4bcd-4c87-9764-c96e02f938e0",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 360G GREEN APPLE",
+      "price": "59,00",
+      "oldPrice": "121,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973840-MLA123032107255_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZAn64b",
+      "coupon": "DESCONTOSUPREMO",
+      "couponInfo": "",
+      "category": "suplemento de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T18:31:03.265Z"
+    },
+    {
+      "id": "0d1f6a45-c95c-4c95-a45d-0c7d6ddeecc1",
+      "store": "amazon",
+      "title": "Ar Condicionado Split Elgin Eco Inverter III 18.000 BTUs Quente e Frio",
+      "price": "2.584",
+      "oldPrice": "5.817",
+      "image": "https://m.media-amazon.com/images/I/512GCoQtlUL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GYSKXV5V?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ar condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T18:29:48.279Z"
+    },
+    {
       "id": "37c1052a-6e06-4964-8652-da0c0f60ce06",
       "store": "mercadolivre",
       "title": "BICICLETA ERGOMÉTRICA 150KG",
@@ -191,22 +223,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-23T16:58:45.617Z"
-    },
-    {
-      "id": "e254276f-4bcd-4c87-9764-c96e02f938e0",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO 360G GREEN APPLE",
-      "price": "59,99",
-      "oldPrice": "121,70",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973840-MLA123032107255_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ZAn64b",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de energia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-23T16:44:18.176Z"
     },
     {
       "id": "682c0f74-e83b-4595-859c-8c1735d79828",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T16:04:28.425Z"
-    },
-    {
-      "id": "fef25cf9-2621-41de-842d-409c0dbb1535",
-      "store": "mercadolivre",
-      "title": "KIT 6 PARES MEIA SOQUETE FEMININA",
-      "price": "32,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_875248-MLB122565530209_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FhgaA1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "meia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T16:02:01.130Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

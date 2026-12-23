@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bc392713-d1c5-4276-a2c8-574a5415a5d1",
+      "store": "mercadolivre",
+      "title": "KIT REGATA MASCULINA CANELADA",
+      "price": "35,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_736445-MLB105233260645_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2LtXRLX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T17:45:20.740Z"
+    },
+    {
+      "id": "15d5d4f0-179e-40d6-bb8b-4f5eb49b382e",
+      "store": "shopee",
+      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC NVIDIA, 8GB, GDDR7",
+      "price": "3.404,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82583-muc5tyi0fkzlb2",
+      "affiliateUrl": "https://s.shopee.com.br/2gDicR3JBh?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T17:44:17.431Z"
+    },
+    {
       "id": "b2fad162-5f43-4ff7-9fc2-32510bb123c2",
       "store": "mercadolivre",
       "title": "TOP FITNESS ALÇA FINA FEMININO",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T15:31:28.872Z"
-    },
-    {
-      "id": "4d6180bd-3f94-41ca-bf06-e5644dd3a2a0",
-      "store": "mercadolivre",
-      "title": "Controle Gamepad GameSir X5 Lite USB-C Android iPhone 15/16 Mobile Hall Effect",
-      "price": "134,00",
-      "oldPrice": "158,77",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_877627-MLA99998011217_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1477JcC",
-      "coupon": "HSMELI",
-      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T15:18:57.965Z"
-    },
-    {
-      "id": "57ffe76a-9b00-4adf-b135-cdd23f40dc7e",
-      "store": "mercadolivre",
-      "title": "SANDÁLIA SLIDE UNISSEX CONFORTÁVEL",
-      "price": "36,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_723564-MLB108418452636_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1FmBrhE",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "sandália",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T15:16:13.073Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

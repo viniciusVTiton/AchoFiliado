@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b4d468dd-1955-40c0-83a3-50af626ae898",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 500G",
+      "price": "59,00",
+      "oldPrice": "289,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_923658-MLB117765624789_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2oxfjm2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T15:43:17.252Z"
+    },
+    {
+      "id": "0232380f-17c8-432f-b99e-2d3342309bb7",
+      "store": "shopee",
+      "title": "Caixa de Som Boombox Philco Extreme 300W",
+      "price": "763",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825ag-muw81lssfcaqfa",
+      "affiliateUrl": "https://s.shopee.com.br/4fymrnS0P3",
+      "coupon": "",
+      "couponInfo": "R$ 100 OFF",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T15:43:13.915Z"
+    },
+    {
       "id": "6b29f759-8faf-4973-8b7e-50ce266da8bb",
       "store": "mercadolivre",
       "title": "Pré-treino termogênico 300g",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T13:29:22.946Z"
-    },
-    {
-      "id": "e9c9b8e9-0e8f-4e6f-b88c-e48a4a525b17",
-      "store": "amazon",
-      "title": "Unidade de Disco Playstation 5 Slim",
-      "price": "579",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/41Z3js9aNtL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CL5HJNLM?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "unidade de disco",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T13:17:05.837Z"
-    },
-    {
-      "id": "bd64804f-d91f-4860-96c8-570dc133b31b",
-      "store": "mercadolivre",
-      "title": "SHORT GKD SEM COSTURA FEMININO",
-      "price": "23,00",
-      "oldPrice": "39,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2Sm6Cn6",
-      "coupon": "LEVEAGORA",
-      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
-      "category": "short saia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T13:14:11.203Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

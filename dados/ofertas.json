@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bb449ca1-6f35-436c-acaf-fe9176ea1c49",
+      "store": "mercadolivre",
+      "title": "CHINELO FEMININO HAVAIANAS",
+      "price": "39,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_604905-MLB120668787299_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fzW67u",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sandália",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T19:32:06.633Z"
+    },
+    {
+      "id": "9553ca46-4065-4824-b1a3-f26c193c5e19",
+      "store": "shopee",
+      "title": "Mouse Pad Grande Couro",
+      "price": "19,90",
+      "oldPrice": "39,00",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-22100-k1feuhysb5iv97",
+      "affiliateUrl": "https://s.shopee.com.br/1W1lLZjPwe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mousepad",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T19:30:19.974Z"
+    },
+    {
       "id": "49b4eab5-1635-4b18-9f69-78aef8ac558c",
       "store": "mercadolivre",
       "title": "KIT: CREATINA 300G + PRÉ-TREINO",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T17:05:16.565Z"
-    },
-    {
-      "id": "ed4b186e-6985-42ce-88a6-b943d649c0e5",
-      "store": "mercadolivre",
-      "title": "Fone Open Ear Dapon DPF25 Bluetooth 6.0 Sem Fio Com Microfone ENC 6H Tempo de e…",
-      "price": "78,00",
-      "oldPrice": "219,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_609759-MLA119223486966_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1CqyWTd",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T17:02:59.968Z"
-    },
-    {
-      "id": "ec307169-a031-45c4-aa6f-cb5be50338f3",
-      "store": "amazon",
-      "title": "Amazon Fire TV Stick (modelo mais recente)",
-      "price": "249",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61EwP1HwXlL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0DVK166SV?tag=viniachados0a-20",
-      "coupon": "PRIME20FIRE",
-      "couponInfo": "",
-      "category": "fire tv stick",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T16:50:12.864Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

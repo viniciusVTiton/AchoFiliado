@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ce597fb4-21cb-432f-b10d-c33b348082a4",
+      "store": "mercadolivre",
+      "title": "KIT 12 PARES MEIAS ALGODÃO CANO ALTO",
+      "price": "26,00",
+      "oldPrice": "73,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_868783-MLB86525804174_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cTpMT8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meias",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T17:14:47.612Z"
+    },
+    {
+      "id": "9be23049-80b9-4d7b-8988-63e5d3287d72",
+      "store": "amazon",
+      "title": "Teclado Gamer Redragon Shiva 98 Membrana",
+      "price": "149",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71-o+PgQXnL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FKNL7Z2Y?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T17:13:59.405Z"
+    },
+    {
       "id": "3577cea5-a488-4215-950b-504af19676db",
       "store": "mercadolivre",
       "title": "GARMIN VIVOACTIVE 5 COM DESCONTO",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T15:00:58.843Z"
-    },
-    {
-      "id": "3bd734f5-3e24-41d8-8a09-469c74c478d2",
-      "store": "amazon",
-      "title": "Mouse sem fio Logitech M170 com Design Ambidestro",
-      "price": "44,00",
-      "oldPrice": "68,00",
-      "image": "https://m.media-amazon.com/images/I/51+TpH1VS8L._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B074L9L5KZ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T14:48:25.318Z"
-    },
-    {
-      "id": "e7867d8a-8bc1-49f7-a399-c7c4e2421463",
-      "store": "mercadolivre",
-      "title": "JAQUETAS CORTA VENTO 2 UNISSEX",
-      "price": "68,00",
-      "oldPrice": "180,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_791121-MLB116263774066_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1r5Qi5P",
-      "coupon": "CLIENTETOP",
-      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
-      "category": "jaqueta corta vento",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T14:45:42.781Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

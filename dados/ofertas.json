@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "13da427c-a8d9-4de6-8130-ca523a6c2a06",
+      "store": "mercadolivre",
+      "title": "Extensão Elétrica Filtro de Linha 6 Tomadas 1 Universal 4 USB",
+      "price": "37,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_612533-MLA119359383681_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1fhraUu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "régua de energia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T02:57:38.556Z"
+    },
+    {
       "id": "b97e1858-4dbb-4a37-9974-2f75d0bdce03",
       "store": "mercadolivre",
       "title": "Cadeira De Escritório Estofada Ergonômica Lombar E Cervical Preto Mash",
@@ -3201,22 +3217,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-20T22:40:25.397Z"
-    },
-    {
-      "id": "4a21ac28-a545-412b-9b40-78e05de6ef33",
-      "store": "mercadolivre",
-      "title": "Samsung Galaxy A27 128GB 6GB",
-      "price": "1.125,00",
-      "oldPrice": "2.499,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_713228-MLA113635732236_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1szLDWS",
-      "coupon": "MELIZV",
-      "couponInfo": "R$160 OFF, acima de R$999",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-20T22:31:24.664Z"
     },
     {
       "id": "ab3c2ca5-5320-41a1-b867-95fa33d155dc",

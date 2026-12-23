@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "59075ea7-5074-4fe9-affb-7b62895b7d31",
+      "store": "mercadolivre",
+      "title": "KIT 12 MEIAS ESPORTIVAS CANO MÉDIO",
+      "price": "59,00",
+      "oldPrice": "148,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_703599-MLB80044731864_102024-P.jpg",
+      "affiliateUrl": "https://meli.la/1A9xGTa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meia esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T16:29:01.139Z"
+    },
+    {
+      "id": "f3fe08bc-c384-4b3e-a0fd-fccd7f99010d",
+      "store": "amazon",
+      "title": "Smart TV Philco 55\"",
+      "price": "2.499",
+      "oldPrice": "3.399",
+      "image": "https://m.media-amazon.com/images/I/61TLN-Nk2tL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0D9ZY3WDN?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T16:28:43.129Z"
+    },
+    {
       "id": "c5e23ad5-38eb-4874-8759-d67c1231609e",
       "store": "mercadolivre",
       "title": "REGATA MASCULINA ALGODÃO BOSTON",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T14:15:11.332Z"
-    },
-    {
-      "id": "b74f8769-0009-4d45-9e55-8eb01dab79fc",
-      "store": "amazon",
-      "title": "Carregador Apple Tomada Adaptador de Corrente USB-C 20W",
-      "price": "129",
-      "oldPrice": "219",
-      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador de bateria",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T14:02:38.813Z"
-    },
-    {
-      "id": "e5b5a4a4-4407-4850-872c-ae7384c3a81f",
-      "store": "mercadolivre",
-      "title": "CAMISETAS RAGLAN UV DRY FIT",
-      "price": "32,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_939202-MLB117045321343_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/22X1CEW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta dry fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T13:59:58.364Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "49b4eab5-1635-4b18-9f69-78aef8ac558c",
+      "store": "mercadolivre",
+      "title": "KIT: CREATINA 300G + PRÉ-TREINO",
+      "price": "78,00",
+      "oldPrice": "172,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_621859-MLB116823616219_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2NyTCHi",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T19:16:52.413Z"
+    },
+    {
+      "id": "275ae54e-e9e7-42af-87f6-d0ed934761fb",
+      "store": "amazon",
+      "title": "Controle PowerA Advantage com Fio para Nintendo Switch Hall Effect Botões Mapeáveis",
+      "price": "134,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61YJvFW5mAL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F6W7L66T?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de videogame",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T19:15:17.883Z"
+    },
+    {
       "id": "362c548c-db7a-44ed-8bf7-67886cb61b62",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN 1KG COOKIES",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T16:50:12.864Z"
-    },
-    {
-      "id": "0e22a0cc-61ec-4477-8142-a2573f70309e",
-      "store": "mercadolivre",
-      "title": "Isotônico Hydrafour Fourlab 700g | Água de Coco | Hidratação",
-      "price": "65,29",
-      "oldPrice": "100,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_647500-MLA100016417275_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2Y4yQJJ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de eletrólitos",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T16:47:46.282Z"
-    },
-    {
-      "id": "44c5d438-91e5-4f6c-97e6-cbe7ece45ab1",
-      "store": "mercadolivre",
-      "title": "Placa Mãe Gigabyte B550M Aorus Elite AM4 Micro ATX DDR4",
-      "price": "737,00",
-      "oldPrice": "942,37",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_654425-MLB123051175103_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/2LL8vQZ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T16:35:01.709Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

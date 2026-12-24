@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a6ea9930-a333-4f38-9206-d4a67ec19384",
+      "store": "mercadolivre",
+      "title": "KIT ROTINA CUIDADOS FPS60",
+      "price": "85,00",
+      "oldPrice": "162,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_805750-MLA101175903019_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ymSriB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuidados com a pele",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T16:14:14.345Z"
+    },
+    {
+      "id": "9cb675a6-5ba4-4934-9564-9f56d68e71a9",
+      "store": "mercadolivre",
+      "title": "Samsung Galaxy A37 5G 128GB 6GB Verde",
+      "price": "1.185,00",
+      "oldPrice": "1.699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_882194-MLA109667569006_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1KPxhuA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-24T16:09:59.071Z"
+    },
+    {
       "id": "bb2bfde9-db6e-4b4c-9049-caf1c8090dc9",
       "store": "mercadolivre",
       "title": "CREATINA PURA 1KG",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T20:06:11.456Z"
-    },
-    {
-      "id": "9dac7181-b4ee-48c5-98b5-87bd2ebc59d4",
-      "store": "mercadolivre",
-      "title": "Mochila Notebook Viagem Multifuncional",
-      "price": "39,00",
-      "oldPrice": "125,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_878068-MLB119181956047_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/16K5iYQ",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mochila",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T20:05:42.184Z"
-    },
-    {
-      "id": "1420e23f-574c-442d-9b12-654610754744",
-      "store": "mercadolivre",
-      "title": "BALANÇA BIOIMPEDÂNCIA 180KG BLUETOOTH",
-      "price": "23,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_941738-MLA106814881195_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KkhX27",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "balança de bioimpedância",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T19:50:53.645Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

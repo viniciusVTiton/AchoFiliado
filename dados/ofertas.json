@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "63950a6d-1d93-4258-a682-b7173f40cf44",
+      "store": "amazon",
+      "title": "Console Nintendo Switch OLED + Super Mario Bros + 3 Meses NSO",
+      "price": "1.757,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61JwTVae3+L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6PC1FB?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-24T17:31:00.087Z"
+    },
+    {
+      "id": "954ca783-f1e2-436d-bb95-d72113a404b4",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO CREATINA 300G",
+      "price": "105,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_784610-MLA110156547384_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2hr9Kex",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T17:30:31.926Z"
+    },
+    {
       "id": "a21e7669-b432-499a-89ba-077a87f32554",
       "store": "mercadolivre",
       "title": "FONE OUVIDO SEM FIO TWS",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T20:53:26.790Z"
-    },
-    {
-      "id": "197a0bfc-1d09-4111-bab2-b19026a6aaa7",
-      "store": "amazon",
-      "title": "PlayStation 5 edição Wolverine",
-      "price": "4.949,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61f9pHvOqmL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HF8STKLY?tag=viniachados0a-20",
-      "coupon": "15MARVEL",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T20:52:24.875Z"
-    },
-    {
-      "id": "61688626-a507-4ce5-8222-3f5959cd1280",
-      "store": "mercadolivre",
-      "title": "REGATA FITNESS FEMININA 3VS",
-      "price": "29,00",
-      "oldPrice": "61,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_805846-MLB97220184713_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/1xAKJrz",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "regata fitness",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T20:38:12.197Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "76568a8a-d119-46be-b165-57bcc5c4f30d",
+      "store": "mercadolivre",
+      "title": "TÊNIS FEMININO ESPORTIVO VILI",
+      "price": "104,00",
+      "oldPrice": "166,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_603676-MLB106109346865_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1sv37xV",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T14:12:12.089Z"
+    },
+    {
       "id": "08fae2f4-c797-40ad-ac69-17771d0c1eba",
       "store": "mercadolivre",
       "title": "MEIA PUMA CANO CURTO MASCULINA 39-43",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T17:33:32.895Z"
-    },
-    {
-      "id": "455984c3-1497-4dd1-b228-94a19afc320a",
-      "store": "amazon",
-      "title": "Smart TV 75\" 4K QLED Hisense 75Q6QVV",
-      "price": "3.704",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/619pYJK6YGL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HLMQW6ZK?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T17:20:30.249Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

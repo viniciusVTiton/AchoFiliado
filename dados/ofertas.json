@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d66dc45f-4cc1-4a4b-b070-798af6ba504c",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO CLINICAL 60 UN",
+      "price": "23,00",
+      "oldPrice": "49,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_822235-MLA109683076945_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sw55J6",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de vitamina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T14:57:56.925Z"
+    },
+    {
       "id": "e44cd76d-59c3-4b41-9767-b6c267af48f3",
       "store": "mercadolivre",
       "title": "PERFUME MASCULINO 50ML AZZARO",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T19:19:53.680Z"
-    },
-    {
-      "id": "3d05c999-a2f0-4fb0-b4bb-80dfb4a9bbd6",
-      "store": "mercadolivre",
-      "title": "CHINELO MASCULINO HAVAIANAS",
-      "price": "59,00",
-      "oldPrice": "99,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_959521-MLB85933493475_062025-P.jpg",
-      "affiliateUrl": "https://meli.la/1bfsKCS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "sandália",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T19:05:06.592Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a7a70c8d-d6ab-41c1-a3c2-6546cc343bd6",
+      "store": "mercadolivre",
+      "title": "JAQUETA CORTA VENTO UNISSEX",
+      "price": "43,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729190-MLB83134641171_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/2vtCqNJ",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "jaqueta corta vento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T17:00:02.447Z"
+    },
+    {
       "id": "556229ea-53d6-4101-ad62-2b0aeeae0f13",
       "store": "mercadolivre",
       "title": "BICICLETA ERGOMÉTRICA 8KG SPINNING",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T20:36:39.723Z"
-    },
-    {
-      "id": "3d9598dc-5bf2-48ef-a6f2-ddc2bea56a04",
-      "store": "shopee",
-      "title": "Macaquinho Poliamida Fitness e Casual Versátil",
-      "price": "54,99",
-      "oldPrice": "99,98",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820ly-mnggpkdygkxu63",
-      "affiliateUrl": "https://s.shopee.com.br/50baNqXC4A?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "macacão feminino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T20:23:04.390Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

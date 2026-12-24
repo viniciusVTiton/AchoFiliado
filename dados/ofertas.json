@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "2b59c218-71a9-476d-9893-e5068d78760b",
+      "store": "mercadolivre",
+      "title": "RELÓGIO MASCULINO COURO",
+      "price": "134,00",
+      "oldPrice": "329,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_897052-MLB106580140355_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2McPKqR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T15:13:15.093Z"
+    },
+    {
       "id": "d66dc45f-4cc1-4a4b-b070-798af6ba504c",
       "store": "mercadolivre",
       "title": "MULTIVITAMÍNICO CLINICAL 60 UN",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T19:20:22.371Z"
-    },
-    {
-      "id": "42d7a8e3-08e4-4cbd-817c-3499b895dd9f",
-      "store": "mercadolivre",
-      "title": "Mesa Para Setup Gamer 150cm Industrial Escritório Pés Aço Preto",
-      "price": "242,00",
-      "oldPrice": "289,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_605050-MLA114688410424_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2JaSvKY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de apoio",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T19:19:53.680Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

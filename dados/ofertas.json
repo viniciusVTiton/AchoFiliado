@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f298e696-b540-4f34-a0fc-c8daf5ffd098",
+      "store": "mercadolivre",
+      "title": "Regatas Algodão Masculinas 3 Unidades",
+      "price": "53,00",
+      "oldPrice": "189,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_776706-MLB110065014731_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1g98L8G",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "regata",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T16:29:31.519Z"
+    },
+    {
       "id": "a6ea9930-a333-4f38-9206-d4a67ec19384",
       "store": "mercadolivre",
       "title": "KIT ROTINA CUIDADOS FPS60",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T20:21:27.387Z"
-    },
-    {
-      "id": "a1467cb9-9c4e-4557-8315-58bf6a1ad42b",
-      "store": "mercadolivre",
-      "title": "TÊNIS FILA MASCULINO 42",
-      "price": "199,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_620134-MLB123885541295_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/23gPvG6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis masculino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T20:06:11.456Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a21e7669-b432-499a-89ba-077a87f32554",
+      "store": "mercadolivre",
+      "title": "FONE OUVIDO SEM FIO TWS",
+      "price": "51,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_684622-MLA96879238989_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1CARMFZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T17:15:16.449Z"
+    },
+    {
       "id": "a7a70c8d-d6ab-41c1-a3c2-6546cc343bd6",
       "store": "mercadolivre",
       "title": "JAQUETA CORTA VENTO UNISSEX",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T20:38:12.197Z"
-    },
-    {
-      "id": "d2fc0d2f-feb7-4f2e-a9c4-54a923c5edfa",
-      "store": "mercadolivre",
-      "title": "iPhone 17 Pro 512GB Azul-profundo",
-      "price": "8.169,00",
-      "oldPrice": "12.999,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_907159-MLA95356239699_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/1SNW467",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T20:36:39.723Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

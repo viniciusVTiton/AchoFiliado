@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "08fae2f4-c797-40ad-ac69-17771d0c1eba",
+      "store": "mercadolivre",
+      "title": "MEIA PUMA CANO CURTO MASCULINA 39-43",
+      "price": "44,00",
+      "oldPrice": "132,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_683224-MLB116911645537_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/29QGaYs",
+      "coupon": "VEMPROMELI",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "meias",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-23T19:47:22.345Z"
+    },
+    {
+      "id": "7c1f339c-7c9f-4bb6-ac50-86d91f96fd34",
+      "store": "amazon",
+      "title": "Apple iPhone 15 (128 GB)",
+      "price": "3.498,00",
+      "oldPrice": "5.999,00",
+      "image": "https://m.media-amazon.com/images/I/41+jLq6yJKL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CR795?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-23T19:45:33.891Z"
+    },
+    {
       "id": "bb449ca1-6f35-436c-acaf-fe9176ea1c49",
       "store": "mercadolivre",
       "title": "CHINELO FEMININO HAVAIANAS",
@@ -3170,38 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T17:20:30.249Z"
-    },
-    {
-      "id": "be411bd3-63c5-4051-bacf-cb1d4f31f8c1",
-      "store": "mercadolivre",
-      "title": "CONJUNTO FEMININO ACADEMIA TOP SHORT",
-      "price": "73,00",
-      "oldPrice": "130,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_964226-MLB113050028355_062026-P.jpg",
-      "affiliateUrl": "https://meli.la/2eXRfdY",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "conjunto de academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T17:18:17.696Z"
-    },
-    {
-      "id": "f2f2b125-a809-4fbf-947d-2420ae82deaf",
-      "store": "mercadolivre",
-      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android",
-      "price": "168,00",
-      "oldPrice": "279,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_918341-MLA114715055072_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1cfYqSj",
-      "coupon": "HSMELI",
-      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
-      "category": "controle gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T17:05:16.565Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

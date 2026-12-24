@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d545dfc0-5934-4593-bed6-73230364ad0c",
+      "store": "mercadolivre",
+      "title": "Filtro De Linha Extensão Elétrica",
+      "price": "34,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_966957-MLB114597126661_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1BvniXC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "régua de energia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-24T15:33:59.574Z"
+    },
+    {
+      "id": "97c6ee95-736d-4b6e-abff-5756bcf05151",
+      "store": "shopee",
+      "title": "REGATA COLETE ZIPER POLIAMIDA",
+      "price": "49,97",
+      "oldPrice": "138,81",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8257w-mw0p571bm4naba",
+      "affiliateUrl": "https://s.shopee.com.br/3Vmr3WwP4R?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T15:28:27.787Z"
+    },
+    {
       "id": "2b59c218-71a9-476d-9893-e5068d78760b",
       "store": "mercadolivre",
       "title": "RELÓGIO MASCULINO COURO",
@@ -3170,38 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T19:35:40.361Z"
-    },
-    {
-      "id": "7a94fadd-e38c-4e9f-a137-52c5c2f1b77f",
-      "store": "shopee",
-      "title": "Cadeira De Escritório Ergonômica Executiva Suporte Lombar Tela Mesh 150kg",
-      "price": "373",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/cn-11134211-820l4-mwpo1tapgmpxca",
-      "affiliateUrl": "https://s.shopee.com.br/6AnXihNAD6?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T19:35:07.911Z"
-    },
-    {
-      "id": "7a79fefd-e490-455b-93e8-2aa1ce84332c",
-      "store": "mercadolivre",
-      "title": "Creatine Protein Bar 12 Un 45g Dark Lab Sabor Frutas vermelhas",
-      "price": "78,92",
-      "oldPrice": "179,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_995393-MLA100021829499_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2WS9bb3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barra de proteína",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T19:20:22.371Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

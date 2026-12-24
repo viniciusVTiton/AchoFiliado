@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "bb2bfde9-db6e-4b4c-9049-caf1c8090dc9",
+      "store": "mercadolivre",
+      "title": "CREATINA PURA 1KG",
+      "price": "78,90",
+      "oldPrice": "137,70",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_992184-MLB115262312858_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1dnGWKF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T15:59:00.797Z"
+    },
+    {
       "id": "ca07512f-e303-4ede-b6c3-748998610566",
       "store": "mercadolivre",
       "title": "KIT CAMISETAS DRY-FIT MASCULINO",
@@ -3186,22 +3202,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-21T19:50:53.645Z"
-    },
-    {
-      "id": "96234010-2e46-4f65-88d6-9355a2caac15",
-      "store": "mercadolivre",
-      "title": "Fone Headset Gamer Com Fio JBL Quantum 100M2 - Preto",
-      "price": "137,00",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690747-MLA108304068537_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BQABZ4",
-      "coupon": "HSMELI",
-      "couponInfo": "25% OFF · acima de R$79, limitado a R$50",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-21T19:50:24.744Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ca07512f-e303-4ede-b6c3-748998610566",
+      "store": "mercadolivre",
+      "title": "KIT CAMISETAS DRY-FIT MASCULINO",
+      "price": "69,00",
+      "oldPrice": "135,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/29RnrTj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta dry fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T15:43:44.887Z"
+    },
+    {
       "id": "d545dfc0-5934-4593-bed6-73230364ad0c",
       "store": "mercadolivre",
       "title": "Filtro De Linha Extensão Elétrica",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T19:50:24.744Z"
-    },
-    {
-      "id": "0e7d8cf8-9b79-423e-8fc4-2ed7fb87d730",
-      "store": "mercadolivre",
-      "title": "TOP FEMININO ALTA SUSTENTAÇÃO SEM COSTURA",
-      "price": "28,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_881375-MLB112332805547_052026-P.jpg",
-      "affiliateUrl": "https://meli.la/2ZH1rSd",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "top esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T19:35:40.361Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

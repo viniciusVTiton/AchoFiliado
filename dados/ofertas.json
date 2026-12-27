@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a7904691-1590-4305-bf4b-c659f30bc6e0",
+      "store": "shopee",
+      "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",
+      "price": "24,00",
+      "oldPrice": "41,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
+      "affiliateUrl": "https://s.shopee.com.br/9KkjI5iIil",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mousepad gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-27T23:02:19.324Z"
+    },
+    {
       "id": "3eb4e4a4-5659-4df1-ac0a-ba638dcce086",
       "store": "mercadolivre",
       "title": "Controle com fio PowerA para Nintendo Switch 2 com Hall Effect - Preto",

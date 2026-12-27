@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "2e71ba31-f352-414c-be50-642e36514964",
+      "store": "mercadolivre",
+      "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",
+      "price": "1.647",
+      "oldPrice": "1.851,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_742266-MLA99578794952_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1S5KBce",
+      "coupon": "MELIN27",
+      "couponInfo": "R$120 OFF, a partir de R$999",
+      "category": "processador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-27T22:19:02.374Z"
+    },
+    {
       "id": "949b20ae-29a9-482e-9103-5865d345ac27",
       "store": "shopee",
       "title": "Monitor Gamer TCL 27P1AD 27\" Full HD Branco Bivolt",

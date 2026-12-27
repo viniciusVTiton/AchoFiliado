@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3eb4e4a4-5659-4df1-ac0a-ba638dcce086",
+      "store": "mercadolivre",
+      "title": "Controle com fio PowerA para Nintendo Switch 2 com Hall Effect - Preto",
+      "price": "121,00",
+      "oldPrice": "139,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_803119-MLA96322355465_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/2XY2zMW",
+      "coupon": "MILIKBS",
+      "couponInfo": "",
+      "category": "controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-27T22:34:18.154Z"
+    },
+    {
       "id": "2e71ba31-f352-414c-be50-642e36514964",
       "store": "mercadolivre",
       "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",

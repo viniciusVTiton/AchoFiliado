@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d626960e-f9d4-41b7-817e-e910acf06c11",
+      "store": "mercadolivre",
+      "title": "L-Glutamina 300g",
+      "price": "42,00",
+      "oldPrice": "84,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_672077-MLA101182123490_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1npZTvn",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de glutamina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-24T17:45:47.306Z"
+    },
+    {
       "id": "63950a6d-1d93-4258-a682-b7173f40cf44",
       "store": "amazon",
       "title": "Console Nintendo Switch OLED + Super Mario Bros + 3 Meses NSO",
@@ -3186,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-21T21:07:42.147Z"
-    },
-    {
-      "id": "eb188fb3-167f-4a1f-9557-70ebc61b5d93",
-      "store": "mercadolivre",
-      "title": "MULTIVITAMÍNICO 60 CÁPS",
-      "price": "26,00",
-      "oldPrice": "59,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_732271-MLB107471121156_032026-P.jpg",
-      "affiliateUrl": "https://meli.la/2f5NpWL",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de vitamina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-21T20:53:26.790Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

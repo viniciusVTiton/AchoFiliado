@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "56cc2059-f1aa-4956-99a1-6e625a1dc5cb",
+      "store": "amazon",
+      "title": "Fone de Ouvido Soundcore by Anker P30i",
+      "price": "167,00",
+      "oldPrice": "369,00",
+      "image": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T15:47:55.719Z"
+    },
+    {
       "id": "b02f2b2e-f637-482f-8a53-0fa4dced93b8",
       "store": "mercadolivre",
       "title": "Kit 4 Camisetas Dry Fit Sandrini",

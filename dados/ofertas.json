@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5e9f8b42-c68c-4c8a-8424-f867e39ae9cd",
+      "store": "amazon",
+      "title": "Carregador Portátil (Power Bank) I2GO 5000mAh Lightning",
+      "price": "59,00",
+      "oldPrice": "149,00",
+      "image": "https://m.media-amazon.com/images/I/61nHcSa96BL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CKJNCZ8P?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T13:46:35.219Z"
+    },
+    {
+      "id": "fa25b9d3-e5f0-4887-a7b4-f64fbce50771",
+      "store": "mercadolivre",
+      "title": "COQUETELEIRA SHAKER 600ML",
+      "price": "14,00",
+      "oldPrice": "27,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_916633-MLA105178513722_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/15qyJb1",
+      "coupon": "OFERTAS35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "coqueteleira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T13:43:21.963Z"
+    },
+    {
       "id": "27df2c80-b71c-4344-98fe-67f56553adff",
       "store": "amazon",
       "title": "Case PowerA para Nintendo Switch 2",

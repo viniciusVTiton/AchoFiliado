@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f2363851-3ead-43fa-834e-bb03dc4589df",
+      "store": "amazon",
+      "title": "Smart Interruptor Wi-Fi Positivo Casa Inteligente 2 Botões Touch",
+      "price": "46,00",
+      "oldPrice": "99,00",
+      "image": "https://m.media-amazon.com/images/I/51bUj8gPOfL._AC_SL1080_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CFVY9N6C?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "interruptor inteligente",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T20:52:03.869Z"
+    },
+    {
+      "id": "963e64a7-0050-44ef-bb63-5f1e0c125ea8",
+      "store": "mercadolivre",
+      "title": "Whey Protein Max Titanium 900g",
+      "price": "159,00",
+      "oldPrice": "349,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_650551-MLA114978101305_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2U6qmmc",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T20:50:37.180Z"
+    },
+    {
       "id": "1090d00d-c4c1-4c92-b6b6-a102e5b17387",
       "store": "mercadolivre",
       "title": "Câmera IP Wi-Fi 1080p PTZ com Visão Noturna",

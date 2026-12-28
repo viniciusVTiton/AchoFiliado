@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f5f5c421-0fa3-4248-80f1-cb6154121688",
+      "store": "amazon",
+      "title": "Apple iPhone 15 128 GB",
+      "price": "3.499,00",
+      "oldPrice": "5.999,00",
+      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T17:49:12.865Z"
+    },
+    {
+      "id": "77c9ed92-9f0e-4e2e-891b-959e63851f6a",
+      "store": "mercadolivre",
+      "title": "TÊNIS CONFORTÁVEL CINZA 42",
+      "price": "229,00",
+      "oldPrice": "439,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_797952-MLB116755649601_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KxY47A",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T17:47:31.034Z"
+    },
+    {
       "id": "b14eeb6b-6245-4d06-b686-0b17fc4997ed",
       "store": "amazon",
       "title": "Placa Mãe Gigabyte B760M Aorus Elite DDR5 LGA 1700",

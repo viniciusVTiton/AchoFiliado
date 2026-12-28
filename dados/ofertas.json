@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "373c93e7-f822-46ed-ac14-2f14b47bdad0",
+      "store": "mercadolivre",
+      "title": "Filtro de Linha 6 Tomadas Extensão 1m",
+      "price": "21,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_685971-MLA95634606208_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1Rh8xdo",
+      "coupon": "MEGADESCONTO",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "régua de energia",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T21:22:21.431Z"
+    },
+    {
+      "id": "5f348d4e-af7e-40be-b29f-1530a26ed2c6",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 300G",
+      "price": "25,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_854361-MLA99483758830_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/129zQGc",
+      "coupon": "VALEAGORA35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T21:21:07.990Z"
+    },
+    {
       "id": "f20339b5-2c6f-46a1-a9be-3568b02caf58",
       "store": "shopee",
       "title": "Suporte para controle e headset temáticos GTA VI",

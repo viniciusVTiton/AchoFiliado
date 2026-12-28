@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "41416d59-86dd-4925-b5c9-fc8881cbf43e",
+      "store": "shopee",
+      "title": "Cadeira Escritório Ergonômica Stoel Summit Pro Reclinável com Apoio Lombar 3D",
+      "price": "377,00",
+      "oldPrice": "592,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lj-mqngnr0ccooya2",
+      "affiliateUrl": "https://s.shopee.com.br/8AYnXNy12l?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T23:39:27.241Z"
+    },
+    {
+      "id": "7106bc45-5632-4c8d-80ba-84d00620c9a7",
+      "store": "mercadolivre",
+      "title": "Boné Five Panel Airtech",
+      "price": "152",
+      "oldPrice": "278",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_660315-MLA116196824875_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2TdaCCi",
+      "coupon": "",
+      "couponInfo": "5% OFF",
+      "category": "viseira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T23:38:25.827Z"
+    },
+    {
       "id": "2cd1cbab-f952-48b6-9447-54d8c22d1c23",
       "store": "amazon",
       "title": "Samsung Vision AI Smart TV 55\" Micro RGB 4K 144 Hz 2027 R85H",

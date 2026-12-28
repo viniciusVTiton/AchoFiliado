@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c18a7809-5a9e-42a4-a325-e2a53ca4c6f9",
+      "store": "mercadolivre",
+      "title": "Escrivaninha Gamer Mesa Para Computador Com Suporte Para Cpu Preto",
+      "price": "179",
+      "oldPrice": "499",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_648590-MLA111957128605_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eLs3g7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T22:53:42.348Z"
+    },
+    {
+      "id": "d682cb11-0bbd-4d6e-b4c3-af55b7738398",
+      "store": "mercadolivre",
+      "title": "Bolsa Esportiva Puma",
+      "price": "152,00",
+      "oldPrice": "279,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_709162-MLA105303984752_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1nqRmzH",
+      "coupon": "",
+      "couponInfo": "25% OFF",
+      "category": "bolsa esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T22:52:40.962Z"
+    },
+    {
       "id": "302bcda4-5fb5-41a8-abff-d62ce6fe99ef",
       "store": "amazon",
       "title": "Controle Gamer GameSir X4 Aileron para Smartphone",

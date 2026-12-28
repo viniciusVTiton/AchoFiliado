@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "98998bd4-0149-4371-9b3d-5cd0d20b12b3",
+      "store": "shopee",
+      "title": "Teclado Magnético Gamer Win 68HE Rapid Trigger Switch Hall Effect",
+      "price": "209,00",
+      "oldPrice": "309,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mr1ds283xipy77",
+      "affiliateUrl": "https://s.shopee.com.br/5AvBiBo9jt?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T19:51:04.744Z"
+    },
+    {
+      "id": "dcd17414-f2a8-4f00-95da-44f310f0d68f",
+      "store": "mercadolivre",
+      "title": "BARRA FIXA AJUSTÁVEL 63-96CM",
+      "price": "38,00",
+      "oldPrice": "82,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2GTnNFU",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra fixa",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T19:49:33.811Z"
+    },
+    {
       "id": "93b5e544-c4b7-4d4e-ad66-a5ffd53a2d28",
       "store": "shopee",
       "title": "Memória RAM HyperX DDR4 8GB 3200MHz",

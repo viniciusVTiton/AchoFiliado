@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3afe82d8-d5a8-47e2-8020-ad80199b0871",
+      "store": "mercadolivre",
+      "title": "Mouse Gamer Attack Shark X11 Branco 22000 DPI USB Bluetooth",
+      "price": "180,00",
+      "oldPrice": "329,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.jpg",
+      "affiliateUrl": "https://meli.la/2ttxpGW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T17:18:59.877Z"
+    },
+    {
+      "id": "d013ef56-b084-44d0-b83d-0d7231b4f773",
+      "store": "mercadolivre",
+      "title": "Shorts Bermuda Compressão 2 em 1 Sandrini",
+      "price": "24,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_764737-MLB110455704041_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2UqUHJR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T17:17:00.951Z"
+    },
+    {
       "id": "03370c21-a6a5-4dd4-a00a-61fe5be9b4ae",
       "store": "amazon",
       "title": "Gabinete Gamer Aquário Kalkan Midgard Digital Micro-ATX LCD - KLK00085 - Preto",

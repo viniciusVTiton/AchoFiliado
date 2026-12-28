@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "98324b1c-8bfa-4d49-bca2-0c0815a3a8d2",
+      "store": "mercadolivre",
+      "title": "Fone De Ouvido Com Fio USB Entrada Tipo C",
+      "price": "13,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_900404-MLA124299796163_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Mc5n9k",
+      "coupon": "MELICOMPRAS",
+      "couponInfo": "30% OFF · limitado a R$500",
+      "category": "fone de ouvido",
+      "groups": [
+        "Fitness",
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T16:03:11.256Z"
+    },
+    {
       "id": "56cc2059-f1aa-4956-99a1-6e625a1dc5cb",
       "store": "amazon",
       "title": "Fone de Ouvido Soundcore by Anker P30i",

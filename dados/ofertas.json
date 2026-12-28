@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "be77787b-7aee-47e3-a902-76b934994a3b",
+      "store": "amazon",
+      "title": "Smartwatch Bettdow FB041 GPS Alexa IP68 Rosa",
+      "price": "142,00",
+      "oldPrice": "399,00",
+      "image": "https://m.media-amazon.com/images/I/61egtBrdilL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GQZ8PSHH?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T12:15:47.285Z"
+    },
+    {
       "id": "95382a24-8b15-499e-b877-835b915b6ab9",
       "store": "amazon",
       "title": "Fone de Ouvido Soundcore by Anker X20",

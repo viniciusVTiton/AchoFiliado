@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "5342d3d3-79b2-4137-a6fe-8db77e6787fb",
+      "store": "amazon",
+      "title": "Mouse sem fio Logitech MX Master 3S Bluetooth Edition, Grafite",
+      "price": "419,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/615c1OkxYwL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FNV6GP6K?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T11:00:14.801Z"
+    },
+    {
       "id": "a7904691-1590-4305-bf4b-c659f30bc6e0",
       "store": "shopee",
       "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",

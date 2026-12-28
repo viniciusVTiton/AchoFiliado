@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6ddd9434-60e1-49ee-aa8e-55e3612631f4",
+      "store": "mercadolivre",
+      "title": "Compressor de Ar Digital Mini Portátil Recarregável 150 Psi",
+      "price": "52,00",
+      "oldPrice": "157,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_943711-MLA109790901713_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1MYHCrE",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "compressor de ar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T23:08:54.692Z"
+    },
+    {
+      "id": "0e21f47f-e488-427e-b24e-777eb55b503e",
+      "store": "mercadolivre",
+      "title": "Kit 3 Pares Meia Antiderrapante",
+      "price": "22,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_941819-MLB119560855958_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2zUMea6",
+      "coupon": "SUPERPROMO15",
+      "couponInfo": "15% OFF · limitado a R$500",
+      "category": "meias",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T23:07:56.310Z"
+    },
+    {
       "id": "c18a7809-5a9e-42a4-a325-e2a53ca4c6f9",
       "store": "mercadolivre",
       "title": "Escrivaninha Gamer Mesa Para Computador Com Suporte Para Cpu Preto",

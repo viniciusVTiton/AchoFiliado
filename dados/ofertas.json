@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "770d65cf-1cc4-4e74-bfc0-c168d38f93c2",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Superframe 23.8\" FHD 240Hz Preto",
+      "price": "621",
+      "oldPrice": "897",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/1SXYZp3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T19:20:34.471Z"
+    },
+    {
+      "id": "6db67e6e-bd43-45d7-83ae-a8c0a3549161",
+      "store": "mercadolivre",
+      "title": "Kit Camiseta e Bermuda Dry Fitness Alpha",
+      "price": "62,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_852153-MLB104911095090_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/1RjRfsa",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "kit de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T19:19:06.473Z"
+    },
+    {
       "id": "d854ec79-e3f3-42d6-ae7a-8f2cef2c20b8",
       "store": "mercadolivre",
       "title": "Cadeira Escritório Ergonômica Sweet Studio",

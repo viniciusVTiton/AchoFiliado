@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0d03987b-8e1d-42d3-9dfe-5a4f38fd2dda",
+      "store": "mercadolivre",
+      "title": "Suporte Monitor Articulado Mesa Pistão a Gás 13-32 Preto Eletrostático",
+      "price": "115,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_780134-MLB118940189861_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XsXB4H",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T18:19:32.319Z"
+    },
+    {
+      "id": "c2467c7a-f4aa-4f2b-9606-246797fd3af8",
+      "store": "mercadolivre",
+      "title": "RELÓGIO DIGITAL MASCULINO CASIO",
+      "price": "95,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_953852-MLA100014330209_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/33tgkyF",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio digital",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T18:18:00.425Z"
+    },
+    {
       "id": "f29ead8a-15e9-4002-8549-523232aca5fd",
       "store": "shopee",
       "title": "Película de Vidro para Nintendo Switch 2 + Grips de Analógico",

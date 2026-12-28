@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "821ccc26-9bc4-401f-b9cd-660b787ae5f1",
+      "store": "mercadolivre",
+      "title": "Chave de Impacto Atverce 1/2\" Brushless",
+      "price": "131",
+      "oldPrice": "410,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_977518-MLA116528649395_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1wsre3Z",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chave de impacto",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T20:06:20.282Z"
+    },
+    {
+      "id": "1e25eefb-1679-4b2c-ad0f-049c8b9b9e99",
+      "store": "mercadolivre",
+      "title": "BCAA Drink Max Titanium 280g",
+      "price": "78,90",
+      "oldPrice": "170,39",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_722916-MLA116186259793_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kN79tT",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de bcaa",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T20:04:49.612Z"
+    },
+    {
       "id": "98998bd4-0149-4371-9b3d-5cd0d20b12b3",
       "store": "shopee",
       "title": "Teclado Magnético Gamer Win 68HE Rapid Trigger Switch Hall Effect",

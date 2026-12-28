@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "27df2c80-b71c-4344-98fe-67f56553adff",
+      "store": "amazon",
+      "title": "Case PowerA para Nintendo Switch 2",
+      "price": "147,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71+d6oGuGnL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR9TNMCT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "case de console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T13:31:21.204Z"
+    },
+    {
       "id": "83bf117b-d633-4035-8105-77ee7d2b6ff9",
       "store": "mercadolivre",
       "title": "Cadeira de Escritório Flink Healer com Encosto de Cabeça",

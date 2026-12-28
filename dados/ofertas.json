@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0722e29c-3051-4877-ade2-f1e3b212cc02",
+      "store": "amazon",
+      "title": "Hollyland Lark M2 Microfone Lapela Sem Fio Android / iPhone 15 Cancelamento de Ruído Inteligente",
+      "price": "568,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71enGNvpFyL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP7P4RRQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "microfone de lapela",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T21:37:35.256Z"
+    },
+    {
+      "id": "a894b4eb-78cd-4a06-982f-0f0cea2c8c9d",
+      "store": "mercadolivre",
+      "title": "CREATINA MONOHIDRATADA 300G",
+      "price": "27,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_880749-MLA99938291131_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1GGyu9v",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T21:36:22.079Z"
+    },
+    {
       "id": "373c93e7-f822-46ed-ac14-2f14b47bdad0",
       "store": "mercadolivre",
       "title": "Filtro de Linha 6 Tomadas Extensão 1m",

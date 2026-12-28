@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f29ead8a-15e9-4002-8549-523232aca5fd",
+      "store": "shopee",
+      "title": "Película de Vidro para Nintendo Switch 2 + Grips de Analógico",
+      "price": "15,99",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-81zu2-mmum49y9jpc56c",
+      "affiliateUrl": "https://s.shopee.com.br/9fNax7jEU3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "películas e acessórios para co",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T18:04:14.898Z"
+    },
+    {
+      "id": "55ca6884-2d3c-4fc3-be09-f91f12665e08",
+      "store": "mercadolivre",
+      "title": "ÓCULOS ESPORTIVO UNISSEX CORRIDA CICLISMO",
+      "price": "79,99",
+      "oldPrice": "199,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_734164-MLB104303778104_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2yksfKk",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T18:02:46.463Z"
+    },
+    {
       "id": "f5f5c421-0fa3-4248-80f1-cb6154121688",
       "store": "amazon",
       "title": "Apple iPhone 15 128 GB",

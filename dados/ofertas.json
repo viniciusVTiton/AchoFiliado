@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9c9ea7be-c8ec-4552-92a4-428c296ecf49",
+      "store": "amazon",
+      "title": "Ar-Condicionado Split Hi Wall Inverter Gree G-Side 12.000 BTU/h Frio 220V",
+      "price": "2.279,00",
+      "oldPrice": "2.754,00",
+      "image": "https://m.media-amazon.com/images/I/51p+rK0WXFL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ar-condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T15:17:38.010Z"
+    },
+    {
+      "id": "e5db1a4b-9d24-4995-b341-67a4634eaf20",
+      "store": "mercadolivre",
+      "title": "Creatina Growth Supplements 500g",
+      "price": "59,00",
+      "oldPrice": "289,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_923658-MLB117765624789_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2oxfjm2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T15:14:56.109Z"
+    },
+    {
       "id": "0ee7ab9e-2e9d-4ade-9215-89f7334eb7e6",
       "store": "shopee",
       "title": "Console PlayStation 5 Slim (Digital e com Leitor)",

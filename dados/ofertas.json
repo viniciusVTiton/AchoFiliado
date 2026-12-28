@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1090d00d-c4c1-4c92-b6b6-a102e5b17387",
+      "store": "mercadolivre",
+      "title": "Câmera IP Wi-Fi 1080p PTZ com Visão Noturna",
+      "price": "63,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_837182-MLB121310622773_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/28Z1jgi",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "câmera ip",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T20:36:52.414Z"
+    },
+    {
+      "id": "82eb2d36-5ac3-4cde-ba1c-8049f5142ef5",
+      "store": "mercadolivre",
+      "title": "PASTA DE AMENDOIM NATURAL 1KG",
+      "price": "29,00",
+      "oldPrice": "57,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963210-MLB119118044941_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QtVjgW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T20:35:21.965Z"
+    },
+    {
       "id": "42eb158c-f458-4198-a686-90e184cda7f0",
       "store": "amazon",
       "title": "Tampas do Console PlayStation 5 Slim",

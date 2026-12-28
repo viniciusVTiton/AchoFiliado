@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a79cb726-6a51-44d9-bc0e-4cc7cde65d1b",
+      "store": "mercadolivre",
+      "title": "Fonte GameMax GX700 700W 80 Plus Gold",
+      "price": "339,00",
+      "oldPrice": "570,59",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_620015-MLA99505889660_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1n2cjjm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fonte",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T21:52:38.789Z"
+    },
+    {
+      "id": "ab080b09-c05b-4b66-ace5-f0bf101ef16d",
+      "store": "mercadolivre",
+      "title": "Wafer Bold Sabor Avelã 12 un.",
+      "price": "69,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_917110-MLA117380961782_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1diUMTM",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "wafer proteico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T21:51:38.801Z"
+    },
+    {
       "id": "0722e29c-3051-4877-ade2-f1e3b212cc02",
       "store": "amazon",
       "title": "Hollyland Lark M2 Microfone Lapela Sem Fio Android / iPhone 15 Cancelamento de Ruído Inteligente",

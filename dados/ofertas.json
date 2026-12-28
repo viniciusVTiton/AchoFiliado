@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b9f4da65-00e1-44b8-b2e9-8d3836f6f08f",
+      "store": "amazon",
+      "title": "Webcam Full HD Logitech C920s 1080p/30fps com Microfone Embutido",
+      "price": "299",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61-6uAf8soL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07K986YLL?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "webcam",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T22:07:52.511Z"
+    },
+    {
+      "id": "f7c7db45-d27d-49c3-81e0-bff1249a58b1",
+      "store": "mercadolivre",
+      "title": "SHAKER ACADEMIA 600ML",
+      "price": "19,00",
+      "oldPrice": "39,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_784857-MLA99625616614_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1KaUVhG",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "shaker",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T22:06:52.883Z"
+    },
+    {
       "id": "a79cb726-6a51-44d9-bc0e-4cc7cde65d1b",
       "store": "mercadolivre",
       "title": "Fonte GameMax GX700 700W 80 Plus Gold",

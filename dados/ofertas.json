@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a1810d17-b6d8-4910-8401-c9c5e3d08e2a",
+      "store": "mercadolivre",
+      "title": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED",
+      "price": "305,00",
+      "oldPrice": "449,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639844-MLA108660253190_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2exiaov",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T11:30:17.677Z"
+    },
+    {
       "id": "7d886fac-8723-44a5-9351-8a32110b6513",
       "store": "amazon",
       "title": "Console Nintendo Switch Bundle Super Mario Bros",

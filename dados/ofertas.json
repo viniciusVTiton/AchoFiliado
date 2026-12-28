@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e703c90c-c4eb-406a-a565-57c034e78585",
+      "store": "shopee",
+      "title": "Cadeira Ergonômica Giratória LARUNO",
+      "price": "376,00",
+      "oldPrice": "1.211,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mtdzril7oa2r94",
+      "affiliateUrl": "https://s.shopee.com.br/907tzUR99E?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira ergonômica",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T15:32:40.210Z"
+    },
+    {
+      "id": "2ccbd52f-cded-4a36-a735-eb2b468789d5",
+      "store": "mercadolivre",
+      "title": "TÊNIS MIZUNO ESPORTIVO 18",
+      "price": "140,00",
+      "oldPrice": "440,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_838694-MLB119741453502_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2dhHFZ5",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T15:30:12.079Z"
+    },
+    {
       "id": "9c9ea7be-c8ec-4552-92a4-428c296ecf49",
       "store": "amazon",
       "title": "Ar-Condicionado Split Hi Wall Inverter Gree G-Side 12.000 BTU/h Frio 220V",

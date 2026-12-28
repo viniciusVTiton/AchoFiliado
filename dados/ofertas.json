@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "302bcda4-5fb5-41a8-abff-d62ce6fe99ef",
+      "store": "amazon",
+      "title": "Controle Gamer GameSir X4 Aileron para Smartphone",
+      "price": "295",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51gQ8luGHzL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CY1ZTS76?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "controle de games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T22:38:23.618Z"
+    },
+    {
+      "id": "4c3202b3-4723-47ec-a343-91911f5cafa4",
+      "store": "mercadolivre",
+      "title": "Macaquinho Curto Fitness 2 Unidades",
+      "price": "60,00",
+      "oldPrice": "199,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_837065-MLB90029944053_082025-P.jpg",
+      "affiliateUrl": "https://meli.la/1MCJjmm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macaquinho",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T22:37:26.778Z"
+    },
+    {
       "id": "51f1ec50-8ea1-4b82-803b-7b2d7d836b10",
       "store": "mercadolivre",
       "title": "Mesa Dobrável Portátil Alumínio 120x60cm + 4 Banquetas",

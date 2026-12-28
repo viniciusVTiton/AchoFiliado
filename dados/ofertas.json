@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "af80a577-9c7f-4dcf-9be1-58fd1a380c1d",
+      "store": "amazon",
+      "title": "SanDisk SSD 500GB",
+      "price": "594,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51E1sKuKDrL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CN3PBS2Z?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ssd",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T12:45:48.245Z"
+    },
+    {
       "id": "6b9092d2-5e37-4dca-9893-21f178a62e2a",
       "store": "amazon",
       "title": "Smart TV Samsung Crystal UHD 50\" 4K - BE50HX-H",

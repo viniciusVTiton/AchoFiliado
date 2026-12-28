@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d854ec79-e3f3-42d6-ae7a-8f2cef2c20b8",
+      "store": "mercadolivre",
+      "title": "Cadeira Escritório Ergonômica Sweet Studio",
+      "price": "278",
+      "oldPrice": "799",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_658115-MLA118603152228_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2KbJV7x",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T19:05:16.923Z"
+    },
+    {
+      "id": "a66cf99d-faf1-4c3a-a602-7c595ca8a51e",
+      "store": "mercadolivre",
+      "title": "Macaquinho Fitness Feminino Curto com Bolso",
+      "price": "47,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_766340-MLB119166800546_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ANqW53",
+      "coupon": "",
+      "couponInfo": "10% OFF",
+      "category": "macacão feminino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T19:03:48.157Z"
+    },
+    {
       "id": "90525972-edf3-446d-b20a-eb54416527c4",
       "store": "amazon",
       "title": "Headset Gamer Havit HV-H2232D - Preto",

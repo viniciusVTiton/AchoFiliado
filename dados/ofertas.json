@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "95382a24-8b15-499e-b877-835b915b6ab9",
+      "store": "amazon",
+      "title": "Fone de Ouvido Soundcore by Anker X20",
+      "price": "407,00",
+      "oldPrice": "799,00",
+      "image": "https://m.media-amazon.com/images/I/610uDZ2-CwL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRT6HQ82?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T12:00:46.767Z"
+    },
+    {
       "id": "d55f79c6-f549-4bec-8373-7c61a590f273",
       "store": "mercadolivre",
       "title": "Monitor Gamer Portátil 15.6 1080p FHD IPS",

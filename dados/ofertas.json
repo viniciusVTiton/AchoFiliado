@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6b9092d2-5e37-4dca-9893-21f178a62e2a",
+      "store": "amazon",
+      "title": "Smart TV Samsung Crystal UHD 50\" 4K - BE50HX-H",
+      "price": "2.299,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51FaeB52UlL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HPL61NSQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T12:30:47.761Z"
+    },
+    {
       "id": "be77787b-7aee-47e3-a902-76b934994a3b",
       "store": "amazon",
       "title": "Smartwatch Bettdow FB041 GPS Alexa IP68 Rosa",

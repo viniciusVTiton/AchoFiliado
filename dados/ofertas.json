@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b14eeb6b-6245-4d06-b686-0b17fc4997ed",
+      "store": "amazon",
+      "title": "Placa Mãe Gigabyte B760M Aorus Elite DDR5 LGA 1700",
+      "price": "664",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71cutxYuuSL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0C482RTVV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "placa mãe",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T17:34:12.375Z"
+    },
+    {
+      "id": "69663132-30cd-4ab8-b0c9-a115950ac269",
+      "store": "mercadolivre",
+      "title": "VITAMINA C 1000MG PURA",
+      "price": "34,00",
+      "oldPrice": "85,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_854039-MLA114763419387_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1wtxFKm",
+      "coupon": "MELIGARANTE35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento de vitamina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T17:32:13.998Z"
+    },
+    {
       "id": "3afe82d8-d5a8-47e2-8020-ad80199b0871",
       "store": "mercadolivre",
       "title": "Mouse Gamer Attack Shark X11 Branco 22000 DPI USB Bluetooth",

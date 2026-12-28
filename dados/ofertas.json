@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "52b9617a-b478-450a-911c-99839d6ef125",
+      "store": "mercadolivre",
+      "title": "Games PS4 por menos de",
+      "price": "49,00",
+      "oldPrice": "164,52",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_918617-MLA99473267974_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2oGwrYb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T18:35:07.395Z"
+    },
+    {
+      "id": "b8557900-5231-47eb-95c2-8a0a3ff44452",
+      "store": "mercadolivre",
+      "title": "REGATA FITNESS FEMININA POLIAMIDA",
+      "price": "44,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_602174-MLB113040060855_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mWUa3g",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T18:33:17.910Z"
+    },
+    {
       "id": "0d03987b-8e1d-42d3-9dfe-5a4f38fd2dda",
       "store": "mercadolivre",
       "title": "Suporte Monitor Articulado Mesa Pistão a Gás 13-32 Preto Eletrostático",

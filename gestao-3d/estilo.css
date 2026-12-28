@@ -101,6 +101,11 @@ button:hover { border-color: var(--laranja2); }
 .bom { color: var(--bom); }
 .ruim { color: var(--ruim); }
 .alerta { margin: 12px 0; padding: 11px 13px; border-radius: 10px; background: #fbbf2416; color: var(--aviso); font-size: .89rem; }
+.metas { margin: 6px 0 10px; }
+.metas thead th { padding-top: 4px; }
+.metas tbody th { color: var(--texto); }
+.metas small { display: block; font-size: .78rem; color: var(--suave); }
+.metas .nao { white-space: normal; color: var(--suave); }
 dl { margin: 0; font-size: .92rem; font-variant-numeric: tabular-nums; }
 dl div { display: flex; justify-content: space-between; gap: 14px; padding: 5px 0; }
 dt { color: var(--suave); }

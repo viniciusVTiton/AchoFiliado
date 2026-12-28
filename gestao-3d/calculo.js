@@ -136,11 +136,15 @@ export function calcularVenda(preco, { custo, canal, imposto = 0, cupom, ads }) 
   const parcela = ads?.modo ? (ads.parcela ?? 100) / 100 : 0;
   const lucroMedio = lucro - anuncio * parcela;
   const margem = preco > 0 ? lucro / preco : 0;
-  const roasPara = (sobra) => (margem > sobra ? 1 / (margem - sobra) : null);
+  // Quanto dá para gastar de anúncio num pedido e ainda sobrar esse percentual do preço
+  const meta = (sobra) => {
+    const gasto = lucro - pct(preco, sobra);
+    return { sobra, lucro: pct(preco, sobra), gasto: gasto > 0 ? gasto : null, roas: gasto > 0 ? preco / gasto : null };
+  };
   return {
     preco, taxas, imposto: valorImposto, cupom: valorCupom, custo, lucro, margem,
     anuncio, lucroComAnuncio: lucro - anuncio, lucroMedio, margemMedia: preco > 0 ? lucroMedio / preco : 0,
-    roasMinimo: roasPara(0), roasIdeal: roasPara(0.15), roasExcelente: roasPara(0.3),
+    metasAnuncio: [meta(0), meta(15), meta(30)],
     cpcMaximo: ads?.modo === 'cpc' ? Math.max(0, lucro) * (ads.conversao / 100) : null,
   };
 }

@@ -109,7 +109,8 @@ const linha = (nome, valor, classe = '') => `<div class="${classe}"><dt>${esc(no
 const menos = (v) => `− ${brl(v)}`;
 const cor = (v) => (v > 0.004 ? 'bom' : v < -0.004 ? 'ruim' : '');
 const colorido = (v) => `<span class="${cor(v)}">${brl(v)}</span>`;
-const vezes = (r) => (r === null ? 'não atinge' : `${dec(Math.ceil(r * 10 - 1e-9) / 10)}×`);
+const vezes = (r) => `${dec(Math.ceil(r * 10 - 1e-9) / 10)}×`;
+const paraBaixo = (v) => brl(Math.floor(v * 100 + 1e-6) / 100);
 
 function calcular() {
   mostrarCampos();
@@ -172,12 +173,13 @@ function resultado({ preco, dados, custo, horas, pecas }) {
   for (const [categoria, valor] of Object.entries(custo.porCategoria)) h += linha(categoria, brl(valor));
   h += `${linha('Total', brl(custo.total), 'soma')}</dl>`;
 
-  h += '<h3>Anúncios</h3><dl>';
+  h += '<h3>Anúncios por produto vendido</h3>';
   if (ads) {
-    h += linha('Custo por pedido anunciado', brl(v.anuncio)) + linha('Lucro na venda com anúncio', colorido(v.lucroComAnuncio)) + linha('Lucro na venda orgânica', colorido(v.lucro));
-    if (v.cpcMaximo !== null) h += linha('Clique máximo sem prejuízo', brl(Math.floor(v.cpcMaximo * 100) / 100));
+    h += '<dl>' + linha('Custo por pedido anunciado', brl(v.anuncio)) + linha('Lucro na venda com anúncio', colorido(v.lucroComAnuncio)) + linha('Lucro na venda orgânica', colorido(v.lucro));
+    if (v.cpcMaximo !== null) h += linha('Clique máximo sem prejuízo', paraBaixo(v.cpcMaximo));
+    h += '</dl>';
   }
-  h += `${linha('ROAS mínimo (empata)', vezes(v.roasMinimo))}${linha('ROAS ideal (sobra 15%)', vezes(v.roasIdeal))}${linha('ROAS excelente (sobra 30%)', vezes(v.roasExcelente))}</dl>`;
+  h += metasDeAnuncio(v);
 
   const loja = val('precoLoja');
   if (canal.tipo === 'direta' && c.revenda.checked && loja) {
@@ -190,6 +192,20 @@ function resultado({ preco, dados, custo, horas, pecas }) {
   const porDia = (horas <= 20 ? Math.floor(20 / horas) : 20 / horas) * pecas;
   return `${h}<h3>Potencial de uma impressora</h3><dl>${linha('Peças por mês', dec(porDia * 30, 0))}${linha('Lucro por dia', brl(porDia * lucro))}${linha('Lucro por mês', brl(porDia * lucro * 30))}</dl>
     <p class="nota">Imprimindo 20 horas por dia, 30 dias, e vendendo tudo.</p>`;
+}
+
+/** Limite de gasto com anúncio em cada venda, em reais, e o que sobra para o vendedor. */
+function metasDeAnuncio(v) {
+  if (v.lucro <= 0.004) return '<p class="nota">Nesse preço não sobra lucro para pagar anúncio.</p>';
+  const nomes = ['Empata', 'Ideal', 'Excelente'];
+  const linhas = v.metasAnuncio.map((m, i) => {
+    const nome = `<th scope="row">${nomes[i]}<small>${m.sobra ? `sobra ${m.sobra}%` : 'sem lucro'}</small></th>`;
+    return m.gasto === null
+      ? `<tr>${nome}<td colspan="3" class="nao">Não dá: precisa sobrar ${brl(m.lucro)}</td></tr>`
+      : `<tr>${nome}<td><b>${paraBaixo(m.gasto)}</b></td><td class="${cor(m.lucro)}">${brl(m.lucro)}</td><td>${vezes(m.roas)}</td></tr>`;
+  }).join('');
+  return `<table class="metas"><thead><tr><th>Meta</th><th>Gaste até</th><th>Sobra</th><th>ROAS</th></tr></thead><tbody>${linhas}</tbody></table>
+    <p class="nota">Sem anúncio, você ganha ${brl(v.lucro)} por produto. O gasto com anúncio sai desse valor. No painel, use o ROAS da tabela ou maior.</p>`;
 }
 
 form.addEventListener('input', (e) => {

@@ -80,9 +80,17 @@ test('anúncios: ROAS e CPC dão o mesmo lucro quando o custo por pedido é igua
   const porCpc = calcularVenda(60, { ...d, ads: { modo: 'cpc', cpc: 0.5, conversao: 5 } });
   perto(porRoas.lucro, 31.5); perto(porRoas.anuncio, 10); perto(porCpc.anuncio, 10);
   perto(porRoas.lucroComAnuncio, 21.5); perto(porCpc.cpcMaximo, 1.575);
-  perto(calcularVenda(60, { ...d, ads: { modo: 'roas', roas: porRoas.roasMinimo } }).lucroComAnuncio, 0);
-  perto(calcularVenda(60, { ...d, ads: { modo: 'roas', roas: porRoas.roasIdeal } }).margemMedia, 0.15);
+  perto(calcularVenda(60, { ...d, ads: { modo: 'roas', roas: porRoas.metasAnuncio[0].roas } }).lucroComAnuncio, 0);
+  perto(calcularVenda(60, { ...d, ads: { modo: 'roas', roas: porRoas.metasAnuncio[1].roas } }).margemMedia, 0.15);
   perto(calcularVenda(60, { ...d, ads: { modo: 'roas', roas: 6, parcela: 40 } }).lucroMedio, 27.5);
+});
+
+test('metas de anúncio em reais por produto', () => {
+  // R$ 50 na Shopee CNPJ com custo de R$ 22: sobram R$ 13,50 (27%) sem anúncio
+  const [empata, ideal, excelente] = calcularVenda(50, { custo: 22, canal: shopee }).metasAnuncio;
+  perto(empata.gasto, 13.5); perto(empata.lucro, 0); perto(empata.roas, 3.704);
+  perto(ideal.gasto, 6); perto(ideal.lucro, 7.5); perto(ideal.roas, 8.333);
+  assert.equal(excelente.gasto, null); perto(excelente.lucro, 15);
 });
 
 test('promoção, cupom e armadilha de faixa', () => {

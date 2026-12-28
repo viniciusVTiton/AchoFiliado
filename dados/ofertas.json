@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "51f1ec50-8ea1-4b82-803b-7b2d7d836b10",
+      "store": "mercadolivre",
+      "title": "Mesa Dobrável Portátil Alumínio 120x60cm + 4 Banquetas",
+      "price": "219,00",
+      "oldPrice": "349,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_607094-MLA96708754493_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/24bvMEq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T22:23:09.874Z"
+    },
+    {
+      "id": "b7f287fc-34a1-4a5a-8ae8-b48c84f221d0",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO CURTO FEMININO ESTAMPADO FORRADO",
+      "price": "29,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_703657-MLB107833904760_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2YKQS2C",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macaquinho",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T22:22:10.130Z"
+    },
+    {
       "id": "b9f4da65-00e1-44b8-b2e9-8d3836f6f08f",
       "store": "amazon",
       "title": "Webcam Full HD Logitech C920s 1080p/30fps com Microfone Embutido",

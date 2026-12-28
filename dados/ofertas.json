@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6509cdcf-1cd7-4795-9ffc-8de83ecce399",
+      "store": "mercadolivre",
+      "title": "Suporte Confortável PowerA Joy Con para Controles de Nintendo Switch",
+      "price": "44,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608407-MLA115591840876_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1UvjMTS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T13:00:50.482Z"
+    },
+    {
       "id": "af80a577-9c7f-4dcf-9be1-58fd1a380c1d",
       "store": "amazon",
       "title": "SanDisk SSD 500GB",

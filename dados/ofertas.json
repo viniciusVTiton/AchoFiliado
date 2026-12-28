@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "00426267-2821-4d9d-a5a6-a15f76639e82",
+      "store": "amazon",
+      "title": "Suporte Vertical ANNSKIN para PS5 FAT, PS5 Slim ou PRO",
+      "price": "40,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61vXUZD8eBL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CTQ6V17N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T14:01:35.634Z"
+    },
+    {
+      "id": "049f41b9-43cb-4fb9-b34d-a835aa69d688",
+      "store": "mercadolivre",
+      "title": "NAC 600MG 60 CÁPSULAS",
+      "price": "32,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_690214-MLA113495617962_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2CJDHpw",
+      "coupon": "POUPAAGORA",
+      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento antioxidante",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T13:58:37.263Z"
+    },
+    {
       "id": "5e9f8b42-c68c-4c8a-8424-f867e39ae9cd",
       "store": "amazon",
       "title": "Carregador Portátil (Power Bank) I2GO 5000mAh Lightning",

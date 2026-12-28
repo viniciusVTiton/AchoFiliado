@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f20339b5-2c6f-46a1-a9be-3568b02caf58",
+      "store": "shopee",
+      "title": "Suporte para controle e headset temáticos GTA VI",
+      "price": "22,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m8-mvz1o9d1vlky6b",
+      "affiliateUrl": "https://s.shopee.com.br/AAJrkbF7J6",
+      "coupon": "4FFD3Z3MBR0",
+      "couponInfo": "R$5 OFF, acima de R$25",
+      "category": "suporte de controle",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T21:07:07.996Z"
+    },
+    {
+      "id": "0e2ed867-8a05-4d68-850c-fa03438caf0f",
+      "store": "mercadolivre",
+      "title": "Relógio Esportivo 1.39 Polegadas",
+      "price": "179,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_940970-MLB113647199773_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/17B7pwv",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "relógio esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T21:05:52.423Z"
+    },
+    {
       "id": "f2363851-3ead-43fa-834e-bb03dc4589df",
       "store": "amazon",
       "title": "Smart Interruptor Wi-Fi Positivo Casa Inteligente 2 Botões Touch",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c13be748-198e-48fe-a926-1cec06b60bc6",
+      "store": "amazon",
+      "title": "Teclado Mecânico Gamer Logitech G PRO TKL RGB LIGHTSYNC",
+      "price": "449",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51HaCM8wFcL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B07QQB9VCV?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado mecânico",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T14:16:37.548Z"
+    },
+    {
+      "id": "82fde820-1758-4bf4-be7d-28dfed02dad7",
+      "store": "mercadolivre",
+      "title": "TESTO ESSENCIAL - FÓRMULA EXCLUSIVA",
+      "price": "31,00",
+      "oldPrice": "91,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_949131-MLA114764498645_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2wLc7du",
+      "coupon": "OFERTAS35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T14:13:52.871Z"
+    },
+    {
       "id": "00426267-2821-4d9d-a5a6-a15f76639e82",
       "store": "amazon",
       "title": "Suporte Vertical ANNSKIN para PS5 FAT, PS5 Slim ou PRO",

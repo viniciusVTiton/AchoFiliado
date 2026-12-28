@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "83bf117b-d633-4035-8105-77ee7d2b6ff9",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Flink Healer com Encosto de Cabeça",
+      "price": "229,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2T4dwad",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T13:16:06.468Z"
+    },
+    {
       "id": "6509cdcf-1cd7-4795-9ffc-8de83ecce399",
       "store": "mercadolivre",
       "title": "Suporte Confortável PowerA Joy Con para Controles de Nintendo Switch",

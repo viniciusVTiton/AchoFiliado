@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "42eb158c-f458-4198-a686-90e184cda7f0",
+      "store": "amazon",
+      "title": "Tampas do Console PlayStation 5 Slim",
+      "price": "464",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61qdSZ-5vRL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HPV59NRL?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tampa de console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T20:21:34.254Z"
+    },
+    {
+      "id": "611aa381-f648-4011-88f6-12028e9705a8",
+      "store": "mercadolivre",
+      "title": "ARGININA PÓ 500G",
+      "price": "44,00",
+      "oldPrice": "90,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_602636-MLA124440576137_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Z5AdfA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "arginina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T20:20:04.491Z"
+    },
+    {
       "id": "821ccc26-9bc4-401f-b9cd-660b787ae5f1",
       "store": "mercadolivre",
       "title": "Chave de Impacto Atverce 1/2\" Brushless",

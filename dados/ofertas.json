@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d55f79c6-f549-4bec-8373-7c61a590f273",
+      "store": "mercadolivre",
+      "title": "Monitor Gamer Portátil 15.6 1080p FHD IPS",
+      "price": "351,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_653941-MLB97526232737_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1u8cBfJ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T11:45:34.631Z"
+    },
+    {
       "id": "a1810d17-b6d8-4910-8401-c9c5e3d08e2a",
       "store": "mercadolivre",
       "title": "Headset Gamer Sem Fio Logitech G321 LIGHTSPEED",

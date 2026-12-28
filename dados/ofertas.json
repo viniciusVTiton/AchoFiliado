@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "eea16b01-c4ac-4321-8171-4862832bcd98",
+      "store": "shopee",
+      "title": "Escrivaninha Industrial 120cm Mesa Computador Home Office",
+      "price": "139",
+      "oldPrice": "253",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhi69oipqpdvc8",
+      "affiliateUrl": "https://s.shopee.com.br/7Kzg3ZOhkz?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T16:18:26.703Z"
+    },
+    {
+      "id": "b28f738e-9ea0-4392-b30f-beddb218a1e8",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO EXTRA FORTE UVA",
+      "price": "75,00",
+      "oldPrice": "151,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_891071-MLA99504872738_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/13Z74ho",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T16:15:56.958Z"
+    },
+    {
       "id": "98324b1c-8bfa-4d49-bca2-0c0815a3a8d2",
       "store": "mercadolivre",
       "title": "Fone De Ouvido Com Fio USB Entrada Tipo C",

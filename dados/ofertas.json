@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2cd1cbab-f952-48b6-9447-54d8c22d1c23",
+      "store": "amazon",
+      "title": "Samsung Vision AI Smart TV 55\" Micro RGB 4K 144 Hz 2027 R85H",
+      "price": "5.813",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61REq6Y4reL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HJFCWFJM?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T23:24:09.859Z"
+    },
+    {
+      "id": "ee195404-7238-4aba-8a22-6c706d7e5bc7",
+      "store": "mercadolivre",
+      "title": "TESTO FEMININO 60 CÁPSULAS",
+      "price": "40,44",
+      "oldPrice": "104,77",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_772877-MLA118613528991_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1LD9YZT",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "suplemento de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T23:23:11.594Z"
+    },
+    {
       "id": "6ddd9434-60e1-49ee-aa8e-55e3612631f4",
       "store": "mercadolivre",
       "title": "Compressor de Ar Digital Mini Portátil Recarregável 150 Psi",

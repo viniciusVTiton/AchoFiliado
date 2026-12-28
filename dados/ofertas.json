@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "03370c21-a6a5-4dd4-a00a-61fe5be9b4ae",
+      "store": "amazon",
+      "title": "Gabinete Gamer Aquário Kalkan Midgard Digital Micro-ATX LCD - KLK00085 - Preto",
+      "price": "189,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61afH78MdGL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTC4DTJZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gabinete gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T17:03:42.910Z"
+    },
+    {
+      "id": "c53b855b-ec8f-419a-b838-2c49df900ad2",
+      "store": "mercadolivre",
+      "title": "Short Saia Fitness",
+      "price": "25,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1iji92u",
+      "coupon": "",
+      "couponInfo": "15% OFF",
+      "category": "short saia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T17:01:45.520Z"
+    },
+    {
       "id": "5a49f0f4-e8ba-44c7-b950-512b27e85fb5",
       "store": "amazon",
       "title": "Filtro de Linha Clamper iClamper Energia 5 Tomadas - DPS",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b02f2b2e-f637-482f-8a53-0fa4dced93b8",
+      "store": "mercadolivre",
+      "title": "Kit 4 Camisetas Dry Fit Sandrini",
+      "price": "69,00",
+      "oldPrice": "135,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/29RnrTj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta dry fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T15:45:27.307Z"
+    },
+    {
       "id": "e703c90c-c4eb-406a-a565-57c034e78585",
       "store": "shopee",
       "title": "Cadeira Ergonômica Giratória LARUNO",

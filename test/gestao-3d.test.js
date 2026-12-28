@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   taxasShopee, freteMercadoLivre, taxasCanal, custoUnitario, calcularVenda,
-  precoPorMargem, precoAnunciado, armadilhaDeFaixa,
+  precoPorMargem, precoAnunciado, armadilhaDeFaixa, producaoDiaria, orcamentoDiario,
 } from '../gestao-3d/calculo.js';
 
 const perto = (a, b, tol = 0.006) => assert.ok(Math.abs(a - b) <= tol, `${a} deveria ser ${b}`);
@@ -91,6 +91,16 @@ test('metas de anúncio em reais por produto', () => {
   perto(empata.gasto, 13.5); perto(empata.lucro, 0); perto(empata.roas, 3.704);
   perto(ideal.gasto, 6); perto(ideal.lucro, 7.5); perto(ideal.roas, 8.333);
   assert.equal(excelente.gasto, null); perto(excelente.lucro, 15);
+});
+
+test('orçamento de anúncio por dia e produção da impressora', () => {
+  const dia = orcamentoDiario(calcularVenda(50, { custo: 22, canal: shopee }).metasAnuncio, 5);
+  assert.deepEqual(dia.map((m) => m.sobra), [0, 15]); // 30% não é possível nesse preço
+  perto(dia[0].orcamento, 67.5); perto(dia[0].lucro, 0);
+  perto(dia[1].orcamento, 30); perto(dia[1].lucro, 37.5);
+  assert.equal(producaoDiaria(3, 1), 6);
+  assert.equal(producaoDiaria(10, 12), 24);
+  assert.equal(producaoDiaria(40, 1), 0.5);
 });
 
 test('promoção, cupom e armadilha de faixa', () => {

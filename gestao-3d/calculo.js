@@ -149,6 +149,16 @@ export function calcularVenda(preco, { custo, canal, imposto = 0, cupom, ads }) 
   };
 }
 
+/** Peças que uma impressora faz por dia, com 20 horas úteis. Impressão mais longa conta como fração. */
+export function producaoDiaria(horas, pecas) {
+  return (horas <= 20 ? Math.floor(20 / horas) : 20 / horas) * pecas;
+}
+
+/** Orçamento de anúncio e lucro do dia em cada meta, para um número de vendas vindas do anúncio. */
+export function orcamentoDiario(metas, vendas) {
+  return metas.filter((m) => m.gasto !== null).map((m) => ({ sobra: m.sobra, orcamento: m.gasto * vendas, lucro: m.lucro * vendas }));
+}
+
 /** Menor preço final que entrega a margem pedida. null = impossível com essas taxas. */
 export function precoPorMargem(margem, dados) {
   const folga = (p) => calcularVenda(p, dados).lucroMedio - pct(p, margem);

@@ -1,4 +1,4 @@
-import { FAIXAS_SHOPEE, FRETE_ML, custoUnitario, calcularVenda, precoPorMargem, precoAnunciado, armadilhaDeFaixa } from './calculo.js';
+import { FAIXAS_SHOPEE, FRETE_ML, custoUnitario, calcularVenda, precoPorMargem, precoAnunciado, armadilhaDeFaixa, producaoDiaria, orcamentoDiario } from './calculo.js';
 
 // Consumo médio estimado imprimindo PLA (kWh por hora), não a potência máxima da fonte.
 const IMPRESSORAS = {
@@ -180,6 +180,8 @@ function resultado({ preco, dados, custo, horas, pecas }) {
     h += '</dl>';
   }
   h += metasDeAnuncio(v);
+  const porDia = producaoDiaria(horas, pecas);
+  if (v.lucro > 0.004) h += anuncioPorDia(v, ads, porDia);
 
   const loja = val('precoLoja');
   if (canal.tipo === 'direta' && c.revenda.checked && loja) {
@@ -188,18 +190,33 @@ function resultado({ preco, dados, custo, horas, pecas }) {
     h += '</dl>';
   }
 
-  // 20 horas úteis por dia; impressão mais longa que isso conta como fração
-  const porDia = (horas <= 20 ? Math.floor(20 / horas) : 20 / horas) * pecas;
   return `${h}<h3>Potencial de uma impressora</h3><dl>${linha('Peças por mês', dec(porDia * 30, 0))}${linha('Lucro por dia', brl(porDia * lucro))}${linha('Lucro por mês', brl(porDia * lucro * 30))}</dl>
     <p class="nota">Imprimindo 20 horas por dia, 30 dias, e vendendo tudo.</p>`;
+}
+
+const METAS = { 0: 'Empata', 15: 'Ideal', 30: 'Excelente' };
+
+/** Orçamento diário para o número de vendas que se quer ter com anúncio. */
+function anuncioPorDia(v, ads, porDia) {
+  const vendas = val('vendasDia');
+  let h = '<h3>Orçamento de anúncio por dia</h3>';
+  if (!vendas) return `${h}<p class="nota">Preencha "Vendas por dia com anúncio" para ver quanto investir por dia.</p>`;
+  const n = vendas.toLocaleString('pt-BR');
+  const linhas = orcamentoDiario(v.metasAnuncio, vendas)
+    .map((m) => `<tr><th scope="row">${METAS[m.sobra]}</th><td><b>${paraBaixo(m.orcamento)}</b></td><td class="${cor(m.lucro)}">${brl(m.lucro)}</td></tr>`).join('');
+  h += `<table class="metas"><thead><tr><th>Para ${n} ${vendas === 1 ? 'venda' : 'vendas'}</th><th>Invista até</th><th>Lucro do dia</th></tr></thead><tbody>${linhas}</tbody></table>`;
+  if (ads) h += `<dl>${linha('Gasto com seu anúncio atual', brl(v.anuncio * vendas))}${linha('Lucro do dia com ele', colorido(v.lucroComAnuncio * vendas))}</dl>`;
+  if (vendas > porDia + 1e-9) {
+    h += `<p class="alerta">Uma impressora faz cerca de ${porDia.toLocaleString('pt-BR', { maximumFractionDigits: 1 })} por dia. Para ${n} vendas, você precisa de ${Math.ceil(vendas / porDia - 1e-9)} impressoras ou de estoque pronto.</p>`;
+  }
+  return `${h}<p class="nota">O orçamento não garante as vendas. Comece baixo e, depois de alguns dias, divida o gasto pelos pedidos do anúncio: o resultado deve ficar abaixo do "Gaste até".</p>`;
 }
 
 /** Limite de gasto com anúncio em cada venda, em reais, e o que sobra para o vendedor. */
 function metasDeAnuncio(v) {
   if (v.lucro <= 0.004) return '<p class="nota">Nesse preço não sobra lucro para pagar anúncio.</p>';
-  const nomes = ['Empata', 'Ideal', 'Excelente'];
-  const linhas = v.metasAnuncio.map((m, i) => {
-    const nome = `<th scope="row">${nomes[i]}<small>${m.sobra ? `sobra ${m.sobra}%` : 'sem lucro'}</small></th>`;
+  const linhas = v.metasAnuncio.map((m) => {
+    const nome = `<th scope="row">${METAS[m.sobra]}<small>${m.sobra ? `sobra ${m.sobra}%` : 'sem lucro'}</small></th>`;
     return m.gasto === null
       ? `<tr>${nome}<td colspan="3" class="nao">Não dá: precisa sobrar ${brl(m.lucro)}</td></tr>`
       : `<tr>${nome}<td><b>${paraBaixo(m.gasto)}</b></td><td class="${cor(m.lucro)}">${brl(m.lucro)}</td><td>${vezes(m.roas)}</td></tr>`;

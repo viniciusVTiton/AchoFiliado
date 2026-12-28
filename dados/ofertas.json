@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "7d886fac-8723-44a5-9351-8a32110b6513",
+      "store": "amazon",
+      "title": "Console Nintendo Switch Bundle Super Mario Bros",
+      "price": "1.599",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61zaf8R7S7L._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR6N4WWH?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T11:15:15.331Z"
+    },
+    {
       "id": "5342d3d3-79b2-4137-a6fe-8db77e6787fb",
       "store": "amazon",
       "title": "Mouse sem fio Logitech MX Master 3S Bluetooth Edition, Grafite",

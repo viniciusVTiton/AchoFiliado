@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "93b5e544-c4b7-4d4e-ad66-a5ffd53a2d28",
+      "store": "shopee",
+      "title": "Memória RAM HyperX DDR4 8GB 3200MHz",
+      "price": "380,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3makbdfc",
+      "affiliateUrl": "https://s.shopee.com.br/5frSI3qr3B?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T19:35:48.919Z"
+    },
+    {
+      "id": "e27a0492-0178-4db0-ad56-01d00f76397d",
+      "store": "mercadolivre",
+      "title": "KIT 3 CAMISETAS MASCULINA PREMIUM",
+      "price": "64,90",
+      "oldPrice": "159,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_951727-MLB88466120628_072025-P.jpg",
+      "affiliateUrl": "https://meli.la/2GvLjYt",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T19:34:21.609Z"
+    },
+    {
       "id": "770d65cf-1cc4-4e74-bfc0-c168d38f93c2",
       "store": "mercadolivre",
       "title": "Monitor Gamer Superframe 23.8\" FHD 240Hz Preto",

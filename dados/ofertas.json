@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "0ee7ab9e-2e9d-4ade-9215-89f7334eb7e6",
+      "store": "shopee",
+      "title": "Console PlayStation 5 Slim (Digital e com Leitor)",
+      "price": "4.231",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259l-mu2kyq1gpkhwfe",
+      "affiliateUrl": "https://s.shopee.com.br/7AgFm2gEpW?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T15:02:24.745Z"
+    },
+    {
+      "id": "080bd7ea-0b2b-4d31-b3c0-9e4b6b443f07",
+      "store": "mercadolivre",
+      "title": "MASSAGEADOR PISTOLA ELÉTRICA 127V 220V",
+      "price": "29,00",
+      "oldPrice": "68,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_667457-MLB116813335261_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/16fVby2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "massageador",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T14:59:42.269Z"
+    },
+    {
       "id": "e8ee1508-af76-4cbf-b327-b74466723001",
       "store": "amazon",
       "title": "Controle Pro Controller Nintendo Switch",

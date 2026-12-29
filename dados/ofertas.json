@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "478ffc35-5b2f-4822-98cd-68ebc92bb573",
+      "store": "mercadolivre",
+      "title": "SHORT MASCULINO VOKER",
+      "price": "36,00",
+      "oldPrice": "49,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_762167-MLB115307457694_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2eCq3Eq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T11:32:04.841Z"
+    },
+    {
+      "id": "3773069c-7b9e-4fa5-84f4-43eaefbe8a89",
+      "store": "amazon",
+      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
+      "price": "179,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51M7d9MEIBL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GJSWSMFN?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T11:30:16.653Z"
+    },
+    {
       "id": "e03155eb-1307-4b14-b556-b3179cc16e08",
       "store": "mercadolivre",
       "title": "Energy Gel Z2 Gameday Pack 12 Unidades",
@@ -1344,22 +1376,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T14:44:27.239Z"
-    },
-    {
-      "id": "3773069c-7b9e-4fa5-84f4-43eaefbe8a89",
-      "store": "amazon",
-      "title": "Controle Gamer GameSir Pocket Taco Vertical para Android, PC e Nintendo Switch",
-      "price": "180,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51M7d9MEIBL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GJSWSMFN?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de games",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T14:31:53.021Z"
     },
     {
       "id": "1666c6bf-8770-4458-a51e-c62b392df851",

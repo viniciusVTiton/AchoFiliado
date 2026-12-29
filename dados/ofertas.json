@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3647a286-e0d4-46e5-ad05-ad005635850a",
+      "store": "mercadolivre",
+      "title": "JAQUETA CORTA VENTO UNISSEX",
+      "price": "43,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_729190-MLB83134641171_032025-P.jpg",
+      "affiliateUrl": "https://meli.la/2vtCqNJ",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "jaqueta corta vento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T13:18:53.418Z"
+    },
+    {
+      "id": "dcbab0f0-e737-40e6-8a01-b1606e6a34af",
+      "store": "amazon",
+      "title": "Placa de Vídeo MSI RTX 5060 Shadow 2X OC, 8GB GDDR7",
+      "price": "3.519",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81UzzpO5dML._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09729YMPT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "placa de vídeo",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T13:16:04.877Z"
+    },
+    {
       "id": "4c239e30-d695-4e70-94e9-a7991ca5ecdd",
       "store": "mercadolivre",
       "title": "SHORT GKD FEMININO ZERO TRANSPARÊNCIA",

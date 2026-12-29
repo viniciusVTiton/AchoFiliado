@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "43dd2879-1758-486f-badc-e88bf75f0d5f",
+      "store": "mercadolivre",
+      "title": "LEGGING FEMININA PRETA ARM",
+      "price": "62,00",
+      "oldPrice": "99,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_650197-MLB120300594465_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1iXuNQz",
+      "coupon": "",
+      "couponInfo": "R$3 OFF",
+      "category": "calça feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T00:39:30.592Z"
+    },
+    {
       "id": "18f87802-b3c4-448f-86f0-5cd54c8f4f80",
       "store": "amazon",
       "title": "Basike Carregador Sem Fio 3 em 1 Magnético",

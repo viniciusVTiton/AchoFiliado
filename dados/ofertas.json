@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9ce8f1d5-17c2-4f50-ab03-97379bf6e57e",
+      "store": "mercadolivre",
+      "title": "Tênis de corrida Questar 4 adidas",
+      "price": "341,00",
+      "oldPrice": "599,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_906180-MLB110045841226_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/2h5FaBE",
+      "coupon": "",
+      "couponInfo": "R$ 35,99 OFF",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T14:35:12.272Z"
+    },
+    {
+      "id": "ba9f1763-905e-407f-b91e-af15a61d812d",
+      "store": "mercadolivre",
+      "title": "Mochila Notebook Executiva Com USB Impermeável",
+      "price": "38,00",
+      "oldPrice": "76,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_968179-MLB116127915322_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1U841mF",
+      "coupon": "PRECOESPECIAL30",
+      "couponInfo": "30% OFF · acima de R$1, limitado a R$500",
+      "category": "mochila",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T14:32:10.655Z"
+    },
+    {
       "id": "e896fd3b-48a2-4481-947c-5e928a04f0fd",
       "store": "mercadolivre",
       "title": "Smartwatch Aurafit G12 GPS",

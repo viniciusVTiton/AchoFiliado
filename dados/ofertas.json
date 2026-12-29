@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8f3b27b7-5188-4ea4-9d1b-fd6cc8ccc157",
+      "store": "mercadolivre",
+      "title": "Projetor Portátil HY300 Mini",
+      "price": "186,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_718535-MLA118804344680_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ZqWFoj",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "projetor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T01:36:44.809Z"
+    },
+    {
       "id": "3213460c-4540-4f51-9e51-9a2ef8cb79a5",
       "store": "mercadolivre",
       "title": "Carregador Portátil Power Bank I2go 10.000mAh",

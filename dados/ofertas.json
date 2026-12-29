@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "c231ed26-c197-417a-93a8-b51ea6a05fae",
+      "store": "mercadolivre",
+      "title": "SHORT-SAIA PRA DAR UM CHARME A MAIS NA PRODUÇÃO",
+      "price": "47,00",
+      "oldPrice": "129,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_927072-MLB113004026118_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/266kr71",
+      "coupon": "SUPERPROMO15",
+      "couponInfo": "15% OFF · limitado a R$500",
+      "category": "short saia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T20:41:22.585Z"
+    },
+    {
       "id": "f3e1bd90-8250-4214-825b-285f1100253b",
       "store": "mercadolivre",
       "title": "Kit Halteres 6 Em 1 Peso Musculação Até 40kg Ajustável Halter, Kettlebell, Anilha Cor Preto-Vermelho",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ce987368-51a4-4d08-803c-38a89b2fb10c",
+      "store": "shopee",
+      "title": "Conjunto Aurora Fitness Academia Feminino Shorts Duplo Poliamida",
+      "price": "136,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mi9h8jngtji9f0",
+      "affiliateUrl": "https://s.shopee.com.br/5LEdihT1Xr?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T23:04:55.473Z"
+    },
+    {
       "id": "69a7f0ce-c40e-4859-9cab-7aa3cab0b8ec",
       "store": "amazon",
       "title": "Headset Gamer Sem Fio QCY Heroad VT200 7.1 Neodímio 53mm",

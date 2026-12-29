@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2c8d945e-5d0a-4b1e-905e-6b36ed44c2f8",
+      "store": "mercadolivre",
+      "title": "BICICLETA ERGOMÉTRICA 6KG CARDÍACO",
+      "price": "486,99",
+      "oldPrice": "1.094,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_909677-MLA122199536541_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/23yYfYk",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bicicleta ergométrica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T16:52:30.586Z"
+    },
+    {
+      "id": "4ceb0cdc-6e0e-4c77-a8a1-ac4b3682b896",
+      "store": "shopee",
+      "title": "Cadeira de Escritório Ergonômica YESOP com Apoio Lombar e Pernas Zero Gravity Preto",
+      "price": "771,00",
+      "oldPrice": "1.997,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m2-mp1myzowcef76f",
+      "affiliateUrl": "https://s.shopee.com.br/7VJ7sqXzp1?lp=aff",
+      "coupon": "",
+      "couponInfo": "R$ 50 OFF",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T16:48:43.945Z"
+    },
+    {
       "id": "263ebaf3-00b5-49ff-b6b7-2007dfac2ebf",
       "store": "mercadolivre",
       "title": "TÊNIS FILA MASCULINO LEVE",

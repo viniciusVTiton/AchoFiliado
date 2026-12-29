@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "a87e8de5-f438-4046-a232-60161933c9f0",
+      "store": "mercadolivre",
+      "title": "TÊNIS CAMURÇA CONFORTO UNISSEX",
+      "price": "177,00",
+      "oldPrice": "309,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_983995-MLB116004020814_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Xv3eng",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T19:09:51.339Z"
+    },
+    {
+      "id": "7a332acf-f52a-4278-be3e-b7cd35a0201b",
+      "store": "amazon",
+      "title": "Console Nintendo Switch 2 - The Legend of Zelda (Edição de 40 Anos)",
+      "price": "4.999",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61x43kHeMrL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HK2KVYD7?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T19:05:46.400Z"
+    },
+    {
       "id": "ddc7b2ed-2b27-478b-9179-aa82e5b586ea",
       "store": "mercadolivre",
       "title": "BARRA FIXA PAREDE PULL-UP",

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "e896fd3b-48a2-4481-947c-5e928a04f0fd",
+      "store": "mercadolivre",
+      "title": "Smartwatch Aurafit G12 GPS",
+      "price": "217,00",
+      "oldPrice": "419,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_865939-MLB112897764076_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2J5iarn",
+      "coupon": "MAISOFERTAS35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T14:19:55.388Z"
+    },
+    {
+      "id": "d1022f34-b32a-46d1-b947-e2e98676d642",
+      "store": "shopee",
+      "title": "Console PlayStation 5 Slim Digital",
+      "price": "4.231,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825aq-mwlt73uzf9c2c5",
+      "affiliateUrl": "https://s.shopee.com.br/3BA8YSL3sR?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T14:16:54.117Z"
+    },
+    {
       "id": "f7ee6170-ae31-477f-8f49-870236f3073c",
       "store": "mercadolivre",
       "title": "SACO PARA LAVAR SAPATOS 2 UNIDADES",
@@ -207,22 +240,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-29T12:33:07.393Z"
-    },
-    {
-      "id": "e896fd3b-48a2-4481-947c-5e928a04f0fd",
-      "store": "mercadolivre",
-      "title": "Smartwatch Aurafit G12 GPS",
-      "price": "209,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_865939-MLB112897764076_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2J5iarn",
-      "coupon": "MELIVALEMAIS",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-29T12:30:51.489Z"
     },
     {
       "id": "c68fa643-b93d-4c5f-9bd6-11cdb7dbb71a",

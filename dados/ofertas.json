@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1bcd21f8-6b05-4045-a365-1e51807f4ad8",
+      "store": "mercadolivre",
+      "title": "BOLA VÔLEI PRAIA TAMANHO 5",
+      "price": "160,60",
+      "oldPrice": "236,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_874912-MLA98777726583_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2Q6bCFB",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bola de vôlei",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T19:55:37.346Z"
+    },
+    {
+      "id": "ebf6c5cd-eacb-4693-9884-c87ef9b28d15",
+      "store": "amazon",
+      "title": "Caixa de Som AOC ACS4321 30W",
+      "price": "152,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/81Jv+v6HMQL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0G3H3MVXZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T19:50:47.842Z"
+    },
+    {
       "id": "1ef504eb-fde6-4877-acf2-d0fe652c10c8",
       "store": "mercadolivre",
       "title": "MULTIVITAMÍNICO CÁPSULA 100G",

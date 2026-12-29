@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3a210a52-a111-4317-8e3e-a62444ce152e",
+      "store": "mercadolivre",
+      "title": "TOP ESPORTIVO FEMININO PUMA",
+      "price": "48,39",
+      "oldPrice": "179,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_639081-MLB104540661945_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2MUGK91",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T17:53:33.874Z"
+    },
+    {
+      "id": "d4bcc807-3007-4ed2-8277-2a8f9759b674",
+      "store": "shopee",
+      "title": "Smart TV 55\" Haier AI 4K Google TV",
+      "price": "2.023,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-8259d-mwu0yb8gsyyvfb",
+      "affiliateUrl": "https://s.shopee.com.br/A00SvdGjBK",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T17:49:46.041Z"
+    },
+    {
       "id": "e406065e-a6d9-41c8-b697-a5e2901efb1c",
       "store": "shopee",
       "title": "Conjunto Feminino Academia Calça Flare e Top Faixa Fitness Suplex",

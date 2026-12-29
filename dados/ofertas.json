@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "8b8e3e9c-ced7-47b5-bbd8-f3c5a80831b9",
+      "store": "shopee",
+      "title": "Conjunto Feminino de Academia Calça Legging + Top com Alta Compressão",
+      "price": "54,90",
+      "oldPrice": "100,00",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-825bd-mte1g2nbmtxd8e",
+      "affiliateUrl": "https://s.shopee.com.br/6L7Alj3vRS?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T20:56:37.921Z"
+    },
+    {
       "id": "c231ed26-c197-417a-93a8-b51ea6a05fae",
       "store": "mercadolivre",
       "title": "SHORT-SAIA PRA DAR UM CHARME A MAIS NA PRODUÇÃO",

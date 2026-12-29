@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "200daef3-5536-4ae5-8802-3f7cb87db77d",
+      "store": "mercadolivre",
+      "title": "PASTA AMENDOIM 250G SEM GLÚTEN",
+      "price": "21,00",
+      "oldPrice": "38,80",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_903600-MLA104778282944_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sfPCX7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pasta de amendoim",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T19:25:11.466Z"
+    },
+    {
+      "id": "a1c7f7f2-68b7-4aff-8c41-fe5f2653f41f",
+      "store": "amazon",
+      "title": "Smart TV Philips 65\" Ambilight LED 4K Titan OS Wi-Fi",
+      "price": "2.986,00",
+      "oldPrice": "3.399,00",
+      "image": "https://m.media-amazon.com/images/I/61-b5p1Qg-L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPBPDWZQ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T19:20:46.877Z"
+    },
+    {
       "id": "a87e8de5-f438-4046-a232-60161933c9f0",
       "store": "mercadolivre",
       "title": "TÊNIS CAMURÇA CONFORTO UNISSEX",

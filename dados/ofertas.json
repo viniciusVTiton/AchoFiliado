@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ddc7b2ed-2b27-478b-9179-aa82e5b586ea",
+      "store": "mercadolivre",
+      "title": "BARRA FIXA PAREDE PULL-UP",
+      "price": "119,00",
+      "oldPrice": "235,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_878351-MLB105353920277_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/27Li9tR",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "barra fixa",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T18:54:35.495Z"
+    },
+    {
+      "id": "fe174e4b-dfc6-49f7-9b68-59d2c9a00822",
+      "store": "amazon",
+      "title": "Headset Gamer Havit Fuxi-H3 Plus - Black",
+      "price": "183,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/715a8-USwnL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H2JSCX82?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T18:50:32.658Z"
+    },
+    {
       "id": "5cc70ea6-7eeb-4ef2-a6cf-aeb33d1af31b",
       "store": "mercadolivre",
       "title": "PROTEÍNA ADAPTOGEN ISOLATE 900G",

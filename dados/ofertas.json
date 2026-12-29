@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "25bc9bca-55c7-4c5e-9871-fa4c25dfa26d",
+      "store": "mercadolivre",
+      "title": "Smart TV Philips 65\" 4K UHD 65PUG7231/78 Google TV Dolby",
+      "price": "3.270,00",
+      "oldPrice": "3.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_967932-MLB118980496759_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Qihqvu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-28T23:54:42.811Z"
+    },
+    {
+      "id": "b003042d-42bf-4e9f-806f-e4a1a13a8ce6",
+      "store": "mercadolivre",
+      "title": "CAMISETAS RAGLAN UV MASCULINO",
+      "price": "38,00",
+      "oldPrice": "52,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981723-MLB93844749907_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/1FpiSTc",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-28T23:53:45.020Z"
+    },
+    {
       "id": "41416d59-86dd-4925-b5c9-fc8881cbf43e",
       "store": "shopee",
       "title": "Cadeira Escritório Ergonômica Stoel Summit Pro Reclinável com Apoio Lombar 3D",

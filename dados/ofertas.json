@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "19dccbaf-96b3-4bf4-ac69-966bd88b7f84",
+      "store": "mercadolivre",
+      "title": "CHINELO SANDÁLIA MASCULINO MAX COMFORT",
+      "price": "54,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_744349-MLB117056188426_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1YK7rb1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "sandália",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T12:48:22.461Z"
+    },
+    {
+      "id": "1a95690a-93cb-4140-a755-277aabfb32ec",
+      "store": "amazon",
+      "title": "Mouse Sem Fio Logitech Lift Vertical com Design Ergonômico - Destro - Branco",
+      "price": "249",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61PVOQYcvmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B098JK6G5N?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mouse",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T12:46:03.877Z"
+    },
+    {
       "id": "7ea8d544-32af-4dea-8e46-98646c9e4f30",
       "store": "mercadolivre",
       "title": "CALÇAS JOGGER TACTEL ELASTANO",

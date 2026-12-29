@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ef984beb-6673-4d2d-920d-17c50722ae8a",
+      "store": "mercadolivre",
+      "title": "KIT CUECAS BOXER MICROFIBRA MASCULINO",
+      "price": "64,00",
+      "oldPrice": "165,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_938137-MLB98191733852_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/31d1ieD",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuecas",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T14:50:27.648Z"
+    },
+    {
+      "id": "a00b14ac-8b06-4ba7-a16e-9e3afc5019bf",
+      "store": "mercadolivre",
+      "title": "Mesa Camping Dobrável USD Portátil Alumínio",
+      "price": "69",
+      "oldPrice": "159",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_654238-MLA115086489491_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2hNsx5j",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T14:47:24.777Z"
+    },
+    {
       "id": "9ce8f1d5-17c2-4f50-ab03-97379bf6e57e",
       "store": "mercadolivre",
       "title": "Tênis de corrida Questar 4 adidas",

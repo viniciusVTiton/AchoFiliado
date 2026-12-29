@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1accc884-822a-4415-a487-8e5b9fec343a",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Esportivo UV400 | UV400 | corrida e bike",
+      "price": "67,89",
+      "oldPrice": "229,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_911985-MLB107771148732_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/11nJ8n3",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T18:08:49.272Z"
+    },
+    {
+      "id": "970e4c65-0806-405e-8e37-d97158a6ecfc",
+      "store": "amazon",
+      "title": "Monitor LG Ultrawide Curvo 144Hz 2K WQHD 34U620B",
+      "price": "1.799",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61WrPlfmrhL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HB7FQ683?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T18:04:59.376Z"
+    },
+    {
       "id": "3a210a52-a111-4317-8e3e-a62444ce152e",
       "store": "mercadolivre",
       "title": "TOP ESPORTIVO FEMININO PUMA",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1f978ee5-c88f-4698-9187-3b884be3b078",
+      "store": "mercadolivre",
+      "title": "Fone Basike 5.3 com Microfone",
+      "price": "66,00",
+      "oldPrice": "119,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_815946-MLB120751429968_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Xtmj7n",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T11:00:04.340Z"
+    },
+    {
       "id": "8f3b27b7-5188-4ea4-9d1b-fd6cc8ccc157",
       "store": "mercadolivre",
       "title": "Projetor Portátil HY300 Mini",

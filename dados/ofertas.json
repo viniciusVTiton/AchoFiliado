@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f7ee6170-ae31-477f-8f49-870236f3073c",
+      "store": "mercadolivre",
+      "title": "SACO PARA LAVAR SAPATOS 2 UNIDADES",
+      "price": "28,00",
+      "oldPrice": "47,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_650145-MLB109036495350_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2mbSLhe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "organizador de sapatos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T14:04:41.290Z"
+    },
+    {
+      "id": "4abdf4fa-97c8-42e9-b9b2-7078fb59d237",
+      "store": "amazon",
+      "title": "Adaptador do PS VR2 para PC",
+      "price": "288",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/41hlh15n+eL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DR2723CD?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "adaptador de realidade virtual",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T14:01:37.838Z"
+    },
+    {
       "id": "bcd94f61-2468-4258-a30b-1f7c65f5bb5a",
       "store": "mercadolivre",
       "title": "SAPATEIRA ORGANIZADOR 6 ANDARES",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7ea8d544-32af-4dea-8e46-98646c9e4f30",
+      "store": "mercadolivre",
+      "title": "CALÇAS JOGGER TACTEL ELASTANO",
+      "price": "60,00",
+      "oldPrice": "112,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_664658-MLB96932532195_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1ThatrH",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "calça masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T12:33:07.393Z"
+    },
+    {
+      "id": "e896fd3b-48a2-4481-947c-5e928a04f0fd",
+      "store": "mercadolivre",
+      "title": "Smartwatch Aurafit G12 GPS",
+      "price": "209,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_865939-MLB112897764076_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2J5iarn",
+      "coupon": "MELIVALEMAIS",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "smartwatch",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T12:30:51.489Z"
+    },
+    {
       "id": "c68fa643-b93d-4c5f-9bd6-11cdb7dbb71a",
       "store": "mercadolivre",
       "title": "PRÉ TREINO 360G GREEN APPLE",

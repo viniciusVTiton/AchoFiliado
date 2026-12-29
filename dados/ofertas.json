@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bcd94f61-2468-4258-a30b-1f7c65f5bb5a",
+      "store": "mercadolivre",
+      "title": "SAPATEIRA ORGANIZADOR 6 ANDARES",
+      "price": "114,00",
+      "oldPrice": "212,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_726678-MLB85638884735_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2cej5Gh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "organizador de sapatos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T13:49:26.234Z"
+    },
+    {
+      "id": "83bf117b-d633-4035-8105-77ee7d2b6ff9",
+      "store": "mercadolivre",
+      "title": "Cadeira de Escritório Flink Healer com Encosto de Cabeça",
+      "price": "207,00",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2T4dwad",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cadeira de escritório",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T13:46:22.841Z"
+    },
+    {
       "id": "da0857a0-01b9-4ad2-8bbd-7cb537fe3b41",
       "store": "mercadolivre",
       "title": "Meia Lupo Run Alta Compressão Cano Longo",
@@ -1745,22 +1777,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T13:31:21.204Z"
-    },
-    {
-      "id": "83bf117b-d633-4035-8105-77ee7d2b6ff9",
-      "store": "mercadolivre",
-      "title": "Cadeira de Escritório Flink Healer com Encosto de Cabeça",
-      "price": "229,00",
-      "oldPrice": "399,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_939618-MLA106586686863_022026-P.jpg",
-      "affiliateUrl": "https://meli.la/2T4dwad",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T13:16:06.468Z"
     },
     {
       "id": "6509cdcf-1cd7-4795-9ffc-8de83ecce399",

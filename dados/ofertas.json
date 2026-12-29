@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "bd676a78-76eb-47fe-b770-0919b08cdd6e",
+      "store": "amazon",
+      "title": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B",
+      "price": "501,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61LogdhpoWL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HCVW2HPS?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T22:16:22.341Z"
+    },
+    {
       "id": "8d7f2d9c-8ee5-4575-985e-98b91c24c178",
       "store": "shopee",
       "title": "Saia Fitness Plissada com Short Interno e Cintura Alta – Ideal para...",

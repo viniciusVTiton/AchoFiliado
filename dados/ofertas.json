@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e406065e-a6d9-41c8-b697-a5e2901efb1c",
+      "store": "shopee",
+      "title": "Conjunto Feminino Academia Calça Flare e Top Faixa Fitness Suplex",
+      "price": "49,00",
+      "oldPrice": "98,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820m0-mszv5head9mtf8",
+      "affiliateUrl": "https://s.shopee.com.br/1LiUaupmIv?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T17:38:15.353Z"
+    },
+    {
+      "id": "9f99d84f-4f50-4c1b-9be1-5c2e67c478aa",
+      "store": "amazon",
+      "title": "Caixa de Som Boombox Basike 200W",
+      "price": "508,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71yN6rbW4KL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H6FV1YLF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T17:34:28.461Z"
+    },
+    {
       "id": "7eed238d-efed-4edd-b52d-2972497274ba",
       "store": "mercadolivre",
       "title": "WHEY PROTEIN CONCENTRADO ISOLADO",

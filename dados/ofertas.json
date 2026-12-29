@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "79421bb5-b394-4579-b3fe-2779b232da4e",
+      "store": "mercadolivre",
+      "title": "Tênis Lacoste T-base",
+      "price": "220,00",
+      "oldPrice": "489,00",
+      "image": "",
+      "affiliateUrl": "https://meli.la/1pjEhL1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis casual",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T22:34:50.789Z"
+    },
+    {
+      "id": "d0f03972-387a-4e56-8029-6414091aa85b",
+      "store": "amazon",
+      "title": "Adaptador de corrente USB-C de 20 W",
+      "price": "129,00",
+      "oldPrice": "219,00",
+      "image": "https://m.media-amazon.com/images/I/51bbCvTcRvL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CX5DHV4Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T22:31:22.826Z"
+    },
+    {
       "id": "bd676a78-76eb-47fe-b770-0919b08cdd6e",
       "store": "amazon",
       "title": "Monitor LG 24\" IPS 144Hz 1ms 24U411B-B",

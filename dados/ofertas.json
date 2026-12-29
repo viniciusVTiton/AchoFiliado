@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e03155eb-1307-4b14-b556-b3179cc16e08",
+      "store": "mercadolivre",
+      "title": "Energy Gel Z2 Gameday Pack 12 Unidades",
+      "price": "116,85",
+      "oldPrice": "169,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826509-MLA106661823501_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2SgEH28",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "gel de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T11:16:48.208Z"
+    },
+    {
+      "id": "fd368c59-9dc4-402a-97e2-b3aeea32c2ab",
+      "store": "amazon",
+      "title": "Kit Limpa-Telas Flash Limp 120ml",
+      "price": "19,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/5108VsQf5uL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GHPKZ1CF?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de limpeza",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T11:15:16.265Z"
+    },
+    {
       "id": "1f978ee5-c88f-4698-9187-3b884be3b078",
       "store": "mercadolivre",
       "title": "Fone Basike 5.3 com Microfone",

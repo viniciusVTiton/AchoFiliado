@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e86dd1f6-1944-402d-bdd3-d76fb3002ef6",
+      "store": "mercadolivre",
+      "title": "CALÇA LEGGING FEMININA CINTURA ALTA",
+      "price": "111,00",
+      "oldPrice": "229,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_751516-MLB87616956895_072025-P.jpg",
+      "affiliateUrl": "https://meli.la/1WKaHqF",
+      "coupon": "QUEROPROMOS20",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "calça feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T16:06:45.083Z"
+    },
+    {
+      "id": "c6a40e8d-2420-48b4-90a3-556434b56e43",
+      "store": "mercadolivre",
+      "title": "Kit Compressor de Ar Compacto 150 Psi + Auxiliar de Partida + Powerbank",
+      "price": "137,00",
+      "oldPrice": "259,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_632733-MLA116076712096_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JbVrCA",
+      "coupon": "MEGADESCONTO",
+      "couponInfo": "18% OFF · limitado a R$500",
+      "category": "compressor de ar",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T16:03:11.924Z"
+    },
+    {
       "id": "4e6fd7ac-d4b3-4d98-a849-2eadf81efa2f",
       "store": "mercadolivre",
       "title": "CREATINA CÁPSULA 120UN",

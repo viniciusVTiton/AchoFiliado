@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "b3b524a4-0d8b-482a-9156-460cec7210cd",
+      "store": "mercadolivre",
+      "title": "Tênis de Corrida Sandrini Aero Spark",
+      "price": "119,00",
+      "oldPrice": "271,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_867286-MLB109373136106_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Y6xbLe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T00:54:44.633Z"
+    },
+    {
       "id": "43dd2879-1758-486f-badc-e88bf75f0d5f",
       "store": "mercadolivre",
       "title": "LEGGING FEMININA PRETA ARM",

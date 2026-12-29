@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "12ab3b97-a7b6-41a1-b017-ff1b1fdced20",
+      "store": "mercadolivre",
+      "title": "CHINELOS ANTIDERRAPANTES MASCULINO POLO WEAR",
+      "price": "44,00",
+      "oldPrice": "109,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_853175-MLB111000002485_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/21K5NFW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "chinelo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T15:20:58.446Z"
+    },
+    {
+      "id": "02437650-72ff-414e-b08d-2b725f9ab3f6",
+      "store": "amazon",
+      "title": "Fone de Ouvido Samsung Galaxy Buds Core",
+      "price": "173,00",
+      "oldPrice": "399,00",
+      "image": "https://m.media-amazon.com/images/I/31GMcveipGL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FP8KDP36?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T15:17:38.750Z"
+    },
+    {
       "id": "626dae7d-d978-4128-ac4e-4f8788397207",
       "store": "mercadolivre",
       "title": "Tênis Response Runner 2 adidas",

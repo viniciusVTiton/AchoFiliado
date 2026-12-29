@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d6087e6e-1c47-4282-b12a-b7f3fbfe42ef",
+      "store": "mercadolivre",
+      "title": "Whey Ultra Protein Refil Chocolate 900g - FTW",
+      "price": "60,44",
+      "oldPrice": "62,79",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_889142-MLA99459950266_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2szqXiX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T21:27:09.151Z"
+    },
+    {
       "id": "a32079a3-a4e1-48b3-9f22-fd93808b98f4",
       "store": "shopee",
       "title": "Tênis Esportivo Confortável Academia Corrida Academia fittshoes",

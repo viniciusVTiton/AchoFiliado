@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "dc7ac2da-1774-4e9b-830a-ff91310c0e13",
+      "store": "shopee",
+      "title": "camiseta feminina dry fit para academia/corrida/treino com proteção",
+      "price": "26,99",
+      "oldPrice": "30,00",
+      "image": "https://cf.shopee.com.br/file/br-11134201-820le-mtpafq7711c3e9",
+      "affiliateUrl": "https://s.shopee.com.br/4LM6RC31me?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta feminina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T21:42:24.253Z"
+    },
+    {
       "id": "d6087e6e-1c47-4282-b12a-b7f3fbfe42ef",
       "store": "mercadolivre",
       "title": "Whey Ultra Protein Refil Chocolate 900g - FTW",

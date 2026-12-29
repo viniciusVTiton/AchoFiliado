@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4ef4ab9c-f9dc-4702-a109-9f8881020d01",
+      "store": "mercadolivre",
+      "title": "BOLA HANDEBOL KEMPA REACT",
+      "price": "134,90",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_934179-MLA110638881282_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/22WjPRE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bola de handebol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T20:10:53.096Z"
+    },
+    {
       "id": "1bcd21f8-6b05-4045-a365-1e51807f4ad8",
       "store": "mercadolivre",
       "title": "BOLA VÔLEI PRAIA TAMANHO 5",

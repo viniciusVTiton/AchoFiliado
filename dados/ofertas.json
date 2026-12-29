@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "6e6f02b4-7a2b-4ee4-a15b-447b59480c2a",
+      "store": "mercadolivre",
+      "title": "CONJUNTO ACADEMIA FEMININO LOS ANGELES",
+      "price": "39,00",
+      "oldPrice": "79,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_781764-MLB114536049090_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1euWbNa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T15:36:14.562Z"
+    },
+    {
+      "id": "0c6e24ae-4fbf-4be4-8560-17e80cf69ed5",
+      "store": "mercadolivre",
+      "title": "Kit Samsung Galaxy A17 256GB 8GB + Galaxy Buds Core",
+      "price": "1.168,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1imdQdM",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "celular",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T15:32:44.010Z"
+    },
+    {
       "id": "12ab3b97-a7b6-41a1-b017-ff1b1fdced20",
       "store": "mercadolivre",
       "title": "CHINELOS ANTIDERRAPANTES MASCULINO POLO WEAR",

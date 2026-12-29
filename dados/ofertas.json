@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4e6fd7ac-d4b3-4d98-a849-2eadf81efa2f",
+      "store": "mercadolivre",
+      "title": "CREATINA CÁPSULA 120UN",
+      "price": "32,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_781740-MLA100071017091_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ER8H7P",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T15:51:28.315Z"
+    },
+    {
+      "id": "57e47cc2-3362-4e20-b8a6-945c7ce9fcce",
+      "store": "amazon",
+      "title": "Headset Gamer Sem Fio HyperX Cloud Jet - Preto",
+      "price": "314,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71mPsfrRWQL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DXQ8X9GT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T15:47:54.659Z"
+    },
+    {
       "id": "6e6f02b4-7a2b-4ee4-a15b-447b59480c2a",
       "store": "mercadolivre",
       "title": "CONJUNTO ACADEMIA FEMININO LOS ANGELES",

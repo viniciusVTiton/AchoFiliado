@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4c239e30-d695-4e70-94e9-a7991ca5ecdd",
+      "store": "mercadolivre",
+      "title": "SHORT GKD FEMININO ZERO TRANSPARÊNCIA",
+      "price": "22,00",
+      "oldPrice": "39,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973907-MLA106721293594_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2Sm6Cn6",
+      "coupon": "DESCONTOSML",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "short saia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T13:03:37.609Z"
+    },
+    {
+      "id": "39bca7ed-6d98-429e-9b04-6b19e2794459",
+      "store": "amazon",
+      "title": "Ar Condicionado Split Hi-Wall Hisense Eco Plus II 9000 BTUs Frio 220V",
+      "price": "1.530,00",
+      "oldPrice": "1.710,00",
+      "image": "https://m.media-amazon.com/images/I/51WsG2woHDL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HMSFK35D?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ar condicionado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T13:01:04.409Z"
+    },
+    {
       "id": "19dccbaf-96b3-4bf4-ac69-966bd88b7f84",
       "store": "mercadolivre",
       "title": "CHINELO SANDÁLIA MASCULINO MAX COMFORT",

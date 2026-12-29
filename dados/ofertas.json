@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "26eab916-3204-421d-beb2-2069caa42d34",
+      "store": "mercadolivre",
+      "title": "KIT GALÃO 1,5L COM FUNIL",
+      "price": "23,00",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_700380-MLB110116811688_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qxZvM7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "potes herméticos",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T16:22:00.466Z"
+    },
+    {
+      "id": "5d492a5d-ba65-4c9a-bcc9-db7d9675af9c",
+      "store": "shopee",
+      "title": "Memória RAM HyperX Fury 8GB Preto",
+      "price": "322",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81zu3-ml51964t998me4",
+      "affiliateUrl": "https://s.shopee.com.br/115e6p4qym?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "memória ram",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T16:18:27.433Z"
+    },
+    {
       "id": "e86dd1f6-1944-402d-bdd3-d76fb3002ef6",
       "store": "mercadolivre",
       "title": "CALÇA LEGGING FEMININA CINTURA ALTA",

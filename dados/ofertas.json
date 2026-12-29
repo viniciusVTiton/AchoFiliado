@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7036c4a9-227d-4cc0-a45b-a18fe5f7c123",
+      "store": "mercadolivre",
+      "title": "CAMISETA HENLEY MASCULINA SLIM FIT ALGODÃO",
+      "price": "59,00",
+      "oldPrice": "81,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_830801-MLB118121874110_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2JtNcEe",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T18:24:06.667Z"
+    },
+    {
+      "id": "6066ef19-9f08-4115-9cf5-98623e6ff840",
+      "store": "amazon",
+      "title": "Controle Gamer GameSir X2s Type-C para Android e iPhone USB-C",
+      "price": "217,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/517zyogdvoL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTMNQBL?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T18:20:01.402Z"
+    },
+    {
       "id": "1accc884-822a-4415-a487-8e5b9fec343a",
       "store": "mercadolivre",
       "title": "Óculos de Sol Esportivo UV400 | UV400 | corrida e bike",

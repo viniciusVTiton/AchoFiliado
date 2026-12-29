@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c68fa643-b93d-4c5f-9bd6-11cdb7dbb71a",
+      "store": "mercadolivre",
+      "title": "PRÉ TREINO 360G GREEN APPLE",
+      "price": "59,00",
+      "oldPrice": "121,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973840-MLA123032107255_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZAn64b",
+      "coupon": "DESCONTOSUPREMO",
+      "couponInfo": "25% OFF · limitado a R$500",
+      "category": "pré-treino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T12:17:49.708Z"
+    },
+    {
+      "id": "e2eb3e57-770c-4750-82d0-c8e81d3ec8ec",
+      "store": "mercadolivre",
+      "title": "Caixa De Som Sabala dr-909 200w",
+      "price": "1.051",
+      "oldPrice": "1.999,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_870749-MLA123693957751_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ZHWFpf",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T12:15:35.074Z"
+    },
+    {
       "id": "d067664b-84d0-4f8a-9232-27eff5430932",
       "store": "mercadolivre",
       "title": "IPHONE AIR 256GB ESIM",

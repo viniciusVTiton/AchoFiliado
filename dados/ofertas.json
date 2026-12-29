@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "da0857a0-01b9-4ad2-8bbd-7cb537fe3b41",
+      "store": "mercadolivre",
+      "title": "Meia Lupo Run Alta Compressão Cano Longo",
+      "price": "30,23",
+      "oldPrice": "149,96",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_926178-MLB100047709249_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1w3Y91i",
+      "coupon": "MELIOFF35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "meias",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T13:34:11.042Z"
+    },
+    {
+      "id": "dcd85f36-d064-4953-8eed-b9bfdc416aae",
+      "store": "mercadolivre",
+      "title": "Cabo HDMI 1m 2.0 4K Ultra HD 18Gbps 60Hz",
+      "price": "19,00",
+      "oldPrice": "32,60",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_677348-MLA115688878095_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/33xmD49",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "cabo hdmi",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T13:31:07.217Z"
+    },
+    {
       "id": "3647a286-e0d4-46e5-ad05-ad005635850a",
       "store": "mercadolivre",
       "title": "JAQUETA CORTA VENTO UNISSEX",

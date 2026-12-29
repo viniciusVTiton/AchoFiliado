@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "69a7f0ce-c40e-4859-9cab-7aa3cab0b8ec",
+      "store": "amazon",
+      "title": "Headset Gamer Sem Fio QCY Heroad VT200 7.1 Neodímio 53mm",
+      "price": "337,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51dvwvohNTL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTV7F533?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T22:46:23.314Z"
+    },
+    {
       "id": "79421bb5-b394-4579-b3fe-2779b232da4e",
       "store": "mercadolivre",
       "title": "Tênis Lacoste T-base",

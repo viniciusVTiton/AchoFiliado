@@ -1,6 +1,23 @@
 {
   "items": [
     {
+      "id": "d067664b-84d0-4f8a-9232-27eff5430932",
+      "store": "mercadolivre",
+      "title": "IPHONE AIR 256GB ESIM",
+      "price": "5.414,00",
+      "oldPrice": "10.449,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_954667-MLA96869549629_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/1gQLs9z",
+      "coupon": "",
+      "couponInfo": "R$ 300 OFF",
+      "category": "celular",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T12:02:34.624Z"
+    },
+    {
       "id": "c19a2b24-68d3-4a8d-a75d-5a22f751b73e",
       "store": "mercadolivre",
       "title": "BOLA CAMPO SLICK 2020 TOPPER",

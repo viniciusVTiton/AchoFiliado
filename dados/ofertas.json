@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5cc70ea6-7eeb-4ef2-a6cf-aeb33d1af31b",
+      "store": "mercadolivre",
+      "title": "PROTEÍNA ADAPTOGEN ISOLATE 900G",
+      "price": "123,00",
+      "oldPrice": "220,60",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_826967-MLA116450091127_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/2T5WPvW",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T18:39:18.820Z"
+    },
+    {
+      "id": "e719cfae-7372-49b3-8a62-410de2eb31cf",
+      "store": "mercadolivre",
+      "title": "Console PlayStation 5 Slim Digital",
+      "price": "4.274",
+      "oldPrice": "4.599,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_987889-MLB120777494590_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/2WBqDjm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T18:35:20.420Z"
+    },
+    {
       "id": "7036c4a9-227d-4cc0-a45b-a18fe5f7c123",
       "store": "mercadolivre",
       "title": "CAMISETA HENLEY MASCULINA SLIM FIT ALGODÃO",

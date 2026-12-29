@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "263ebaf3-00b5-49ff-b6b7-2007dfac2ebf",
+      "store": "mercadolivre",
+      "title": "TÊNIS FILA MASCULINO LEVE",
+      "price": "179,99",
+      "oldPrice": "297,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_638217-MLB117663837705_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2VoXvak",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T16:37:16.106Z"
+    },
+    {
+      "id": "95444489-1d29-4550-810b-de26e5c007cd",
+      "store": "amazon",
+      "title": "Monitor LG FHD IPS 27\" 144Hz 1ms 27U411B-B",
+      "price": "645,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51GAi04ZTuL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HNXWDXYW?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T16:33:41.133Z"
+    },
+    {
       "id": "26eab916-3204-421d-beb2-2069caa42d34",
       "store": "mercadolivre",
       "title": "KIT GALÃO 1,5L COM FUNIL",

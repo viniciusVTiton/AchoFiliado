@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "626dae7d-d978-4128-ac4e-4f8788397207",
+      "store": "mercadolivre",
+      "title": "Tênis Response Runner 2 adidas",
+      "price": "244,00",
+      "oldPrice": "399,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_774396-MLB113889232952_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1kVk2Bc",
+      "coupon": "",
+      "couponInfo": "R$ 25,99 OFF",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T15:05:44.089Z"
+    },
+    {
+      "id": "9d19cb6c-c463-4a7b-a97f-bf34c691ca04",
+      "store": "amazon",
+      "title": "Power Bank ELG 10200mAh Carregador Portátil Turbo 22,5W",
+      "price": "88,00",
+      "oldPrice": "129,00",
+      "image": "https://m.media-amazon.com/images/I/41cD2D9DNaL._AC_SL1001_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DJ3M81FP?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T15:02:38.325Z"
+    },
+    {
       "id": "ef984beb-6673-4d2d-920d-17c50722ae8a",
       "store": "mercadolivre",
       "title": "KIT CUECAS BOXER MICROFIBRA MASCULINO",

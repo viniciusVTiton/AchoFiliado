@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "3213460c-4540-4f51-9e51-9a2ef8cb79a5",
+      "store": "mercadolivre",
+      "title": "Carregador Portátil Power Bank I2go 10.000mAh",
+      "price": "69,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_974034-MLA118564893844_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1qjRc3c",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador portátil",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T01:21:29.175Z"
+    },
+    {
       "id": "b3b524a4-0d8b-482a-9156-460cec7210cd",
       "store": "mercadolivre",
       "title": "Tênis de Corrida Sandrini Aero Spark",

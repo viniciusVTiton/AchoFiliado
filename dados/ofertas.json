@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "c19a2b24-68d3-4a8d-a75d-5a22f751b73e",
+      "store": "mercadolivre",
+      "title": "BOLA CAMPO SLICK 2020 TOPPER",
+      "price": "58,50",
+      "oldPrice": "75,25",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_633093-MLA99576851768_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2WyeyRu",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bola de futebol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-29T11:47:18.874Z"
+    },
+    {
+      "id": "ea248336-42b0-4664-be34-e16d8971b571",
+      "store": "amazon",
+      "title": "Smart TV Hisense 4K 65\" 65A6NV",
+      "price": "2.999",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71adoKP4+sL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FNY1RZ3V?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-29T11:45:17.119Z"
+    },
+    {
       "id": "478ffc35-5b2f-4822-98cd-68ebc92bb573",
       "store": "mercadolivre",
       "title": "SHORT MASCULINO VOKER",

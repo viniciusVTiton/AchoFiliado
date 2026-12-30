@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "16491b29-bd08-42c0-af2f-58b2184781b8",
+      "store": "mercadolivre",
+      "title": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc",
+      "price": "229,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_963489-MLB120014252913_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1TxwiLz",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T11:30:06.725Z"
+    },
+    {
+      "id": "fcc590ed-00b8-4535-b64a-e751a690f672",
+      "store": "mercadolivre",
+      "title": "Tênis Olympikus Corre Vento 3 Unissex",
+      "price": "278,79",
+      "oldPrice": "499,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_612765-MLB112773737142_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/23geu2F",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de corrida",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T11:28:06.331Z"
+    },
+    {
       "id": "1a37a5fc-c382-4e09-ae4e-148d3d04088f",
       "store": "amazon",
       "title": "Caixa De Som Harman Kardon Go Play 3",

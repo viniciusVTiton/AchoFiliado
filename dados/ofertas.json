@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d124ee98-3e61-4339-88c2-537436621ec2",
+      "store": "mercadolivre",
+      "title": "CALÇA ESPORTIVA MASCULINA ELASTANO",
+      "price": "63,00",
+      "oldPrice": "120,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_812034-MLB86789760303_062025-P.jpg",
+      "affiliateUrl": "https://meli.la/2he8xST",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "calça masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T19:21:50.800Z"
+    },
+    {
       "id": "ffb1e646-8c2a-49d8-bbfa-7b88eaa451b3",
       "store": "mercadolivre",
       "title": "POCHETE ESPORTIVA CINTO 2 GARRAFAS",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T18:19:32.319Z"
-    },
-    {
-      "id": "c2467c7a-f4aa-4f2b-9606-246797fd3af8",
-      "store": "mercadolivre",
-      "title": "RELÓGIO DIGITAL MASCULINO CASIO",
-      "price": "95,00",
-      "oldPrice": "249,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_953852-MLA100014330209_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/33tgkyF",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "relógio digital",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T18:18:00.425Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

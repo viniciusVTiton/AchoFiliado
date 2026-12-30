@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ffb1e646-8c2a-49d8-bbfa-7b88eaa451b3",
+      "store": "mercadolivre",
+      "title": "POCHETE ESPORTIVA CINTO 2 GARRAFAS",
+      "price": "33,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_769989-MLA116514464676_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1Du7Fqx",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "pochete esportiva",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T19:06:33.593Z"
+    },
+    {
       "id": "98b21da5-b278-4062-9690-5355daf05c22",
       "store": "amazon",
       "title": "Impressora 3D Flashforge AD5X Multicolorida",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T18:18:00.425Z"
-    },
-    {
-      "id": "f29ead8a-15e9-4002-8549-523232aca5fd",
-      "store": "shopee",
-      "title": "Película de Vidro para Nintendo Switch 2 + Grips de Analógico",
-      "price": "15,99",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-81zu2-mmum49y9jpc56c",
-      "affiliateUrl": "https://s.shopee.com.br/9fNax7jEU3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "películas e acessórios para co",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T18:04:14.898Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

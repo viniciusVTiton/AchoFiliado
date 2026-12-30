@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "1a37a5fc-c382-4e09-ae4e-148d3d04088f",
+      "store": "amazon",
+      "title": "Caixa De Som Harman Kardon Go Play 3",
+      "price": "1.269,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61ECs0AH71L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CSZ1VZ9H?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "caixa de som",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T11:15:01.932Z"
+    },
+    {
       "id": "970492b3-33f7-48eb-b549-71f0a0e13b6d",
       "store": "mercadolivre",
       "title": "Endurance Energy Gel Vitafor Baunilha 12 Sachês",

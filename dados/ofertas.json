@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "9d7390c2-3785-4569-b1b0-24268168a87b",
+      "store": "amazon",
+      "title": "Controle Sem Fio Xbox - Edição Limitada Forza Horizon 6",
+      "price": "616,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71PZP4lImyL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0GXYK97YT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T12:30:50.660Z"
+    },
+    {
+      "id": "61120bbd-497b-40c5-9506-605831a52a34",
+      "store": "mercadolivre",
+      "title": "BERMUDAS DRY FIT 3 UNIDADES",
+      "price": "78,00",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_691145-MLB118976555859_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/2DXC15X",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bermuda masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T12:29:37.326Z"
+    },
+    {
       "id": "ee93eaba-bc20-47f3-830b-984058c6c5ff",
       "store": "amazon",
       "title": "Monitor Portátil Acer 15.6\" Full HD IPS",
@@ -3170,22 +3202,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-27T22:19:02.374Z"
-    },
-    {
-      "id": "949b20ae-29a9-482e-9103-5865d345ac27",
-      "store": "shopee",
-      "title": "Monitor Gamer TCL 27P1AD 27\" Full HD Branco Bivolt",
-      "price": "841,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-825bd-mwkcah76h3wh2d",
-      "affiliateUrl": "https://s.shopee.com.br/5qAr0DeycC?lp=aff",
-      "coupon": "",
-      "couponInfo": "R$15 OFF",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-27T21:13:59.606Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

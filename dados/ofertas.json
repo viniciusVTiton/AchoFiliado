@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "423586da-104a-4ba1-8965-778cda570ca8",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Esportivo Espelhado UV",
+      "price": "38,00",
+      "oldPrice": "89,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_768491-MLB116750214172_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/2BMuR9w",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T18:20:48.870Z"
+    },
+    {
       "id": "e7b38392-9e72-4695-8cbd-e905d4704859",
       "store": "amazon",
       "title": "PlayStation 5 Bundle Astro Bot + Gran Turismo 7",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T17:47:31.034Z"
-    },
-    {
-      "id": "b14eeb6b-6245-4d06-b686-0b17fc4997ed",
-      "store": "amazon",
-      "title": "Placa Mãe Gigabyte B760M Aorus Elite DDR5 LGA 1700",
-      "price": "664",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71cutxYuuSL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0C482RTVV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "placa mãe",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T17:34:12.375Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

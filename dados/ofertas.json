@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "ac41b9bc-8e03-49d3-9400-b8e8691ed3a9",
+      "store": "mercadolivre",
+      "title": "Tênis Mizuno Space 6",
+      "price": "236,00",
+      "oldPrice": "699,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_751894-MLA100687250854_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1UkmGV2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T00:36:31.102Z"
+    },
+    {
       "id": "f2d3c53d-74f6-4aa7-824d-ad325ebd6b9a",
       "store": "shopee",
       "title": "Conjunto Bicolor Fitness Zero Transparencia",

@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "be0a67f6-0fac-4139-9c36-82420ca4ec69",
+      "store": "mercadolivre",
+      "title": "Carregador Super Rápido 25W Tipo C",
+      "price": "29,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_923598-MLA113044313715_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1CMmpJS",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T12:46:06.429Z"
+    },
+    {
+      "id": "0c6e24ae-4fbf-4be4-8560-17e80cf69ed5",
+      "store": "mercadolivre",
+      "title": "CELULAR SAMSUNG A17 256GB 8GB",
+      "price": "1.168,00",
+      "oldPrice": "1.899,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1imdQdM",
+      "coupon": "",
+      "couponInfo": "R$100 OFF",
+      "category": "celular",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T12:44:52.785Z"
+    },
+    {
       "id": "9d7390c2-3785-4569-b1b0-24268168a87b",
       "store": "amazon",
       "title": "Controle Sem Fio Xbox - Edição Limitada Forza Horizon 6",
@@ -1039,22 +1072,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-29T15:36:14.562Z"
-    },
-    {
-      "id": "0c6e24ae-4fbf-4be4-8560-17e80cf69ed5",
-      "store": "mercadolivre",
-      "title": "Kit Samsung Galaxy A17 256GB 8GB + Galaxy Buds Core",
-      "price": "1.168,00",
-      "oldPrice": "",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_728714-MLB112998972530_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1imdQdM",
-      "coupon": "",
-      "couponInfo": "R$100 OFF",
-      "category": "celular",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-29T15:32:44.010Z"
     },
     {
       "id": "12ab3b97-a7b6-41a1-b017-ff1b1fdced20",
@@ -3186,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-27T22:34:18.154Z"
-    },
-    {
-      "id": "2e71ba31-f352-414c-be50-642e36514964",
-      "store": "mercadolivre",
-      "title": "Processador AMD Ryzen 7 7700X 8 Núcleos 5.4GHz com Gráfica Integrada",
-      "price": "1.647",
-      "oldPrice": "1.851,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_742266-MLA99578794952_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/1S5KBce",
-      "coupon": "MELIN27",
-      "couponInfo": "R$120 OFF, a partir de R$999",
-      "category": "processador",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-27T22:19:02.374Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

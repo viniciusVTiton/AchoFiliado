@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "bfd14c7d-8753-4ec3-b75c-06a778cf6459",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Headphone Dapon H02D",
+      "price": "70,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gr13g1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T13:04:51.922Z"
+    },
+    {
+      "id": "9dd5e761-4918-433b-b249-b05df3f3ae10",
+      "store": "mercadolivre",
+      "title": "MULTIVITAMÍNICO 60 TAB",
+      "price": "29,00",
+      "oldPrice": "99,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_733247-MLA99604073708_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/1XBt5uY",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "multivitamínico",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T13:00:07.049Z"
+    },
+    {
       "id": "be0a67f6-0fac-4139-9c36-82420ca4ec69",
       "store": "mercadolivre",
       "title": "Carregador Super Rápido 25W Tipo C",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T11:00:14.801Z"
-    },
-    {
-      "id": "a7904691-1590-4305-bf4b-c659f30bc6e0",
-      "store": "shopee",
-      "title": "Mousepad Gamer Estampa Mapa Mundi 70x35cm",
-      "price": "24,00",
-      "oldPrice": "41,00",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-m7m8bormq6qc20",
-      "affiliateUrl": "https://s.shopee.com.br/9KkjI5iIil",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mousepad gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-27T23:02:19.324Z"
-    },
-    {
-      "id": "3eb4e4a4-5659-4df1-ac0a-ba638dcce086",
-      "store": "mercadolivre",
-      "title": "Controle com fio PowerA para Nintendo Switch 2 com Hall Effect - Preto",
-      "price": "121,00",
-      "oldPrice": "139,90",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_803119-MLA96322355465_102025-P.jpg",
-      "affiliateUrl": "https://meli.la/2XY2zMW",
-      "coupon": "MILIKBS",
-      "couponInfo": "",
-      "category": "controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-27T22:34:18.154Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

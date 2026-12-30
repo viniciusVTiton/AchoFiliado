@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "1d10cb09-4ebd-4522-80f1-d914caa6f308",
+      "store": "mercadolivre",
+      "title": "Projetor Astronauta para Teto Galáxia com Caixa de Som Bluetooth e Luz Noturna LED",
+      "price": "52,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_858366-MLA99506866410_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2zvu92g",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "projetor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T15:21:11.572Z"
+    },
+    {
+      "id": "351a09e2-bf4d-405b-b52b-6b6e3d349677",
+      "store": "mercadolivre",
+      "title": "SHORT VÔLEI MASCULINO",
+      "price": "54,00",
+      "oldPrice": "119,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_737591-MLB104880483948_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/222FtCr",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T15:17:28.165Z"
+    },
+    {
       "id": "7b138ef8-d340-4ae6-8f53-37c603615575",
       "store": "amazon",
       "title": "Console Sony PlayStation 5 Slim Digital",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T14:44:27.239Z"
-    },
-    {
-      "id": "1666c6bf-8770-4458-a51e-c62b392df851",
-      "store": "mercadolivre",
-      "title": "KIT MEIAS COMPRESSÃO CANO ALTO 3/4",
-      "price": "34,00",
-      "oldPrice": "78,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_739664-MLB78705468283_082024-P.jpg",
-      "affiliateUrl": "https://meli.la/2RX2hys",
-      "coupon": "SUPERDESCONTO",
-      "couponInfo": "25% OFF · limitado a R$500",
-      "category": "meias",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T14:29:11.370Z"
-    },
-    {
-      "id": "c13be748-198e-48fe-a926-1cec06b60bc6",
-      "store": "amazon",
-      "title": "Teclado Mecânico Gamer Logitech G PRO TKL RGB LIGHTSYNC",
-      "price": "449",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51HaCM8wFcL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07QQB9VCV?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "teclado mecânico",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T14:16:37.548Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

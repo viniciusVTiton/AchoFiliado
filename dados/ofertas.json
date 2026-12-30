@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "5bff3878-0028-4511-97be-d68c88683967",
+      "store": "shopee",
+      "title": "Smart TV AOC 50\" 4K Roku TV 50U7066",
+      "price": "1.627",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mvx8xss8fim97c",
+      "affiliateUrl": "https://s.shopee.com.br/1W1wP7uvqn?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T17:53:03.191Z"
+    },
+    {
+      "id": "687ff9e3-df2b-4f32-85d0-cd309294324d",
+      "store": "mercadolivre",
+      "title": "Braçadeira Esportiva para Celular",
+      "price": "29,00",
+      "oldPrice": "54,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_997829-MLB110080460714_042026-P.jpg",
+      "affiliateUrl": "https://meli.la/1na6iBA",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "braçadeira para celular",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T17:50:17.523Z"
+    },
+    {
       "id": "2d98b60b-9fb7-4888-9e2b-fdd6da207b6c",
       "store": "shopee",
       "title": "Case para organizar Games (PlayStation, Nintendo Switch, Xbox)",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T17:18:59.877Z"
-    },
-    {
-      "id": "d013ef56-b084-44d0-b83d-0d7231b4f773",
-      "store": "mercadolivre",
-      "title": "Shorts Bermuda Compressão 2 em 1 Sandrini",
-      "price": "24,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_764737-MLB110455704041_042026-P.jpg",
-      "affiliateUrl": "https://meli.la/2UqUHJR",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bermuda masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T17:17:00.951Z"
-    },
-    {
-      "id": "03370c21-a6a5-4dd4-a00a-61fe5be9b4ae",
-      "store": "amazon",
-      "title": "Gabinete Gamer Aquário Kalkan Midgard Digital Micro-ATX LCD - KLK00085 - Preto",
-      "price": "189,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61afH78MdGL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GTC4DTJZ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "gabinete gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T17:03:42.910Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

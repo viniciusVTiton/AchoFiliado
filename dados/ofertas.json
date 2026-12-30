@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "ee93eaba-bc20-47f3-830b-984058c6c5ff",
+      "store": "amazon",
+      "title": "Monitor Portátil Acer 15.6\" Full HD IPS",
+      "price": "436,00",
+      "oldPrice": "609,00",
+      "image": "https://m.media-amazon.com/images/I/71+W4RQ5R6L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FC711B6T?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T12:15:35.215Z"
+    },
+    {
+      "id": "ab1e458c-f9f1-4ede-af98-4b668f2d0907",
+      "store": "mercadolivre",
+      "title": "Tênis Puma Lally Casual",
+      "price": "199,99",
+      "oldPrice": "399,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_871005-MLB122262168188_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1aRfE7Q",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis casual",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T12:14:22.471Z"
+    },
+    {
       "id": "d7c29bc7-c39c-4961-9052-843978aea48c",
       "store": "amazon",
       "title": "Controle com fio HyperX Clutch Gladiate - Xbox e PC",

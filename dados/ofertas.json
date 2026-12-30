@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "f549bfc4-4803-4af5-af08-4916b84ac033",
+      "store": "amazon",
+      "title": "Monitor LG UltraGear 27\" 200Hz 1ms 27G523B-B",
+      "price": "868",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61CB-udVQLL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HB6MPF6C?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T17:07:29.481Z"
+    },
+    {
+      "id": "5454d6e4-b274-48f4-93b9-e7251c33d00e",
+      "store": "mercadolivre",
+      "title": "CAFEÍNA 200MG 60 CÁPSULAS",
+      "price": "27,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_783498-MLA116626364726_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/11qdUM1",
+      "coupon": "OFERTAS35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "suplemento de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T17:04:36.096Z"
+    },
+    {
       "id": "90748bfc-f55a-4e42-9fb1-72a833de85ff",
       "store": "amazon",
       "title": "Smart TV Philco 58\" 4K UHD Roku TV",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T16:33:40.433Z"
-    },
-    {
-      "id": "3b9a48a3-d1f4-4e2a-b5d0-6559346157d6",
-      "store": "mercadolivre",
-      "title": "BICICLETA ERGOMÉTRICA 120KG SILENCIOSA",
-      "price": "416,27",
-      "oldPrice": "1.185,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_900551-MLA114020679714_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1BoRXT6",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "bicicleta ergométrica",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T16:31:12.290Z"
-    },
-    {
-      "id": "eea16b01-c4ac-4321-8171-4862832bcd98",
-      "store": "shopee",
-      "title": "Escrivaninha Industrial 120cm Mesa Computador Home Office",
-      "price": "139",
-      "oldPrice": "253",
-      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mhi69oipqpdvc8",
-      "affiliateUrl": "https://s.shopee.com.br/7Kzg3ZOhkz?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mesa de apoio",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T16:18:26.703Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

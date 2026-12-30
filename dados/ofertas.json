@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e7b38392-9e72-4695-8cbd-e905d4704859",
+      "store": "amazon",
+      "title": "PlayStation 5 Bundle Astro Bot + Gran Turismo 7",
+      "price": "4.299",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71WCygaQDAL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPGF9J2J?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T18:08:15.065Z"
+    },
+    {
+      "id": "6f7ff13c-9574-427b-8b93-a0897d3d53ad",
+      "store": "mercadolivre",
+      "title": "CAMISETAS TÉRMICAS MASCULINA 3 UNIDADES",
+      "price": "45,00",
+      "oldPrice": "122,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_684866-MLB111932114311_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ppha1V",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta térmica",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T18:05:36.509Z"
+    },
+    {
       "id": "5bff3878-0028-4511-97be-d68c88683967",
       "store": "shopee",
       "title": "Smart TV AOC 50\" 4K Roku TV 50U7066",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T17:34:12.375Z"
-    },
-    {
-      "id": "69663132-30cd-4ab8-b0c9-a115950ac269",
-      "store": "mercadolivre",
-      "title": "VITAMINA C 1000MG PURA",
-      "price": "34,00",
-      "oldPrice": "85,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_854039-MLA114763419387_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1wtxFKm",
-      "coupon": "MELIGARANTE35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "suplemento de vitamina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T17:32:13.998Z"
-    },
-    {
-      "id": "3afe82d8-d5a8-47e2-8020-ad80199b0871",
-      "store": "mercadolivre",
-      "title": "Mouse Gamer Attack Shark X11 Branco 22000 DPI USB Bluetooth",
-      "price": "180,00",
-      "oldPrice": "329,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_844880-MLA79274666536_092024-P.jpg",
-      "affiliateUrl": "https://meli.la/2ttxpGW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "mouse gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T17:18:59.877Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "b457c759-c549-49b0-96ca-228ce2c45260",
+      "store": "amazon",
+      "title": "Carregador Magnético 3 em 1 Sem Fio 15W",
+      "price": "56,00",
+      "oldPrice": "99,00",
+      "image": "https://m.media-amazon.com/images/I/61hX8ZfYKXL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0HM797Q8D?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "carregador sem fio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T15:51:40.729Z"
+    },
+    {
+      "id": "6be57f6d-f3ca-40c7-92d3-03111c09b9f5",
+      "store": "mercadolivre",
+      "title": "CONJUNTO FITNESS FEMININO CINTURA ALTA",
+      "price": "25,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_718401-MLB80817900517_112024-P.jpg",
+      "affiliateUrl": "https://meli.la/1uebkc3",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T15:48:00.307Z"
+    },
+    {
       "id": "3075417a-f7a5-4d94-a56d-7473a74dd77f",
       "store": "shopee",
       "title": "Apple iPhone 18 Pro 256 GB Preto",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T15:14:56.109Z"
-    },
-    {
-      "id": "0ee7ab9e-2e9d-4ade-9215-89f7334eb7e6",
-      "store": "shopee",
-      "title": "Console PlayStation 5 Slim (Digital e com Leitor)",
-      "price": "4.231",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/sg-11134201-8259l-mu2kyq1gpkhwfe",
-      "affiliateUrl": "https://s.shopee.com.br/7AgFm2gEpW?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T15:02:24.745Z"
-    },
-    {
-      "id": "080bd7ea-0b2b-4d31-b3c0-9e4b6b443f07",
-      "store": "mercadolivre",
-      "title": "MASSAGEADOR PISTOLA ELÉTRICA 127V 220V",
-      "price": "29,00",
-      "oldPrice": "68,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_667457-MLB116813335261_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/16fVby2",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "massageador",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T14:59:42.269Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

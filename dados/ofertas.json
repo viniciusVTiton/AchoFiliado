@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "4c31e7d7-26d4-40a6-8093-8eb25d1352c2",
+      "store": "mercadolivre",
+      "title": "Óculos de Sol Quadrado Blade UV400",
+      "price": "36,00",
+      "oldPrice": "113,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_953519-MLB112581406019_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/1HX9M7U",
+      "coupon": "VALEAGORA35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "óculos de sol",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T19:52:37.814Z"
+    },
+    {
       "id": "ad129730-b475-4e95-a47b-2e5587b4814f",
       "store": "mercadolivre",
       "title": "Mesa Dobrável Portátil Vira Maleta 1.80m",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T18:48:31.475Z"
-    },
-    {
-      "id": "52b9617a-b478-450a-911c-99839d6ef125",
-      "store": "mercadolivre",
-      "title": "Games PS4 por menos de",
-      "price": "49,00",
-      "oldPrice": "164,52",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_918617-MLA99473267974_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2oGwrYb",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "games",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T18:35:07.395Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

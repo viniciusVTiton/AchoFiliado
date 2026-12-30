@@ -1,6 +1,39 @@
 {
   "items": [
     {
+      "id": "27df2c80-b71c-4344-98fe-67f56553adff",
+      "store": "amazon",
+      "title": "Case PowerA para Nintendo Switch 2 (Pikachu Storm / Mario Kart)",
+      "price": "134",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71+d6oGuGnL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR9TNMCT?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "case de console",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T14:20:52.815Z"
+    },
+    {
+      "id": "bfd14c7d-8753-4ec3-b75c-06a778cf6459",
+      "store": "mercadolivre",
+      "title": "Fone Bluetooth Dobrável Tipo-C",
+      "price": "70,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2gr13g1",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia",
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T14:16:26.065Z"
+    },
+    {
       "id": "56f6148d-e8dd-4d73-bb1a-97f08f7eb834",
       "store": "mercadolivre",
       "title": "Mochila Reforçada para Notebook 38L Impermeável",
@@ -127,22 +160,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-30T13:15:22.489Z"
-    },
-    {
-      "id": "bfd14c7d-8753-4ec3-b75c-06a778cf6459",
-      "store": "mercadolivre",
-      "title": "Fone de Ouvido Headphone Dapon H02D",
-      "price": "70,00",
-      "oldPrice": "149,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_673950-MLA99394598783_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/2gr13g1",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-30T13:04:51.922Z"
     },
     {
       "id": "9dd5e761-4918-433b-b249-b05df3f3ae10",
@@ -3171,22 +3188,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T13:43:21.963Z"
-    },
-    {
-      "id": "27df2c80-b71c-4344-98fe-67f56553adff",
-      "store": "amazon",
-      "title": "Case PowerA para Nintendo Switch 2",
-      "price": "147,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71+d6oGuGnL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0FR9TNMCT?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "case de console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T13:31:21.204Z"
     },
     {
       "id": "6509cdcf-1cd7-4795-9ffc-8de83ecce399",

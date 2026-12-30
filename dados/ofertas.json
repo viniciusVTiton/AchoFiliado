@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "12d5ddda-723a-432d-a01a-758ed6c70a3b",
+      "store": "mercadolivre",
+      "title": "Mesa PC Gamer Industrial 150cm Aço Preto",
+      "price": "244,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_981733-MLB111909240059_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ZL5qwy",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T01:17:31.578Z"
+    },
+    {
       "id": "ac41b9bc-8e03-49d3-9400-b8e8691ed3a9",
       "store": "mercadolivre",
       "title": "Tênis Mizuno Space 6",

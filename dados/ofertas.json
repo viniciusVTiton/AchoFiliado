@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a32b04ff-8ca9-457c-8131-6cd98548592e",
+      "store": "mercadolivre",
+      "title": "JAQUETA CORTA VENTO FEMININA LEVE",
+      "price": "46,00",
+      "oldPrice": "98,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_600304-MLB119777841155_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/1vbDv6B",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "jaqueta corta vento",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T21:09:26.009Z"
+    },
+    {
       "id": "6b7673ea-5317-4e9a-b382-74254fe4f1db",
       "store": "mercadolivre",
       "title": "Foam Roller para Massagem Muscular",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T19:20:34.471Z"
-    },
-    {
-      "id": "6db67e6e-bd43-45d7-83ae-a8c0a3549161",
-      "store": "mercadolivre",
-      "title": "Kit Camiseta e Bermuda Dry Fitness Alpha",
-      "price": "62,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_852153-MLB104911095090_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/1RjRfsa",
-      "coupon": "",
-      "couponInfo": "10% OFF",
-      "category": "kit de academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T19:19:06.473Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

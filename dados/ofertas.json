@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "62cf974f-5661-4149-b80b-bdb7e4a4951a",
+      "store": "amazon",
+      "title": "Monitor Gamer LG UltraGear 27\" 240Hz 27GN750-B",
+      "price": "949",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61bd+vWazsL._AC_SL1200_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B09VJ6135Q?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "monitor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T16:37:12.197Z"
+    },
+    {
+      "id": "15337769-c937-428b-a5cd-d487f7ac86f7",
+      "store": "mercadolivre",
+      "title": "TOP FITNESS ALÇA FINA",
+      "price": "29,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_645923-MLB108883766099_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/1zPFMji",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "regata fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T16:33:45.240Z"
+    },
+    {
       "id": "11484c94-efed-46d3-b608-71da011357a3",
       "store": "mercadolivre",
       "title": "Fone de Ouvido Esportivo Basike IPX6",
@@ -3172,38 +3204,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T16:03:11.256Z"
-    },
-    {
-      "id": "56cc2059-f1aa-4956-99a1-6e625a1dc5cb",
-      "store": "amazon",
-      "title": "Fone de Ouvido Soundcore by Anker P30i",
-      "price": "167,00",
-      "oldPrice": "369,00",
-      "image": "https://m.media-amazon.com/images/I/51sd+DRfpXL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTYZG5C?tag=viniachados0a-20",
-      "coupon": "PRIMEELETRO",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T15:47:55.719Z"
-    },
-    {
-      "id": "b02f2b2e-f637-482f-8a53-0fa4dced93b8",
-      "store": "mercadolivre",
-      "title": "Kit 4 Camisetas Dry Fit Sandrini",
-      "price": "69,00",
-      "oldPrice": "135,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_774830-MLB122193134687_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/29RnrTj",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta dry fit",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T15:45:27.307Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

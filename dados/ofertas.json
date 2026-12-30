@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "fdb4f31e-0818-4306-8e25-d9f1018770c2",
+      "store": "amazon",
+      "title": "Headset Gamer Logitech G321",
+      "price": "305",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/716DwmamN4L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FFMKXNMG?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "headset gamer",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T14:51:08.767Z"
+    },
+    {
+      "id": "ae003afb-93ee-4254-b963-b4c4db365ea4",
+      "store": "mercadolivre",
+      "title": "Colágeno Hidrolisado 150g",
+      "price": "39,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_890791-MLB114596757721_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1f9DAP2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de colágeno",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T14:46:58.227Z"
+    },
+    {
       "id": "dcdedaaa-7985-4e0f-a3bc-a6aba56c5f46",
       "store": "mercadolivre",
       "title": "Mesa Dobrável Camping 90x60cm The Black Tools",
@@ -3172,38 +3204,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T14:01:35.634Z"
-    },
-    {
-      "id": "049f41b9-43cb-4fb9-b34d-a835aa69d688",
-      "store": "mercadolivre",
-      "title": "NAC 600MG 60 CÁPSULAS",
-      "price": "32,00",
-      "oldPrice": "89,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_690214-MLA113495617962_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2CJDHpw",
-      "coupon": "POUPAAGORA",
-      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
-      "category": "suplemento antioxidante",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T13:58:37.263Z"
-    },
-    {
-      "id": "5e9f8b42-c68c-4c8a-8424-f867e39ae9cd",
-      "store": "amazon",
-      "title": "Carregador Portátil (Power Bank) I2GO 5000mAh Lightning",
-      "price": "59,00",
-      "oldPrice": "149,00",
-      "image": "https://m.media-amazon.com/images/I/61nHcSa96BL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CKJNCZ8P?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "carregador portátil",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T13:46:35.219Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

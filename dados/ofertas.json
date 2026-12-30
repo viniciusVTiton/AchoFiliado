@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "e6f99f26-b6c4-4a07-aae9-f3ad3dcf6dfd",
+      "store": "shopee",
+      "title": "Mini Ventilador Turbo de Mão Recarregável",
+      "price": "23,00",
+      "oldPrice": "50,00",
+      "image": "https://cf.shopee.com.br/file/sg-11134201-82583-mv6v5187ebd513",
+      "affiliateUrl": "https://s.shopee.com.br/4VfXrL3i5u",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "ventilador de mão",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T16:06:44.326Z"
+    },
+    {
+      "id": "b659feb1-11c0-4cee-9fb0-c1248a3cd6c5",
+      "store": "mercadolivre",
+      "title": "BALANÇA COZINHA 10KG TOUCH INOX",
+      "price": "22,00",
+      "oldPrice": "54,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_972138-MLA117207880628_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/27pdEM7",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "balança de cozinha",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T16:03:14.256Z"
+    },
+    {
       "id": "b457c759-c549-49b0-96ca-228ce2c45260",
       "store": "amazon",
       "title": "Carregador Magnético 3 em 1 Sem Fio 15W",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T15:30:12.079Z"
-    },
-    {
-      "id": "9c9ea7be-c8ec-4552-92a4-428c296ecf49",
-      "store": "amazon",
-      "title": "Ar-Condicionado Split Hi Wall Inverter Gree G-Side 12.000 BTU/h Frio 220V",
-      "price": "2.279,00",
-      "oldPrice": "2.754,00",
-      "image": "https://m.media-amazon.com/images/I/51p+rK0WXFL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B081DK4Y9S?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ar-condicionado",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T15:17:38.010Z"
-    },
-    {
-      "id": "e5db1a4b-9d24-4995-b341-67a4634eaf20",
-      "store": "mercadolivre",
-      "title": "Creatina Growth Supplements 500g",
-      "price": "59,00",
-      "oldPrice": "289,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_923658-MLB117765624789_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/2oxfjm2",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de creatina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T15:14:56.109Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

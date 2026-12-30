@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "98b21da5-b278-4062-9690-5355daf05c22",
+      "store": "amazon",
+      "title": "Impressora 3D Flashforge AD5X Multicolorida",
+      "price": "2.944,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/715yPooxbmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0DNW25S87?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "impressora 3d",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T18:55:46.487Z"
+    },
+    {
+      "id": "70c4892a-42a5-4fc5-9640-4265a1c4e88c",
+      "store": "mercadolivre",
+      "title": "MACAQUINHO FITNESS ALÇAS LARGAS",
+      "price": "67,00",
+      "oldPrice": "149,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_919011-MLB112817030094_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2ohyNiX",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "macaquinho",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T18:51:21.834Z"
+    },
+    {
       "id": "a0a41382-192c-4ce0-b7c5-09cedf193cd9",
       "store": "mercadolivre",
       "title": "CAMISETA DRY-FIT UNISEX PRETA",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T18:04:14.898Z"
-    },
-    {
-      "id": "55ca6884-2d3c-4fc3-be09-f91f12665e08",
-      "store": "mercadolivre",
-      "title": "ÓCULOS ESPORTIVO UNISSEX CORRIDA CICLISMO",
-      "price": "79,99",
-      "oldPrice": "199,99",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_734164-MLB104303778104_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/2yksfKk",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "óculos esportivo",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T18:02:46.463Z"
-    },
-    {
-      "id": "f5f5c421-0fa3-4248-80f1-cb6154121688",
-      "store": "amazon",
-      "title": "Apple iPhone 15 128 GB",
-      "price": "3.499,00",
-      "oldPrice": "5.999,00",
-      "image": "https://m.media-amazon.com/images/I/416MG51rNgL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CP6CVJSG?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smartphone",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T17:49:12.865Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

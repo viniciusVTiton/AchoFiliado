@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "56f6148d-e8dd-4d73-bb1a-97f08f7eb834",
+      "store": "mercadolivre",
+      "title": "Mochila Reforçada para Notebook 38L Impermeável",
+      "price": "65,00",
+      "oldPrice": "121,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_879080-MLA123233788651_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2fnWdsk",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mochila para notebook",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T14:05:38.924Z"
+    },
+    {
+      "id": "c68819a2-ea67-48cf-8f69-90c640db4317",
+      "store": "mercadolivre",
+      "title": "CUECAS ALGODÃO MASCULINO 10 UNIDADES",
+      "price": "119,00",
+      "oldPrice": "279,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_737982-MLB96738249051_102025-P.jpg",
+      "affiliateUrl": "https://meli.la/26hQffQ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "kit de cuecas",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T14:01:12.053Z"
+    },
+    {
       "id": "72115c4f-57d5-41bc-841c-1102deda660b",
       "store": "mercadolivre",
       "title": "Power Bank Aurafit Pb0201 20000mAh Preto, Carga Rápida 65W",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T13:00:50.482Z"
-    },
-    {
-      "id": "af80a577-9c7f-4dcf-9be1-58fd1a380c1d",
-      "store": "amazon",
-      "title": "SanDisk SSD 500GB",
-      "price": "594,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51E1sKuKDrL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CN3PBS2Z?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "ssd",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T12:45:48.245Z"
-    },
-    {
-      "id": "6b9092d2-5e37-4dca-9893-21f178a62e2a",
-      "store": "amazon",
-      "title": "Smart TV Samsung Crystal UHD 50\" 4K - BE50HX-H",
-      "price": "2.299,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51FaeB52UlL._AC_SL1200_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0HPL61NSQ?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "smart tv",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T12:30:47.761Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

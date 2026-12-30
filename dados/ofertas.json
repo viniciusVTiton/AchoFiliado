@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "3075417a-f7a5-4d94-a56d-7473a74dd77f",
+      "store": "shopee",
+      "title": "Apple iPhone 18 Pro 256 GB Preto",
+      "price": "8.854,00",
+      "oldPrice": "9.624,00",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820l4-mty85btrg6io83",
+      "affiliateUrl": "https://s.shopee.com.br/7VJ9Om0OxI",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smartphone",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T15:36:28.211Z"
+    },
+    {
+      "id": "46c99d3f-5744-427a-bee4-a4d6e6bd3045",
+      "store": "mercadolivre",
+      "title": "PROTETOR RELÓGIO NEOPRENE UNISSEX",
+      "price": "29,00",
+      "oldPrice": "100,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_622447-MLB112363707040_062026-P.jpg",
+      "affiliateUrl": "https://meli.la/2qP87AC",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "protetor de relógio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T15:32:43.246Z"
+    },
+    {
       "id": "1d10cb09-4ebd-4522-80f1-d914caa6f308",
       "store": "mercadolivre",
       "title": "Projetor Astronauta para Teto Galáxia com Caixa de Som Bluetooth e Luz Noturna LED",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T14:59:42.269Z"
-    },
-    {
-      "id": "e8ee1508-af76-4cbf-b327-b74466723001",
-      "store": "amazon",
-      "title": "Controle Pro Controller Nintendo Switch",
-      "price": "312,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/512CT4PqePL._AC_SL1000_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B08M141D9N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "controle de games",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T14:47:08.500Z"
-    },
-    {
-      "id": "dd1dadd0-47b0-4453-afb7-3eae39a45870",
-      "store": "mercadolivre",
-      "title": "TÊNIS ACADEMIA CONFORTÁVEL 42",
-      "price": "78,00",
-      "oldPrice": "199,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_779763-MLB119575908667_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SPFSMT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de academia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T14:44:27.239Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

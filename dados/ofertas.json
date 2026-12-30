@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "6b7673ea-5317-4e9a-b382-74254fe4f1db",
+      "store": "mercadolivre",
+      "title": "Foam Roller para Massagem Muscular",
+      "price": "99,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_608575-MLA99488890396_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1fKT3fh",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "rolo de massagem",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T20:53:37.039Z"
+    },
+    {
       "id": "a0226c6f-5243-4e40-b028-16009996a112",
       "store": "mercadolivre",
       "title": "GLUTAMINE 150G - DARK LAB",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T19:19:06.473Z"
-    },
-    {
-      "id": "d854ec79-e3f3-42d6-ae7a-8f2cef2c20b8",
-      "store": "mercadolivre",
-      "title": "Cadeira Escritório Ergonômica Sweet Studio",
-      "price": "278",
-      "oldPrice": "799",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_658115-MLA118603152228_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KbJV7x",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira de escritório",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T19:05:16.923Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

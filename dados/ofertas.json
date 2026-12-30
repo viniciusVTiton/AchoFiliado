@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "dcdedaaa-7985-4e0f-a3bc-a6aba56c5f46",
+      "store": "mercadolivre",
+      "title": "Mesa Dobrável Camping 90x60cm The Black Tools",
+      "price": "144",
+      "oldPrice": "249,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_711094-MLA114847094653_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2QPaz7e",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "mesa de apoio",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T14:35:55.343Z"
+    },
+    {
+      "id": "c622a904-da61-4e55-b59f-e79e3b43a15d",
+      "store": "mercadolivre",
+      "title": "CREATINA PURA 300G",
+      "price": "39,00",
+      "oldPrice": "78,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_756476-MLA107239642885_022026-P.jpg",
+      "affiliateUrl": "https://meli.la/2rdH57M",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de creatina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T14:31:40.020Z"
+    },
+    {
       "id": "27df2c80-b71c-4344-98fe-67f56553adff",
       "store": "amazon",
       "title": "Case PowerA para Nintendo Switch 2 (Pikachu Storm / Mario Kart)",
@@ -3172,38 +3204,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T13:46:35.219Z"
-    },
-    {
-      "id": "fa25b9d3-e5f0-4887-a7b4-f64fbce50771",
-      "store": "mercadolivre",
-      "title": "COQUETELEIRA SHAKER 600ML",
-      "price": "14,00",
-      "oldPrice": "27,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_916633-MLA105178513722_012026-P.jpg",
-      "affiliateUrl": "https://meli.la/15qyJb1",
-      "coupon": "OFERTAS35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "coqueteleira",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T13:43:21.963Z"
-    },
-    {
-      "id": "6509cdcf-1cd7-4795-9ffc-8de83ecce399",
-      "store": "mercadolivre",
-      "title": "Suporte Confortável PowerA Joy Con para Controles de Nintendo Switch",
-      "price": "44,00",
-      "oldPrice": "69,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_608407-MLA115591840876_092026-P.jpg",
-      "affiliateUrl": "https://meli.la/1UvjMTS",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte de controle",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T13:00:50.482Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "7b138ef8-d340-4ae6-8f53-37c603615575",
+      "store": "amazon",
+      "title": "Console Sony PlayStation 5 Slim Digital",
+      "price": "4.231",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71IkUBtdDGL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0F8R9NDXC?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T15:06:09.244Z"
+    },
+    {
+      "id": "9857e24c-42a3-4964-a84b-04645f0b11db",
+      "store": "mercadolivre",
+      "title": "BONÉ MASCULINO ALGODÃO OGOCHI",
+      "price": "43,00",
+      "oldPrice": "104,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_714434-MLB114691647035_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1mxToFb",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T15:02:12.537Z"
+    },
+    {
       "id": "fdb4f31e-0818-4306-8e25-d9f1018770c2",
       "store": "amazon",
       "title": "Headset Gamer Logitech G321",
@@ -3172,38 +3204,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T14:16:37.548Z"
-    },
-    {
-      "id": "82fde820-1758-4bf4-be7d-28dfed02dad7",
-      "store": "mercadolivre",
-      "title": "TESTO ESSENCIAL - FÓRMULA EXCLUSIVA",
-      "price": "31,00",
-      "oldPrice": "91,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_949131-MLA114764498645_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/2wLc7du",
-      "coupon": "OFERTAS35",
-      "couponInfo": "35% OFF · limitado a R$500",
-      "category": "suplemento de energia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T14:13:52.871Z"
-    },
-    {
-      "id": "00426267-2821-4d9d-a5a6-a15f76639e82",
-      "store": "amazon",
-      "title": "Suporte Vertical ANNSKIN para PS5 FAT, PS5 Slim ou PRO",
-      "price": "40,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/61vXUZD8eBL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CTQ6V17N?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suporte de console",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T14:01:35.634Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

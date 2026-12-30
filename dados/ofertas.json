@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "2d98b60b-9fb7-4888-9e2b-fdd6da207b6c",
+      "store": "shopee",
+      "title": "Case para organizar Games (PlayStation, Nintendo Switch, Xbox)",
+      "price": "27,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mvvifup45ededa",
+      "affiliateUrl": "https://s.shopee.com.br/7fcZjPWyEo",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T17:37:48.206Z"
+    },
+    {
+      "id": "472005f7-d8c5-46f5-a475-631331b46af7",
+      "store": "mercadolivre",
+      "title": "SHORT 2 EM 1 MASCULINO COMPRESSÃO",
+      "price": "33,00",
+      "oldPrice": "69,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_973128-MLB121556135595_112026-P.jpg",
+      "affiliateUrl": "https://meli.la/14upzWq",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "short masculino",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T17:35:02.633Z"
+    },
+    {
       "id": "1251c383-d0d6-45f7-be6d-f2cea7844fdf",
       "store": "amazon",
       "title": "Caixa de Som Basike 80W",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T17:03:42.910Z"
-    },
-    {
-      "id": "c53b855b-ec8f-419a-b838-2c49df900ad2",
-      "store": "mercadolivre",
-      "title": "Short Saia Fitness",
-      "price": "25,00",
-      "oldPrice": "79,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_649012-MLB114771724993_072026-P.jpg",
-      "affiliateUrl": "https://meli.la/1iji92u",
-      "coupon": "",
-      "couponInfo": "15% OFF",
-      "category": "short saia",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T17:01:45.520Z"
-    },
-    {
-      "id": "5a49f0f4-e8ba-44c7-b950-512b27e85fb5",
-      "store": "amazon",
-      "title": "Filtro de Linha Clamper iClamper Energia 5 Tomadas - DPS",
-      "price": "58,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/51SvdybktoL._AC_SL1080_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0D8V3QLDD?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "régua de energia",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T16:48:40.824Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

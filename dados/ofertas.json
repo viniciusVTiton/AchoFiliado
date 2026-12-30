@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "4fe70181-049c-40e8-8d44-36cb52f55859",
+      "store": "mercadolivre",
+      "title": "Tripé Universal para Projetor Hy300/320",
+      "price": "29,00",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_601280-MLB108575210657_032026-P.jpg",
+      "affiliateUrl": "https://meli.la/2MdbTd7",
+      "coupon": "PEGUEIJA",
+      "couponInfo": "25% OFF · acima de R$29, limitado a R$500",
+      "category": "tripé para projetor",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T11:45:21.096Z"
+    },
+    {
+      "id": "d8439112-030e-47ea-a29d-d1243e07f223",
+      "store": "mercadolivre",
+      "title": "TÊNIS CROSSFIT EVERKNIT ALTA PERFORMANCE",
+      "price": "224,99",
+      "oldPrice": "499,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_949123-MLB98490568374_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1MwrQFL",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T11:43:51.301Z"
+    },
+    {
       "id": "16491b29-bd08-42c0-af2f-58b2184781b8",
       "store": "mercadolivre",
       "title": "Mesa Gamer Industrial 150cm Com Estrutura Em Aço Para Pc",

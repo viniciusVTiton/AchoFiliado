@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "d7c29bc7-c39c-4961-9052-843978aea48c",
+      "store": "amazon",
+      "title": "Controle com fio HyperX Clutch Gladiate - Xbox e PC",
+      "price": "277,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/71fe27WuCmL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0BWSRLXXC?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "controle de games",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T12:00:33.397Z"
+    },
+    {
+      "id": "576c37ad-caa7-4e97-8f73-2bf4818c63f3",
+      "store": "mercadolivre",
+      "title": "Whey Protein 900g Morango",
+      "price": "146,69",
+      "oldPrice": "216,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_762196-MLA99425566736_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/2jCgtVE",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T11:59:06.161Z"
+    },
+    {
       "id": "4fe70181-049c-40e8-8d44-36cb52f55859",
       "store": "mercadolivre",
       "title": "Tripé Universal para Projetor Hy300/320",

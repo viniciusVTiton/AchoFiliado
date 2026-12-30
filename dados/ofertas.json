@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "d803903d-db4f-486f-a674-a45f3452892b",
+      "store": "mercadolivre",
+      "title": "BICICLETA ARO 29 ALUMÍNIO",
+      "price": "896,26",
+      "oldPrice": "1.584,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_911462-MLA99488408692_112025-P.jpg",
+      "affiliateUrl": "https://meli.la/1YoR11N",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bicicleta",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T20:23:06.832Z"
+    },
+    {
       "id": "3dc46864-e15f-4c34-b77f-e67d13d1c9b8",
       "store": "mercadolivre",
       "title": "BICICLETA ERGOMÉTRICA 8KG",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T19:03:48.157Z"
-    },
-    {
-      "id": "90525972-edf3-446d-b20a-eb54416527c4",
-      "store": "amazon",
-      "title": "Headset Gamer Havit HV-H2232D - Preto",
-      "price": "83,00",
-      "oldPrice": "",
-      "image": "https://m.media-amazon.com/images/I/71+giACAGrL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B07N78G8GB?tag=viniachados0a-20",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "headset",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T18:50:14.785Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

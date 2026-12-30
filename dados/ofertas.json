@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "970492b3-33f7-48eb-b549-71f0a0e13b6d",
+      "store": "mercadolivre",
+      "title": "Endurance Energy Gel Vitafor Baunilha 12 Sachês",
+      "price": "58,34",
+      "oldPrice": "78,50",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_980914-MLA114452602515_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/1JAUh7G",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suplemento de energia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T11:09:04.116Z"
+    },
+    {
+      "id": "5a8e3b2b-bcca-41d1-bf36-1c6429c3ea3c",
+      "store": "amazon",
+      "title": "Smart TV Ambilight 50\" 4K Philips 50PUG8100 2025",
+      "price": "2.188",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/61hTC1qv92L._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0FPBR8V26?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T11:00:01.372Z"
+    },
+    {
       "id": "998b8242-aa0e-41e5-a87c-831b15601848",
       "store": "mercadolivre",
       "title": "Teclado Magnético Akko Monsgeek Fun60 Pro",

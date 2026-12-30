@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "998b8242-aa0e-41e5-a87c-831b15601848",
+      "store": "mercadolivre",
+      "title": "Teclado Magnético Akko Monsgeek Fun60 Pro",
+      "price": "219,00",
+      "oldPrice": "249,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_804923-MLA114376583165_072026-P.jpg",
+      "affiliateUrl": "https://meli.la/2sigZJa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "teclado",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T01:55:16.065Z"
+    },
+    {
       "id": "12d5ddda-723a-432d-a01a-758ed6c70a3b",
       "store": "mercadolivre",
       "title": "Mesa PC Gamer Industrial 150cm Aço Preto",

@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f2d3c53d-74f6-4aa7-824d-ad325ebd6b9a",
+      "store": "shopee",
+      "title": "Conjunto Bicolor Fitness Zero Transparencia",
+      "price": "38,90",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mgrlc54zv30n48",
+      "affiliateUrl": "https://s.shopee.com.br/1qelcSXlv8",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "conjunto fitness",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T00:05:57.545Z"
+    },
+    {
       "id": "ce987368-51a4-4d08-803c-38a89b2fb10c",
       "store": "shopee",
       "title": "Conjunto Aurora Fitness Academia Feminino Shorts Duplo Poliamida",

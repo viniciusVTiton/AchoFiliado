@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "90748bfc-f55a-4e42-9fb1-72a833de85ff",
+      "store": "amazon",
+      "title": "Smart TV Philco 58\" 4K UHD Roku TV",
+      "price": "2.355,00",
+      "oldPrice": "3.099,00",
+      "image": "https://m.media-amazon.com/images/I/616TQ5ZXhIL._AC_SL1000_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0H4NX44TZ?tag=viniachados0a-20",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "smart tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T16:52:14.093Z"
+    },
+    {
+      "id": "c5006050-0600-41d6-b59d-e6b4ef139e3b",
+      "store": "mercadolivre",
+      "title": "MEIAS INVISÍVEIS ESPORTIVAS 10 PARES",
+      "price": "44,00",
+      "oldPrice": "179,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_789952-MLB83499685094_042025-P.jpg",
+      "affiliateUrl": "https://meli.la/2ABBn8v",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "meias",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T16:49:00.670Z"
+    },
+    {
       "id": "62cf974f-5661-4149-b80b-bdb7e4a4951a",
       "store": "amazon",
       "title": "Monitor Gamer LG UltraGear 27\" 240Hz 27GN750-B",
@@ -3171,39 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T16:18:26.703Z"
-    },
-    {
-      "id": "b28f738e-9ea0-4392-b30f-beddb218a1e8",
-      "store": "mercadolivre",
-      "title": "PRÉ TREINO EXTRA FORTE UVA",
-      "price": "75,00",
-      "oldPrice": "151,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_891071-MLA99504872738_112025-P.jpg",
-      "affiliateUrl": "https://meli.la/13Z74ho",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pré-treino",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T16:15:56.958Z"
-    },
-    {
-      "id": "98324b1c-8bfa-4d49-bca2-0c0815a3a8d2",
-      "store": "mercadolivre",
-      "title": "Fone De Ouvido Com Fio USB Entrada Tipo C",
-      "price": "13,00",
-      "oldPrice": "49,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_900404-MLA124299796163_122026-P.jpg",
-      "affiliateUrl": "https://meli.la/1Mc5n9k",
-      "coupon": "MELICOMPRAS",
-      "couponInfo": "30% OFF · limitado a R$500",
-      "category": "fone de ouvido",
-      "groups": [
-        "Fitness",
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T16:03:11.256Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

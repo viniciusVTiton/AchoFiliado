@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "11484c94-efed-46d3-b608-71da011357a3",
+      "store": "mercadolivre",
+      "title": "Fone de Ouvido Esportivo Basike IPX6",
+      "price": "77,00",
+      "oldPrice": "133,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_992324-MLA111684484647_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/2V4z6oa",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T16:22:00.175Z"
+    },
+    {
+      "id": "46f0e9c7-a422-428f-b0cb-5e6ce5181027",
+      "store": "mercadolivre",
+      "title": "Boné Dry Fit para Corrida | DRY FIT | secagem veloz",
+      "price": "33,19",
+      "oldPrice": "59,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_681277-MLB117612401036_102026-P.jpg",
+      "affiliateUrl": "https://meli.la/11Ft67k",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "boné esportivo",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T16:18:31.207Z"
+    },
+    {
       "id": "e6f99f26-b6c4-4a07-aae9-f3ad3dcf6dfd",
       "store": "shopee",
       "title": "Mini Ventilador Turbo de Mão Recarregável",
@@ -3172,38 +3204,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T15:45:27.307Z"
-    },
-    {
-      "id": "e703c90c-c4eb-406a-a565-57c034e78585",
-      "store": "shopee",
-      "title": "Cadeira Ergonômica Giratória LARUNO",
-      "price": "376,00",
-      "oldPrice": "1.211,00",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820lf-mtdzril7oa2r94",
-      "affiliateUrl": "https://s.shopee.com.br/907tzUR99E?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "cadeira ergonômica",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T15:32:40.210Z"
-    },
-    {
-      "id": "2ccbd52f-cded-4a36-a735-eb2b468789d5",
-      "store": "mercadolivre",
-      "title": "TÊNIS MIZUNO ESPORTIVO 18",
-      "price": "140,00",
-      "oldPrice": "440,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_838694-MLB119741453502_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/2dhHFZ5",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis de corrida",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T15:30:12.079Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

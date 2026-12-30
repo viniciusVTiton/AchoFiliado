@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "72115c4f-57d5-41bc-841c-1102deda660b",
+      "store": "mercadolivre",
+      "title": "Power Bank Aurafit Pb0201 20000mAh Preto, Carga Rápida 65W",
+      "price": "138,00",
+      "oldPrice": "299,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_957753-MLB115468522160_082026-P.jpg",
+      "affiliateUrl": "https://meli.la/1muxCrJ",
+      "coupon": "SUPERPROMO35",
+      "couponInfo": "35% OFF · limitado a R$500",
+      "category": "power bank",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-30T13:50:25.517Z"
+    },
+    {
+      "id": "5d674be6-3492-4372-96be-afc77c7aa733",
+      "store": "mercadolivre",
+      "title": "COQUETELEIRA 600ML PINK",
+      "price": "14,00",
+      "oldPrice": "27,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_631045-MLA103253076164_012026-P.jpg",
+      "affiliateUrl": "https://meli.la/2MZFahq",
+      "coupon": "TOPACHADO",
+      "couponInfo": "30% OFF · acima de R$29, limitado a R$500",
+      "category": "coqueteleira",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T13:45:55.273Z"
+    },
+    {
       "id": "bd1a1391-3646-4d47-8508-1234287bb2ff",
       "store": "amazon",
       "title": "UGREEN Revodok 105 Hub USB-C 5 em 1 4K",
@@ -3171,38 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T12:30:47.761Z"
-    },
-    {
-      "id": "be77787b-7aee-47e3-a902-76b934994a3b",
-      "store": "amazon",
-      "title": "Smartwatch Bettdow FB041 GPS Alexa IP68 Rosa",
-      "price": "142,00",
-      "oldPrice": "399,00",
-      "image": "https://m.media-amazon.com/images/I/61egtBrdilL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0GQZ8PSHH?tag=viniachados0a-20",
-      "coupon": "PRIMEELETRO",
-      "couponInfo": "",
-      "category": "smartwatch",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T12:15:47.285Z"
-    },
-    {
-      "id": "95382a24-8b15-499e-b877-835b915b6ab9",
-      "store": "amazon",
-      "title": "Fone de Ouvido Soundcore by Anker X20",
-      "price": "407,00",
-      "oldPrice": "799,00",
-      "image": "https://m.media-amazon.com/images/I/610uDZ2-CwL._AC_SL1500_.jpg",
-      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRT6HQ82?tag=viniachados0a-20",
-      "coupon": "PRIMEELETRO",
-      "couponInfo": "",
-      "category": "fone de ouvido",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T12:00:46.767Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

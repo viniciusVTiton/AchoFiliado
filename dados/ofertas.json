@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "a0a41382-192c-4ce0-b7c5-09cedf193cd9",
+      "store": "mercadolivre",
+      "title": "CAMISETA DRY-FIT UNISEX PRETA",
+      "price": "49,00",
+      "oldPrice": "79,00",
+      "image": "",
+      "affiliateUrl": "https://meli.la/1L1xkgZ",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta dry fit",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T18:36:15.871Z"
+    },
+    {
       "id": "423586da-104a-4ba1-8965-778cda570ca8",
       "store": "mercadolivre",
       "title": "Óculos de Sol Esportivo Espelhado UV",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T17:49:12.865Z"
-    },
-    {
-      "id": "77c9ed92-9f0e-4e2e-891b-959e63851f6a",
-      "store": "mercadolivre",
-      "title": "TÊNIS CONFORTÁVEL CINZA 42",
-      "price": "229,00",
-      "oldPrice": "439,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_797952-MLB116755649601_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/2KxY47A",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "tênis",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T17:47:31.034Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

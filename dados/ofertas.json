@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "18fb740f-99d2-4033-ad57-17c3f46f53b6",
+      "store": "mercadolivre",
+      "title": "BOLSA DE VIAGEM GRANDE PRETA",
+      "price": "39,53",
+      "oldPrice": "",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_865382-MLA123841775389_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/2zB36b2",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "bolsa de viagem",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-31T20:16:24.739Z"
+    },
+    {
+      "id": "68d2dbd7-a2ec-4739-8df2-cfe268bec00d",
+      "store": "amazon",
+      "title": "Fone de Ouvido Soundcore P30i da Anker ANC Bluetooth 5.4 Sem Fio TWS",
+      "price": "167,00",
+      "oldPrice": "",
+      "image": "https://m.media-amazon.com/images/I/51HGKKTGfLL._AC_SL1500_.jpg",
+      "affiliateUrl": "https://www.amazon.com.br/dp/B0CRTPF7CZ?tag=viniachados0a-20",
+      "coupon": "PRIMEELETRO",
+      "couponInfo": "",
+      "category": "fone de ouvido",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-31T20:12:52.690Z"
+    },
+    {
       "id": "453bfc20-f4e2-4501-90ca-a39e890a24d7",
       "store": "mercadolivre",
       "title": "WHEY ISOLADO 900G CHOCOLATE",
@@ -3155,38 +3187,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T20:20:04.491Z"
-    },
-    {
-      "id": "821ccc26-9bc4-401f-b9cd-660b787ae5f1",
-      "store": "mercadolivre",
-      "title": "Chave de Impacto Atverce 1/2\" Brushless",
-      "price": "131",
-      "oldPrice": "410,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_977518-MLA116528649395_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1wsre3Z",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "chave de impacto",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T20:06:20.282Z"
-    },
-    {
-      "id": "1e25eefb-1679-4b2c-ad0f-049c8b9b9e99",
-      "store": "mercadolivre",
-      "title": "BCAA Drink Max Titanium 280g",
-      "price": "78,90",
-      "oldPrice": "170,39",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_722916-MLA116186259793_082026-P.jpg",
-      "affiliateUrl": "https://meli.la/1kN79tT",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "suplemento de bcaa",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T20:04:49.612Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

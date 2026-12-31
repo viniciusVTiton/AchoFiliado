@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "f2e946cb-c3d7-4603-9dfb-1aabfd0f2c44",
+      "store": "mercadolivre",
+      "title": "TOP REVERSÍVEL FEMININO COTTON",
+      "price": "59,41",
+      "oldPrice": "139,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_868463-MLB112404322515_052026-P.jpg",
+      "affiliateUrl": "https://meli.la/1rBSA24",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "top",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-31T19:30:39.829Z"
+    },
+    {
       "id": "fba25283-67a9-4372-8d5a-fee45eb968ff",
       "store": "mercadolivre",
       "title": "Kit Magnésio Quelato Treonato e Dimalato | MAGNÉSIO | 3 potes",
@@ -3187,22 +3203,6 @@
         "Tecnologia"
       ],
       "addedAt": "2026-12-28T19:35:48.919Z"
-    },
-    {
-      "id": "e27a0492-0178-4db0-ad56-01d00f76397d",
-      "store": "mercadolivre",
-      "title": "KIT 3 CAMISETAS MASCULINA PREMIUM",
-      "price": "64,90",
-      "oldPrice": "159,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_951727-MLB88466120628_072025-P.jpg",
-      "affiliateUrl": "https://meli.la/2GvLjYt",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "camiseta masculina",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T19:34:21.609Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

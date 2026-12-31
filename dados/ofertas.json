@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "e94cf5ff-433c-4066-a59c-d2c255688d19",
+      "store": "mercadolivre",
+      "title": "Tênis Fila Speedrocker Skyfoam Feminino",
+      "price": "549,90",
+      "oldPrice": "849,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_771847-MLB116314861684_092026-P.jpg",
+      "affiliateUrl": "https://meli.la/1ndkevy",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "tênis de academia",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-31T19:45:55.218Z"
+    },
+    {
       "id": "f2e946cb-c3d7-4603-9dfb-1aabfd0f2c44",
       "store": "mercadolivre",
       "title": "TOP REVERSÍVEL FEMININO COTTON",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T19:49:33.811Z"
-    },
-    {
-      "id": "93b5e544-c4b7-4d4e-ad66-a5ffd53a2d28",
-      "store": "shopee",
-      "title": "Memória RAM HyperX DDR4 8GB 3200MHz",
-      "price": "380,00",
-      "oldPrice": "",
-      "image": "https://cf.shopee.com.br/file/br-11134207-7r98o-mbo84s3makbdfc",
-      "affiliateUrl": "https://s.shopee.com.br/5frSI3qr3B?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "memória ram",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T19:35:48.919Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

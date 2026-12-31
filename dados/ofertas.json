@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "fba25283-67a9-4372-8d5a-fee45eb968ff",
+      "store": "mercadolivre",
+      "title": "Kit Magnésio Quelato Treonato e Dimalato | MAGNÉSIO | 3 potes",
+      "price": "78,00",
+      "oldPrice": "200,00",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_926871-MLB92248900836_092025-P.jpg",
+      "affiliateUrl": "https://meli.la/2zpUmmm",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "magnésio",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-30T21:24:39.305Z"
+    },
+    {
       "id": "a32b04ff-8ca9-457c-8131-6cd98548592e",
       "store": "mercadolivre",
       "title": "JAQUETA CORTA VENTO FEMININA LEVE",
@@ -3187,22 +3203,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T19:34:21.609Z"
-    },
-    {
-      "id": "770d65cf-1cc4-4e74-bfc0-c168d38f93c2",
-      "store": "mercadolivre",
-      "title": "Monitor Gamer Superframe 23.8\" FHD 240Hz Preto",
-      "price": "621",
-      "oldPrice": "897",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_609781-MLB121685143995_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/1SXYZp3",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "monitor",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T19:20:34.471Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

@@ -1,6 +1,38 @@
 {
   "items": [
     {
+      "id": "15efd8c2-00ff-4009-8512-e8c6bd8c6792",
+      "store": "mercadolivre",
+      "title": "CAMISETAS BÁSICAS MASCULINAS 7 UNIDADES",
+      "price": "69,09",
+      "oldPrice": "78,90",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_768973-MLB121084318022_122026-P.jpg",
+      "affiliateUrl": "https://meli.la/1XCCLH4",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "camiseta masculina",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-31T20:48:57.147Z"
+    },
+    {
+      "id": "dd64424a-bf31-495f-86c4-3c52e2cc7eca",
+      "store": "shopee",
+      "title": "Suporte North Bayou NB F80 Mesa P/ TV/Monitor 17 a 30\" Pistão a Gás",
+      "price": "85,00",
+      "oldPrice": "",
+      "image": "https://cf.shopee.com.br/file/br-11134207-81z1k-mfmvn9irmqroa7",
+      "affiliateUrl": "https://s.shopee.com.br/3qPsxyO4O1?lp=aff",
+      "coupon": "",
+      "couponInfo": "",
+      "category": "suporte de tv",
+      "groups": [
+        "Tecnologia"
+      ],
+      "addedAt": "2026-12-31T20:42:55.639Z"
+    },
+    {
       "id": "3ffecdc2-e33c-4f3c-9759-402ca894c08a",
       "store": "mercadolivre",
       "title": "MEIAS CANO MÉDIO 6 PARES",
@@ -3155,38 +3187,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T20:50:37.180Z"
-    },
-    {
-      "id": "1090d00d-c4c1-4c92-b6b6-a102e5b17387",
-      "store": "mercadolivre",
-      "title": "Câmera IP Wi-Fi 1080p PTZ com Visão Noturna",
-      "price": "63,00",
-      "oldPrice": "119,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_837182-MLB121310622773_112026-P.jpg",
-      "affiliateUrl": "https://meli.la/28Z1jgi",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "câmera ip",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T20:36:52.414Z"
-    },
-    {
-      "id": "82eb2d36-5ac3-4cde-ba1c-8049f5142ef5",
-      "store": "mercadolivre",
-      "title": "PASTA DE AMENDOIM NATURAL 1KG",
-      "price": "29,00",
-      "oldPrice": "57,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_963210-MLB119118044941_102026-P.jpg",
-      "affiliateUrl": "https://meli.la/2QtVjgW",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "pasta de amendoim",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T20:35:21.965Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",

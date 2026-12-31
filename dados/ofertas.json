@@ -1,6 +1,22 @@
 {
   "items": [
     {
+      "id": "453bfc20-f4e2-4501-90ca-a39e890a24d7",
+      "store": "mercadolivre",
+      "title": "WHEY ISOLADO 900G CHOCOLATE",
+      "price": "78,99",
+      "oldPrice": "179,99",
+      "image": "https://http2.mlstatic.com/D_NQ_NP_901913-MLA99553813558_122025-P.jpg",
+      "affiliateUrl": "https://meli.la/2jbgG69",
+      "coupon": "MELISUPERCLUB",
+      "couponInfo": "20% OFF · limitado a R$500",
+      "category": "whey protein",
+      "groups": [
+        "Fitness"
+      ],
+      "addedAt": "2026-12-31T20:01:09.412Z"
+    },
+    {
       "id": "e94cf5ff-433c-4066-a59c-d2c255688d19",
       "store": "mercadolivre",
       "title": "Tênis Fila Speedrocker Skyfoam Feminino",
@@ -3171,38 +3187,6 @@
         "Fitness"
       ],
       "addedAt": "2026-12-28T20:04:49.612Z"
-    },
-    {
-      "id": "98998bd4-0149-4371-9b3d-5cd0d20b12b3",
-      "store": "shopee",
-      "title": "Teclado Magnético Gamer Win 68HE Rapid Trigger Switch Hall Effect",
-      "price": "209,00",
-      "oldPrice": "309,00",
-      "image": "https://cf.shopee.com.br/file/br-11134207-820mh-mr1ds283xipy77",
-      "affiliateUrl": "https://s.shopee.com.br/5AvBiBo9jt?lp=aff",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "teclado gamer",
-      "groups": [
-        "Tecnologia"
-      ],
-      "addedAt": "2026-12-28T19:51:04.744Z"
-    },
-    {
-      "id": "dcd17414-f2a8-4f00-95da-44f310f0d68f",
-      "store": "mercadolivre",
-      "title": "BARRA FIXA AJUSTÁVEL 63-96CM",
-      "price": "38,00",
-      "oldPrice": "82,00",
-      "image": "https://http2.mlstatic.com/D_NQ_NP_639613-MLA99630648582_122025-P.jpg",
-      "affiliateUrl": "https://meli.la/2GTnNFU",
-      "coupon": "",
-      "couponInfo": "",
-      "category": "barra fixa",
-      "groups": [
-        "Fitness"
-      ],
-      "addedAt": "2026-12-28T19:49:33.811Z"
     },
     {
       "id": "335764f0-d18f-467f-aaaa-cd79a96154a6",
